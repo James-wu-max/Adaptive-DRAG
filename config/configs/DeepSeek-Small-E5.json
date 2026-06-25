@@ -1,0 +1,24 @@
+{
+    "framework": "openai",
+    "generator_model": "deepseek-chat",
+    "generator_max_input_len": 64000,
+    "generator_batch_size": 4,
+    "openai_setting": {
+        "api_key": null,
+        "base_url": "https://api.deepseek.com"
+    },
+    "generation_params": {
+        "max_tokens": 256,
+        "temperature": 0.0
+    },
+    "retrieval_method": "e5-small-20k",
+    "retrieval_model_path": "./models/e5-base-v2",
+    "retrieval_pooling_method": "mean",
+    "use_sentence_transformer": true,
+    "retrieval_use_fp16": false,
+    "retrieval_batch_size": 64,
+    "retrieval_query_max_length": 128,
+    "faiss_gpu": false,
+    "corpus_path": "./wiki_corpus/wiki18_2w.jsonl",
+    "index_path": "./wiki_corpus/e5_2w_flat_inner.index"
+}

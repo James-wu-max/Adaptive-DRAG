@@ -1,0 +1,14 @@
+{
+    "framework": "openai",
+    "generator_model": "deepseek-chat",
+    "generator_max_input_len": 64000,
+    "generator_batch_size": 4,
+    "openai_setting": {
+        "api_key": null,
+        "base_url": "https://api.deepseek.com"
+    },
+    "generation_params": {
+        "max_tokens": 256,
+        "temperature": 0.0
+    }
+}
