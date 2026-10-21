@@ -1,4 +1,5 @@
 import string
+import time
 
 import Levenshtein
 from flashrag.pipeline import BasicPipeline
@@ -6,6 +7,7 @@ from flashrag.utils import get_generator, get_retriever
 from tqdm import tqdm
 
 from .utils import *
+from .usage_tracking_generator import UsageTrackingOpenaiGenerator
 
 
 class DebateAugmentedRAG(BasicPipeline):
@@ -24,14 +26,23 @@ class DebateAugmentedRAG(BasicPipeline):
         self.max_query_debate_rounds = max_query_debate_rounds
         self.max_answer_debate_rounds = max_answer_debate_rounds
         
-        if agents_num != query_proponent_agent + query_opponent_agent & agents_num != answer_proponent_agent + answer_opponent_agent:
+        if (
+            agents_num != query_proponent_agent + query_opponent_agent
+            or agents_num != answer_proponent_agent + answer_opponent_agent
+        ):
             raise ValueError("The number of agents must be equal to the sum of the proponent and opponent agents")
         if agents_num != 2:
             raise ValueError("The number of agents must be 2")
 
-        self.generator = get_generator(config) if generator is None else generator
+        if generator is not None:
+            self.generator = generator
+        elif config["framework"] == "openai":
+            self.generator = UsageTrackingOpenaiGenerator(config)
+        else:
+            self.generator = get_generator(config)
         self.retriever = get_retriever(config) if retriever is None else retriever
         self.llm_call_count = 0
+        self.llm_attempt_count = 0
         self.retriever_call_count = 0
         
         self.agents_messages_answer_stage = dict()
@@ -56,8 +67,23 @@ class DebateAugmentedRAG(BasicPipeline):
         self.llm_call_count += 1
         input_prompt = self._format_messages(messages)
         generator_input = [input_prompt] if self.config["framework"] == "openai" else input_prompt
-        output = self.generator.generate(generator_input)[0]
-        return input_prompt, output
+        retry_limit = self.config["llm_retry_limit"]
+        for attempt in range(1, retry_limit + 1):
+            self.llm_attempt_count += 1
+            try:
+                output = self.generator.generate(generator_input)[0]
+                return input_prompt, output
+            except Exception as error:
+                if attempt == retry_limit:
+                    raise
+                delay = min(2 ** (attempt - 1), 8)
+                print(
+                    f"Retry generation attempt={attempt}/{retry_limit} "
+                    f"error={type(error).__name__} wait={delay}s",
+                    flush=True,
+                )
+                time.sleep(delay)
+        raise AssertionError("unreachable")
 
     def _search(self, query):
         self.retriever_call_count += 1
@@ -65,7 +91,36 @@ class DebateAugmentedRAG(BasicPipeline):
 
     def _reset_call_counts(self):
         self.llm_call_count = 0
+        self.llm_attempt_count = 0
         self.retriever_call_count = 0
+        if hasattr(self.generator, "reset_usage"):
+            self.generator.reset_usage()
+
+    def _save_call_counts(self, item):
+        usage = (
+            self.generator.usage_summary()
+            if hasattr(self.generator, "usage_summary")
+            else {
+                "successful_calls": 0,
+                "prompt_tokens": 0,
+                "completion_tokens": 0,
+                "total_tokens": 0,
+                "latency_seconds": 0.0,
+            }
+        )
+        item.update_output("LLM_Call_Count", self.llm_call_count)
+        item.update_output("LLM_Attempt_Count", self.llm_attempt_count)
+        item.update_output("Retriever_Call_Count", self.retriever_call_count)
+        item.update_output("API_Success_Count", usage["successful_calls"])
+        item.update_output("Prompt_Token_Count", usage["prompt_tokens"])
+        item.update_output("Completion_Token_Count", usage["completion_tokens"])
+        item.update_output("Total_Token_Count", usage["total_tokens"])
+        item.update_output("API_Latency_Seconds", usage["latency_seconds"])
+        if hasattr(self.generator, "usage_events"):
+            item.update_output(
+                "LLM_Usage_Events",
+                [dict(event) for event in self.generator.usage_events],
+            )
 
     def run(self, dataset, do_eval=True):
         for item in tqdm(dataset, desc="Inference: "):
@@ -85,8 +140,7 @@ class DebateAugmentedRAG(BasicPipeline):
                 item.update_output("answer_input_prompt", input_prompt)
                 item.update_output("pred", output)
 
-            item.update_output("LLM_Call_Count", self.llm_call_count)
-            item.update_output("Retriever_Call_Count", self.retriever_call_count)
+            self._save_call_counts(item)
         
         dataset = self.evaluate(dataset, do_eval=do_eval)
     
@@ -278,9 +332,9 @@ Deliver a brief, strong argument with clear reasoning, then you must choose only
         # Update the query pool based on the opponent's output
         try:
             if "Query Optimization:" in opponent_output:
-                optimization_instruction = opponent_output.split("Query Optimization:")[1].strip()
+                optimization_instruction = opponent_output.split("Query Optimization:", 1)[1].replace("Query Optimization:", "").strip()
                 if "->" in optimization_instruction:
-                    optimization_instruction = optimization_instruction.split("->")
+                    optimization_instruction = optimization_instruction.split("->", 1)
                     original_query = optimization_instruction[0].strip()
                     new_query = optimization_instruction[1].strip()
                 else:
@@ -293,7 +347,7 @@ Deliver a brief, strong argument with clear reasoning, then you must choose only
                 retrieval_results = self._search(new_query)
                 query_pool[new_query] = retrieval_results
             elif "Query Expansion:" in opponent_output:
-                new_query = opponent_output.split("Query Expansion:")[1].strip()
+                new_query = opponent_output.split("Query Expansion:", 1)[1].replace("Query Expansion:", "").strip()
                 retrieval_results = self._search(new_query)
                 query_pool[new_query] = retrieval_results
             else:

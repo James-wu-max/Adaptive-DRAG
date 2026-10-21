@@ -1,8 +1,8 @@
 # ------------------------------------------------Global Paths------------------------------------------------#
 # Paths to models
 model2path:
-  e5: "/data/share/retriever_model/e5-base-v2"
-  llama3-8B-instruct: "/data/share/llama_checkpoints/Llama-3.1-8B-Instruct"
+  e5: "./models/e5-base-v2"
+  llama3-8B-instruct: "./models/Llama-3.1-8B-Instruct"
   llama3.2-3B-instruct: "/data/share/llama_checkpoints/Llama-3.2-3B-Instruct"
   llama2-7B: "/data/share/llama_checkpoints/Llama-2-7b-hf"
   qwen2.5-14B: "/data/share/Qwen/Qwen2.5-14B-Instruct"
@@ -41,6 +41,11 @@ seed: 2024
 save_intermediate_data: True
 save_note: 'experiment'
 
+# Evidence-controlled response settings
+response_controller_mode: fixed  # fixed baseline; opt into experimental modes explicitly
+disable_response_verifier: False
+cached_query_pool_path: ~
+
 # -------------------------------------------------Retrieval Settings------------------------------------------------#
 # If set the name, the model path will be find in global paths
 retrieval_method: "e5"  # name or path of the retrieval model. 
@@ -69,12 +74,14 @@ rerank_use_fp16: True
 
 # -------------------------------------------------Generator Settings------------------------------------------------#
 framework: vllm # inference frame work of LLM, supporting: 'hf','vllm','fschat'
+gpu_memory_utilization: 0.60
 generator_model: "llama3-8B-instruct" # name or path of the generator model
 generator_max_input_len: 4096  # max length of the input
 generator_batch_size: 2 # batch size for generation, invalid for vllm
 generation_params:
   do_sample: False
   max_tokens: 256
+llm_retry_limit: 4
 use_fid: False # whether to use FID, only valid in encoder-decoder model
 
 

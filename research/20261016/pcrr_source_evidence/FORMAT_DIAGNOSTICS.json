@@ -1,0 +1,38 @@
+{
+  "pcrr_response_smoke10_20261016_083710Z": {
+    "physical_calls_by_role": {
+      "notes": 18,
+      "proponent": 18,
+      "opponent": 18,
+      "moderator": 18
+    },
+    "generation_cap_by_role": {
+      "notes": 14,
+      "proponent": 0,
+      "opponent": 2,
+      "moderator": 0
+    },
+    "non_json_by_role": {
+      "notes": 14,
+      "proponent": 18,
+      "opponent": 18
+    }
+  },
+  "pcrr_response_smoke10_json_v2_20261016_085152Z": {
+    "physical_calls_by_role": {
+      "notes": 18,
+      "proponent": 18,
+      "opponent": 18,
+      "moderator": 18
+    },
+    "generation_cap_by_role": {
+      "notes": 12,
+      "proponent": 0,
+      "opponent": 0,
+      "moderator": 0
+    },
+    "non_json_by_role": {
+      "notes": 12
+    }
+  }
+}

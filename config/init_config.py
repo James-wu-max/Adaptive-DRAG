@@ -16,7 +16,7 @@ def init_cfg():
 
     parser.add_argument("--method_name", type=str, help="Name of the method",
                         default="Naive Gen",
-                        choices=["DRAG", "Adaptive DRAG", "Naive Gen", "Naive RAG", "FLARE", "Iter-RetGen", "IRCoT", "SuRe", "Self-RAG", "MAD"])
+                        choices=["DRAG", "Adaptive DRAG", "Evidence-Controlled DRAG", "S2G-DRAG", "Naive Gen", "Naive RAG", "FLARE", "Iter-RetGen", "IRCoT", "SuRe", "Self-RAG", "MAD"])
     parser.add_argument("--config_path", type=str, help="Path to the config.json file")
     
     # Global Paths
@@ -52,6 +52,22 @@ def init_cfg():
                         default=1)
     parser.add_argument("--answer_opponent_agent", type=int, help="Number of opponent agents for answer stage",
                         default=1)
+    parser.add_argument(
+        "--response_controller_mode",
+        choices=["fixed", "agreement", "gated", "evidence"],
+        help="Answer-stage policy for Evidence-Controlled DRAG",
+    )
+    parser.add_argument(
+        "--disable_response_verifier",
+        action="store_true",
+        default=None,
+        help="Disable the final verifier in Evidence-Controlled DRAG",
+    )
+    parser.add_argument(
+        "--cached_query_pool_path",
+        type=str,
+        help="Reuse QueryStage_QueryPool from an intermediate_data.json file",
+    )
 
     parser.add_argument("--gpu_id", type=str, default="0")
     

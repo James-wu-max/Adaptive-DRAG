@@ -1,0 +1,1 @@
+The first all-method smoke stopped before scoring because another user task occupied approximately 8 GB of GPU memory during initialization. The failure is preserved. The revised shared runtime caps vLLM GPU utilization at 0.70 and concurrent sequences at 16, uniformly for all methods. No other task is changed.

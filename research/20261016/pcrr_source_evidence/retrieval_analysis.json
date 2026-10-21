@@ -1,0 +1,150 @@
+{
+  "vs_question_only": {
+    "gains": [
+      "dev_2",
+      "dev_44",
+      "dev_45"
+    ],
+    "losses": [],
+    "mcnemar_exact_p": 0.25,
+    "mean_title_recall_delta": 0.05,
+    "paired_bootstrap_95_ci": [
+      0.0,
+      0.1
+    ]
+  },
+  "vs_parallel": {
+    "gains": [
+      "dev_2",
+      "dev_35",
+      "dev_44",
+      "dev_45",
+      "dev_60",
+      "dev_70",
+      "dev_73"
+    ],
+    "losses": [],
+    "mcnemar_exact_p": 0.015625,
+    "mean_title_recall_delta": 0.1,
+    "paired_bootstrap_95_ci": [
+      0.016666666666666666,
+      0.18333333333333332
+    ]
+  },
+  "pointer_errors": [
+    {
+      "id": "dev_8",
+      "anchor": "Terry Richardson",
+      "doc_id": "D11465172",
+      "specified_sentence": 0,
+      "anchor_elsewhere_in_same_cited_body": false
+    },
+    {
+      "id": "dev_10",
+      "anchor": "Kansas State University Marching Band",
+      "doc_id": "D15748949",
+      "specified_sentence": 0,
+      "anchor_elsewhere_in_same_cited_body": false
+    },
+    {
+      "id": "dev_14",
+      "anchor": "Eric Harrison",
+      "doc_id": "D20862479",
+      "specified_sentence": 1,
+      "anchor_elsewhere_in_same_cited_body": true
+    },
+    {
+      "id": "dev_22",
+      "anchor": "Apple Remote",
+      "doc_id": "D8591730",
+      "specified_sentence": 1,
+      "anchor_elsewhere_in_same_cited_body": true
+    },
+    {
+      "id": "dev_28",
+      "anchor": "Henry J. Kaiser",
+      "doc_id": "D1040233",
+      "specified_sentence": 2,
+      "anchor_elsewhere_in_same_cited_body": false
+    },
+    {
+      "id": "dev_33",
+      "anchor": "Freakonomics",
+      "doc_id": "D11041120",
+      "specified_sentence": 0,
+      "anchor_elsewhere_in_same_cited_body": true
+    },
+    {
+      "id": "dev_34",
+      "anchor": "Letters to Cleo",
+      "doc_id": "D3106693",
+      "specified_sentence": 1,
+      "anchor_elsewhere_in_same_cited_body": true
+    },
+    {
+      "id": "dev_35",
+      "anchor": "Alexander Kerensky",
+      "doc_id": "D2459832",
+      "specified_sentence": 0,
+      "anchor_elsewhere_in_same_cited_body": false
+    },
+    {
+      "id": "dev_40",
+      "anchor": "Gordon and Irish Setters",
+      "doc_id": "D5139494",
+      "specified_sentence": 3,
+      "anchor_elsewhere_in_same_cited_body": false
+    },
+    {
+      "id": "dev_49",
+      "anchor": "South West Pacific theatre of World War II",
+      "doc_id": "D16914961",
+      "specified_sentence": 0,
+      "anchor_elsewhere_in_same_cited_body": false
+    },
+    {
+      "id": "dev_51",
+      "anchor": "Carrefour",
+      "doc_id": "D12883293",
+      "specified_sentence": 0,
+      "anchor_elsewhere_in_same_cited_body": true
+    },
+    {
+      "id": "dev_54",
+      "anchor": "Ellie Goulding",
+      "doc_id": "D13623284",
+      "specified_sentence": 1,
+      "anchor_elsewhere_in_same_cited_body": true
+    },
+    {
+      "id": "dev_60",
+      "anchor": "Muggsy Bogues",
+      "doc_id": "D3517051",
+      "specified_sentence": 3,
+      "anchor_elsewhere_in_same_cited_body": true
+    },
+    {
+      "id": "dev_73",
+      "anchor": "James Gunn",
+      "doc_id": "D5673870",
+      "specified_sentence": 2,
+      "anchor_elsewhere_in_same_cited_body": false
+    },
+    {
+      "id": "dev_75",
+      "anchor": "John John Florence",
+      "doc_id": "D10362743",
+      "specified_sentence": 1,
+      "anchor_elsewhere_in_same_cited_body": false
+    },
+    {
+      "id": "dev_77",
+      "anchor": "Alvaro Mexia",
+      "doc_id": "D20042376",
+      "specified_sentence": 1,
+      "anchor_elsewhere_in_same_cited_body": true
+    }
+  ],
+  "pointer_errors_recoverable_with_same_document_scan": 8,
+  "oracle_complete_title_count": 24
+}

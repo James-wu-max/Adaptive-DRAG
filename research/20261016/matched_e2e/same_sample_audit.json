@@ -1,0 +1,18 @@
+{
+  "StrategyQA": {
+    "n_sample": 500,
+    "n_original": 500,
+    "ordered_ids_match": true,
+    "questions_match_all": true,
+    "gold_answers_match_all": true,
+    "valid": true
+  },
+  "HotpotQA": {
+    "n_sample": 500,
+    "n_original": 500,
+    "ordered_ids_match": true,
+    "questions_match_all": true,
+    "gold_answers_match_all": true,
+    "valid": true
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "retrieval": {
+    "mode": "live_source_bound_retrieval",
+    "samples": 30,
+    "seed": 2024,
+    "index_vectors": 21015324,
+    "candidate_k": 50,
+    "topk": 10,
+    "context_token_limit": 2200,
+    "query_budget_ceiling": 3,
+    "metrics": {
+      "parallel_rrf": {
+        "samples": 30,
+        "mean_title_recall": 0.6833333333333333,
+        "complete_title_count": 13,
+        "reference_eligible_samples": 18,
+        "complete_reference_proxy_count": 0,
+        "complete_reference_proxy_rate": 0,
+        "mean_reference_sentence_recall": 0.3972222222222222
+      },
+      "question_only": {
+        "samples": 30,
+        "mean_title_recall": 0.7333333333333333,
+        "complete_title_count": 17,
+        "reference_eligible_samples": 18,
+        "complete_reference_proxy_count": 0,
+        "complete_reference_proxy_rate": 0,
+        "mean_reference_sentence_recall": 0.4305555555555556
+      },
+      "source_bound_rrf": {
+        "samples": 30,
+        "mean_title_recall": 0.7833333333333333,
+        "complete_title_count": 20,
+        "reference_eligible_samples": 18,
+        "complete_reference_proxy_count": 1,
+        "complete_reference_proxy_rate": 0.05555555555555555,
+        "mean_reference_sentence_recall": 0.45555555555555555
+      }
+    },
+    "paired": {
+      "vs_question_only": {
+        "eligible_samples": 18,
+        "gains": [
+          "dev_45"
+        ],
+        "losses": [],
+        "net_complete_reference_gain": 1
+      },
+      "vs_parallel_rrf": {
+        "eligible_samples": 18,
+        "gains": [
+          "dev_45"
+        ],
+        "losses": [],
+        "net_complete_reference_gain": 1
+      }
+    },
+    "invalid_anchor_reasons": {
+      "anchor_not_in_sentence": 16,
+      "duplicate_query": 7
+    },
+    "costs": {
+      "question_only": {
+        "mean_e5_queries": 1,
+        "planning_calls": 0,
+        "planning_tokens": 0,
+        "planning_latency_seconds": 0,
+        "mean_context_tokens": 1618.2666666666667
+      },
+      "parallel_rrf": {
+        "mean_e5_queries": 3,
+        "planning_calls": 30,
+        "planning_tokens": 7122,
+        "planning_latency_seconds": 95.9246743824333,
+        "mean_context_tokens": 1621.4
+      },
+      "source_bound_rrf": {
+        "mean_e5_queries": 1.7666666666666666,
+        "planning_calls": 46,
+        "planning_tokens": 86985,
+        "planning_latency_seconds": 181.67115278169513,
+        "mean_context_tokens": 1626.5666666666666
+      }
+    },
+    "evidence_verified": false,
+    "answer_updates": 0,
+    "reporting_limit": "Draft development-only exact reference-span proxy; source binding is not semantic entailment. No formal held-out result.",
+    "retrieval_gate_met": true,
+    "candidate_pool_metrics": {
+      "parallel_rrf": {
+        "samples": 30,
+        "mean_title_recall": 0.8166666666666667,
+        "complete_title_count": 20,
+        "reference_eligible_samples": 18,
+        "complete_reference_proxy_count": 2,
+        "complete_reference_proxy_rate": 0.1111111111111111,
+        "mean_reference_sentence_recall": 0.5083333333333333
+      },
+      "question_only": {
+        "samples": 30,
+        "mean_title_recall": 0.8,
+        "complete_title_count": 20,
+        "reference_eligible_samples": 18,
+        "complete_reference_proxy_count": 2,
+        "complete_reference_proxy_rate": 0.1111111111111111,
+        "mean_reference_sentence_recall": 0.5083333333333333
+      },
+      "source_bound_rrf": {
+        "samples": 30,
+        "mean_title_recall": 0.8166666666666667,
+        "complete_title_count": 21,
+        "reference_eligible_samples": 18,
+        "complete_reference_proxy_count": 2,
+        "complete_reference_proxy_rate": 0.1111111111111111,
+        "mean_reference_sentence_recall": 0.5083333333333333
+      }
+    },
+    "elapsed_seconds": 695.0923004429787
+  },
+  "availability": {
+    "mode": "evaluation_only_exact_reference_availability",
+    "corpus_rows": 21015324,
+    "samples": 30,
+    "reference_eligible_samples": 18,
+    "exact_support_titles_found": 54,
+    "expected_support_titles": 60,
+    "matched_passages": 1045,
+    "complete_reference_proxy_attainable_count": 3,
+    "attainable_ids": [
+      "dev_45",
+      "dev_49",
+      "dev_54"
+    ],
+    "elapsed_seconds": 16.354263484477997,
+    "reporting_limit": "Exact title lookup and within-passage reference-span matching only; absence does not establish semantic unanswerability. Gold is evaluation-only."
+  },
+  "response_v1": {
+    "primary_ids": [
+      "dev_2",
+      "dev_3",
+      "dev_8",
+      "dev_10",
+      "dev_13",
+      "dev_14",
+      "dev_16",
+      "dev_22",
+      "dev_24",
+      "dev_28"
+    ],
+    "primary_samples": 10,
+    "posthoc_case_ids": [
+      "dev_45"
+    ],
+    "metrics": {
+      "question_only": {
+        "em": 0.3,
+        "f1": 0.3,
+        "mean_response_calls": 4,
+        "mean_response_tokens": 6318.3
+      },
+      "source_bound_rrf": {
+        "em": 0.3,
+        "f1": 0.34,
+        "mean_response_calls": 4,
+        "mean_response_tokens": 6331.3
+      }
+    },
+    "physical_calls": 72,
+    "physical_tokens": 114864,
+    "elapsed_seconds": 490.17232097126544,
+    "reporting_limit": "Development-only fixed-one-round policy on paired cached contexts. Posthoc cases excluded from primary metrics; no deployed answer gate or held-out claim.",
+    "em_gains": [
+      "dev_2"
+    ],
+    "em_losses": [
+      "dev_16"
+    ],
+    "identical_context_reuses": 4
+  },
+  "response_v2": {
+    "primary_ids": [
+      "dev_2",
+      "dev_3",
+      "dev_8",
+      "dev_10",
+      "dev_13",
+      "dev_14",
+      "dev_16",
+      "dev_22",
+      "dev_24",
+      "dev_28"
+    ],
+    "primary_samples": 10,
+    "posthoc_case_ids": [
+      "dev_45"
+    ],
+    "metrics": {
+      "question_only": {
+        "em": 0.3,
+        "f1": 0.35714285714285715,
+        "mean_response_calls": 4,
+        "mean_response_tokens": 6298.1
+      },
+      "source_bound_rrf": {
+        "em": 0.3,
+        "f1": 0.35714285714285715,
+        "mean_response_calls": 4,
+        "mean_response_tokens": 6339.5
+      }
+    },
+    "physical_calls": 72,
+    "physical_tokens": 114390,
+    "elapsed_seconds": 431.89164435863495,
+    "reporting_limit": "Development-only fixed-one-round policy on paired cached contexts. Posthoc cases excluded from primary metrics; no deployed answer gate or held-out claim.",
+    "em_gains": [],
+    "em_losses": [],
+    "concise_json": true,
+    "calls_at_generation_cap": 12,
+    "identical_context_reuses": 4
+  },
+  "gate_replay_v1": {
+    "analysis_type": "posthoc replay of pre-existing gate; no new LLM calls",
+    "primary_samples": 10,
+    "em": 0.3,
+    "f1": 0.3,
+    "accepted_ids": [],
+    "gains": [],
+    "losses": [],
+    "reporting_limit": "Exploratory replay after observing primary outputs; not an independent test or semantic proof. Deployment still incurs initial and candidate generation costs."
+  },
+  "gate_replay_v2": {
+    "analysis_type": "posthoc replay of pre-existing gate; no new LLM calls",
+    "primary_samples": 10,
+    "em": 0.3,
+    "f1": 0.35714285714285715,
+    "accepted_ids": [],
+    "gains": [],
+    "losses": [],
+    "reporting_limit": "Exploratory replay after observing primary outputs; not an independent test or semantic proof. Deployment still incurs initial and candidate generation costs."
+  },
+  "run_directories": [
+    "pcrr_body_audit30_20261016_081459Z",
+    "pcrr_source_bound_dev30_20261016_081944Z",
+    "pcrr_reference_availability30_v2_20261016_083413Z",
+    "pcrr_response_smoke10_20261016_083710Z",
+    "pcrr_response_smoke10_json_v2_20261016_085152Z",
+    "pcrr_existing_gate_replay10_20261016_084822Z",
+    "pcrr_existing_gate_replay10_json_v2_20261016_090002Z"
+  ]
+}

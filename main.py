@@ -1,5 +1,6 @@
 from config import *
 from model import *
+from model.s2g_drag import S2GDRAG
 
 from flashrag.config import Config
 from flashrag.utils import get_dataset
@@ -29,6 +30,31 @@ def adaptive_drag(cfg, test_data):
     )
     return pipeline.run(test_data)
 
+def evidence_controlled_drag(cfg, test_data):
+    pipeline = EvidenceControlledDRAG(
+        cfg,
+        max_query_debate_rounds=cfg["max_query_debate_rounds"],
+        max_answer_debate_rounds=cfg["max_answer_debate_rounds"],
+        query_opponent_agent=cfg["query_opponent_agent"],
+        query_proponent_agent=cfg["query_proponent_agent"],
+        answer_opponent_agent=cfg["answer_opponent_agent"],
+        answer_proponent_agent=cfg["answer_proponent_agent"],
+    )
+    return pipeline.run(test_data)
+
+def s2g_drag(cfg, test_data):
+    pipeline = S2GDRAG(
+        cfg,
+        max_query_debate_rounds=cfg["max_query_debate_rounds"],
+        max_answer_debate_rounds=cfg["max_answer_debate_rounds"],
+        query_opponent_agent=cfg["query_opponent_agent"],
+        query_proponent_agent=cfg["query_proponent_agent"],
+        answer_opponent_agent=cfg["answer_opponent_agent"],
+        answer_proponent_agent=cfg["answer_proponent_agent"],
+    )
+    return pipeline.run(test_data)
+
+
 def main(cfg):
     all_splits = get_dataset(cfg)
     test_data = all_splits["dev"]
@@ -46,6 +72,8 @@ def main(cfg):
         "Ret-Robust": retrobust,
         "DRAG": drag,
         "Adaptive DRAG": adaptive_drag,
+        "Evidence-Controlled DRAG": evidence_controlled_drag,
+        "S2G-DRAG": s2g_drag,
     }
     
     func = func_map[cfg["method_name"]]

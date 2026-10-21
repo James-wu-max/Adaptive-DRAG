@@ -25,11 +25,13 @@ from datetime import datetime, timezone
 from pathlib import Path
 import platform
 import subprocess
+import shutil
 import sys
 from typing import Any
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
+LARGE_FILE_HASH_LIMIT = 256 * 1024 * 1024
 
 
 def utc_now() -> str:
@@ -48,17 +50,34 @@ def run_git(*args: str) -> tuple[int, str]:
     return result.returncode, result.stdout
 
 
-def file_fingerprint(raw_path: str) -> dict[str, Any]:
+def file_fingerprint(raw_path: str, hash_large: bool = False) -> dict[str, Any]:
     path = Path(raw_path).expanduser()
     if not path.is_absolute():
         path = (REPO_ROOT / path).resolve()
     record: dict[str, Any] = {"path": str(path), "exists": path.exists()}
     if path.is_file():
+        stat = path.stat()
+        record.update(
+            {
+                "kind": "file",
+                "bytes": stat.st_size,
+                "modified_at": datetime.fromtimestamp(stat.st_mtime, timezone.utc).isoformat(),
+            }
+        )
+        if stat.st_size > LARGE_FILE_HASH_LIMIT and not hash_large:
+            record.update(
+                {
+                    "sha256": None,
+                    "hash_status": "omitted_large_file",
+                    "hash_limit_bytes": LARGE_FILE_HASH_LIMIT,
+                }
+            )
+            return record
         digest = hashlib.sha256()
         with path.open("rb") as handle:
             for chunk in iter(lambda: handle.read(1024 * 1024), b""):
                 digest.update(chunk)
-        record.update({"kind": "file", "bytes": path.stat().st_size, "sha256": digest.hexdigest()})
+        record.update({"sha256": digest.hexdigest(), "hash_status": "computed"})
     elif path.is_dir():
         stat = path.stat()
         record.update({"kind": "directory", "modified_at": datetime.fromtimestamp(stat.st_mtime, timezone.utc).isoformat()})
@@ -74,16 +93,28 @@ def snapshot_source(run_dir: Path) -> dict[str, Any]:
     for label, args in {
         "head": ("rev-parse", "HEAD"),
         "branch": ("branch", "--show-current"),
-        "status": ("status", "--short"),
-        "tracked_diff": ("diff", "--binary", "HEAD"),
-        "untracked": ("ls-files", "--others", "--exclude-standard"),
+        "status": ("status", "--short", "--untracked-files=normal"),
     }.items():
         code, text = run_git(*args)
-        details[label] = text.strip() if label != "tracked_diff" else {"available": code == 0}
-        if label == "tracked_diff":
-            (run_dir / "source_changes.patch").write_text(text, encoding="utf-8")
-        elif label == "untracked":
-            (run_dir / "untracked_files.txt").write_text(text, encoding="utf-8")
+        details[label] = text.strip()
+
+    # Limit the binary diff to paths Git has already identified as modified.
+    # Running ``git diff --binary HEAD`` without pathspecs can stream enormous
+    # locally-present assets in a research worktree before an experiment starts.
+    code, names = run_git("diff", "--name-only", "HEAD")
+    changed_paths = [name for name in names.splitlines() if name]
+    if changed_paths:
+        code, text = run_git("diff", "--binary", "HEAD", "--", *changed_paths)
+    else:
+        code, text = 0, ""
+    details["tracked_diff"] = {"available": code == 0, "paths": changed_paths}
+    (run_dir / "source_changes.patch").write_text(text, encoding="utf-8")
+
+    untracked = "\n".join(
+        line[3:] for line in details["status"].splitlines() if line.startswith("?? ")
+    )
+    details["untracked"] = untracked
+    (run_dir / "untracked_files.txt").write_text(untracked, encoding="utf-8")
     return details
 
 
@@ -96,6 +127,13 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--data", action="append", default=[], help="Dataset or manifest to fingerprint (repeatable).")
     parser.add_argument("--index", action="append", default=[], help="Index file/directory to record (repeatable).")
     parser.add_argument("--seed", type=int, help="Random seed, if applicable.")
+    parser.add_argument("--source", action="append", default=[],
+                        help="Snapshot a source file, including untracked files (repeatable).")
+    parser.add_argument(
+        "--hash-large-inputs",
+        action="store_true",
+        help="Compute SHA-256 for inputs over 256 MiB; use only when the one-time cost is intended.",
+    )
     parser.add_argument("command", nargs=argparse.REMAINDER, help="Command after --; use {run_dir} for its output directory.")
     args = parser.parse_args()
     if args.command and args.command[0] == "--":
@@ -126,12 +164,20 @@ def main() -> int:
         "seed": args.seed,
         "environment": {"python": sys.version, "platform": platform.platform(), "cwd": os.getcwd()},
         "inputs": {
-            "configs": [file_fingerprint(value) for value in args.config],
-            "datasets": [file_fingerprint(value) for value in args.data],
-            "indexes": [file_fingerprint(value) for value in args.index],
+            "configs": [file_fingerprint(value, args.hash_large_inputs) for value in args.config],
+            "datasets": [file_fingerprint(value, args.hash_large_inputs) for value in args.data],
+            "indexes": [file_fingerprint(value, args.hash_large_inputs) for value in args.index],
         },
         "git": snapshot_source(run_dir),
     }
+    manifest["source_snapshots"] = []
+    for raw in args.source:
+        source = (REPO_ROOT / raw).resolve()
+        relative = source.relative_to(REPO_ROOT)
+        destination = run_dir / "source_snapshot" / relative
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, destination)
+        manifest["source_snapshots"].append(file_fingerprint(str(source)))
     write_json(run_dir / "manifest.json", manifest)
 
     with (run_dir / "stdout_stderr.log").open("w", encoding="utf-8") as log:

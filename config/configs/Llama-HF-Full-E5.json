@@ -1,0 +1,22 @@
+{
+  "framework": "hf",
+  "generator_model": "llama-local",
+  "generator_model_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct",
+  "generator_max_input_len": 4096,
+  "generator_batch_size": 1,
+  "generation_params": {
+    "do_sample": false,
+    "max_tokens": 256
+  },
+  "retrieval_method": "e5",
+  "retrieval_model_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2",
+  "retrieval_pooling_method": "mean",
+  "use_sentence_transformer": true,
+  "retrieval_use_fp16": false,
+  "retrieval_batch_size": 64,
+  "retrieval_query_max_length": 128,
+  "retrieval_topk": 3,
+  "faiss_gpu": false,
+  "corpus_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/wiki_corpus/wiki18_100w.jsonl",
+  "index_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/wiki_corpus/e5_flat_inner.index"
+}

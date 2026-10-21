@@ -1,0 +1,17 @@
+{
+  "upstream_url": "https://raw.githubusercontent.com/Huenao/Debate-Augmented-RAG/main/model/drag.py",
+  "comparison": "Same-interpreter AST; normalize only model/retriever call instrumentation",
+  "matches": {
+    "query_stage_debate": true,
+    "answer_stage_debate": true,
+    "_query_stage_system_message": true,
+    "_query_stage_moderator_message": true,
+    "_answer_stage_system_message": true,
+    "_answer_stage_debate_message": true,
+    "_answer_stage_moderator_message": true,
+    "maintain_query_pool": true,
+    "format_query_pool": true,
+    "_format_reference": true,
+    "find_most_similar_key": true
+  }
+}

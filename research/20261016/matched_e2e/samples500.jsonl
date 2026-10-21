@@ -1,0 +1,1000 @@
+{"dataset": "StrategyQA", "id": "train_1925", "question": "Are the brooms from curling good for using on house floors?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_744", "question": "If you bottle your own milk, would there be cream on top of it?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1244", "question": "Do most people only memorize slightly over half of their ZIP code?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_820", "question": "Would an art dealer prize a print of a Van Goh? ", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1679", "question": "Would alligator best saltwater crocodile in hypothetical Lake Urmia battle?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1086", "question": "Can pancreas removal cause bankruptcy?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2183", "question": "Would the current president of Ohio University hypothetically wear a jockstrap?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1004", "question": "Can Stone Cold Steve Austin apply his finisher to a mule deer?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2041", "question": "Will Elijah Cummings cast a vote in the 2020 presidential election?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1450", "question": "Are fossil fuels reducing jobs in the Gulf of Mexico?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1703", "question": "Would Iris (mythology) and Hermes hypothetically struggle at a UPS job?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2159", "question": "Did number of Imams Reza Shah believed in exceed number of Jesus's disciples?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_893", "question": "Did Christopher Columbus sail representing a different country than his original home?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1267", "question": "Is Nine Inch Nails a good guest for students in earliest grade to take Iowa tests?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2227", "question": "Can a believer in agnosticism become pope?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1352", "question": "Can a copy of The Daily Mirror sustain a campfire?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2127", "question": "Could Moulin Rouge have been hypothetically used as Spain's Spanish American War triage center?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_305", "question": "Could a Bengal cat hypothetically best Javier Sotomayor's record?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_845", "question": "Are any of J.K. Rowling's books in the genre of And Then There Were None?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1919", "question": "Would ISIS agree with Al-Farabi's religious sect?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_607", "question": "Would someone go to San Francisco for a nature escape?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2177", "question": "Did villain that killed Superman murder Robin?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_870", "question": "Does horseradish have a fetlock?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1687", "question": "Is it dark is Basel during the day in Los Angeles?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_239", "question": "Did the Wehrmacht affect the outcome of the War to End All Wars?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1431", "question": "Is immersion in virtual reality testable on cnidarians before humans?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1706", "question": "Does the texture of leaves remain the same independent of their coloring changing?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1908", "question": "Can Harry Potter book a flight on Asiana Airlines?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_508", "question": "Is Nicole Kidman ideal choice to play Psylocke based on height and weight?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_569", "question": "Did a Polish poet write sonnets about Islamic religion?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1339", "question": "Was the first Vice President of the United States an Ottoman descendant?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1598", "question": "Is it foolish to stand on giraffe's head to see over Eiffel Tower?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1355", "question": "Can you buy furniture and meatballs in the same store?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1414", "question": "Did Modern Family win a Slammy award?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_823", "question": "Did Supernatural break 2001 CW debuting shows seasons record?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1333", "question": "Are goats found on abyssal plains?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1748", "question": "Was Land of Israel in possession of an Islamic empire in 16th century?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1697", "question": "Are all the elements plants need for photosynthesis present in atmosphere of Mars?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1296", "question": "Would the crew of Apollo 15 have difficulty riding a unicycle?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_876", "question": "Was Anthony Quinn more prolific at making children than J.D. Salinger?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1666", "question": "Would a model be likely to frequently enjoy the menu at Cookout?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_938", "question": "Can Simon Cowell vote for the next Supreme Court judge?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_837", "question": "Is metal a type of folk music?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_165", "question": "Do some home remedies result in your skin color turning blue?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_922", "question": "Will Justin Bieber take over Mike Pence's position in 2020?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_79", "question": "WIll Noah's Ark hypothetically sail through flooded Lincoln Tunnel?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1060", "question": "If Goofy were a pet, would he need heartworm prevention?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2071", "question": "Is the United States Capitol located near the White House?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1307", "question": "Does Olympia Washington share name with Hephaestus's workshop location?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1724", "question": "Would a TMNT coloring book have pizza in it?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_458", "question": "Should you bring your own bags to Aldi?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1356", "question": "Was there fear leading up to the year 2000?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_944", "question": "Could all of the people who pass through 30th Street Station every day fit in Dorton Arena?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_966", "question": "Is the BBC World Service hosted in Europe?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1901", "question": "Do people watching Coen brothers films in Guinea Bissau need subtitles?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1497", "question": "Would costumes with robes and pointy hats be helpful for Macbeth?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_557", "question": "Does ABBA have similar gender configuration to The Mamas & The Papas?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_831", "question": "Can 200 men end to end cover Great Pyramid of Giza's base?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1510", "question": "Did Charlemagne have a bar mitzvah?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2020", "question": "Was Lorenzo de Medici's patronage of Da Vinci exclusive?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_579", "question": "Would Benito Mussolini hypothetically play well in the NBA?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1072", "question": "Can music be used as a weapon?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1586", "question": "Is Hermes equivalent to the Roman god Vulcan?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1381", "question": "Does Ronda Rousey avoid BBQ restaraunts?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1374", "question": "Is the referee at a soccer match highly visible against the field?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1904", "question": "If you have a serious injury in Bangladesh, would you probably dial a Fibonacci number?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_695", "question": "Would characters in Harry Potter and the Philosopher's Stone be persecuted as pagans?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_540", "question": "Do Bing (search engine) searches earn the searcher more than competitors do?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1359", "question": "Can Africanized bees be considered multicultural?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_847", "question": "Could Chuck Norris ride a horse?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_268", "question": "Did Bill Gates help to develop the PlayStation 4?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_401", "question": "Would Kelly Clarkson's voice shake glass?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_711", "question": "Is a Coca plant farm likely to be found in Yakutsk?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_17", "question": "Would a student of the class of 2017 have amnesia about 9/11?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_617", "question": "Would Lord Voldemort have been barred from Hogwarts under his own rules?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1794", "question": "Are Durian fruits an olfactory delight?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_965", "question": "Did Melania Trump have same profession as Olga Kurylenko?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1434", "question": "Can you carry a Chrysler in a laptop bag?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_936", "question": "Is US route 1 dominated by historically red states?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_333", "question": "Does Mario use mushrooms to run faster?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_801", "question": "Would you buy bananas for tostones?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1164", "question": "Can bottlenose dolphins hypothetically outbreed human women?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_980", "question": "Could a monolingual American read Lenovo's native name?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1888", "question": "Was the man who played the male lead in Mrs. Doubtfire known for his humour?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1079", "question": "Would Mary, mother of Jesus have hypothetically prayed to Artemis if she was Greek?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1974", "question": "Is eating a Dicopomorpha echmepterygis size Uranium pellet fatal?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2145", "question": "Would someone pay for a coffee in NYC with Euros?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1785", "question": "Does it seem like the Gorillaz is composed of more members than they have?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1699", "question": "Does the human stomach destroy a bee if ingested?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2255", "question": "Can you drown in a Swan Lake performance?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_290", "question": "Could Palm Beach be held in the palm of your hand?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1234", "question": "Would the average Hawaiian male experience more days on Earth compared to a wild cane toad?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1239", "question": "Would a compass attuned to Earth's magnetic field be a bad gift for a Christmas elf??", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1140", "question": "Can you go water skiing on Venus?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_556", "question": "Is lunch on the beach a good activity to spot the full circle of a rainbow?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1024", "question": "Do calico cat patterns cover every drain fly color variety?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2278", "question": "Is the Yellow Pages the fastest way to find a phone number?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_412", "question": "Would Woodrow Wilson support Plessy v. Ferguson decision?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2028", "question": "Would a Bengal cat be afraid of catching a fish?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_895", "question": "Does Jerry Seinfeld hang out at the Budweiser Party Deck?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_800", "question": "Are birds important to badminton?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1591", "question": "In Hey Arnold, did any characters stay on a porch all the time?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_721", "question": "Is it dangerous to consume chlorine when mixed with sodium?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2110", "question": "Can a Reconstruction era coin buy DJI Mavic Pro Drone?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_914", "question": "Would Othello be Shakespeare's play to buy Scheherazade most time with king?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1310", "question": "Is Hermione Granger eligible for the Order of the British Empire?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1452", "question": "Is the name of a mythical creature also the name of a Small Solar System body?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_186", "question": "Would Sophist's have hypothetically made good lawyers?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1544", "question": "Is the saltwater crocodile less endangered than the European otter?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_300", "question": "Is the Liberty Bell still in its original location?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_485", "question": "Could the surface of Europa fry an egg?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_940", "question": "Is nickel a better payout than mercury if given a dollar per atomic number?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_228", "question": "Is the cuisine of Hawaii suitable for a vegan?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2120", "question": "Does Oprah Winfrey have a degree from an Ivy League university?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_513", "question": "Did Queen Elizabeth I read the works of Jean-Paul Sartre?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_861", "question": "Is the skull formed as one whole bone?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_359", "question": "Can the President of Mexico vote in New Mexico primaries?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2064", "question": "Was Walt Disney ever interviewed by Anderson Cooper?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2217", "question": "Are LinkedIn and LeafedIn related companies?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_967", "question": "Was Mother Theresa a follower of atheism?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1999", "question": "Is Batman (1989 film) likely to be shown on flight from NY to Kansas City?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_676", "question": "Could a cow produce Harvey Milk?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_663", "question": "Did Switzerland support the United States in the Spanish–American War?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_355", "question": "Are all characters in Legend of Robin Hood fictional?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2175", "question": "Does  Lionel Richie believe in holistic medicine?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_427", "question": "Are a dozen pickles good for easing hypertension?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_123", "question": "Did Van Gogh suffer from a mental disorder?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_442", "question": "Would a retail associate envy the retailer's CEO's pay?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_736", "question": "Has the Holy Grail been featured in at least five films?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1289", "question": "Would Persephone be a good consultant to a landscape architect?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1", "question": "Could the members of The Police perform lawful arrests?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_503", "question": "Can the Persian Gulf fit in New Jersey?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1150", "question": "On August 20, 2020,  does The Tonight Show Starring Jimmy Fallon air after moonset EST?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_118", "question": "Did Native American tribes teach Spaniards how to cultivate maize?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_746", "question": "Is Pan a symbol of virtue and virginity in women?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_251", "question": "Do people who smoke Djarum's like cloves?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_425", "question": "Did Hamlet's author use email?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_860", "question": "Was  Godfrey of Bouillon an Islamaphobe?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_851", "question": "Is CAS number 8009-03-8 harmful for a rash?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_778", "question": "Is popular science used to peer review papers?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2206", "question": "Do solo pianists require a conductor?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_762", "question": "Could pickled cucumbers from 1,000 years ago be good still?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1937", "question": "Do the James Bond and Doctor Who series have a similarity in format?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1284", "question": "Is the most expensive color in the world Blue?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1117", "question": "Does New Year's Day always occur on a Wednesday?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1859", "question": "Was Superhero fiction invented in the digital format?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1798", "question": "Do spider wasps have eight legs?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_889", "question": "Can nitric acid break the Louvre?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1639", "question": "Were all the materials to make a cannon known during the bronze age?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1838", "question": "Would Michael Phelps be good at pearl hunting?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1713", "question": "Is there a Yeti associated with Disney theme parks?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_547", "question": "Would moon cakes be easy to find in Chinatown, Manhattan?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_858", "question": "Do quadragenarian's have little memory capacity?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_656", "question": "Would Arnold Schwarzenegger have a hard time picking up a red fox in 1967?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1276", "question": "Is Christmas always celebrated on a Sunday?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1629", "question": "Would 1943-S penny be good for making silverware?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_806", "question": "Did Nine Inch Nails inspire Aretha Franklin's sound?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_734", "question": "Are hippos dangerous to humans?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1460", "question": "Was milliner in Alice in Wonderland (1951 film) likely in need of succimer?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1865", "question": "Would the United States Military Academy reject an applicant with multiple sclerosis?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_60", "question": "Did Japanese serfdom have higher status than English counterpart?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_488", "question": "Is it common for women to have moustaches?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1373", "question": "Does Family Guy take place on the American West Coast?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_11", "question": "Did the Space Race use relay batons?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_913", "question": "Did Jon Brower Minnoch suffer from anorexia nervosa?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2076", "question": "Are banana trees used by judges for maintaining order?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1717", "question": "Did Jack Dempsey have most title fight wins in either of his weight classes?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_153", "question": "Do Christians anticipate an existence in Sheol after death?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_877", "question": "Does menthol make cigarettes less addictive?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1903", "question": "Hydrogen's atomic number squared exceeds number of Spice Girls?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2033", "question": "Were the Spice Girls inspired by Little Mix?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_204", "question": "Is Thanksgiving sometimes considered a day of mourning?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1767", "question": "Could Christopher Walken enlist in the United States Marine Corps?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1360", "question": "Were all of Heracles's children present for his funeral pyre?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_43", "question": "Can the Swiss Guard fill the Virginia General Assembly chairs?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2088", "question": "Does the art from Family Guy look a lot like the art in American Dad?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1392", "question": "Is J.D. Salinger's most successful work influential to killers?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1047", "question": "Can actress Dafne Keen win the Eurovision Song Contest finals in 2020?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_645", "question": "Does Long John Silver's serve sea otter?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2245", "question": "Is a platypus immune from cholera?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_440", "question": "Would a pacifist be opposed to hunting?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1765", "question": "Can Jabberwocky be considered a sonnet?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_276", "question": "Should children be kept from \"special brownies\"?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_545", "question": "Could a newborn look over the top of a fully grown horseradish plant?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_716", "question": "Would Goofy hypothetically enjoy Nylabone?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_103", "question": "Can Clouded leopards chase down many Pronghorn antelopes?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1384", "question": "Would Tony Stark be considered a polymath?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1259", "question": "Has every astronaut survived their space journey?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1033", "question": "Is B's place in alphabet same as Prince Harry's birth order?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2027", "question": "Is anyone at the Last Supper celebrated in Islam?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_661", "question": "Did Methuselah live at least 800 years as long as Sarah?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1486", "question": "Can Reiki be stored in a bottle?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1909", "question": "Would a monkey outlive a human being on average?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1777", "question": "Would J.K Rowling's top sellers be on a fantasy shelf?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2014", "question": "Would a member of the United States Air Force get a discount at Dunkin Donuts?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1336", "question": "Did Donald Trump come up with the idea for the New York Harbor?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_655", "question": "Did children read Harry Potter and the Philosopher's Stone during the Albanian Civil War?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_152", "question": "Did Christina Aguilera turn her chair around for Kelly Clarkson on The Voice?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_498", "question": "Was Daniel thrown into the lion's den in the New Testament?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2128", "question": "Did Metallica band members cutting their hair hurt their sales?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1488", "question": "Does Lorem ipsum backwards fail to demonstrate alliteration?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1743", "question": "Can you hunt Iberian wolves in the Southern United States?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_739", "question": "Are the Great Lakes part of an international border?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2069", "question": "Did Sony definitively win the video game war against Sega?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_390", "question": "Should someone prone to jealousy be in a polyamorous relationship?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_222", "question": "Do Sweet Potatoes prevent other plants from growing in their place?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1784", "question": "Could Rich and Morty be triggered for children of alcoholics?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_107", "question": "Is Linus Torvalds' wife unable to physically defend herself?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1119", "question": "Could a nymph tick pass through a standard hole punch?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_945", "question": "Did any of the amazons on Xena: Warrior Princess star on later shows?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_481", "question": "Can you get Raclette in YMCA headquarters city?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1300", "question": "Would LeBron James hypothetically glance upwards at Yuri Gagarin?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_563", "question": "Did Christopher Columbus break the fifth commandment in Christianity?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_869", "question": "Can you hide a pet macaque under your desk?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2162", "question": "Is cycling a high-risk activity for pelvis fractures?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1766", "question": "Is white light the absence of color?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_420", "question": "Are there multiple Star Wars TV shows produced by Disney?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1089", "question": "Is Gandalf hypothetically a formidable foe for Charmed's Barbas?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2096", "question": "Was Iggy Pop named after his father?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_652", "question": "Would the host of The Colbert Report be likely to vote for Trump?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2080", "question": "Was the MLB World Series held in Newcastle, New South Wales?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_0", "question": "Are more people today related to Genghis Khan than Julius Caesar?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_509", "question": "Is Capricorn the hypothetical zodiac sign of Satanism?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_814", "question": "Was Achilles a direct descendent of Gaia?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1547", "question": "Does table tennis use prime numbers?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2249", "question": "Are common carp sensitive to their environments?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1825", "question": "Does a person using tonsure have hair at the top of their scalp?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_707", "question": "Did Solomon make up bigger percentage of Islamic prophets than Kings of Judah?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1012", "question": "Did earth complete at least one orbit around the sun during the Napoleonic Wars?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1195", "question": "Could ancient Tony Bennett have a baby in 2020?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1132", "question": "Is Saturn named after king of gods in Greek mythology?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1461", "question": "Is a curling iron necessary in curling?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1842", "question": "Could B be mistaken for an Arabic numeral?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_456", "question": "Could you make the kitchen 'holy trinity' without celery?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1656", "question": "Was Harry Potter and the Philosopher's Stone popular during the great depression?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1630", "question": "Would someone with leukophobia enjoy looking at the Flag of the United States?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1153", "question": "Is zoology unconcerned with strigoi?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1303", "question": "Are ropes required to operate a frigate?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_934", "question": "Is tobacco use made to seem enjoyable in Alice's Adventures in Wonderland?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_975", "question": "Would it be difficult for Will Ferrell to win Empire Award for Best Newcomer?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1466", "question": "Is the Forbidden City host to a wooden rollercoaster?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_929", "question": "Is H's most common two letter pair partner a freebie in Wheel of Fortune bonus round?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1725", "question": "Does crucifixion violate US eighth amendment?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1615", "question": "Has type of political association Pompey had with Caesar influenced reality TV?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_957", "question": "Does open heart surgery finish before entirety of American Ballet Theatre's Swan Lake?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1173", "question": "Is Garfield known for hating italian cuisine?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_632", "question": "Hypothetically, will an African elephant be crushed by Hulk on its back?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_586", "question": "Did H.G. Wells' \"War of the Worlds\" include cosmic rays?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1966", "question": "Were Beauty and the Beast adaptations devoid of Kurt Sutter collaborators?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1383", "question": "Is Supreme Court of the United States analogous to High Courts of Justice of Spain?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1403", "question": "Was the original Metroid groundbreaking for its polygons?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1891", "question": "Has Freemasonry been represented on the Moon?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_397", "question": "Is ID required to get all medications from all pharmacies?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_959", "question": "Is Rand Paul guilty of catch-phrase used to attack John Kerry in 2004?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1321", "question": "Do giraffes require special facilities at zoos?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1107", "question": "Did J. D. Salinger ever ask his father for a quinceañera?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_110", "question": "Did Eddie Murphy's father see his first stand up show?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_516", "question": "Does New York Harbor sit on a craton without volcanic activity?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_779", "question": "Do the Egyptian pyramids look the same from outside as they did when new?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1694", "question": "Has CNES planted a French flag on the lunar surface?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2254", "question": "Are Christmas trees typically deciduous?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_429", "question": "Would Iceland lose to Amazon in a bidding war?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_538", "question": "Will Ahura Mazda have to look down to see Abaddon's dwelling??", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_846", "question": "Can Ford F-350 tow entire Yale University student body?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2243", "question": "Is the tibia required for floor exercises?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_275", "question": "Can monkeys use QWERTY keyboards?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2094", "question": "Did Tom Bosley enjoy video games on the PlayStation 4?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_647", "question": "Are the colors on Marlboro package found on French flag?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_583", "question": "Would Swiss Guard defeat the Marines?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1409", "question": "Was being a mail carrier considered one of the most dangerous jobs?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1101", "question": "Is Phobos (moon) name origin similar to Roman god Pavor?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1649", "question": "Can photography be considered abstract art?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1928", "question": "Did U.S. soldiers listen to Justin Bieber's Believe album during the Battle of Baghdad?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_274", "question": "Are there enough Jonny Cash records in the world to give one to each French citizen?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1565", "question": "Is a krabby patty similar to a cheeseburger?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_190", "question": "Was Gandalf present at the death of Eomer?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1034", "question": "Was Mark Twain a struggling inventor?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_451", "question": "Should you be skeptical of a 21 year old claiming to have a doctorate?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_949", "question": "Can an adult male stand on top Donatello's bronze David and touch the Sistine Chapel ceiling?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2287", "question": "Does Alec Baldwin have more children than Clint Eastwood?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_575", "question": "Is material from an aloe plant sometimes enclosed in petroleum-derived products?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2269", "question": "Did Ivan the Terrible's father and grandfather have nicer nicknames?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_506", "question": "Would you hire someone with dyscalculia to do surveying work?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1326", "question": "Was Krishna skilled at using the bow?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1061", "question": "Has Alan Greenspan lived through at least a baker's dozen of president's?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_797", "question": "Would a goblin shark eat at Crossroads Kitchen?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1513", "question": "Could eating Chinook salmon help Ryan Reynolds?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_577", "question": "Do bodies movie during hanging?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1954", "question": "Would Glen Beck and Stephen Colbert be likely to tour together?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_376", "question": "Should oysters be avoided by people with ADHD?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1972", "question": "Is Alan Alda old enough to have fought in the Vietnam War?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1824", "question": "Would Terence Tao outperform Eminem in a math competition?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2130", "question": "Would Emmanuel Macron celebrate Cinco de Mayo?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1981", "question": "Will Conan the Barbarian hypothetically last a short time inside of Call of Duty?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_982", "question": "Are there options for students who struggle to understand the writing style of Othello?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1653", "question": "Has categories of Nobel prizes remained same since Alfred Nobel established them?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_747", "question": "Do people put creatures from the Black Sea on their pizza?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1996", "question": "Did Gladiator's weapon of choice require less hands than Soul Calibur's Faust?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_63", "question": "Is double duty an incorrect phrase for host of Dancing With The Stars?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1223", "question": "Is it normal to find parsley in multiple sections of the grocery store?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1320", "question": "Can a wheelbarrow full of starch kill hyperglycemics?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_768", "question": "Could Edward Snowden join MENSA?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1423", "question": "Was 847 Pope Leo same iteration of his name as Ivan the Terrible?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_131", "question": "Could you read The Atlantic magazine during the Games of the XXII Olympiad?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2065", "question": "Is it common to see frost during some college commencements?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1480", "question": "Is Snickers helpful for weight loss?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1849", "question": "Do you often hear Marco Polo's name shouted near water?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_273", "question": "Did the Nazis use the Hammer and sickle flag?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_207", "question": "Does a mongoose have natural camouflage for desert?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_867", "question": "Would fans of Jonathan Larson be unaware of HIV?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1253", "question": "Would an explosion at a gunpowder storage facility result in a supersonic shock wave?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2167", "question": "Was Moliere Queen Margot's ill fated lover?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2085", "question": "Did Moon Jae-in's residence exist when the World Trade Center was completed?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1571", "question": "Is Lord Voldemort associated with a staff member of Durmstrang?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1957", "question": "Is 2018 Ashland, Oregon population inadequate to be a hypothetical military division?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1959", "question": "Did Osama bin Laden likely abstain from alcohol?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_155", "question": "Is polyamory allowed in the Catholic Church?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1553", "question": "Could common warthog be useful for scrimshaw?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1185", "question": "Could Johnny Carson's children fill out a water polo team?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_520", "question": "Could JPMorgan Chase give every American $10?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_67", "question": "Was the original James Bond actor born near the Washington Monument?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1651", "question": "Is Edward Snowden in hiding from the United States?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2184", "question": "Would an Olympic athlete be tired out after running a mile?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1585", "question": "Can an elite runner circle the Pyrenees in one day?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_535", "question": "Would Achilles dominate Legolas in a hypothetical fight?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2273", "question": "Was Emperor Commodus paid tribute in Pound sterling?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1737", "question": "Does the Prime Minister of the United Kingdom have poor job security?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1066", "question": "Can soup be eaten with the hands?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_387", "question": "Does a Starbucks passion tea have ginger in it?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2017", "question": "Did the Football War last at least a month?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1747", "question": "Do all of the African regions that participated in the Portugese Colonial War share an official language?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2141", "question": "Could the endowment of Johns Hopkins University pay off the MBTA debt?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2142", "question": "Is Christmas celebrated during winter?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_343", "question": "Did the band Led Zeppelin own a prime number of gilded gramophones?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_394", "question": "Is Maruti Suzuki Baleno an efficient car for Linus Torvald's family?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1462", "question": "If you have black hair and want red hair, do you need bleach?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2170", "question": "Did the Democratic Party's nominee for President of the U.S. in 1908 watch TV?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1691", "question": "Can you house a giant squid at Soldier Field?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2106", "question": "Would the tunnels at CERN fit onto the High Speed 1 rails?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_141", "question": "Could someone theoretically use an armadillo as a shield?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_946", "question": "Can you purchase General Motors products at a movie theater?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_254", "question": "Did Bruiser Brody wrestle on WWE Raw?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_205", "question": "Does Jack Sparrow know any sea shantys?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1214", "question": "Can the Dalai Lama fit in a car?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_548", "question": "Is Bugs Bunny known for carrying a root vegetable around with him?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_266", "question": "Did the Social Democratic Party of Germany help Frederick II become King of Prussia?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1535", "question": "Are System of a Down opposed to globalization?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_789", "question": "Is Ganymede in the Milky Way galaxy?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1603", "question": "Does the FDA require sell by dates using Roman Numerals?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1206", "question": "Would a German Shepherd be welcome in an airport?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1701", "question": "Would it be uncommon for a high schooler to use the yellow pages?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1989", "question": "Is sunscreen unhelpful for the condition that killed Bob Marley?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_200", "question": "Was Martin Luther same sect as Martin Luther King Jr.?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2056", "question": "Would Bobby Jindal's high school mascot eat kibble?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1546", "question": "Was the Carnation Revolution the deadliest revolution in Europe?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1196", "question": "Are eagles and young bears both used as labels for skills-training youth groups?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_480", "question": "Is a fairy more prevalent in world myths than a valkyrie?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_336", "question": "Would it be wise to bring a robusto into Central Park Zoo?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_605", "question": "Were items released from Pandora's box at least two of the names of Four Horsemen?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1331", "question": "Do Star Wars fans say \"beam me up\" often?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1837", "question": "At Christmastime, do some films remind us that groundhog day is approaching?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_282", "question": "Does Evander Holyfield eat pork products?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1673", "question": "Would a vegetarian be able to eat something at Chick-fil-A?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1421", "question": "Do people with mood disorders need permanent institutionalization?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2224", "question": "Would a kindergarten teacher make a lesson of the New Testament?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1654", "question": "Is British Airways the air force of the United Kingdom?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1942", "question": "Do people in middle school usually get breast exams?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1406", "question": "Can whole genome sequencing be used for COVID-19?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_220", "question": "Are Sable's a good choice of Mustelidae to weigh down a scale?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_267", "question": "Would a Catholic priest commend someone's pride?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_693", "question": "Would Dante Alighieri hypothetically place Rupert Murdoch in 8th Circle of Hell?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_844", "question": "Was animal in You're a Good Sport, Charlie Brown, hypothetically a hound?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_672", "question": "Was Eve involved in an incestuous relationship?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2160", "question": "Does Final Fantasy VI require electricity to play?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1435", "question": "Would a bodybuilder enjoy wearing a cast for several weeks?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_683", "question": "Was Dr. Seuss a liar?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1120", "question": "Are twins always born during the same year?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1686", "question": "Is honey associated with queens?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1539", "question": "Does water have viscosity?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_482", "question": "Can I build a house on an asteroid?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_41", "question": "Would an ethics professor teach a class on Cezanne?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2198", "question": "Were paparazzi involved in the death of a member of the royal family?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_570", "question": "Can you find Bugs Bunny at Space Mountain?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_782", "question": "Is accountant a difficult profession for a person suffering from Dyscalculia?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_285", "question": "Does a Trek 9000 require an anchor in order to park?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1166", "question": "Was Mercedes-Benz associated with the Nazis?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2138", "question": "Can a goat be used for one of the ingredients in French toast?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_350", "question": "Would a cattle farmer be useful to a drum maker?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1036", "question": "Is Morocco an ideal location for water skiing?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1636", "question": "Could Toyota stadium house people suffering homelessness in Michigan?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1843", "question": "Did occupants of Vellore Fort need to defend themselves from Grizzly Bears?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_527", "question": "Would most school children in New York be wearing jackets on groundhog day?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_446", "question": "Does the United States Department of Education oversee services benefiting undocumented migrants? ", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1801", "question": "Is Tony Bennett's middle name shared by a former UFC champion?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1840", "question": "Is 500GB USB device enough to save 10 hours of Netflix shows a day?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1123", "question": "Would a crocodile survive longer in Great Salt Lake than alligator?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_270", "question": "Did compact discs make computer gaming more popular?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1439", "question": "Is it normal to see a red panda in Shanghai outside of a zoo?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2121", "question": "Can Darth Vader hypothetically outdunk Bill Walton without using The Force?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1516", "question": "Do citizens of Cheshire sing La Marseillaise?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1110", "question": "Is Chinese successor to Chevrolet Cruze name a town far from Milan?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_391", "question": "Would early Eastern Canadian Natives language have use of the letter B?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_257", "question": "Does Neville Longbottom have more courage as a child than as an adult?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1665", "question": "Does the history of Europe include the age of dinosaurs?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1920", "question": "Would half muggle wizards fear Lord Voldemort?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1382", "question": "Does Amtrak run from NYC directly to the Moai location?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1417", "question": "Are flag of Gabon colors found in rainbow?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_475", "question": "Is the Greek alphabet as common as Sumerian cuneiform?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_517", "question": "Would Statue of Liberty be visible if submerged in Bohai Sea?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_51", "question": "Is art prioritized in the US education system?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1306", "question": "Could $1 for each 2009 eclipse buy a copy of TIME magazine in 2020?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1262", "question": "Could the Spice Girls compete against ŽRK Kumanovo?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1388", "question": "Can furniture be made of hair?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_224", "question": "While viewing \"Scary Movie\" is the viewer likely to experience an increase in adrenaline?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1980", "question": "Were Jackson Pollock's parents not required to say The Pledge of Allegiance as children?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1087", "question": "Could Al Capone have read works from the Harlem Renaissance?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2152", "question": "Is Olivia Newton-John hyphenated celebrity name with most letters?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_68", "question": "Did J. P. Morgan have healthy lungs?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_973", "question": "Does the land in close proximity to beaver dams suffer?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_319", "question": "Are psychiatric patients welcome to join the United States Air Force?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_567", "question": "Does Iphone have more iterations than Samsung Galaxy?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1459", "question": "Was Saint Vincent and the Grenadines named by an Italian explorer?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2161", "question": "Would Dale Earnhardt Jr. be considered a newbie?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2237", "question": "Is the E.T. the Extra-Terrestrial Atari Landfill story an urban legend?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2171", "question": "Does the cuisine of Hawaii embrace foods considered gross in the continental US?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_596", "question": "Does James Webb Space Telescope fail astronomer in locating planet Krypton?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_987", "question": "Is the tree species that the name Leipzig refers to an evergeen tree?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1816", "question": "Karachi was a part of Alexander the Great's success?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1386", "question": "Did Rand Paul frequently swim in Lake Michigan during his undergraduate years?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1191", "question": "Would somebody leave reiki with bruises?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_917", "question": "Was proofreading Edgar Allan Poe works lucrative?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1857", "question": "Does an individual oceanographer study many sciences?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1131", "question": "Were any of despised Pope Alexander VI's descendants canonized?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1323", "question": "Would a responsible bartender make a drink for Millie Bobby Brown?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_64", "question": "Could Lil Wayne legally operate a vehicle on his own at the beginning of his career?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1394", "question": "Does Justin Bieber vote in October?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_580", "question": "Does US brand Nice depend on Western honey bee?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_383", "question": "Would a rabbi worship martyrs Ranavalona I killed?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_784", "question": "Would an Orthodox Presbyterian object to 1700s judge's attire?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2029", "question": "Has a tumulus been discovered on Mars?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1929", "question": "Can a honey bee sting a human more than once?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1014", "question": "Was Morris County named after a chief justice?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1879", "question": "Can you order an Alfa Romeo at Starbucks?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2087", "question": "Did DARPA influence Albert Einstein? ", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1030", "question": "Was Darth Vader monogamous?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_995", "question": "Would a Gray Whale fit easily in an above ground pool?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2288", "question": "Does highest US Court have enough seats for every Prime Minister of the United Kingdom since 1952?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_323", "question": "Can I hold Bing in a basket?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_132", "question": "Can you find Bob Marley's face in most smoke shops?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1039", "question": "Would a physician be unlikely to recommend Reiki?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1509", "question": "Did Monty Python write the Who's on First sketch?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1129", "question": "Can chemicals in onion help create a thermonuclear bomb?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_549", "question": "Would someone buying crickets be likely to own pets?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_403", "question": "Can crane slamdunk?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_373", "question": "Does Snoop Dogg advocate a straight edge lifestyle?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_900", "question": "Do Elementary School students typically need graphing calculators?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_955", "question": "Can you see the moon in Wembley Arena?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_668", "question": "Would Bonanza marathon end before WWE Heat marathon?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1272", "question": "Can Kane challenge Joe Biden in this year's primaries?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_13", "question": "Does Biochemistry study gluons?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_288", "question": "Do more Cauliflower grow in Arizona than California?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1505", "question": "Would a Yeti be likely to have prehensile limbs?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_235", "question": "Would a Frigatebird in Ontario be a strange sight?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_866", "question": "Would Carolina Reaper decrease sales if added to all US salsa?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_101", "question": "Will Tokyo Tower be repainted only once during President Trump's first term?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_576", "question": "Could Hurricane Harvey catch a Peregrine falcon?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1549", "question": "Was a Tiny House ceiling out of Osama bin Laden's reach?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1347", "question": "Are the founders of Skype from Asia?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1530", "question": "Would Elon Musk be more likely to know about astrology than physics?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_167", "question": "Did Doctor Strange creators also make Batman?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1451", "question": "Did Medieval English lords engage in fair trade with peasants?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1796", "question": "Can petroleum jelly be used as fuel in a car?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_168", "question": "Was Charlemagne's father instrumental in outcome of the Battle of Tours?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2225", "question": "Did Moon Jae-in earn the Abitur as a teenager?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1995", "question": "Would a slingshot be improperly classified as artillery?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_947", "question": "Would a CEO typically clean the toilets in a company's building?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_430", "question": "Could boolean algebra be described as binary?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1078", "question": "Could one Amazon share ever buy twenty year Netflix subscription?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1028", "question": "Does Pantheon in Paris have a unique name?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_2226", "question": "Can French Toast hypothetically kill a Lannister?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1534", "question": "Was Alexander the Great baptized?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1730", "question": "Did Paul the Apostle's cause of death violate the tenets of Ahimsa?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_476", "question": "Could Sainsbury's buy Tesco?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1372", "question": "Could someone in the Canary Islands fish for largemouth bass?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1305", "question": "Does Jason have anything in common with Dr. Disrespect?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_2238", "question": "Can you chew argon?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_641", "question": "Does Zelda Williams have any cousins on her father's side?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1343", "question": "Would a body builder prefer an elk burger over a beef burger?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1050", "question": "Would a cauliflower farmer prosper at a latitude of 75° N?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1298", "question": "Did Gandhi watch the television show Bonanza?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_619", "question": "Are pancakes a bad snack for cats?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_999", "question": "Is shoe soup innocuous?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_600", "question": "Was John Lennon known to be a good friend to Sasha Obama?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1186", "question": "Could someone in a coma experience fear?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_114", "question": "Would baker's dozen of side by side Mac Trucks jam up Golden Gate Bridge?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1861", "question": "Could two newborn American Black Bear cubs fit on a king size bed?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_432", "question": "Does the JPEG acronym stand for a joint committee?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1378", "question": "Is Argon near Neon on the periodic table of elements?", "golden_answers": ["yes"]}
+{"dataset": "StrategyQA", "id": "train_1489", "question": "Could casualties from deadliest war rival France's population?", "golden_answers": ["no"]}
+{"dataset": "StrategyQA", "id": "train_1105", "question": "Is the Joker in a healthy romantic relationship?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_3850", "question": "Which author wrote a play in 2006 and a book on homosexual sex in 1977?", "golden_answers": ["Edmund Valentine White III"]}
+{"dataset": "HotpotQA", "id": "dev_1488", "question": "What has David Bowie done in The Lodge?", "golden_answers": ["mastered recordings"]}
+{"dataset": "HotpotQA", "id": "dev_5965", "question": "How many miles west of Phoenix, Arizona is the base where the 63d Fighter Squadron is assigned?", "golden_answers": ["15"]}
+{"dataset": "HotpotQA", "id": "dev_4737", "question": "What year did a Russian soprano opera singer born in October 1926 leave Russia with her cellist husband and daughter?", "golden_answers": ["1974"]}
+{"dataset": "HotpotQA", "id": "dev_2488", "question": "Who played a more important role in the church George Albert Smith or Wong Jing?", "golden_answers": ["George Albert Smith"]}
+{"dataset": "HotpotQA", "id": "dev_1640", "question": "Are the genera Gordonia and Osbeckia in the same family?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_7268", "question": "Which American band from Knoxville Tennessee released the album From Birth to Burial?", "golden_answers": ["10 Years"]}
+{"dataset": "HotpotQA", "id": "dev_5927", "question": "How many Academy Awards has the writer for the music of The Road to Hong Kong won?", "golden_answers": ["four"]}
+{"dataset": "HotpotQA", "id": "dev_3359", "question": "Are the Prince of Wales and Flaming beverage both non-alcoholic drinks?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_6203", "question": "The rapper whose debut album was titled \"Thug Misses\" has sold over how many records worldwide?", "golden_answers": ["2 million"]}
+{"dataset": "HotpotQA", "id": "dev_5870", "question": "The Dalmatian parliamentary election, 1861 was held in what crown land of the Austrian Empire?", "golden_answers": ["held in Kingdom of Dalmatia"]}
+{"dataset": "HotpotQA", "id": "dev_6214", "question": "Extract starred what American actress who is known for her work on Saturday Night Live from 2005-2012?", "golden_answers": ["Kristen Carroll Wiig"]}
+{"dataset": "HotpotQA", "id": "dev_2172", "question": "Which body of water flows through more states, Tamiami Canal or Genesee River?", "golden_answers": ["Genesee River"]}
+{"dataset": "HotpotQA", "id": "dev_4367", "question": "VIVA Media AG changed it's name in 2004. What does their new acronym stand for?", "golden_answers": ["Gesellschaft mit beschränkter Haftung"]}
+{"dataset": "HotpotQA", "id": "dev_2008", "question": "God Is Not Great is by a journalist which due to his actions made him what?", "golden_answers": ["both a lauded intellectual and a controversial public figure"]}
+{"dataset": "HotpotQA", "id": "dev_5211", "question": "Who would you be more worried about playing a chess game against, Marcel Duchamp or Jiang Wen", "golden_answers": ["Duchamp"]}
+{"dataset": "HotpotQA", "id": "dev_6656", "question": "Who wrote the lyrics to the 2016/2017 Australian production that stars Gretel Scarlett as Kathy Selden?", "golden_answers": ["Arthur Freed"]}
+{"dataset": "HotpotQA", "id": "dev_6023", "question": "Kingdom Hearts 358/2 Days was made by the company based in what part of Tokyo?", "golden_answers": ["Shinjuku"]}
+{"dataset": "HotpotQA", "id": "dev_4082", "question": "The movie Chariots of Fire was based on the true story of which Scottish Christian athlete?", "golden_answers": ["Eric Liddell"]}
+{"dataset": "HotpotQA", "id": "dev_2901", "question": "Which documentary was produced first, The Saimaa Gesture or Eclipse of Reason?", "golden_answers": ["The Saimaa Gesture"]}
+{"dataset": "HotpotQA", "id": "dev_3406", "question": "Who produced the 2015 film starring Jesse Eisenberg, Gabriel Byrne, Isabelle Huppert, David Strathairn, and Amy Ryan?", "golden_answers": ["Thomas Robsahm"]}
+{"dataset": "HotpotQA", "id": "dev_4319", "question": "The poem \"soleil et chair\" was influenced by this Roman poet and philosopher who has only one known work about the tenets and philosophy of Epicureanism?", "golden_answers": ["Lucretius"]}
+{"dataset": "HotpotQA", "id": "dev_5961", "question": "Where is the University Joe Odom played football for located?", "golden_answers": ["West Lafayette, Indiana"]}
+{"dataset": "HotpotQA", "id": "dev_5043", "question": "The actress who portrayed C. C. Babcock on \"The Nanny\" played alongside which actor who portrayed Punk #1 in \"Interface\"?", "golden_answers": ["Lou Diamond Phillips"]}
+{"dataset": "HotpotQA", "id": "dev_1786", "question": "Chandgi Ram won a gold medal in 1970 in a continental multi-sport event held at which city ?", "golden_answers": ["Bangkok"]}
+{"dataset": "HotpotQA", "id": "dev_2535", "question": "What Swedish songwriter worked with Taylor Swift?", "golden_answers": ["Shellback"]}
+{"dataset": "HotpotQA", "id": "dev_4455", "question": "What is the population of the county Rockingham County which Little Bay Bridge meet the river between it", "golden_answers": ["The population was 753"]}
+{"dataset": "HotpotQA", "id": "dev_5767", "question": "The Hong Kong Museum of Coastal Defence is located on an island with a population of what?", "golden_answers": ["1,289,500"]}
+{"dataset": "HotpotQA", "id": "dev_2705", "question": "Elle Royal's video \"What Can I Say\" went viral after she was featured as “Female Artist of the Week” by a video blog founded in what year?", "golden_answers": ["2005"]}
+{"dataset": "HotpotQA", "id": "dev_4254", "question": "A Car-Tune Portrait was released on June 26, 1937, the cartoon gives an imaginative take on which second in a set of works by composer Franz Liszt?", "golden_answers": ["Hungarian Rhapsody No. 2"]}
+{"dataset": "HotpotQA", "id": "dev_611", "question": "Are Guildford Cathedral and St Paul's Cathedral both located in England?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_5991", "question": "The 2006 NCAA Wrestling Championships crowned Jake Rosholt and another athlete known for powerful punches from what hand?", "golden_answers": ["left"]}
+{"dataset": "HotpotQA", "id": "dev_6343", "question": " VEU, the American television channel owned by Golden West Broadcasting was similar to a defunct television servied owned by who?", "golden_answers": ["National Subscription Television"]}
+{"dataset": "HotpotQA", "id": "dev_7103", "question": "Hndrxx features a guest appearance by what Canadian singer?", "golden_answers": ["The Weeknd"]}
+{"dataset": "HotpotQA", "id": "dev_1690", "question": "What career did Markus Feehily and Bobby Fuller have in common?", "golden_answers": ["songwriter"]}
+{"dataset": "HotpotQA", "id": "dev_5646", "question": "Where did The Cure record their highest charting single?", "golden_answers": ["Hookend Recording Studios"]}
+{"dataset": "HotpotQA", "id": "dev_6165", "question": "When will Flicker, created by a member of One Direction, be released?", "golden_answers": ["October 20, 2017"]}
+{"dataset": "HotpotQA", "id": "dev_3838", "question": "Mesilla Park, New Mexico is located on the south side of the seat of what county?", "golden_answers": ["Doña Ana"]}
+{"dataset": "HotpotQA", "id": "dev_5808", "question": "John Michael Montgomery has had more than 30 singles on the \"Billboard\" country music charts, but what single from his fourth studio album What I Do the Best never reached the top ten on the Hot Country Songs charts?", "golden_answers": ["\"Ain't Got Nothin' on Us\""]}
+{"dataset": "HotpotQA", "id": "dev_6811", "question": "What is the name of the city 200 km north-west of Sydney, Australia that the Armstrong 500 race was moved to?", "golden_answers": ["Bathurst in New South Wales"]}
+{"dataset": "HotpotQA", "id": "dev_7142", "question": "What was the MGM Grand Garden Arena in which Britney Spears recorded fourth video album originally known as?", "golden_answers": ["Grand Garden Special Events Center"]}
+{"dataset": "HotpotQA", "id": "dev_5345", "question": "Who is younger, Terry Glaze or Hayley Williams?", "golden_answers": ["Hayley Williams"]}
+{"dataset": "HotpotQA", "id": "dev_1215", "question": "In what year was the mathematician husband of Anneli Cahn Lax born?", "golden_answers": ["1926"]}
+{"dataset": "HotpotQA", "id": "dev_4354", "question": "Be Quick '28  football club is locayed in what province?", "golden_answers": ["Overijssel"]}
+{"dataset": "HotpotQA", "id": "dev_1741", "question": "The alcoholic drink that shares a name with Quintessentially Unreal's 1996 album is commonly reffered to in historical literature as what?", "golden_answers": ["the green fairy"]}
+{"dataset": "HotpotQA", "id": "dev_7106", "question": "Which professional footballer played for Kadji Sports Academy as a youth and went on to be the most decorated African player of all time?", "golden_answers": ["Samuel Eto'o Fils"]}
+{"dataset": "HotpotQA", "id": "dev_3374", "question": "Which genus has more species, Lantana or Silybum?", "golden_answers": ["Lantana"]}
+{"dataset": "HotpotQA", "id": "dev_479", "question": "Who programmed a cartridge-based development system made by a company noted for authoring Atari's BASIC?", "golden_answers": ["Kathleen O'Brien"]}
+{"dataset": "HotpotQA", "id": "dev_6313", "question": "An english lawyer had Christopher Mont as an agent and was awarded denization where?", "golden_answers": ["England"]}
+{"dataset": "HotpotQA", "id": "dev_2862", "question": "Who was the last king of the Shahiya?", "golden_answers": ["Trilochanpala"]}
+{"dataset": "HotpotQA", "id": "dev_5150", "question": "According to the 2010 census, what was the population of the city in which Boyle's Thirty Acres was located?", "golden_answers": ["247,597"]}
+{"dataset": "HotpotQA", "id": "dev_3412", "question": " \"I Will Not Say Goodbye\" is a song written in part by a music artist who first gained national attention as a winner of what talent competition?", "golden_answers": ["You Can Be a Star"]}
+{"dataset": "HotpotQA", "id": "dev_3816", "question": "Who was the singer of the song that held the record for most weeks spent at number one by a female country artist until it was surpassed by the the one named second best song of 2012 by \"Rolling Stone Magazine\"?", "golden_answers": ["Connie Smith"]}
+{"dataset": "HotpotQA", "id": "dev_1017", "question": "What kind of energy does a plasma weapon produce?", "golden_answers": ["electromagnetic field"]}
+{"dataset": "HotpotQA", "id": "dev_5941", "question": "Who will conduct the firing cannons in Victoria as part of a musical piece written to celebrate the defeat of Napoleon in Russia?", "golden_answers": ["Tania Miller"]}
+{"dataset": "HotpotQA", "id": "dev_6090", "question": "Are John Tardy and Stza from the same country?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_1138", "question": "At which public research university founded in 1881 Ralph Fielding served as the head football coach?", "golden_answers": ["University of Texas at Austin"]}
+{"dataset": "HotpotQA", "id": "dev_6248", "question": "In what county did Michael Ola attend high school?", "golden_answers": ["Clayton County, Georgia, United States"]}
+{"dataset": "HotpotQA", "id": "dev_2679", "question": "The M1919 and the M1 was used by what military?", "golden_answers": ["U.S."]}
+{"dataset": "HotpotQA", "id": "dev_3197", "question": "In what state is the manufacturer of Bisquick headquartered?", "golden_answers": ["Minnesota"]}
+{"dataset": "HotpotQA", "id": "dev_2710", "question": "What Labor member of the House of Representatives in the Australian Parliament was a member of the Australian Labor Party Australian Young Labor?", "golden_answers": ["Tony Burke"]}
+{"dataset": "HotpotQA", "id": "dev_2828", "question": "In which county was the English rock band formed that released the box set of four studio albums \"Genesis 1983–1998\"?", "golden_answers": ["Surrey"]}
+{"dataset": "HotpotQA", "id": "dev_6501", "question": "Who played the role of Nettie Harris in the 1985 film directed by Steven Spielberg?", "golden_answers": ["Akosua Gyamama Busia"]}
+{"dataset": "HotpotQA", "id": "dev_1647", "question": "What kind of act does Whaling in Australia and Right whale have in common?", "golden_answers": ["hunt"]}
+{"dataset": "HotpotQA", "id": "dev_2666", "question": "When was one of the teacher of Nikolai Lugansky died who was a Russian Soviet pianist, composer?", "golden_answers": ["1924November 22, 1993"]}
+{"dataset": "HotpotQA", "id": "dev_3496", "question": "When was the producer of the film Betrayal born?", "golden_answers": ["November 11, 1901"]}
+{"dataset": "HotpotQA", "id": "dev_3394", "question": "What is the name of the city located near the historical region known as Margianḗ in Greek?", "golden_answers": ["Mary"]}
+{"dataset": "HotpotQA", "id": "dev_2592", "question": "Was Kanako Momota or Mark Hollis born first?", "golden_answers": ["Mark David Hollis"]}
+{"dataset": "HotpotQA", "id": "dev_4650", "question": "What Actor whose birth name was Charles Dennis Buchinsky, was part of the Leslie Nielsen comedy?", "golden_answers": ["Charles Bronson"]}
+{"dataset": "HotpotQA", "id": "dev_1753", "question": "What was the arena, in which the 2017 Brit Awards were held, called during the 2012 Olympics ?", "golden_answers": ["North Greenwich Arena"]}
+{"dataset": "HotpotQA", "id": "dev_7109", "question": "What is the name of the movie that srarred Stev McQueen in the orignal, and Pierce Brosnan in the remake?", "golden_answers": ["The Thomas Crown Affair"]}
+{"dataset": "HotpotQA", "id": "dev_3333", "question": "Lighthouse Beach is a small section of the Fire Island National Seashore that is adjacent to a state park in Long Island that is how big?", "golden_answers": ["875 acre"]}
+{"dataset": "HotpotQA", "id": "dev_1876", "question": "The Nike Mercurial Vapor is endorsed by a Stoke City football player who also plays for what national team?", "golden_answers": ["the Switzerland national team"]}
+{"dataset": "HotpotQA", "id": "dev_1675", "question": "The county that the community of Milltown, Montana is part of was founded in which year?", "golden_answers": ["1860"]}
+{"dataset": "HotpotQA", "id": "dev_331", "question": "The Column of Saint Zanobi  is a monumental marble column located just north of religious building with the status of what?", "golden_answers": ["a minor basilica"]}
+{"dataset": "HotpotQA", "id": "dev_6143", "question": "The 2011 FA Community Shield annual football match saw Manchester United win the game 3-2 with goals from Nani and this English professional footballer who played as a center-back?", "golden_answers": ["Chris Smalling"]}
+{"dataset": "HotpotQA", "id": "dev_1844", "question": "Korea University College of Education is based in the city that ranks what in the world by terms of size?", "golden_answers": ["16th"]}
+{"dataset": "HotpotQA", "id": "dev_6241", "question": "In which city is a football club that uses Gabriel Barbosa?", "golden_answers": ["Milan"]}
+{"dataset": "HotpotQA", "id": "dev_159", "question": "The song \"Chim Chim Cher-ee\" can be heard  in the \"Mary Poppins\" scene of a Disney ride that debuted in what year?", "golden_answers": ["1989"]}
+{"dataset": "HotpotQA", "id": "dev_7089", "question": "What year was the actor that co-starred with Sidney Poitier in Lieel Nikita born?", "golden_answers": ["1970"]}
+{"dataset": "HotpotQA", "id": "dev_2120", "question": "Andrea Camplone is a football coach in which 22-team competition?", "golden_answers": ["Serie B"]}
+{"dataset": "HotpotQA", "id": "dev_6913", "question": "Was Princess Charlotte of Cambridge born before or after the repealing of the Royal Marriages Act 1772?", "golden_answers": ["after"]}
+{"dataset": "HotpotQA", "id": "dev_4142", "question": "Were Frank Tashlin and George Kuchar both animators?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_2615", "question": "Who is current vice captain of the English Test team, Jamie Atkinson or Ben Stokes?", "golden_answers": ["Ben Stokes"]}
+{"dataset": "HotpotQA", "id": "dev_6327", "question": "Which 1949 British black comedy film does the Skindles hotel appear on? ", "golden_answers": ["Kind Hearts and Coronets"]}
+{"dataset": "HotpotQA", "id": "dev_4670", "question": " New Hampshire Northcoast Corporation interchanges cars with which holding company of Class II regional railroads?", "golden_answers": ["Pan Am Railways"]}
+{"dataset": "HotpotQA", "id": "dev_6589", "question": "Where does the team that Flavio de Jesús Santos  plays for play home games?", "golden_answers": ["city of Culiacán"]}
+{"dataset": "HotpotQA", "id": "dev_5776", "question": "Who is from farther west, Kings of Convenience or Belle and Sebastian?", "golden_answers": ["Belle and Sebastian"]}
+{"dataset": "HotpotQA", "id": "dev_3449", "question": "Goldilocks and the Three Bares was a film that was totally separate from the fairy tale from what century?", "golden_answers": ["19th-century"]}
+{"dataset": "HotpotQA", "id": "dev_5027", "question": "The younger brother, who became king, of Princess Mafalda of Savoy reigned for how many days?", "golden_answers": ["34 days"]}
+{"dataset": "HotpotQA", "id": "dev_917", "question": "Which publication publishes more frequently, Utne Reader or The New York Enterprise Report?", "golden_answers": ["The New York Enterprise Report"]}
+{"dataset": "HotpotQA", "id": "dev_2712", "question": "The company that created the Data Universal Numbering System has a database that contains how many business records?", "golden_answers": ["265 million"]}
+{"dataset": "HotpotQA", "id": "dev_6974", "question": "In what year was the fantasy and science fiction author of the short story \"Recovery\" born?", "golden_answers": ["1958"]}
+{"dataset": "HotpotQA", "id": "dev_5347", "question": "For which Thomas Rickman film did Sissy Spacek win an Academy Award for Best Actress?", "golden_answers": ["Coal Miner's Daughter"]}
+{"dataset": "HotpotQA", "id": "dev_4970", "question": "How long is the river The Atherton Bridge spans?", "golden_answers": ["37.5"]}
+{"dataset": "HotpotQA", "id": "dev_6392", "question": "What is the best known novel from the author of \"Laura Warholic\"?", "golden_answers": ["\"Darconville’s Cat\""]}
+{"dataset": "HotpotQA", "id": "dev_1889", "question": "What Northern Ireland town founded in 1620 is the birthplace of one of the final four contestants from the seventh UK series of \"The Apprentice\"?", "golden_answers": ["Cookstown"]}
+{"dataset": "HotpotQA", "id": "dev_1933", "question": " Underfist: Halloween Bash was going to be the setup for a new series spin-off but the contract expired with a cable and television station that was launched on October 1, 19962 by whom?", "golden_answers": ["Betty Cohen"]}
+{"dataset": "HotpotQA", "id": "dev_3803", "question": " \"Hold On\" is a song that features the vocals of a British singer whose debut album won what prize in 2017?", "golden_answers": ["Mercury Prize"]}
+{"dataset": "HotpotQA", "id": "dev_2995", "question": "Students from approximately how many nations attend the University from which Shawn Arévalo McCollough received his Masters of Education ?", "golden_answers": ["approximately 85 nations."]}
+{"dataset": "HotpotQA", "id": "dev_1114", "question": "Signed with Maybach Music Group in 2011, which artist was featured as a guest in Fire of Zamani?", "golden_answers": ["Wale"]}
+{"dataset": "HotpotQA", "id": "dev_1663", "question": "During which period the sedan variant of the Volvo V50 car was manufactured?", "golden_answers": ["1995 to 2012"]}
+{"dataset": "HotpotQA", "id": "dev_3021", "question": "The Russian route M9 forms a part of what European route that has a length of about 5320 km?", "golden_answers": ["European route E 22"]}
+{"dataset": "HotpotQA", "id": "dev_4041", "question": "What professional do both Marc Bolan and Ian MacKaye share?", "golden_answers": ["musician"]}
+{"dataset": "HotpotQA", "id": "dev_4878", "question": "What was the author of Freeway Warrior's original occupation?", "golden_answers": ["Originally a musician"]}
+{"dataset": "HotpotQA", "id": "dev_6852", "question": "Which of the former British Leyland companies is best know for it's two-seat open sports cars?", "golden_answers": ["MG Car Company Limited"]}
+{"dataset": "HotpotQA", "id": "dev_5145", "question": "What nymph may have a mother who fell in love with Narcissus?", "golden_answers": ["Iynx"]}
+{"dataset": "HotpotQA", "id": "dev_1158", "question": "Getting Married in Buffalo Jump stars an actor who was born in what city?", "golden_answers": ["Calgary, Alberta"]}
+{"dataset": "HotpotQA", "id": "dev_2145", "question": "What year did the VIacom subsidary, Paramount Pictures make the silent film Through the Glass Window?", "golden_answers": ["1922"]}
+{"dataset": "HotpotQA", "id": "dev_3172", "question": "In what year was the county in which Kentucky's 20th-largest city is located founded?", "golden_answers": ["1822"]}
+{"dataset": "HotpotQA", "id": "dev_5108", "question": "Clipper Cargo was a subsidiary cargo airline of  the principal and largest international air carrier in the United States that was founded in what year?", "golden_answers": ["1927"]}
+{"dataset": "HotpotQA", "id": "dev_2762", "question": "What was Mike Coffman's title after being replaced as secretary of state by Bernie Buescher?", "golden_answers": ["U.S. Representative for Colorado 's 6 congressional district"]}
+{"dataset": "HotpotQA", "id": "dev_2748", "question": "Q:The 7.92×57mm Mauser rifle cartridge was used by which country's military in the 20th century?", "golden_answers": ["German service cartridge"]}
+{"dataset": "HotpotQA", "id": "dev_5804", "question": "Here's Little Richard is a debut album containing a song written by Little Richard, Enotris Johnson and who else?", "golden_answers": ["Robert \"Bumps\" Blackwell"]}
+{"dataset": "HotpotQA", "id": "dev_5838", "question": "Who was born first, Lawrence Ferlinghetti or Luigi Pirandello?", "golden_answers": ["Luigi Pirandello"]}
+{"dataset": "HotpotQA", "id": "dev_3808", "question": "Who did the player nicknamed \"The Human Highlight Film\" play for after he left the Atlanta Hawks?", "golden_answers": ["Boston Celtics"]}
+{"dataset": "HotpotQA", "id": "dev_7055", "question": "Are both Viken Babikian and Don Manoukian American ?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_1391", "question": "Which founder of Alcatraz East was born on March 31, 1956?", "golden_answers": ["John Morgan"]}
+{"dataset": "HotpotQA", "id": "dev_5603", "question": "Kurt Cobain: Montage of Heck documents the life of Cobain until his suicide in what state?", "golden_answers": ["Washington"]}
+{"dataset": "HotpotQA", "id": "dev_5698", "question": "Are both Arizona v. United States and Reynolds v. United States Supreme Court cases?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_6289", "question": "Which southern Georgia city features the Blazers college athletic teams?", "golden_answers": ["Valdosta"]}
+{"dataset": "HotpotQA", "id": "dev_7054", "question": "Lake Wales Ridge National Wildlife Refuge is on the US route that runs between a city in what Florida county?", "golden_answers": ["Polk"]}
+{"dataset": "HotpotQA", "id": "dev_1081", "question": "Which of the three worst hotel fires in modern US History occurred most recently?", "golden_answers": ["Dupont Plaza Hotel"]}
+{"dataset": "HotpotQA", "id": "dev_2718", "question": "High School Confidential, an eight part documentary followed twelve high school teenagers from a high school in Overland Park, Kansas that ranked what in the 2009 Newsweek ranking of the top 1,500 high schools in the United States?", "golden_answers": ["#364"]}
+{"dataset": "HotpotQA", "id": "dev_1695", "question": "When was the defending titlist of 2009–10 Biathlon World Cup – Pursuit Men born? ", "golden_answers": ["27 January 1974"]}
+{"dataset": "HotpotQA", "id": "dev_4759", "question": "Is 4 World Trade Center or Trump Palace Condominiums higher?", "golden_answers": ["4 World Trade Center"]}
+{"dataset": "HotpotQA", "id": "dev_5624", "question": "Which city is at coastal county-level, Wenling or Ruili?", "golden_answers": ["Wenling"]}
+{"dataset": "HotpotQA", "id": "dev_536", "question": "What number president was Annie Caputo nominated by to become a member of the Nuclear Regulatory Commission?", "golden_answers": ["45th"]}
+{"dataset": "HotpotQA", "id": "dev_802", "question": "Max Hoffmann along with Hindenburg and Ludendorff, masterminded the devastating defeat of the Russian armies in a battle fought when ?", "golden_answers": ["26–30 August 1914"]}
+{"dataset": "HotpotQA", "id": "dev_6910", "question": "The man nicknamed \"the Mayor of Silicon Valley\"  was credited along with what engineer that was awarded the nobel prize for physics on December 10, 2000", "golden_answers": ["Jack Kilby"]}
+{"dataset": "HotpotQA", "id": "dev_1423", "question": "Who is older, Ivan Foster or Ian Paisley?", "golden_answers": ["Ian Paisley"]}
+{"dataset": "HotpotQA", "id": "dev_35", "question": "Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of a civil war that ended when ?", "golden_answers": ["October 1922"]}
+{"dataset": "HotpotQA", "id": "dev_7371", "question": "Which plant genus is part of a family with a longer name, Morning glory or Rothmannia?", "golden_answers": ["Morning glory"]}
+{"dataset": "HotpotQA", "id": "dev_1234", "question": "When was the father of Princess Mafalda of Savoy born ?", "golden_answers": ["11 November 1869"]}
+{"dataset": "HotpotQA", "id": "dev_3589", "question": "What Japanese fashion label was founded by the creator of Dover Street Market?", "golden_answers": ["Comme des Garçons"]}
+{"dataset": "HotpotQA", "id": "dev_5765", "question": "In what year was the director of the 2016 American-British biographical drama film which stars Rebecca Hall as Christine Chubbuck born?", "golden_answers": ["1983"]}
+{"dataset": "HotpotQA", "id": "dev_1930", "question": "Which of the two came out first, The Wind in the Willows or The Bears and I?", "golden_answers": ["The Wind in the Willows"]}
+{"dataset": "HotpotQA", "id": "dev_2869", "question": "Gül Mosque and Hippodrome of Constantinople are both located where?", "golden_answers": ["Istanbul, Turkey"]}
+{"dataset": "HotpotQA", "id": "dev_1872", "question": "How many kilometers did Sabrina Mockenhaupt run when she set her best record?", "golden_answers": ["42.195"]}
+{"dataset": "HotpotQA", "id": "dev_667", "question": "Who runs the website surpassed by both Baidu Baike and Hudong.com?", "golden_answers": ["Wikimedia Foundation"]}
+{"dataset": "HotpotQA", "id": "dev_1602", "question": "Who directed the film which had Luke Goss playing the role of Jared Nomak ?", "golden_answers": ["Guillermo del Toro,"]}
+{"dataset": "HotpotQA", "id": "dev_6578", "question": "Who served as the head coach for the Grizzlies in the 2004-05 season and as head coach for the Brooklyn Nets?", "golden_answers": ["Lionel Hollins"]}
+{"dataset": "HotpotQA", "id": "dev_2328", "question": "Is Cartagena or Chess more popular around the world?", "golden_answers": ["Chess"]}
+{"dataset": "HotpotQA", "id": "dev_1960", "question": "Which is a university in Pennsylvania, University of New Haven or Carnegie Mellon University?", "golden_answers": ["Carnegie Mellon University"]}
+{"dataset": "HotpotQA", "id": "dev_5693", "question": "Mexican Indignados Movement is a response to a war also known as?", "golden_answers": ["Mexican War on Drugs"]}
+{"dataset": "HotpotQA", "id": "dev_3777", "question": "Who stared as the \"father of the atomic bomb\" in a 1980 television miniseries?", "golden_answers": ["Sam Waterston"]}
+{"dataset": "HotpotQA", "id": "dev_4929", "question": "What was the nickname of the author of the comic strip on which a a 2015 American 3D computer-animated comedy film produced by Blue Sky Studios and distributed by 20th Century Fox was based?", "golden_answers": ["Sparky"]}
+{"dataset": "HotpotQA", "id": "dev_2159", "question": "When was the German actress born who is best known for her role as the Borg Seven of Nine and who has role in  \"Body of Proof\" as Dr. Kate Murphy?", "golden_answers": ["February 22, 1968"]}
+{"dataset": "HotpotQA", "id": "dev_3948", "question": "Wich children's novelist whow was first published in 1939 gained an internaional following writting about an orphaned girl named Anne Shirley?", "golden_answers": ["Lucy Maud Montgomery"]}
+{"dataset": "HotpotQA", "id": "dev_4290", "question": "What is the nationality of the actor who costarred with Joe Chen and Jia Nailiang in \"Destined to Love You\"?", "golden_answers": ["Hong Kong"]}
+{"dataset": "HotpotQA", "id": "dev_7205", "question": "Did Holland's Magazine and Moondance both begin in 1996?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_3571", "question": "Which countries forces fought in The Battle of Hürtgen Forest which was covered in the shooter video game Darkest Hour: Europe '44-'45?", "golden_answers": ["American and German"]}
+{"dataset": "HotpotQA", "id": "dev_5438", "question": "Which magazine has more issues per month, Club or Pro Football Weekly ", "golden_answers": ["Pro Football Weekly"]}
+{"dataset": "HotpotQA", "id": "dev_3398", "question": "Are K. Subash and Jason Bateman from the same country?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_1646", "question": "At what university is the organic chemist who headed the group that designed the nanocar a professor?", "golden_answers": ["Rice University in Houston, Texas, United States"]}
+{"dataset": "HotpotQA", "id": "dev_6903", "question": "Who sparked the 972 unrest in Lithuanian SSR?", "golden_answers": ["Romas Kalanta"]}
+{"dataset": "HotpotQA", "id": "dev_580", "question": "My Secret Hotel is a television series starring a South Korean DJ who rose to fame as the lead actress in what?", "golden_answers": ["Queen In-hyun's Man"]}
+{"dataset": "HotpotQA", "id": "dev_2468", "question": "How is Christopher Buckley related to the founder of \"National Review\" magazine?", "golden_answers": ["son"]}
+{"dataset": "HotpotQA", "id": "dev_2478", "question": "What is the inspirational source behind the name of this studio album by the British rock band Queen released by EMI Records that was included in the The Crown Jewels? ", "golden_answers": ["Marx Brothers film"]}
+{"dataset": "HotpotQA", "id": "dev_2280", "question": "What American horror film directed by Sidney J. Furie was based off an alleged haunting which occurred in 1974 at Culver City, California?", "golden_answers": ["The Entity"]}
+{"dataset": "HotpotQA", "id": "dev_1112", "question": "Are Ranger Rick and Tennis both sports magazines?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_4624", "question": "Matthew Wright was selected with pick #33 in the AFL draft that took place during what date in 2009?", "golden_answers": ["26 November"]}
+{"dataset": "HotpotQA", "id": "dev_5419", "question": "What is the birthplace of the musician responsible for creating The Motion Makes Me Last?", "golden_answers": ["Tennessee"]}
+{"dataset": "HotpotQA", "id": "dev_5990", "question": "Why did the Japanese occupy the westernmost and largest island in the Near Islands group?", "golden_answers": ["protect the northern flank of the Japanese Empire"]}
+{"dataset": "HotpotQA", "id": "dev_2048", "question": "In what year did the parent show of The URL with Phred Show end?", "golden_answers": ["2002"]}
+{"dataset": "HotpotQA", "id": "dev_824", "question": "When was the Chief Aerodynamicist for the British supersonic land vehicle, whose goal is to match or exceed 1000 mph achieving a new world land speed record, born?", "golden_answers": ["1932"]}
+{"dataset": "HotpotQA", "id": "dev_4056", "question": "What is the title of the 1979 film adaptation of William Shakespeare's play in which the English poet, actor, political activist and dramatist who wrote wrote a number of book-length polemical poems such as \"Autogeddon\", \"Falling for a Dolphin\" and \"Whale Nation\" played a main character?", "golden_answers": ["The Tempest"]}
+{"dataset": "HotpotQA", "id": "dev_1791", "question": "Pandikona and Berger Blanc Suisse are both what kinds of animals?", "golden_answers": ["dogs"]}
+{"dataset": "HotpotQA", "id": "dev_7299", "question": "Between Aspidistra and Cyrtanthus, which genus of plant belongs to the Subfamily Amaryllidoideae?", "golden_answers": ["Cyrtanthus"]}
+{"dataset": "HotpotQA", "id": "dev_1601", "question": "The wolf pack football team represented what university? ", "golden_answers": ["University of Nevada, Reno"]}
+{"dataset": "HotpotQA", "id": "dev_6425", "question": "Where was the Danger Mouse produced U2 album exclusively released? ", "golden_answers": ["iTunes"]}
+{"dataset": "HotpotQA", "id": "dev_3183", "question": "What production company is owned by the director of \"She Hate Me\"?", "golden_answers": ["40 Acres and a Mule Filmworks"]}
+{"dataset": "HotpotQA", "id": "dev_1442", "question": "Which semi-retired professional wrestler appeared in \"Final Score?\"", "golden_answers": ["David Michael Bautista Jr."]}
+{"dataset": "HotpotQA", "id": "dev_4221", "question": "What company has a headquarters in Whitley, Convernty, United Kingdom?", "golden_answers": ["Jaguar Land Rover"]}
+{"dataset": "HotpotQA", "id": "dev_6964", "question": "When was the British economic historian who established \"The Economic History Review\" born? ", "golden_answers": ["9 January 18898"]}
+{"dataset": "HotpotQA", "id": "dev_1828", "question": "Who was hung for assisting the attempted surrender of a defector from the American Continental Army to the British Army?", "golden_answers": ["John André"]}
+{"dataset": "HotpotQA", "id": "dev_2621", "question": "Is Driss Lachgar's birthplace the largest or the second largest city in Morocco?", "golden_answers": ["second largest"]}
+{"dataset": "HotpotQA", "id": "dev_2904", "question": "What movie did John Gavin Malkovich play in with Matt Damon and Edward Norton?", "golden_answers": ["Rounders"]}
+{"dataset": "HotpotQA", "id": "dev_6145", "question": "WrestleMania XXX took place at the home venue of which National Football League team?", "golden_answers": ["New Orleans Saints"]}
+{"dataset": "HotpotQA", "id": "dev_5755", "question": "How many episodes were there of the TV series where Julianna Margulies had the role of Carol Hathaway ?", "golden_answers": ["331 episodes"]}
+{"dataset": "HotpotQA", "id": "dev_7302", "question": "The Toyota FJ Cruiser is built by this Toyota subsidiary which is a leading producer of what type of trucks in Asia?", "golden_answers": ["medium and heavy-duty diesel trucks"]}
+{"dataset": "HotpotQA", "id": "dev_6551", "question": "Arthur Saint-Léon was the \"Maître de Ballet\" of the ballet company now known as?", "golden_answers": ["The Mariinsky Ballet"]}
+{"dataset": "HotpotQA", "id": "dev_373", "question": "which is traditionally drunk before retiring to bed, Hot toddy or Kir?", "golden_answers": ["Hot toddy"]}
+{"dataset": "HotpotQA", "id": "dev_4742", "question": "Which American artist, who also illustrated works by Bill Nye and George W. Peck, illustrated an 1876 novel by Mark Twain about a young boy growing up along the Mississippi River?", "golden_answers": ["Truman W. \"True\" Williams"]}
+{"dataset": "HotpotQA", "id": "dev_7380", "question": "The mulga apple is is often eaten by people who genetic research has inferred a date of habitation as early as when?", "golden_answers": ["80,000 years BP"]}
+{"dataset": "HotpotQA", "id": "dev_5554", "question": "Southern California Logistics Airport is how many miles northwest of Victorville, California?", "golden_answers": ["8 miles"]}
+{"dataset": "HotpotQA", "id": "dev_4457", "question": "No issue, lelo tissue was started by which company that has the largest mobile network in Pakistan?", "golden_answers": ["Jazz"]}
+{"dataset": "HotpotQA", "id": "dev_3088", "question": "Pro Evolution Soccer 2016 includes which Brazilian footballer on the cover?", "golden_answers": ["Neymar"]}
+{"dataset": "HotpotQA", "id": "dev_6073", "question": "What is the name of this French former footballer whom football fans refer the football player Wilfred Bamnjo to as?", "golden_answers": ["Makélélé"]}
+{"dataset": "HotpotQA", "id": "dev_5902", "question": "Between the two operas, Mosè in Egitto and Lucrezia Borgia, which one has more acts?", "golden_answers": ["Mosè in Egitto"]}
+{"dataset": "HotpotQA", "id": "dev_5189", "question": "What was the other single from Eric Stewart and Graham Gouldman's band's 1975 album, besides \"I'm Not in Love\"?", "golden_answers": ["Life Is a Minestrone"]}
+{"dataset": "HotpotQA", "id": "dev_601", "question": "Stephen susco wrote a movie produced by which american film actor?", "golden_answers": ["Sam Raimi"]}
+{"dataset": "HotpotQA", "id": "dev_971", "question": "What films were the basis for \"Family Guy\" and the character of Peter Griffith? ", "golden_answers": ["The Life of Larry and Larry & Steve"]}
+{"dataset": "HotpotQA", "id": "dev_1880", "question": "The king deposed in the Glorious Revolution of 1688 was supported by the grandson of what Viscount Barnewall?", "golden_answers": ["Nicholas Barnewall"]}
+{"dataset": "HotpotQA", "id": "dev_456", "question": "Who was born first Mahbub ul Haq or Ibn Arabi?", "golden_answers": ["ibnʿArabī"]}
+{"dataset": "HotpotQA", "id": "dev_4241", "question": "The Story of Them Featuring Van Morrison is a compilation album recorded by what Northern Irish band formed in Belfast in April 1964?", "golden_answers": ["Them"]}
+{"dataset": "HotpotQA", "id": "dev_1027", "question": "Which Nigerian footballer who plays as a forward for Shanghai Greenland Shenhua was one of eleven players to have played in the top divisions in Italy, Spain, England and Germany?", "golden_answers": ["Obafemi Martins"]}
+{"dataset": "HotpotQA", "id": "dev_6795", "question": "Who played the female lead in a 2007 Indian Telugu film that was an unofficial copy of a remake of Lina Wertmuller's 1974 film?", "golden_answers": ["Neha Sharma"]}
+{"dataset": "HotpotQA", "id": "dev_1722", "question": "Shepard Settlement is just south of what major New York city?", "golden_answers": ["Syracuse"]}
+{"dataset": "HotpotQA", "id": "dev_5201", "question": "Where is the casino that Summer Nights takes place in?", "golden_answers": ["Las Vegas Strip in Paradise, Nevada"]}
+{"dataset": "HotpotQA", "id": "dev_5037", "question": "After partially sinking in 1994, Celestyal Crystal was rebuilt for the purpose of what Bermudian company?", "golden_answers": ["Norwegian Cruise Line Holdings Ltd."]}
+{"dataset": "HotpotQA", "id": "dev_719", "question": "What football league did John Moncur belong to during his time at Ipswich Town F.C.?", "golden_answers": ["Championship"]}
+{"dataset": "HotpotQA", "id": "dev_4129", "question": "Which New Jersey-based manufacturer of suitcases and bags for travel is located in the Shops at Columbus Circle in New York City?", "golden_answers": ["Tumi Holdings, Inc."]}
+{"dataset": "HotpotQA", "id": "dev_1935", "question": "Priest Rapids Dam is located near which nuclear production complex?", "golden_answers": ["Hanford Site"]}
+{"dataset": "HotpotQA", "id": "dev_3998", "question": " Inglis Barracks bombing was the first IRA attack in England since a bombing thats purpose was to kill what leader?", "golden_answers": ["Prime Minister Margaret Thatcher"]}
+{"dataset": "HotpotQA", "id": "dev_4783", "question": "Alhambra and Tsuro are both examples of what type of game?", "golden_answers": ["tile-based board game"]}
+{"dataset": "HotpotQA", "id": "dev_6544", "question": "Who was born first Edward Keonjian or Aram Saroyan?", "golden_answers": ["Dr. Edward Keonjian"]}
+{"dataset": "HotpotQA", "id": "dev_5995", "question": "When was the novel published  in 2010 which is part of the series of The Maze Runner?", "golden_answers": ["September 18, 2010"]}
+{"dataset": "HotpotQA", "id": "dev_1352", "question": "What county is Ron Teachworth from?", "golden_answers": ["Oakland County"]}
+{"dataset": "HotpotQA", "id": "dev_1327", "question": "J.B. Scotts located on this 11 mile stretch in Albany New York and is also known by this name in Schenectady County?", "golden_answers": ["State Street"]}
+{"dataset": "HotpotQA", "id": "dev_710", "question": "After David Stern retired from being commissioner of the NBA, this american lawyer and businessman succeed him and is now the current commissioner who is he?", "golden_answers": ["Adam Silver"]}
+{"dataset": "HotpotQA", "id": "dev_1026", "question": "Which Karakoram mountain is higher: Distaghil Sar or The Crown", "golden_answers": ["Distaghil Sar"]}
+{"dataset": "HotpotQA", "id": "dev_5060", "question": "What is the birthplace of YouTube's 2016 overview featured creator Wengie?", "golden_answers": ["Guangzhou, China"]}
+{"dataset": "HotpotQA", "id": "dev_854", "question": "What religion is the composer for India's first science fiction film series?", "golden_answers": ["Hindi"]}
+{"dataset": "HotpotQA", "id": "dev_6646", "question": "Buck Rogers XXVC is a published campaign setting or a homebrew campaign setting?", "golden_answers": ["published campaign settings"]}
+{"dataset": "HotpotQA", "id": "dev_4867", "question": "Who was soldier Archie A. Peck's commanding officer during the Meuse-Argonne Offensive?", "golden_answers": ["Major Charles White Whittlesey"]}
+{"dataset": "HotpotQA", "id": "dev_4601", "question": " the movie \"A Cure for Wellness\" was a science fiction?", "golden_answers": ["is a 2016 science fiction psychological horror"]}
+{"dataset": "HotpotQA", "id": "dev_6655", "question": "The person who established the Human Biology journal had released how many publications at his death?", "golden_answers": ["841"]}
+{"dataset": "HotpotQA", "id": "dev_4950", "question": "What is the largest non-capital city in Queensland, Australia that includes a suburb named after Helena White? ", "golden_answers": ["Gold Coast in Queensland"]}
+{"dataset": "HotpotQA", "id": "dev_5173", "question": "A man known as one of the most brutal pro-Confederate guerrilla leaders in the American Civil War had a following that included a bank and train robber from western Missouri raised in what area?", "golden_answers": ["Little Dixie"]}
+{"dataset": "HotpotQA", "id": "dev_247", "question": "Are  Chrysalis and Look both women's magazines?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_4877", "question": "Who has won more literary awards, Annie Dillard or Gabriel García Márquez?", "golden_answers": ["Gabriel José de la Concordia García Márquez"]}
+{"dataset": "HotpotQA", "id": "dev_884", "question": "The creek of which Paradise Creek is a tributary is a tributary of what river?", "golden_answers": ["Delaware River"]}
+{"dataset": "HotpotQA", "id": "dev_4587", "question": "How many members were in the South Korean boy group whose first official sub-unit is Bastarz?", "golden_answers": ["seven members"]}
+{"dataset": "HotpotQA", "id": "dev_1473", "question": "Are Aladdin and Song of the South produced by the same company?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_4458", "question": "In which Florida city is Skyplex being constructed, featuring Skyscraper, the tallest rollercoaster in the world?", "golden_answers": ["Orlando"]}
+{"dataset": "HotpotQA", "id": "dev_5720", "question": "The song Justice was used for a WWE event that took place on what day ?", "golden_answers": ["May 1, 2011"]}
+{"dataset": "HotpotQA", "id": "dev_2578", "question": "Are Lance King and Han Seung-yeon both heavy metal vocalists?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_3", "question": "Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_1006", "question": "Dr Jan Schneider ran for United States Congress in Florid but lost twice to which Republican politician?", "golden_answers": ["Katherine Harris"]}
+{"dataset": "HotpotQA", "id": "dev_2301", "question": "What company started the urban complex development that included the highrise building, The Harmon?", "golden_answers": ["MGM Resorts International"]}
+{"dataset": "HotpotQA", "id": "dev_236", "question": "Henry Hall is known for fighting in the Revolutionary War, and for being the first to successfully cultivate this food found in what type of bogs?", "golden_answers": ["acidic"]}
+{"dataset": "HotpotQA", "id": "dev_1492", "question": "Morgan Paull played Dave Holden in a 1982 film loosely adapted from a novel by what author?", "golden_answers": ["Philip K. Dick"]}
+{"dataset": "HotpotQA", "id": "dev_503", "question": "What is the birthday of this Anglo-Irish actress, courtean, and mistress, who was the mother to the illegitimate daughter of King William IV?", "golden_answers": ["22 November"]}
+{"dataset": "HotpotQA", "id": "dev_850", "question": "Which team does the player named 2015 Diamond Head Classic's MVP play for?", "golden_answers": ["Sacramento Kings"]}
+{"dataset": "HotpotQA", "id": "dev_5204", "question": "Are Wilco Melissant and Todd Field both involved in the film industry (e.g. director, filmmaker, actor)?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_7023", "question": "What country does Ogwini Comprehensive Technical High School and Durban have in common?", "golden_answers": ["South Africa"]}
+{"dataset": "HotpotQA", "id": "dev_5119", "question": "Who has a wider scope of profession, Pete Dexter or Elie Wiesel?", "golden_answers": ["Eliezer \"Elie\" Wiesel KBE"]}
+{"dataset": "HotpotQA", "id": "dev_5516", "question": "Witkins Township is served what district that is represented by Tim Murphy?", "golden_answers": ["Pennsylvania's 18th congressional district"]}
+{"dataset": "HotpotQA", "id": "dev_5077", "question": "What year was the alphabetically first writer of Fairytale of New York born?", "golden_answers": ["1955"]}
+{"dataset": "HotpotQA", "id": "dev_6014", "question": "What star of a Matthew Senreich and Zeb Wells comedy was born in July of 1983?", "golden_answers": ["Heidi Lynn Gardner"]}
+{"dataset": "HotpotQA", "id": "dev_1721", "question": "Which movie was based on a book, The Haunted Mansion orThe Greatest Game Ever Played? ", "golden_answers": ["The Greatest Game Ever Played"]}
+{"dataset": "HotpotQA", "id": "dev_4744", "question": "Both Bo Diddley and The Yardbirds played which common genre of music during their careers?", "golden_answers": ["rock and roll"]}
+{"dataset": "HotpotQA", "id": "dev_1702", "question": "Are PC Magazine and Sculptural Pursuit both technology publications?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_5280", "question": "What city was the band who \"Evie\" formed in?", "golden_answers": ["Sydney, Australia"]}
+{"dataset": "HotpotQA", "id": "dev_1557", "question": "Hardley Flood is an area of lagoons that support populations of the waterfowl that are a medium sized version of what animal?", "golden_answers": ["duck"]}
+{"dataset": "HotpotQA", "id": "dev_3776", "question": "Who was born first, Nellee Hooper or Baz Luhrmann?", "golden_answers": ["\"Baz\" Luhrmann"]}
+{"dataset": "HotpotQA", "id": "dev_1525", "question": "The Heart Never Lies is an album by the author of a state ballad entitled what?", "golden_answers": ["The Land of Enchantment"]}
+{"dataset": "HotpotQA", "id": "dev_3874", "question": "Monroe Regional Airport and Deadhorse Airport are both in this country?", "golden_answers": ["United States"]}
+{"dataset": "HotpotQA", "id": "dev_2569", "question": "What CBS-affiliated station serves Pontotoc County, Oklahoma?", "golden_answers": ["KXII"]}
+{"dataset": "HotpotQA", "id": "dev_2234", "question": "Darryl Kubian's \"O for a Muse of Fire\" is based upon the events surrounding which historical battle? ", "golden_answers": ["Battle of Agincourt (1415)"]}
+{"dataset": "HotpotQA", "id": "dev_6001", "question": "What did one of Electron Blue writer who is also an american musician found?", "golden_answers": ["the alternative rock band R.E.M."]}
+{"dataset": "HotpotQA", "id": "dev_3718", "question": "In which theater did Heidi Brunner, a Swiss opera singer, play the role as Annio? ", "golden_answers": ["Estates Theatre in Prague"]}
+{"dataset": "HotpotQA", "id": "dev_5196", "question": "What year did the infantry regiment featured in the 2006 film \"Only the Brave\" begin?", "golden_answers": ["1944"]}
+{"dataset": "HotpotQA", "id": "dev_3597", "question": "Valais is known for the resort municipality in which district in Switzerland?", "golden_answers": ["Sierre"]}
+{"dataset": "HotpotQA", "id": "dev_6837", "question": "How many records did the boy band who released \"Said and Done\" sell worldwide as of 2013?", "golden_answers": ["25 million"]}
+{"dataset": "HotpotQA", "id": "dev_5865", "question": "During what war were the Russia-United Kingdom relations in a state of rivalry after the abdication of Emperor Nicholas II? ", "golden_answers": ["the Cold War (1947–91)"]}
+{"dataset": "HotpotQA", "id": "dev_6601", "question": "Jalen Jones plays basketball for an NBA team that plays their home games in what arena?", "golden_answers": ["Smoothie King Center"]}
+{"dataset": "HotpotQA", "id": "dev_6750", "question": "Welcome to Nollywood and Out of the Shadow are both what?", "golden_answers": ["documentary film"]}
+{"dataset": "HotpotQA", "id": "dev_1779", "question": "The actor who plays the grown version of Emma Swan's son, from \"Once Upon a Time\", also plays what character in the television show \"The Walking Dead\"?", "golden_answers": ["Gareth"]}
+{"dataset": "HotpotQA", "id": "dev_3278", "question": "What is the southern border of the neighborhood that the Bruce Silverstein Gallery is located in?", "golden_answers": ["14th Street"]}
+{"dataset": "HotpotQA", "id": "dev_4803", "question": "What NFL Team, undefeated in 1972, had on their staff the coach of the 2004 Florida Atlantic Owls football team?", "golden_answers": ["Miami Dolphins"]}
+{"dataset": "HotpotQA", "id": "dev_7099", "question": "In what year was Kasper Schmeichel's father born?", "golden_answers": ["1963"]}
+{"dataset": "HotpotQA", "id": "dev_3676", "question": "The Westchester Knicks are a basketball team in a minor league basketball organization that was known as what from 2001 to 2005?", "golden_answers": ["National Basketball Development League"]}
+{"dataset": "HotpotQA", "id": "dev_7075", "question": "Who was the king of England who became king after the death of his younger brother and whose reign was chaotic due to rivalry with relatives until his own death a few decades later?", "golden_answers": ["Stephen of Blois"]}
+{"dataset": "HotpotQA", "id": "dev_3427", "question": "Are Cryptanthus and Gagea, both a genus?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_4869", "question": "The television director and producer that won a Daytime Emmy Award for work on American television special that airs on Christmas Day on ABC won and Emmy Award for what? ", "golden_answers": ["Winter Olympics opening ceremony"]}
+{"dataset": "HotpotQA", "id": "dev_5759", "question": " Cliburn railway station was a station situated on This railway that  ran between Clifton Junction near Penrith and Kirkby Stephen via what?", "golden_answers": ["Appleby-in-Westmorland"]}
+{"dataset": "HotpotQA", "id": "dev_1095", "question": "Gorgoroth is a band based in which Norwegian county?", "golden_answers": ["Hordaland"]}
+{"dataset": "HotpotQA", "id": "dev_7228", "question": "Christopher de Haro provided the financial backing to what Portuguese explorer who organised the Spanish expedition to the East Indies from 1519 to 1522? ", "golden_answers": ["Ferdinand Magellan"]}
+{"dataset": "HotpotQA", "id": "dev_1716", "question": "Luke Rockhold defeated the MMA fighter who was the first to earn a win against which champion in the UFC?", "golden_answers": ["Anderson Silva"]}
+{"dataset": "HotpotQA", "id": "dev_1313", "question": "In regards to the 2015 animation film based on The True Meaning of Smekday, who produced a song that was sung by a Barbadian?", "golden_answers": ["Stargate"]}
+{"dataset": "HotpotQA", "id": "dev_2553", "question": "What year was the early consumer co-operative, in which a 2012 British biographical feature film tells the story of, formed?", "golden_answers": ["1844"]}
+{"dataset": "HotpotQA", "id": "dev_3259", "question": "In 2009 the OCA announced major changes to it event lists, and in what city did this multi-sport event take place?", "golden_answers": ["New Delhi, India"]}
+{"dataset": "HotpotQA", "id": "dev_1613", "question": "Who was the lead prosecutor for the soilder court-martialed for the premeditated attack at Camp Pennsylvania, Kuwait?", "golden_answers": ["Colonel Michael Mulligan"]}
+{"dataset": "HotpotQA", "id": "dev_1469", "question": "In what season of the Simpson's does Lisa convert to Buddhism?", "golden_answers": ["\"The Simpsons\"' thirteenth season"]}
+{"dataset": "HotpotQA", "id": "dev_2921", "question": "What kind of company is this group whose headquarters are in AIA Central? ", "golden_answers": ["pan-Asian life insurance group"]}
+{"dataset": "HotpotQA", "id": "dev_3730", "question": "What island in the center of Pearl Harbor is connected to the O'ahu by a floating bridge?", "golden_answers": ["Ford Island"]}
+{"dataset": "HotpotQA", "id": "dev_121", "question": "In which role did Caroline Carver played in a 1999 Hallmark Entertainment made-for-TV fantasy movie?", "golden_answers": ["Princess Jessica"]}
+{"dataset": "HotpotQA", "id": "dev_976", "question": "Are Peter Balakian and James Der Derian both teachers?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_2747", "question": "Which director has had the greater impact on French culture, Jean Vigo or Sri Lankabhimanya Lester James Peries?", "golden_answers": ["Sri Lankabhimanya Lester James Peries"]}
+{"dataset": "HotpotQA", "id": "dev_5527", "question": "The Jodrell Bank Observatory was established in 1945 by what English physicist and radio astronomer?", "golden_answers": ["Sir Alfred Charles Bernard Lovell"]}
+{"dataset": "HotpotQA", "id": "dev_23", "question": "Which performance act has a higher instrument to person ratio, Badly Drawn Boy or Wolf Alice? ", "golden_answers": ["Badly Drawn Boy"]}
+{"dataset": "HotpotQA", "id": "dev_6331", "question": "Who was born first out of Nick Grinde and Karel Reisz?", "golden_answers": ["Nick Grindé"]}
+{"dataset": "HotpotQA", "id": "dev_1826", "question": "In what city was the second bowl game to air on all the \"big four\" television networks played?", "golden_answers": ["Miami"]}
+{"dataset": "HotpotQA", "id": "dev_6161", "question": "Who was born first David Draiman or Terry Kath?", "golden_answers": ["David Michael Draiman"]}
+{"dataset": "HotpotQA", "id": "dev_4152", "question": "In which part of New York was the singer who released the song No Problem raised ?", "golden_answers": ["Harlem"]}
+{"dataset": "HotpotQA", "id": "dev_3434", "question": "What year was the film starring Hugh Jackman, Jake Gyllenhaal, and an actress appearing in \"The Cooler\" and \"The Jane Austen Book Club\" released?", "golden_answers": ["2013"]}
+{"dataset": "HotpotQA", "id": "dev_5395", "question": "What is the electric racing series British race car driver Alex Lynn drives for and is owned by Virgin Group?", "golden_answers": ["DS Virgin Racing Formula E Team"]}
+{"dataset": "HotpotQA", "id": "dev_307", "question": "What prolific English engineer, who died on 15 December 1857, contributed to the advent of the hot air engine by way of their open cycle devices?", "golden_answers": ["George Cayley"]}
+{"dataset": "HotpotQA", "id": "dev_1754", "question": "Were H. G. Wells and Rubén Darío both English?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_4984", "question": "What are caesium-137, radium and uranium-234 examples of?", "golden_answers": ["radionuclides"]}
+{"dataset": "HotpotQA", "id": "dev_3806", "question": "How long is the road the A12 is a part of?", "golden_answers": ["5320 km"]}
+{"dataset": "HotpotQA", "id": "dev_4542", "question": "Where is the basketball team that Mike DiNunno plays for based ?", "golden_answers": ["Ellesmere Port"]}
+{"dataset": "HotpotQA", "id": "dev_4066", "question": "What soldier and statesman was also a brother to James FitzJames mother?", "golden_answers": ["John Churchill, 1st Duke of Marlborough"]}
+{"dataset": "HotpotQA", "id": "dev_4482", "question": "Oklahoma State Cowboys are part of what NCAA Division?", "golden_answers": ["NCAA Division I"]}
+{"dataset": "HotpotQA", "id": "dev_409", "question": "What are the names of the members of the Detroit-based hip hop duo who has worked with Jason Gilbert?", "golden_answers": ["Royce da 5'9\" (Bad) and Eminem (Evil)"]}
+{"dataset": "HotpotQA", "id": "dev_3535", "question": "What professional footballer who plays for Championship side Cardiff City was part of the 2009 Houphouët-Boigny stampede?", "golden_answers": ["Souleymane \"Sol\" Bamba"]}
+{"dataset": "HotpotQA", "id": "dev_2720", "question": "After Russell D. Moore served at the Southern Baptist Theological Seminary he became the President of The Ethics & Religious Liberty Commission (ERLC) in what year?", "golden_answers": ["2013"]}
+{"dataset": "HotpotQA", "id": "dev_87", "question": "Where are Teide National Park and Garajonay National Park located?", "golden_answers": ["Canary Islands, Spain"]}
+{"dataset": "HotpotQA", "id": "dev_4176", "question": "In which year did Baek Bong-ki appear in the South Korean drama film set in a high school?", "golden_answers": ["2004"]}
+{"dataset": "HotpotQA", "id": "dev_2785", "question": "In 1736, a fortified complex was built in the heart of Moscow. What is this complex known as?", "golden_answers": ["Moscow Kremlin"]}
+{"dataset": "HotpotQA", "id": "dev_4530", "question": "what was the American computer-animated fantasy film which  Aron Warner produced based on ", "golden_answers": ["William Steig's 1990 fairy tale"]}
+{"dataset": "HotpotQA", "id": "dev_7372", "question": "Wapping has the oldest riverside tavern, dating back from when?", "golden_answers": ["from around 1520"]}
+{"dataset": "HotpotQA", "id": "dev_7195", "question": "In which city is the parent company of Sterlite Industries headquartered?", "golden_answers": ["London"]}
+{"dataset": "HotpotQA", "id": "dev_2094", "question": "Indie studio Jumpship developed what puzzle-platform video game released in July 2010?", "golden_answers": ["Limbo"]}
+{"dataset": "HotpotQA", "id": "dev_5456", "question": "Widewuto, a legendary king of the pagan Prussians, was believed to have existed before which army launched crusade against the Prussian peoples?", "golden_answers": ["the Teutonic Knights"]}
+{"dataset": "HotpotQA", "id": "dev_6005", "question": "Michael Lent is best known as the co-writer of the memoirs of Hugh Rowland, a star on a reality television series that premiered on what date?", "golden_answers": ["June 17, 2007"]}
+{"dataset": "HotpotQA", "id": "dev_1291", "question": "Is the school where Aaron Parrett currently teaches English Literature public or private?", "golden_answers": ["private"]}
+{"dataset": "HotpotQA", "id": "dev_4951", "question": "What is the nickname of the county in Northern Ireland where the Tandragee killings took place?", "golden_answers": ["\"Orchard County\""]}
+{"dataset": "HotpotQA", "id": "dev_880", "question": "Which American singer-songwriter toured with J.P. Doherty in 2007 on Cyndi Lauper's True Colors tour?", "golden_answers": ["Debbie Harry"]}
+{"dataset": "HotpotQA", "id": "dev_6770", "question": "Which film was Shannyn Sossamon in that was directed by Michael Lehmann?", "golden_answers": ["40 Days and 40 Nights"]}
+{"dataset": "HotpotQA", "id": "dev_6516", "question": "What actor portrayed that characters \"Kick-Ass\" and \"Count Vronsky\"?", "golden_answers": ["Aaron Taylor-Johnson"]}
+{"dataset": "HotpotQA", "id": "dev_6933", "question": "Which was formed first, Noori or Test Icicles?", "golden_answers": ["Noori"]}
+{"dataset": "HotpotQA", "id": "dev_3530", "question": "The song \"Only a Pawn in Their Game\" was based on a crime whose perpetrator was convicted in this year.", "golden_answers": ["1994"]}
+{"dataset": "HotpotQA", "id": "dev_553", "question": "What was the highest ranking in the United States for a single written by an English multi-instrumentalist?", "golden_answers": ["25"]}
+{"dataset": "HotpotQA", "id": "dev_7231", "question": "What did  the man who  led Sweden to military supremacy during the Thirty Years' War found in 1623?", "golden_answers": ["court in Åbo"]}
+{"dataset": "HotpotQA", "id": "dev_1091", "question": "\"Big for Your Boots\" is a song by an English grime and hip hop artist whose most  successful song to date is what?", "golden_answers": ["Shut Up"]}
+{"dataset": "HotpotQA", "id": "dev_1433", "question": "Stray Arrows: A Collection of Favorites is the first compilation album released by an American alternative metal band that formed in what Chicago suburb?", "golden_answers": ["Wildwood"]}
+{"dataset": "HotpotQA", "id": "dev_207", "question": "Who was Chamberlain and Colonel of the military staff of The Merrie Monarch?", "golden_answers": ["Colonel Charles Hastings Judd"]}
+{"dataset": "HotpotQA", "id": "dev_2769", "question": "Brett McClure competed in the pommel horse event at the 2001 Goodwill Games in what Australian province?", "golden_answers": ["Queensland"]}
+{"dataset": "HotpotQA", "id": "dev_2518", "question": "How many years after Madrugada's final concert did Sunday Driver become popular?", "golden_answers": ["one"]}
+{"dataset": "HotpotQA", "id": "dev_2067", "question": "What man with a lazy left eye starred in Sacred Ground?", "golden_answers": ["Jack Elam"]}
+{"dataset": "HotpotQA", "id": "dev_4055", "question": "In what year was the Moldavian, later Romanian writer, known for his work \"The Goat and Her Three Kids\" born?", "golden_answers": ["1837"]}
+{"dataset": "HotpotQA", "id": "dev_1322", "question": "Which company does Timothy Oulton retail his products through that is based in Corte Madera?", "golden_answers": ["Restoration Hardware"]}
+{"dataset": "HotpotQA", "id": "dev_2972", "question": "What is the nationality of the composer of the Opera \"Iphigénie en Aulide\" ?", "golden_answers": ["Italian"]}
+{"dataset": "HotpotQA", "id": "dev_6820", "question": "Casino and Culto A La Vida are cocktails, one of which contains Havana Club 7 and what else?", "golden_answers": ["It features Havana Club 7 Añejo Rum and Cranberry juice"]}
+{"dataset": "HotpotQA", "id": "dev_3819", "question": "Which rock band has released more albums, Shihad or Morningwood? ", "golden_answers": ["Shihad"]}
+{"dataset": "HotpotQA", "id": "dev_3554", "question": "For how many years did a player, who woke up on March 28, 1996 without vision in his right eye, play for the Minnesota Twins?", "golden_answers": ["12"]}
+{"dataset": "HotpotQA", "id": "dev_4029", "question": "What format does a 1170 kHz AM station that Jim Angel presented the news for have?", "golden_answers": ["an oldies format"]}
+{"dataset": "HotpotQA", "id": "dev_5024", "question": "Bill Bryson grew up in a city that is the seat of which county ?", "golden_answers": ["Polk County"]}
+{"dataset": "HotpotQA", "id": "dev_2673", "question": "What major city is John Bice Memorial Oval located within?", "golden_answers": ["City of Onkaparinga"]}
+{"dataset": "HotpotQA", "id": "dev_1310", "question": "The Lady Craved Excitement was a film that featured the British character actor originally of what nationality?", "golden_answers": ["South African-born"]}
+{"dataset": "HotpotQA", "id": "dev_305", "question": "The 1984 film \"Marlene\" is a documentary about an actress born in what year?", "golden_answers": ["1901"]}
+{"dataset": "HotpotQA", "id": "dev_6310", "question": "A vehicle that uses hydrogen as its onboard fuel for motive power is cosidered which, Flex-fuel or Bi-fuel?", "golden_answers": ["bi-fuel vehicles"]}
+{"dataset": "HotpotQA", "id": "dev_996", "question": "Which type of character is featured by the P.L. Travers's third book and last novel in the \"Mary Poppins\" series?", "golden_answers": ["fictional character"]}
+{"dataset": "HotpotQA", "id": "dev_2977", "question": "How did the name of Peter Gifford's rock band (1980-1987) come to be chosen?", "golden_answers": ["drawing the name out of a hat"]}
+{"dataset": "HotpotQA", "id": "dev_3487", "question": "Willi Forst and Brian Robbins are both what?", "golden_answers": ["actor, screenwriter, film director, film producer"]}
+{"dataset": "HotpotQA", "id": "dev_5215", "question": "How many exhibition games has the basketball team with which Louis Dunbar played, played? ", "golden_answers": ["more than 26,000"]}
+{"dataset": "HotpotQA", "id": "dev_1479", "question": "Which company is based in Kentucky, Vocelli Pizza or Fazoli's?", "golden_answers": ["Fazoli's"]}
+{"dataset": "HotpotQA", "id": "dev_4139", "question": "What where both Hawker Hurricane and No. 1455 Flight apart of?", "golden_answers": ["Royal Air Force"]}
+{"dataset": "HotpotQA", "id": "dev_780", "question": "Padosan had a supporting actor who is known as a successful playback singer in what language?", "golden_answers": ["Hindi"]}
+{"dataset": "HotpotQA", "id": "dev_445", "question": "Mick Carter is the landlord of a public house located at what address?", "golden_answers": ["46 Albert Square, Walford, London E20"]}
+{"dataset": "HotpotQA", "id": "dev_5403", "question": "Barry Murphy earned 1 cap under a footballer who was part of England's winning World Cup team in what year?", "golden_answers": ["1966"]}
+{"dataset": "HotpotQA", "id": "dev_3568", "question": "Which Indian film playback singer as well a devotional singer contributed to the film \"Baabul\" (2006) and Sukshinder Shinda's album \"Collaborations 3?\"", "golden_answers": ["Richa Sharma"]}
+{"dataset": "HotpotQA", "id": "dev_7318", "question": "Where is the ice hockey team based that Zdeno Chára currently serving as captain of?", "golden_answers": ["Boston, Massachusetts"]}
+{"dataset": "HotpotQA", "id": "dev_214", "question": "Who was born first, Arthur Conan Doyle or Penelope Lively?", "golden_answers": ["Arthur Ignatius Conan Doyle"]}
+{"dataset": "HotpotQA", "id": "dev_6637", "question": "Are Floor Jansen and John McCrea from the same band?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_7289", "question": "What is the nationality of the man who finished second for ART Grand Pix in the 2016 Baku GP2 Series round?", "golden_answers": ["Russia"]}
+{"dataset": "HotpotQA", "id": "dev_2239", "question": "Who is younger, Wayne Coyne or Toshiko Koshijima?", "golden_answers": ["Toshiko Koshijima"]}
+{"dataset": "HotpotQA", "id": "dev_1891", "question": "Gleanntáin Ghlas' Ghaoth Dobhair is a song that can be heard in pubs licensed to serve what?", "golden_answers": ["alcoholic drinks"]}
+{"dataset": "HotpotQA", "id": "dev_963", "question": "Peter Marc Jacobson is best known as the co-creator of the popular sitcom \"The Nanny\", which he created and wrote with his then wife an actress born in which year ?", "golden_answers": ["1957"]}
+{"dataset": "HotpotQA", "id": "dev_2601", "question": "What channels was the cartoon that Nicholas Boshier developed with Anthony MacFarlane and Jarod Green broadcast on?", "golden_answers": ["ABC1 and ABC2"]}
+{"dataset": "HotpotQA", "id": "dev_4451", "question": "Nell Williams Plays a younger version of this Character in HBO's Game of thrones that is also in Which fantasy novel Series written by George R.R. Martin?", "golden_answers": ["A Song of Ice and Fire"]}
+{"dataset": "HotpotQA", "id": "dev_7122", "question": "Who's fifth album and debut single are Startin' Fires and Austin respectively?", "golden_answers": ["Blake Tollison Shelton"]}
+{"dataset": "HotpotQA", "id": "dev_4646", "question": "In Ancient Egyptian religion how would a citizen be weighted to decide if they where worthy of damnation and would face the torment in the lake of fire ?", "golden_answers": ["against the feather of truth"]}
+{"dataset": "HotpotQA", "id": "dev_1126", "question": "The 1996 AT&T Challenge was a tennis tournament played in a city that in 2017 ranked third on the \"USA TODAY\" list of what?", "golden_answers": ["50 best cities to live in"]}
+{"dataset": "HotpotQA", "id": "dev_1739", "question": "Which retired baseball player played Chad Bradford in a movie adaptation of a Michael Lewis book?", "golden_answers": ["Casey Bond"]}
+{"dataset": "HotpotQA", "id": "dev_4666", "question": "The 1991–92 NBA season included an Achilles tendon injury to which nine-time NBA All-Star?", "golden_answers": ["Jacques Dominique Wilkins"]}
+{"dataset": "HotpotQA", "id": "dev_4782", "question": "Who played Dominic Toretto in all eight films, starting in 2001, from Universal's biggest film franchise ever?", "golden_answers": ["Vin Diesel"]}
+{"dataset": "HotpotQA", "id": "dev_885", "question": "What tribe was the Megaoryzomys curioi previously in that Nesoryzomys are also in?", "golden_answers": ["Oryzomyini"]}
+{"dataset": "HotpotQA", "id": "dev_3533", "question": "What is the date of the reissue of one of Rhihanna's album that features three newly recorded songs and a DVD showing exclusive behind-the-scenes footage of Rihanna's worldwide tour that was the second overall and first world concert tour by Rihanna?", "golden_answers": ["June 2, 2008"]}
+{"dataset": "HotpotQA", "id": "dev_841", "question": "The competition Lev Oborin won in 1927 is held in what city?", "golden_answers": ["Warsaw, Poland"]}
+{"dataset": "HotpotQA", "id": "dev_4900", "question": "Spider9 was founded in 2011 by the head of which subsidiary of Wanxiang Group?", "golden_answers": ["A123 Systems, LLC"]}
+{"dataset": "HotpotQA", "id": "dev_5782", "question": "John Roger Kirkpatrick Scott was a member of the U.S. House of Representatives from a Commonwealth that borders what to the east?", "golden_answers": ["New Jersey"]}
+{"dataset": "HotpotQA", "id": "dev_2178", "question": "What class of yamaha class sport bike motorcycle did Ryuji Yokoa use when he finished as champion in the MFJ All Japan Road Race GP250 Championship in 2006?", "golden_answers": ["Yamaha 600 class"]}
+{"dataset": "HotpotQA", "id": "dev_3555", "question": "What were the nicknames for the companion of Nuna?", "golden_answers": ["white fox, polar fox, or snow fox"]}
+{"dataset": "HotpotQA", "id": "dev_4578", "question": "Is The Moon-Spinners and Oceans both documentaries?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_1305", "question": "Which US Supreme court case involved a waiver of right to counsel Planned Parenthood v. Casey or Montejo v. Louisiana?", "golden_answers": ["Montejo v. Louisiana"]}
+{"dataset": "HotpotQA", "id": "dev_6257", "question": "Who is the British explorer and holder of several endurance records who partnered with Mike Stroud on polar expiditions?", "golden_answers": ["Sir Ranulph Twisleton-Wykeham-Fiennes"]}
+{"dataset": "HotpotQA", "id": "dev_0", "question": "Were Scott Derrickson and Ed Wood of the same nationality?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_4213", "question": "Is It Just Me? was a single by the English rock band from what Suffolk city?", "golden_answers": ["Lowestoft"]}
+{"dataset": "HotpotQA", "id": "dev_1019", "question": "Are both Aloinopsis and Eriogonum ice plants?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_1628", "question": "Which head coach has led their team for a longer period of time, Tim Cluess or Steve Prohm?", "golden_answers": ["Tim Cluess"]}
+{"dataset": "HotpotQA", "id": "dev_3095", "question": "Are Ana Kasparian and Katherine Sarafian both Armenian-", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_4385", "question": "The Church of St Peter in Pertenhall, Bedfordshire, England was added to this register on 13 July 1964.", "golden_answers": ["Statutory List of Buildings of Special Architectural or Historic Interest"]}
+{"dataset": "HotpotQA", "id": "dev_4695", "question": "Aleksandras Stulginskis' successor held office between what dates?", "golden_answers": ["7 June 1926 to 17 December 1926"]}
+{"dataset": "HotpotQA", "id": "dev_3651", "question": "Who was the wife of the president when William Bainbridge started his career?", "golden_answers": ["Abigail"]}
+{"dataset": "HotpotQA", "id": "dev_4692", "question": "Stephen Smith appears on ESPN First Take alongside which HBO boxing commentator?", "golden_answers": ["Max Kellerman"]}
+{"dataset": "HotpotQA", "id": "dev_6459", "question": "The mother of  Megan Phelps-Roper is best known as the former spokesperson of a church located in what city?", "golden_answers": ["Topeka"]}
+{"dataset": "HotpotQA", "id": "dev_1415", "question": "What population ranking is the Oklahoma city located south of a wilderness area spanning over 5000 acres?", "golden_answers": ["fifth-largest"]}
+{"dataset": "HotpotQA", "id": "dev_6796", "question": "Are both French Spaniel and Beagle universally recognized breeds?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_5281", "question": "Which film director is younger, Manoel de Oliveira or Alfonso Cuarón?", "golden_answers": ["Alfonso Cuarón"]}
+{"dataset": "HotpotQA", "id": "dev_2025", "question": "Edward C. Hugger and Alexander Acosta served at appointees for what job?", "golden_answers": ["Secretary of Labor"]}
+{"dataset": "HotpotQA", "id": "dev_4522", "question": "Any Questions for Ben? was directed by which Australian producer and actor?", "golden_answers": ["Robert Ian \"Rob\" Sitch"]}
+{"dataset": "HotpotQA", "id": "dev_6268", "question": "Which is located in India, University of the Philippines or The Northcap University?", "golden_answers": ["The NorthCap University"]}
+{"dataset": "HotpotQA", "id": "dev_2390", "question": "What film studio produced both National Treasure and The Computer Wore Tennis Shoes?", "golden_answers": ["Walt Disney Pictures"]}
+{"dataset": "HotpotQA", "id": "dev_7363", "question": "In what year was the American country rock band who's number one song was done as a cover on the album \"What If?\" founded?", "golden_answers": ["1966"]}
+{"dataset": "HotpotQA", "id": "dev_6677", "question": "Maria Radu is best known for winning the 3000 meters at which Edmonton, Alberta, sporting event? ", "golden_answers": ["1983 Summer Universiade"]}
+{"dataset": "HotpotQA", "id": "dev_2264", "question": "Meomi Design works include The Octonauts book series, how did the adaptations of the series continue? ", "golden_answers": ["a British children's television series"]}
+{"dataset": "HotpotQA", "id": "dev_4845", "question": "The debut album came out in 1988 but what year did the song \"She's My Baby\" come out in?", "golden_answers": ["1990"]}
+{"dataset": "HotpotQA", "id": "dev_2923", "question": "When did Senator Ted Kennedy helped dedicate a new room at the location to his maternal grandfather, John F. Fitzgerald.", "golden_answers": ["St. Patrick's Day in 1988"]}
+{"dataset": "HotpotQA", "id": "dev_3685", "question": "Are Yucca and Rodgersia both perennials?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_5222", "question": "What is the real name of the clock one can see on a clear day from Denmark Hill?", "golden_answers": ["Great Bell of the clock"]}
+{"dataset": "HotpotQA", "id": "dev_912", "question": "Black Book starred the actress and writer of what heritage?", "golden_answers": ["Dutch"]}
+{"dataset": "HotpotQA", "id": "dev_3313", "question": "Who was known for playing a fictionalized version of the wild politician who was the face of communist scare tact's in the early 1950's?", "golden_answers": ["James Gregory"]}
+{"dataset": "HotpotQA", "id": "dev_3261", "question": "Tile Kolup pretended to be a member of what House?", "golden_answers": ["Hohenstaufen"]}
+{"dataset": "HotpotQA", "id": "dev_6233", "question": "The 2000 ICC KnockOut Trophy was the debut of a Jamaican cricketer who is a right-handed what?", "golden_answers": ["middle order batsman"]}
+{"dataset": "HotpotQA", "id": "dev_2307", "question": "What Hong Kong actor born in 1980 will star in \"Heart and Greed\"?", "golden_answers": ["Bosco Wong Chung-chak"]}
+{"dataset": "HotpotQA", "id": "dev_2606", "question": "In what year was the writer of \"The Bet\" born?", "golden_answers": ["1964"]}
+{"dataset": "HotpotQA", "id": "dev_4107", "question": "Who co-founded View Askew Productions and produced numerous movies starring Jason Lee?", "golden_answers": ["Kevin Smith"]}
+{"dataset": "HotpotQA", "id": "dev_4276", "question": "What colors are worn by the Oregon Duck, mascot of the University of Oregon athletic teams?", "golden_answers": ["green and yellow"]}
+{"dataset": "HotpotQA", "id": "dev_1869", "question": "The channel that has interviewed players such as the forward for the French national team is on what platform?", "golden_answers": ["YouTube"]}
+{"dataset": "HotpotQA", "id": "dev_1950", "question": "Which band, Matthew Good Band or Switchfoot is still together?", "golden_answers": ["Switchfoot"]}
+{"dataset": "HotpotQA", "id": "dev_6739", "question": "\"Let's Get Ready to Rhumble\" is a 1994 song by a music duo from where?", "golden_answers": ["Newcastle upon Tyne, England"]}
+{"dataset": "HotpotQA", "id": "dev_6386", "question": "What is the name of this Austrian association football club from Vienna for which Raphael Holzhauser was a player?", "golden_answers": ["Austria Wien"]}
+{"dataset": "HotpotQA", "id": "dev_6596", "question": "What is the name of the band that had a song featured in the second installment of a 2005 horror film starring Donnie Wahlberg?", "golden_answers": ["Mudvayne"]}
+{"dataset": "HotpotQA", "id": "dev_2933", "question": "Which composer was born first out of Gaspare Spontini and Wolfgang Amadeus Mozart?", "golden_answers": ["Gaspare Luigi Pacifico Spontini"]}
+{"dataset": "HotpotQA", "id": "dev_1858", "question": "Which fictional MI6 agent is a fictional character created by the British journalist and novelist Ian Fleming in 1952?", "golden_answers": ["Commander James Bond RN"]}
+{"dataset": "HotpotQA", "id": "dev_3450", "question": "Are both Lygodium or Maxillaria a genus of orchids?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_6461", "question": "Which 2009 animated film is from Japan, Summer Wars or The Secret of Kells?", "golden_answers": ["Summer Wars"]}
+{"dataset": "HotpotQA", "id": "dev_3829", "question": "What is the owner of Straight Blast Gym Ireland's birthday?", "golden_answers": ["January 18, 1977"]}
+{"dataset": "HotpotQA", "id": "dev_4694", "question": "Raúl Arellano played for Mexico in which football tournament in 1954?", "golden_answers": ["FIFA World Cup"]}
+{"dataset": "HotpotQA", "id": "dev_2528", "question": "Who passed away first Max Ophüls and Shirley Clarke ?", "golden_answers": ["Max Ophüls"]}
+{"dataset": "HotpotQA", "id": "dev_2345", "question": "The actress that plays Julia McNamara in the series \"Nip/Tuck\" also appears with Laurence Fishburne in a 1997 horror film directed by who?", "golden_answers": ["Paul W. S. Anderson"]}
+{"dataset": "HotpotQA", "id": "dev_5532", "question": "What product is being built at a 107,000 acre industrial park for Tesla Motors?", "golden_answers": ["lithium-ion battery"]}
+{"dataset": "HotpotQA", "id": "dev_5613", "question": "Which American politician was the 61st Governor of Maryland and had help on his first campaign in 1998 from Richard Burton?", "golden_answers": ["Martin O'Malley"]}
+{"dataset": "HotpotQA", "id": "dev_1588", "question": "Which University was founded earlier, Pennsylvania State University or Queen's University?", "golden_answers": ["Queen's University"]}
+{"dataset": "HotpotQA", "id": "dev_3836", "question": "What is the top speed of the faster roller coaster, between The Riddler's Revenge and Green Lantern ?", "golden_answers": ["65 mph"]}
+{"dataset": "HotpotQA", "id": "dev_5284", "question": "What city did the author of \"Portraits and Prayers\" choose to live in after moving to France?", "golden_answers": ["Paris"]}
+{"dataset": "HotpotQA", "id": "dev_4431", "question": "Was the documentary labeled \"The River\"have the same reasoning to be made as the documentary labeled \"Crazy English?\"", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_440", "question": "Ronald Reagan and George H. W. Bush both held which position in office?", "golden_answers": ["President of the United States"]}
+{"dataset": "HotpotQA", "id": "dev_2066", "question": "Michael Mark Brodsky is known for his translation of what Irish avant-garde novelist, playwright, theatre director, and poet?", "golden_answers": ["Samuel Beckett"]}
+{"dataset": "HotpotQA", "id": "dev_3117", "question": "How tall was one of Drew Barry's brothers? ", "golden_answers": ["6 ft"]}
+{"dataset": "HotpotQA", "id": "dev_6776", "question": "Which genus has more species: Sarracenia or Butea?", "golden_answers": ["Sarracenia"]}
+{"dataset": "HotpotQA", "id": "dev_5334", "question": "Ip Man 3 is the second sequal to the biographical martial arts films first released in what year?", "golden_answers": ["2008"]}
+{"dataset": "HotpotQA", "id": "dev_2153", "question": "Rebecca M. Bergman is the President of a college affliated with what church?", "golden_answers": ["Evangelical Lutheran Church"]}
+{"dataset": "HotpotQA", "id": "dev_3387", "question": "Which of the following buildings was designed by SHoP Architects: 247 Cherry or General Motors Building?", "golden_answers": ["247 Cherry"]}
+{"dataset": "HotpotQA", "id": "dev_4243", "question": "When was the composer who created Peter Schmoll und seine Nachbarn born?", "golden_answers": ["19 November 1786"]}
+{"dataset": "HotpotQA", "id": "dev_1102", "question": "Which publication still relies on paper printing, Human Events or Texas Highways? ", "golden_answers": ["Texas Highways"]}
+{"dataset": "HotpotQA", "id": "dev_5344", "question": "Do James Schuyler and A. E. Housman have the same nationality?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_2591", "question": "The University in Pullman, Washington is named after whom?", "golden_answers": ["Edward R. Murrow"]}
+{"dataset": "HotpotQA", "id": "dev_2333", "question": "What is the name of a member of the North Melbourne Football Club, whose brother Rob has starred in Bridgetowns Cricket Clubs Premiership in 2016/7?", "golden_answers": ["Mark Andrew Brayshaw"]}
+{"dataset": "HotpotQA", "id": "dev_5637", "question": "Are Dogo Cubano and the Dutch Shepherd both breeds of dog?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_4406", "question": "Both Mulled wine and Blue Lagoon are considered primarily alcoholic or non-alcoholic?", "golden_answers": ["alcoholic"]}
+{"dataset": "HotpotQA", "id": "dev_6597", "question": "Which black comedy sequel to \"Forgetting Sarah Marshall\" starred an Australian actress?", "golden_answers": ["Rose Byrne"]}
+{"dataset": "HotpotQA", "id": "dev_1099", "question": "What is Gary Cole's character based on?", "golden_answers": ["the Hanna-Barbera show \"Birdman and the Galaxy Trio.\""]}
+{"dataset": "HotpotQA", "id": "dev_6260", "question": "Who was the defense counsel of a German woman who underwent Catholic exorcism rites during the year before her death?", "golden_answers": ["Erich Schmidt-Leichner"]}
+{"dataset": "HotpotQA", "id": "dev_762", "question": "What Japanese Auto Manufacturer headquarted in Minato, Tokyo, Japan did Nissan aquire controlling interest in?", "golden_answers": ["Mitsubishi"]}
+{"dataset": "HotpotQA", "id": "dev_4138", "question": "What type of profession does Jonah Meyerson and Alison Pill have in common?", "golden_answers": ["actor"]}
+{"dataset": "HotpotQA", "id": "dev_1804", "question": "Which man, Ibn Tufail or Ali Qushji, is best known for the development of astronomical physics independent from natural philosophy?", "golden_answers": ["Ali Qushji"]}
+{"dataset": "HotpotQA", "id": "dev_3797", "question": "David Burns is best known working for a radio service that covered what former English county?", "golden_answers": ["former English county of Humberside"]}
+{"dataset": "HotpotQA", "id": "dev_4976", "question": "The View from the Bottom is the fifth studio album by an American rock band best known for what hit song?", "golden_answers": ["My Own Worst Enemy"]}
+{"dataset": "HotpotQA", "id": "dev_2303", "question": "Are University of Virginia and Massachusetts Institute of Technology in the same country?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_2430", "question": "SS Ionic was built by the industrial company based in what city?", "golden_answers": ["Belfast, Northern Ireland"]}
+{"dataset": "HotpotQA", "id": "dev_2026", "question": "Which club, founded in 1928, did Bob Johnson played for ", "golden_answers": ["The club"]}
+{"dataset": "HotpotQA", "id": "dev_5307", "question": "Which documentary is the oldest, The Private Life of Plants or Marx Reloaded?", "golden_answers": ["The Private Life of Plants"]}
+{"dataset": "HotpotQA", "id": "dev_4247", "question": "When was the head coach representing the Eastern Conference during the 2000 NBA All-Star Game born?", "golden_answers": ["January 19, 1962"]}
+{"dataset": "HotpotQA", "id": "dev_3190", "question": "Which is in the family Rutaceae, the Diplolaena or the Arenaria?", "golden_answers": ["Diplolaena"]}
+{"dataset": "HotpotQA", "id": "dev_6052", "question": "Is Dappy or Tobias Sammet German? ", "golden_answers": ["Tobias Sammet (21 November 1977) is a German musician"]}
+{"dataset": "HotpotQA", "id": "dev_2309", "question": "Between Harvey Pekar and Denise Levertov who was born earlier?", "golden_answers": ["Denise Levertov"]}
+{"dataset": "HotpotQA", "id": "dev_1505", "question": "Sarah Price and Rob Schneider are both what profession? ", "golden_answers": ["director"]}
+{"dataset": "HotpotQA", "id": "dev_3930", "question": "H-63 is a highway that runs near the county seat of what Michigan county?", "golden_answers": ["Chippewa County"]}
+{"dataset": "HotpotQA", "id": "dev_6614", "question": "University Visvesvaraya College of Engineering has an affiliation with what member of the Association of Indian Universities?", "golden_answers": ["Bangalore University"]}
+{"dataset": "HotpotQA", "id": "dev_2988", "question": "What sports team included both of the brothers Case McCoy and Colt McCoy during different years?", "golden_answers": ["University of Texas Longhorns"]}
+{"dataset": "HotpotQA", "id": "dev_254", "question": "in 1999, Spirit Halloween LLC was purchased by a mall retailer that has how many stores in the United States and Canada ?", "golden_answers": ["over 600 stores"]}
+{"dataset": "HotpotQA", "id": "dev_4895", "question": "Are After Midnight Project and Aaroh both rock bands?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_3072", "question": "Which Beatles movie did the John's Children's  studio album Orgasm dub audience screams from?", "golden_answers": ["A Hard Day's Night"]}
+{"dataset": "HotpotQA", "id": "dev_5695", "question": "Step Up 2: The Streets is the sequel to the dance film directed by whom?", "golden_answers": ["Anne Fletcher"]}
+{"dataset": "HotpotQA", "id": "dev_524", "question": "José Saramago and Ivo Andrić were recipients of what award in Literature?", "golden_answers": ["Nobel Prize in Literature"]}
+{"dataset": "HotpotQA", "id": "dev_6191", "question": "What career did the British actor born in 1965  and star of Lock, Stock and Two Smoking Barrels have before acting?", "golden_answers": ["professional footballer"]}
+{"dataset": "HotpotQA", "id": "dev_5920", "question": "Who created the series broadcast on the WB that Leigh-Allyn Baker had a recurring role on?", "golden_answers": ["Constance M. Burge"]}
+{"dataset": "HotpotQA", "id": "dev_7399", "question": "When Copsi was made earl of Northumbria he went back to reside in a town at the confluence of which two rivers?", "golden_answers": ["Ouse and Foss"]}
+{"dataset": "HotpotQA", "id": "dev_830", "question": "Cheek to cheek tour played shows at what place that is located on the Las Vegas strip that began their tour?", "golden_answers": ["Cosmopolitan of Las Vegas"]}
+{"dataset": "HotpotQA", "id": "dev_3469", "question": "What is 25 miles south of Groom Lake?", "golden_answers": ["Rachel, Nevada"]}
+{"dataset": "HotpotQA", "id": "dev_5015", "question": "The creator of \"Wallace and Gromit\" also created what animation comedy that matched animated zoo animals with a soundtrack of people talking about their homes? ", "golden_answers": ["Creature Comforts"]}
+{"dataset": "HotpotQA", "id": "dev_2652", "question": "What was the estimated population of the city that Luis Villalta Aquino was from in 2012?", "golden_answers": ["102,984"]}
+{"dataset": "HotpotQA", "id": "dev_1563", "question": "What location under Charing Cross railway station did G-A-Y move to?", "golden_answers": ["venue Heaven"]}
+{"dataset": "HotpotQA", "id": "dev_6285", "question": "What president was assassinated and had Worthy Stevens Streator as one of his pallbearers?", "golden_answers": ["James Abram Garfield"]}
+{"dataset": "HotpotQA", "id": "dev_623", "question": "The Peabody Hotel in Memphis (and a sister hotel in Orlando) are named after what residents of the hotel rooftop?", "golden_answers": ["Ducks"]}
+{"dataset": "HotpotQA", "id": "dev_6212", "question": "What national team has the brother of Arturas Javtokas been a member of since 2004?", "golden_answers": ["Lithuanian"]}
+{"dataset": "HotpotQA", "id": "dev_4740", "question": "Who voices Homer Simpson's character on the animated television series? ", "golden_answers": ["Daniel Louis Castellaneta"]}
+{"dataset": "HotpotQA", "id": "dev_2082", "question": "Chancellor Otto von Bismark and Reichstadt agreement were also part of what League?", "golden_answers": ["League of the Three Emperors"]}
+{"dataset": "HotpotQA", "id": "dev_268", "question": "What is the population according to the 2007 population census of the city in which the National Archives and Library of Ethiopia is located?", "golden_answers": ["3,384,569"]}
+{"dataset": "HotpotQA", "id": "dev_6605", "question": "What title did the actor who worked with Sivaji Ganesan in a 1970 drama film other than actor?", "golden_answers": ["politician"]}
+{"dataset": "HotpotQA", "id": "dev_5243", "question": "Alan Schechter supervised a woman with her senior thesis entitled what", "golden_answers": ["\"There Is Only the Fight . . . : An Analysis of the Alinsky Model.\""]}
+{"dataset": "HotpotQA", "id": "dev_2141", "question": "The pilot and author of Highest Duty: My Search for What Really Matters was hired by which news station in 2011?", "golden_answers": ["CBS News"]}
+{"dataset": "HotpotQA", "id": "dev_5495", "question": "Where is the company, which designed the Glomar Challenger, based?", "golden_answers": ["Vernier, Switzerland"]}
+{"dataset": "HotpotQA", "id": "dev_6950", "question": "What German is Arthur Wesley Wheen best known for translating?", "golden_answers": ["best known for translating the work of Erich Maria Remarque"]}
+{"dataset": "HotpotQA", "id": "dev_4264", "question": "What nationality was Oliver Reed's character in the film Royal Flash?", "golden_answers": ["Prussian"]}
+{"dataset": "HotpotQA", "id": "dev_1551", "question": "Geoff LaTulippe is an American writer whose best-known work was directed by whom?", "golden_answers": ["Nanette Burstein"]}
+{"dataset": "HotpotQA", "id": "dev_6990", "question": "Of four Harry S. Truman Supreme Court candidates, who was the 53rd United States Secretary of the Treasury and the 13th Chief Justice of the United States?", "golden_answers": ["Fred M. Vinson"]}
+{"dataset": "HotpotQA", "id": "dev_6557", "question": "What company was Luca Cordero di Montezemolo the chairman of that merged into a new Netherlands-based holding company Fiat Chrysler Automobiles NV?", "golden_answers": ["Fabbrica Italiana Automobili Torino"]}
+{"dataset": "HotpotQA", "id": "dev_3556", "question": "What South Australian capital held UFC Fight Night 65 in May of 2015?", "golden_answers": ["Adelaide"]}
+{"dataset": "HotpotQA", "id": "dev_1374", "question": " The 2011–12 Houston Rockets season began with the drafting of the player who now plays for what team?", "golden_answers": ["Boston Celtics"]}
+{"dataset": "HotpotQA", "id": "dev_1577", "question": "In the 2011 census what was the population of suburban area in which BA Connect is headquartered ?", "golden_answers": ["26,788"]}
+{"dataset": "HotpotQA", "id": "dev_5848", "question": "Are Mick Jagger and Brett Scallions both musicians?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_3868", "question": "Which is located in Cornwall, Southwell Minster or Truro Cathedral?", "golden_answers": ["The Cathedral of the Blessed Virgin Mary, Truro"]}
+{"dataset": "HotpotQA", "id": "dev_6767", "question": "Midland F1 Racing was a racing team that, in 2007, competed under what name for sponsorship reasons?", "golden_answers": ["Spyker F1"]}
+{"dataset": "HotpotQA", "id": "dev_2180", "question": "Who designed the casino that The Venetian Macao is modeled on?", "golden_answers": ["KlingStubbins"]}
+{"dataset": "HotpotQA", "id": "dev_567", "question": "Which company owns the hotel on whose premises the Cotal Arena is located ?", "golden_answers": ["Las Vegas Sands company."]}
+{"dataset": "HotpotQA", "id": "dev_3784", "question": "Summer Holiday starred what actor who won  a BAFTA in 1954>", "golden_answers": ["David Kossoff"]}
+{"dataset": "HotpotQA", "id": "dev_821", "question": "How many species of Hawaiian hibiscus do not have white flowers?", "golden_answers": ["250"]}
+{"dataset": "HotpotQA", "id": "dev_4858", "question": "Between Pine and Butea, which genus has the greatest number of species?", "golden_answers": ["\"Pinus\""]}
+{"dataset": "HotpotQA", "id": "dev_2194", "question": "The USS Daedalus was named after an exiled Athenian representative of artists from which culture?", "golden_answers": ["Minoan civilization"]}
+{"dataset": "HotpotQA", "id": "dev_1067", "question": "As an American producer of canned soups and related products based in Camden, New Jersey, what company handles the broth business of the Swanson brand?", "golden_answers": ["The Campbell Soup Company"]}
+{"dataset": "HotpotQA", "id": "dev_6141", "question": "Have James Schuyler and H. G. Wells both published books?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_3156", "question": "The hip hop group Strange Fruit Project relates its name to what song by a famous female jazz musician and singer known for her vocal delivery and improvisational skills?", "golden_answers": ["\"Strange Fruit\""]}
+{"dataset": "HotpotQA", "id": "dev_6415", "question": "Which band The Innocence Mission or Starflyer 59 was formed first ?", "golden_answers": ["The Innocence Mission"]}
+{"dataset": "HotpotQA", "id": "dev_4827", "question": "Who is writing a book about the Koch family who control the second-largest privately owned company in the United States?", "golden_answers": ["Jane Mayer"]}

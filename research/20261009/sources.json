@@ -1,0 +1,16 @@
+{
+  "accessed": "2026-10-09",
+  "sources": {
+    "drag": "https://arxiv.org/pdf/2505.18581",
+    "s2g_full": "https://arxiv.org/html/2604.23783v1",
+    "s2g_venue_statement": "https://arxiv.org/abs/2604.23783",
+    "decomposition": "https://arxiv.org/abs/2507.00355"
+  },
+  "sha256": {
+    "drag_arxiv_2505.18581.pdf": "5d1a401b4049f8ba3e010fad9bbe8765e6ff90bb41c362fd84abe5ecefcc1553",
+    "drag_arxiv_2505.18581.txt": "2e495b42549599c60c7a6c7ada7ada0d96e412e1195513dd37345d7450c247ce",
+    "question_decomposition_abstract.html": "335528fb4363c749869a749be9f2dee0146fe8abd1ccba2bec9c341d5741411d",
+    "s2g_abstract.html": "809e1470fdfd8eb6d775cadf2cb935afc9ff6b5fc82859ec8a13585a07238667",
+    "s2g_arxiv_2604.23783v1.html": "c3fd603de9c0cfddb84d70669ead413f5521c6ca31025f3226f38f3269d6754c"
+  }
+}
