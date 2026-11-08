@@ -1,0 +1,26 @@
+{
+  "dev400": {
+    "count": 400,
+    "counts": {
+      "StrategyQA": 100,
+      "HotpotQA": 100,
+      "TriviaQA": 100,
+      "2wiki": 100
+    },
+    "questions_sha256": "3e6ea3c37774187572bccf48e05ece27d3d3b9d85c68e98fbfdf02fae5649f65",
+    "online_fields_only": true
+  },
+  "test800": {
+    "count": 800,
+    "counts": {
+      "StrategyQA": 200,
+      "HotpotQA": 200,
+      "TriviaQA": 200,
+      "2wiki": 200
+    },
+    "questions_sha256": "7fe4c445e625c4f6b70f4e04c8f17ca80bd70eab719e52d53f2652fdf4c1852a",
+    "online_fields_only": true
+  },
+  "dev_test_disjoint": true,
+  "TEST_labels_opened": false
+}

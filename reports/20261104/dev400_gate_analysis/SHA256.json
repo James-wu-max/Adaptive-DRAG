@@ -1,0 +1,20 @@
+{
+  "analysis_protocol.md": "c19d07e0ba3d882840b928d66e85c54c3a88aa67e272c42edb679e4252b1059f",
+  "analysis_report.md": "85cb11ffcd690cac8922830693fe24d8e7fdb53335b0ae89beebae9808ea49f0",
+  "analysis_results.json": "0e6affe55052261ffd95ec5b7ef91e45d5235341263fdb9696a68c72284a2b3f",
+  "audit_annotations.json": "d9be6e38629ffa6b873415874fbb7c926b1a1b2cf26de8a584015eb2ef19015b",
+  "audit_selection.json": "acf778a0b4111222062901ac2768bd4f47966695647d3c2105269c4941c5393a",
+  "csv_authoring_qa.json": "16d33d14551b8504576e6bfc82671cccdf561bb29889dcae2056c4eea041d65b",
+  "csv_matrices.json": "c0f53b5a4a1509a076dbb1469178d2ca42eacd8672f41d7b3a754de658a66db0",
+  "export_csv.mjs": "c6cf86d8cdba7d2c6e07712fb69e31f27efbb2c8660c91a4dc1e2c2df860907f",
+  "finalize_gate_analysis.py": "6bcf688cc673634e5391729d47c816a23b530f8a4168e4295a3a74de32be962f",
+  "gate_audit.csv": "9164f041bc504dad690a4975224a2ce364e411045e96198c7bf367191118d815",
+  "gate_census_summary.json": "93806c4305914b7857461c54e3ac543d5d15c4022059b6a1f2881c241c01571a",
+  "gate_divergence.csv": "e9c4288bf74c3cb87ee0fd7b5675f700fdd277dcdbd47ad7fa15cfaf2e06b0d4",
+  "paired_results.csv": "5e7a88a0382762aa91fcbe485e8c6b9a6d2973cf1b9db2f2edd971575b9bcfbe",
+  "prepare_gate_analysis.py": "8795ece26da482c7fe9961062a75c53df1e7fae6656cf81f6b7ffac205da4e06",
+  "statistics_and_provenance.json": "f473395f88aefd39ea517f5eda14bcc9208d9e2c855f3558a7d1b844fde4942a",
+  "test_gate_trace.py": "8cbf5e074094f7bc9f64130bcfbd4cbb63334b5396e86256a9d4531649f8334a",
+  "validation_checks.json": "733513be181494953106808b285724cd98ba7d31c69cecb433644b3008ea1397",
+  "verify_csv.py": "6484a05e357ba5ee948a22aa341858539d6f311dd51088368883c77feacb9b92"
+}

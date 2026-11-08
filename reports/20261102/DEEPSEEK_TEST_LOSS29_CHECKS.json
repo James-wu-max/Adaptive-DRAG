@@ -1,0 +1,39 @@
+{
+  "selection": "TEST800 Full EM=1 and Relation-D EM=0",
+  "n_pairs": 29,
+  "per_dataset": {
+    "2wiki": 9,
+    "HotpotQA": 7,
+    "StrategyQA": 9,
+    "TriviaQA": 4
+  },
+  "primary_counts": {
+    "表述": 11,
+    "规划/控制": 6,
+    "检索/重排": 7,
+    "标注疑点": 1,
+    "回答": 2,
+    "证据选择/压缩": 2
+  },
+  "source_inputs_unchanged": true,
+  "source_files_sha256_verified": 61,
+  "paired_raw_records_sha256_verified": 58,
+  "answer_calls_present": 522,
+  "all_evidence_references_resolved": 114,
+  "judge_final_extraction_and_original_scores_match": true,
+  "early_correct_cases": [
+    1,
+    4,
+    10,
+    12,
+    13,
+    18,
+    23,
+    29
+  ],
+  "hard_budget_drop_cases": [],
+  "controller_input_trim_cases": [],
+  "new_model_requests": 0,
+  "source_predictions_gold_and_scoring_modified": false,
+  "qualitative_review_scope": "Single-assistant unblinded retrospective annotation; primary failure location not causal proof; loss-conditioned sample, not AUDIT100 or overall error rates."
+}

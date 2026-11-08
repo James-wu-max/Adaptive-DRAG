@@ -1,0 +1,80 @@
+{
+  "scope": "HotpotQA and2wiki only;500 each",
+  "datasets": {
+    "HotpotQA": 500,
+    "2wiki": 500
+  },
+  "methods": [
+    "NoRelation",
+    "DRAG-Full",
+    "DRAG-NoRetDebate"
+  ],
+  "formal_questions": 1000,
+  "formal_records": 3000,
+  "no_all_source_run": true,
+  "backend": "local Llama-3.1-8B-Instruct via vLLM",
+  "model_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct",
+  "dtype": "half",
+  "temperature": 0,
+  "top_p": 1,
+  "seed": 2024,
+  "answer_rounds": 3,
+  "answer_calls": 9,
+  "answer_output_limit": 256,
+  "common_input_limit": 4096,
+  "max_model_len": 4352,
+  "NoRelation_control_input": 3800,
+  "NoRelation_control_output": 512,
+  "NoRelation_max_controls": 4,
+  "NoRelation_max_retrievals": 4,
+  "NoRelation_max_sentences": 8,
+  "NoRelation_evidence_Llama_tokens": 900,
+  "NoRelation_guidance": "outlines JSON schema only ordinary controller",
+  "Full_max_retrievals": 4,
+  "Full_max_retrieval_debate_calls": 9,
+  "Full_retrieval_debate_output": 256,
+  "NoRet_controls": 0,
+  "NoRet_retrievals": 1,
+  "vllm_engine_args": {
+    "gpu_memory_utilization": 0.7,
+    "max_num_seqs": 16,
+    "max_num_batched_tokens": 8192,
+    "enforce_eager": true,
+    "enable_prefix_caching": true
+  },
+  "workers": 16,
+  "resource_requirements": {
+    "GPU_free_MiB": 36000,
+    "RAM_available_GiB": 90
+  },
+  "walltime_hard_limit_hours": 24,
+  "DeepSeek_requests_allowed": false,
+  "external_API_fee_CNY": 0,
+  "local_compute_not_priced": true,
+  "old_generations_or_records_imported": false,
+  "namespace": "llama_norelation_500x2_v1_20261105",
+  "FORMAT4_seen_questions": 4,
+  "FORMAT4_records": 12,
+  "FORMAT4_quality_not_scored": true,
+  "no_quality_gate_or_score_driven_stop_during_formal": true,
+  "primary_comparisons": [
+    "NoRelation-Full",
+    "NoRelation-NoRet"
+  ],
+  "primary_tests": 6,
+  "test_sidedness": "two-sided",
+  "adjustment": "Holm6",
+  "statistical_seed": 20261030,
+  "iterations": 10000,
+  "package_versions": {
+    "vllm": "0.6.6.post1",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.57.6",
+    "tokenizers": "0.22.2",
+    "outlines": "0.1.11",
+    "sentence-transformers": "3.3.1"
+  },
+  "Python_version": "3.10.20 | packaged by conda-forge | (main, Jun 11 2026, 03:31:56) [GCC 14.3.0]",
+  "model_assets_manifest": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261030/relation_validation/assets_sha256.json",
+  "asset_validation": "existing verified SHA manifest plus native size/mtime invariants before load"
+}

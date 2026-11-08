@@ -1,0 +1,12 @@
+{
+  "git_HEAD_context_only": "bbe12eb5fba57a6096a3993b253434f1ab81aaeb",
+  "tracked_worktree_modifications_preserved": [
+    " M scripts/analyze_additional_benchmarks.py",
+    " M scripts/matched_e2e_runtime.py",
+    " M scripts/run_matched_end_to_end.py",
+    " M tests/test_matched_e2e_pipeline.py",
+    " M tests/test_matched_e2e_runtime.py"
+  ],
+  "authoritative_source_freeze_SHA256": "3f33206ae9eda20e541b33903e14b4df03820458ea16b37a804a7490eac0529d",
+  "note": "Frozen per-file hashes, not Git HEAD alone, identify uncommitted research implementation."
+}

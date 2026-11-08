@@ -1,0 +1,31 @@
+{
+  "created_at_utc": "2026-11-02T04:05:27.176882+00:00",
+  "currency": "CNY",
+  "methods": [
+    "DRAG-Full",
+    "Relation-D"
+  ],
+  "stages": {
+    "dev400": 800,
+    "test800": 1600
+  },
+  "total_method_records": 2400,
+  "new_generation_namespace": "deepseek_full_v1_20261102",
+  "reuse_old_generation": false,
+  "expected_API_CNY_off_peak_from_pilot": 24.0600765,
+  "expected_API_CNY_peak_from_pilot": 48.120153,
+  "theoretical_peak_maxcaps_no_cache_CNY": 387.9168,
+  "rates_per_million": {
+    "off_peak": {
+      "input_hit": 0.02,
+      "input_miss": 1.0,
+      "output": 4.0
+    },
+    "peak": {
+      "input_hit": 0.04,
+      "input_miss": 2.0,
+      "output": 8.0
+    }
+  },
+  "scope": "Planning estimates, not invoice. Billing follows actual provider usage/cache partition and local price window; local retrieval compute not priced."
+}

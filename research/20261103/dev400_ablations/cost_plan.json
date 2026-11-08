@@ -1,0 +1,22 @@
+{
+  "currency": "CNY",
+  "expected_new_API_CNY": [
+    5,
+    10
+  ],
+  "theoretical_peak_maxcaps_no_cache_CNY": 93.3888,
+  "maximum_logical_calls": 8800,
+  "rates_per_million": {
+    "off_peak": {
+      "input_hit": 0.02,
+      "input_miss": 1,
+      "output": 4
+    },
+    "peak": {
+      "input_hit": 0.04,
+      "input_miss": 2,
+      "output": 8
+    }
+  },
+  "scope": "Estimate, not invoice; physical new known usage only; local retrieval compute unpriced"
+}

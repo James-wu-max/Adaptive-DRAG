@@ -1,0 +1,114 @@
+{
+  "checked_at_utc": "2026-11-01T15:20:58.829451+00:00",
+  "stages": {
+    "deepseek_v1_format512": {
+      "records": 20,
+      "exact_grid_ID_question_sources_valid": true,
+      "all_answer_call_contracts_valid": true,
+      "all_API_model_parameters_and_JSON_scope_valid": true,
+      "fresh_namespace_and_cache_keys_valid": true,
+      "all_budget_and_token_sums_valid": true,
+      "counts": {
+        "relation_controller_calls": 55,
+        "logical_tokens": 90305,
+        "cache_hits": 5
+      },
+      "provider_models": {
+        "deepseek-flash": 55
+      },
+      "system_fingerprints": {
+        "bc19ba97cbe016479903222bb1578db6": 55
+      },
+      "API_prompt_minus_conservative_estimate_range": [
+        -56,
+        -56
+      ],
+      "physical_summary": {
+        "status": "completed",
+        "completed": 20,
+        "target": 20,
+        "errors": 0,
+        "physical_new_generation_calls": 50,
+        "physical_new_generation_tokens": 82098,
+        "physical_new_retrieval_queries": 14,
+        "physical_unknown_usage_calls": 0,
+        "elapsed_seconds": 33.88110235903878,
+        "shared_time_limit": "Batch/cache wall time is not per-method deployment latency."
+      }
+    },
+    "deepseek_v1_format8": {
+      "records": 16,
+      "exact_grid_ID_question_sources_valid": true,
+      "all_answer_call_contracts_valid": true,
+      "all_API_model_parameters_and_JSON_scope_valid": true,
+      "fresh_namespace_and_cache_keys_valid": true,
+      "all_budget_and_token_sums_valid": true,
+      "counts": {
+        "relation_controller_calls": 20,
+        "logical_tokens": 208660,
+        "cache_hits": 28,
+        "response_calls": 144,
+        "retrieval_debate_calls": 51
+      },
+      "provider_models": {
+        "deepseek-flash": 215
+      },
+      "system_fingerprints": {
+        "bc19ba97cbe016479903222bb1578db6": 215
+      },
+      "API_prompt_minus_conservative_estimate_range": [
+        -108,
+        -56
+      ],
+      "physical_summary": {
+        "status": "completed",
+        "completed": 16,
+        "target": 16,
+        "errors": 0,
+        "physical_new_generation_calls": 187,
+        "physical_new_generation_tokens": 175446,
+        "physical_new_retrieval_queries": 12,
+        "physical_unknown_usage_calls": 0,
+        "elapsed_seconds": 54.87745414103847,
+        "shared_time_limit": "Batch/cache wall time is not per-method deployment latency."
+      }
+    },
+    "deepseek_v1_pilot80": {
+      "records": 160,
+      "exact_grid_ID_question_sources_valid": true,
+      "all_answer_call_contracts_valid": true,
+      "all_API_model_parameters_and_JSON_scope_valid": true,
+      "fresh_namespace_and_cache_keys_valid": true,
+      "all_budget_and_token_sums_valid": true,
+      "counts": {
+        "relation_controller_calls": 198,
+        "logical_tokens": 2187634,
+        "cache_hits": 103,
+        "response_calls": 1440,
+        "retrieval_debate_calls": 531
+      },
+      "provider_models": {
+        "deepseek-flash": 2169
+      },
+      "system_fingerprints": {
+        "bc19ba97cbe016479903222bb1578db6": 2169
+      },
+      "API_prompt_minus_conservative_estimate_range": [
+        -108,
+        -56
+      ],
+      "physical_summary": {
+        "status": "completed",
+        "completed": 160,
+        "target": 160,
+        "errors": 0,
+        "physical_new_generation_calls": 2066,
+        "physical_new_generation_tokens": 2146868,
+        "physical_new_retrieval_queries": 202,
+        "physical_unknown_usage_calls": 0,
+        "elapsed_seconds": 342.80045948096085,
+        "shared_time_limit": "Batch/cache wall time is not per-method deployment latency."
+      }
+    }
+  }
+}

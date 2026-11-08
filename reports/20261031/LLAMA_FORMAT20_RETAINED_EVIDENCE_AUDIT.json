@@ -1,0 +1,762 @@
+{
+  "created_at_utc": "2026-10-30T16:49:22.837288+00:00",
+  "scope": "Same-session single-model offline diagnostic of the20 FORMAT questions, no gold labels. Requirements written before v2 retained evidence review. Not blinded, not human double annotation, not AUDIT100, and not an estimated general error rate.",
+  "requirements_sha256": "f704e2718c2dff7b1a5783a1f4685f64457912fc63e89d42fc8abb5a5a91f4f4",
+  "counts": {
+    "empty": 8,
+    "incomplete": 10,
+    "unresolved": 2
+  },
+  "program_sufficient_count": 4,
+  "sufficient_with_inactive_gate_count": 4,
+  "rows": [
+    {
+      "dataset": "2wiki",
+      "id": "dev_12401",
+      "question": "Which film has the director who died earlier, Polly Redhead or A Foreign Affair?",
+      "question_only_requirements": "两部电影各自的导演身份、两位导演死亡日期，并比较死亡先后；上映年份或出生年份不能替代。",
+      "retained_evidence": [],
+      "diagnostic_status": "empty",
+      "complete_path_verified": false,
+      "note": "最终包为空，未保留两位导演身份和死亡日期。",
+      "program_declared_sufficient": false,
+      "final_gate_active": true,
+      "plan_uncertain": false,
+      "stop_reason": "NO_NEW_QUERY"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_2381",
+      "question": "Which film was released earlier, The Child'S Eye or Belgrade (Film)?",
+      "question_only_requirements": "两部指定电影各自的发行日期/年份及片名消歧，比较发行先后。",
+      "retained_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 19984295,
+          "sentence_id": 0,
+          "title": "The Child's Eye",
+          "sentence": "The Child's Eye The Child's Eye (Chinese: 童眼) is a 2010 Hong Kong horror film by the Pang brothers.",
+          "char_span": [
+            18,
+            117
+          ],
+          "sentence_sha256": "5f1ca4793a620c341399622e539145edbb17cf9295562a9d707622729a113a06"
+        },
+        {
+          "global_id": 2,
+          "corpus_index": 19984295,
+          "sentence_id": 1,
+          "title": "The Child's Eye",
+          "sentence": "The film takes place in 2008 in Bangkok where six find themselves at the Chung Tai Hotel.",
+          "char_span": [
+            118,
+            207
+          ],
+          "sentence_sha256": "1b5d2a1e88da066ea35f250e481654585ec75368c9b5b4c85ea5dfc144f443b9"
+        }
+      ],
+      "diagnostic_status": "incomplete",
+      "complete_path_verified": false,
+      "note": "只保留The Child's Eye为2010电影及其剧情年份；缺Belgrade发行日期，2008是故事发生年。",
+      "program_declared_sufficient": false,
+      "final_gate_active": true,
+      "plan_uncertain": false,
+      "stop_reason": "NO_NEW_EVIDENCE"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_9292",
+      "question": "Which film has the director who was born earlier, Legend Of The Inca Bridge or Gangs Of New York?",
+      "question_only_requirements": "两部电影各自的导演身份、两位导演出生日期，比较出生先后。",
+      "retained_evidence": [],
+      "diagnostic_status": "empty",
+      "complete_path_verified": false,
+      "note": "最终包为空，两位导演身份与出生日期均未保留。",
+      "program_declared_sufficient": false,
+      "final_gate_active": true,
+      "plan_uncertain": false,
+      "stop_reason": "NO_NEW_EVIDENCE"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_947",
+      "question": "Where was the performer of song Rewind (Find A Way) born?",
+      "question_only_requirements": "Rewind (Find A Way)的表演者身份，以及该表演者的出生地；相关艺人出生地不能替代。",
+      "retained_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 18952224,
+          "sentence_id": 0,
+          "title": "Rewind (Devlin song)",
+          "sentence": "Rewind (Devlin song) \"\"Rewind\"\" is a song by English rapper Devlin, featuring vocals from Diane Birch.",
+          "char_span": [
+            23,
+            125
+          ],
+          "sentence_sha256": "49e5a0f65b0f79a5270cf1415dd79c0eb7326a7424831ed75906214797f8062f"
+        },
+        {
+          "global_id": 7,
+          "corpus_index": 17884051,
+          "sentence_id": 0,
+          "title": "Maud Mulder",
+          "sentence": "\"\"Are You Gonna Go My Way?\"\" by Lenny Kravitz<br> Top 3: \"\"Thank You\"\" by Dido<br> Top 3: \"\"Ain't No Sunshine\"\" by Bill Withers<br> Top 3: \"\"Hole In The Head\"\" by Sugababes<br> Grand Final: \"\"Dancing In The Street\"\" by Martha & The Vandellas<br> Grand Final: \"\"When You Think Of Me\"\" by Mark Wills Maud Mulder Maud Mulder (born 17 November 1981 in Nijmegen, Netherlands) is a Dutch singer who rose to popularity after placing second in \"\"Idols Netherlands 2\"\", the Dutch version of \"\"Pop Idol\"\", shown by RTL 4.",
+          "char_span": [
+            14,
+            525
+          ],
+          "sentence_sha256": "ccd0df0c2a7829dc3766b52c9c885519ad10006905a82e192071044a526d458b"
+        }
+      ],
+      "diagnostic_status": "incomplete",
+      "complete_path_verified": false,
+      "note": "歌曲证据指向Devlin/Diane Birch，出生地证据却属于Maud Mulder；没有连接目标表演者与该出生地。",
+      "program_declared_sufficient": false,
+      "final_gate_active": true,
+      "plan_uncertain": false,
+      "stop_reason": "PARSE_FAILURE"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_9892",
+      "question": "Which film came out first, A Man Who Liked Funerals or Man Ki Jeet?",
+      "question_only_requirements": "两部指定电影的片名消歧和各自发行日期，比较先后。",
+      "retained_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 20313614,
+          "sentence_id": 0,
+          "title": "The Man Who Liked Funerals",
+          "sentence": "The Man Who Liked Funerals The Man Who Liked Funerals is a 1959 British comedy film starring Leslie Phillips, Susan Beaumont and Bill Fraser.",
+          "char_span": [
+            29,
+            170
+          ],
+          "sentence_sha256": "18cb1f8388a0836b6678e79cd517806d3308f3ef56c72f6372cad992cad3251c"
+        },
+        {
+          "global_id": 10,
+          "corpus_index": 6420711,
+          "sentence_id": 0,
+          "title": "Jeet filmography",
+          "sentence": "Jeet filmography Jeet (born Jeetendra Madnani on 30 November 1969) is an Indian Bengali film actor, producer and television presenter.",
+          "char_span": [
+            19,
+            153
+          ],
+          "sentence_sha256": "eb2ea07964d217cd31299bfffca62b5d9e841612cffe538a299e58a9a3b92e3b"
+        }
+      ],
+      "diagnostic_status": "incomplete",
+      "complete_path_verified": false,
+      "note": "第一部电影有1959年份；另一句属于Jeet演员传记、1969是演员出生年，未覆盖Man Ki Jeet发行日期。",
+      "program_declared_sufficient": true,
+      "final_gate_active": false,
+      "plan_uncertain": true,
+      "stop_reason": "SUFFICIENT"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_3171",
+      "question": "Theme Park Inc is a video game that created what sequel in North America in 1999?",
+      "question_only_requirements": "确认Theme Park Inc相关作品的前作/续作方向，以及1999年北美发行的作品名称；题干措辞有歧义，不能把关系方向默认为已解决。",
+      "retained_evidence": [],
+      "diagnostic_status": "empty",
+      "complete_path_verified": false,
+      "note": "最终包为空；作品关系方向和1999北美发行条件均未保留。",
+      "program_declared_sufficient": false,
+      "final_gate_active": false,
+      "plan_uncertain": true,
+      "stop_reason": "PARSE_FAILURE"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_4965",
+      "question": "The Nun is based on what film series based on the real life cases of Ed and Lorraine Warren?",
+      "question_only_requirements": "The Nun所属/衍生的电影系列，并确认该系列关联Ed和Lorraine Warren真实案件。",
+      "retained_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 16996712,
+          "sentence_id": 0,
+          "title": "Ed and Lorraine Warren",
+          "sentence": "Annabelle doll.",
+          "char_span": [
+            25,
+            40
+          ],
+          "sentence_sha256": "486917e08046b68072b0b5931a8ca90c2a149c26e9c49683d353b20c5822f049"
+        },
+        {
+          "global_id": 2,
+          "corpus_index": 16996712,
+          "sentence_id": 1,
+          "title": "Ed and Lorraine Warren",
+          "sentence": "Farmiga and Wilson appeared as Ed and Lorraine in the 2018 spin-off film \"\"The Nun\"\", focusing on the character of Valak on its \"\"Demon Nun\"\" form who was the villain from \"\"The Conjuring 2\"\".",
+          "char_span": [
+            41,
+            233
+          ],
+          "sentence_sha256": "49da961a2cd5d3dccdd6516e183490105f2b0ff5f30b0f2e757f84fa59c86c51"
+        }
+      ],
+      "diagnostic_status": "incomplete",
+      "complete_path_verified": false,
+      "note": "保留Nun与Conjuring 2角色关联，但缺系列名称及系列与真实案件关系的完整支持；Annabelle doll残句不能补齐。",
+      "program_declared_sufficient": false,
+      "final_gate_active": true,
+      "plan_uncertain": false,
+      "stop_reason": "PARSE_FAILURE"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_5143",
+      "question": "Where will the student which pass the exam  for which Le Rêve de Rico has to pass progress to? ",
+      "question_only_requirements": "识别Le Rêve de Rico涉及的考试，及通过该考试后的升学阶段/去向；题干语法歧义须单列。",
+      "retained_evidence": [
+        {
+          "global_id": 5,
+          "corpus_index": 9826999,
+          "sentence_id": 0,
+          "title": "Progress testing",
+          "sentence": "Progress testing Progress tests are longitudinal, feedback oriented educational assessment tools for the evaluation of development and sustainability of cognitive knowledge during a learning process.",
+          "char_span": [
+            19,
+            218
+          ],
+          "sentence_sha256": "d0a636cfd292a9bb7259b6a2fcce1440e45ca300359cebc3a6c5ccc573591a57"
+        },
+        {
+          "global_id": 6,
+          "corpus_index": 9826999,
+          "sentence_id": 1,
+          "title": "Progress testing",
+          "sentence": "A progress test is a written knowledge exam (usually involving multiple choice questions) that is usually administered to all students in the \"\"A\"\" program at the same time and at regular intervals (usually twice to four times yearly) throughout the entire academic program.",
+          "char_span": [
+            219,
+            493
+          ],
+          "sentence_sha256": "6f64bf9e6cf1fae1d104459419a677b7362942c4bddbdd5a793e22efd8b55972"
+        },
+        {
+          "global_id": 7,
+          "corpus_index": 9826999,
+          "sentence_id": 2,
+          "title": "Progress testing",
+          "sentence": "The test samples the complete knowledge domain expected of new graduates upon completion of their courses, regardless of the year level of the student).",
+          "char_span": [
+            494,
+            646
+          ],
+          "sentence_sha256": "915fbd2b769a34254a1c9d9b4144c11092a2f5c7351c0204ce0a8bba63a304bd"
+        },
+        {
+          "global_id": 8,
+          "corpus_index": 9826999,
+          "sentence_id": 3,
+          "title": "Progress testing",
+          "sentence": "The differences between students’ knowledge levels show in",
+          "char_span": [
+            647,
+            705
+          ],
+          "sentence_sha256": "35483f9e64f33ec859e198c0c30915c762093ad48b3fa091cdf6febfa564874c"
+        },
+        {
+          "global_id": 9,
+          "corpus_index": 11352367,
+          "sentence_id": 0,
+          "title": "The Exam",
+          "sentence": "The Exam The Exam () is a 2006 Turkish comedy-drama film directed by Ömer Faruk Sorak, about five Turkish highschool students preparing to sit for the university entry exam, who enlist the services of a professional thief, played by Jean-Claude Van Damme, to steal the papers.",
+          "char_span": [
+            11,
+            287
+          ],
+          "sentence_sha256": "1663ca3f0f6952521315589111b3fdac5fde815046c15612e6e055a2427cf856"
+        },
+        {
+          "global_id": 10,
+          "corpus_index": 11352367,
+          "sentence_id": 1,
+          "title": "The Exam",
+          "sentence": "The film went on nationwide general release across Turkey on .",
+          "char_span": [
+            288,
+            350
+          ],
+          "sentence_sha256": "a651735736b342349bedbff5bf0e1cecea27a3e9b448fd366922db3541455f3b"
+        },
+        {
+          "global_id": 11,
+          "corpus_index": 11352367,
+          "sentence_id": 2,
+          "title": "The Exam",
+          "sentence": "Five friends (Mert, Sinan, Gamze, Kaan and Uluç) are set to sit for the daunting nationwide university entry exam.",
+          "char_span": [
+            351,
+            465
+          ],
+          "sentence_sha256": "ef58d00bd3c7318f4b8ccfcca5429edd4e0780da8d3fb4ff133b5a49b8532f99"
+        },
+        {
+          "global_id": 12,
+          "corpus_index": 11352367,
+          "sentence_id": 3,
+          "title": "The Exam",
+          "sentence": "Desperate to get a passing grade, they try to pool their resources together and enlist the services of a professional thief/assassin (Charles) for hire",
+          "char_span": [
+            466,
+            617
+          ],
+          "sentence_sha256": "9429c63d37d8087bd1099dc06f5a1b7f9712ac72edc5df9b4325d3ab86fac65b"
+        }
+      ],
+      "diagnostic_status": "unresolved",
+      "complete_path_verified": false,
+      "note": "保留通用progress testing及另一电影The Exam内容，未建立Le Rêve de Rico与考试/升学去向的桥接；题干歧义未解决。",
+      "program_declared_sufficient": false,
+      "final_gate_active": true,
+      "plan_uncertain": false,
+      "stop_reason": "NO_NEW_QUERY"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_519",
+      "question": "James Spedding was chiefly known as the editor of the works of an author who served both as Attorney General and as what?",
+      "question_only_requirements": "James Spedding编辑作品的作者身份，以及同一作者担任Attorney General和所问另一官职的证据。",
+      "retained_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 10141809,
+          "sentence_id": 0,
+          "title": "James Spedding",
+          "sentence": "James Spedding James Spedding (28 June 1808 – 9 March 1881) was an English author, chiefly known as the editor of the works of Francis Bacon.",
+          "char_span": [
+            17,
+            158
+          ],
+          "sentence_sha256": "844e0f12ffb85353ce4be02f0fde6ba22e8f2cc408963b7ab144d4913b30ac09"
+        },
+        {
+          "global_id": 2,
+          "corpus_index": 10141809,
+          "sentence_id": 1,
+          "title": "James Spedding",
+          "sentence": "He was born in Cumberland, the younger son of a country squire, and was educated at Bury St Edmunds and Trinity College, Cambridge; where he took a second class degree in the classical tripos, was a Cambridge Apostle, and was junior \"\"optime\"\" in mathematics in 1831.",
+          "char_span": [
+            159,
+            426
+          ],
+          "sentence_sha256": "a0ad2e77ed6bf155e0d448255123e31fc0ed2bb8073abf01edd7b5560ef26078"
+        },
+        {
+          "global_id": 3,
+          "corpus_index": 10141809,
+          "sentence_id": 2,
+          "title": "James Spedding",
+          "sentence": "In 1835 he entered the Colonial Office, but he resigned this post in 1841.",
+          "char_span": [
+            427,
+            501
+          ],
+          "sentence_sha256": "4676879b680a8c8b4d9bf6e5f15a654a49f63fa1a60cda32c9063b3deefec6f4"
+        },
+        {
+          "global_id": 4,
+          "corpus_index": 10141809,
+          "sentence_id": 3,
+          "title": "James Spedding",
+          "sentence": "In 1842 he was secretary to Lord Ashburton on his American mission, and in",
+          "char_span": [
+            502,
+            576
+          ],
+          "sentence_sha256": "0846ed2848e6cf250c19e158c86714c4f573f13b17c10b10a9e4c1d34451cf3b"
+        },
+        {
+          "global_id": 5,
+          "corpus_index": 13662615,
+          "sentence_id": 0,
+          "title": "James Spedding",
+          "sentence": "in 1850; he was also one of the first people to perceive Shakespeare's hand in the additions to \"\"Sir Thomas More.\"\" Spedding humorously emphasised his devotion to Bacon in the title of one of his non-Baconian works, \"\"Reviews and Discussions, Literary, Political and Historical, not relating to Bacon\"\" (1879).",
+          "char_span": [
+            17,
+            328
+          ],
+          "sentence_sha256": "90181c951fb22c8b854fa0c4eec2fdad8b9ae6d095e7d10822cea9e70640d63c"
+        },
+        {
+          "global_id": 6,
+          "corpus_index": 13662615,
+          "sentence_id": 1,
+          "title": "James Spedding",
+          "sentence": "James Spedding James Spedding (28 June 1808 – 9 March 1881) was an English author, chiefly known as the editor of the works of Francis Bacon.",
+          "char_span": [
+            329,
+            470
+          ],
+          "sentence_sha256": "844e0f12ffb85353ce4be02f0fde6ba22e8f2cc408963b7ab144d4913b30ac09"
+        },
+        {
+          "global_id": 7,
+          "corpus_index": 13662615,
+          "sentence_id": 2,
+          "title": "James Spedding",
+          "sentence": "He was born in Cumberland, the younger son of a country squire, and was educated at Bury St Edmunds and Trinity College, Cambridge; where he",
+          "char_span": [
+            471,
+            611
+          ],
+          "sentence_sha256": "ea10ec4dbdf2ba215151cfac2d587cb0adbeaa5cd3b2187932e9afb6c155b326"
+        },
+        {
+          "global_id": 8,
+          "corpus_index": 10752957,
+          "sentence_id": 0,
+          "title": "James Spedding",
+          "sentence": "1855 he became secretary to the Civil Service Commission; but from 1841 onwards he was constantly occupied in his researches into Bacon's life and philosophy.",
+          "char_span": [
+            17,
+            175
+          ],
+          "sentence_sha256": "271fc31d16020d17b7c1186d8880b522b7467e18645a09994dbf4c0570eab51a"
+        }
+      ],
+      "diagnostic_status": "incomplete",
+      "complete_path_verified": false,
+      "note": "有Spedding编辑Francis Bacon作品的桥接，但其余保留句仍是Spedding生平，缺Bacon的Attorney General及另一官职。",
+      "program_declared_sufficient": false,
+      "final_gate_active": true,
+      "plan_uncertain": false,
+      "stop_reason": "NO_NEW_EVIDENCE"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_5571",
+      "question": "Are Bangkok Girl and Home both horror movies?",
+      "question_only_requirements": "Bangkok Girl与Home的恐怖片类型判断。回答否可由任一明确的非恐怖片反例成立；回答是需要两者均成立，不机械要求否定路径具备全部支路。",
+      "retained_evidence": [
+        {
+          "global_id": 39,
+          "corpus_index": 18718561,
+          "sentence_id": 0,
+          "title": "Bangkok Haunted",
+          "sentence": "Bangkok Haunted Bangkok Haunted () is a 2001 Thai horror film compilation, directed by Oxide Pang and Pisut Praesangeam.",
+          "char_span": [
+            18,
+            138
+          ],
+          "sentence_sha256": "bab3b8296c129d6d73a4f2fd67d445193ff6fb279b9cc28fcefdb0155d1eeca5"
+        },
+        {
+          "global_id": 6,
+          "corpus_index": 7766301,
+          "sentence_id": 0,
+          "title": "Home (2012 film)",
+          "sentence": "Home (2012 film) Home: Love, Happiness, Memories (Thai title: \"\"Home\"\" , \"\"Home - Khwam Rak Khwam Suk Khwam Song Cham\"\") is a Thai drama film directed by Chookiat Sakveerakul.",
+          "char_span": [
+            19,
+            194
+          ],
+          "sentence_sha256": "2498b4c42ecde6db82f7abac16721f669564c70d8cf832d10210d9e1162dad9a"
+        }
+      ],
+      "diagnostic_status": "unresolved",
+      "complete_path_verified": false,
+      "note": "Bangkok Haunted被当作Bangkok Girl，实体不一致。Home(2012)被列为drama可能形成否定路径，但题干Home的消歧及类型排他性未证实，不能直接记为充分或必错。",
+      "program_declared_sufficient": true,
+      "final_gate_active": false,
+      "plan_uncertain": true,
+      "stop_reason": "SUFFICIENT"
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1005",
+      "question": "Did President William Howard Taft read DC Comics?",
+      "question_only_requirements": "Taft的存世/阅读时间与DC Comics最早出版时间；若时间不重叠可支持否，若重叠仍需阅读关系证据。",
+      "retained_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 3714239,
+          "sentence_id": 0,
+          "title": "Prez (comics)",
+          "sentence": "Prez (comics) \"\"Prez\"\" is the name of fictional characters appearing in comics published by DC Comics.",
+          "char_span": [
+            16,
+            118
+          ],
+          "sentence_sha256": "45df358009e354f3d6be6efa4786a2b753c585f0546f25f4fe6529a9a0ddc43f"
+        },
+        {
+          "global_id": 2,
+          "corpus_index": 3714239,
+          "sentence_id": 1,
+          "title": "Prez (comics)",
+          "sentence": "The original was Prez Rickard, the first teenage president of the United States of America, who appeared in a short-lived comic series by writer Joe Simon and artist Jerry Grandenetti in 1973 and 1974.",
+          "char_span": [
+            119,
+            320
+          ],
+          "sentence_sha256": "0df09ca957a85d2cdc170f4a9dfe7655e2a981ac177816efb96186002c794d2c"
+        }
+      ],
+      "diagnostic_status": "incomplete",
+      "complete_path_verified": false,
+      "note": "只有DC出版Prez及1973/74年信息，缺Taft存世时间与DC最早出版时间的比较。",
+      "program_declared_sufficient": false,
+      "final_gate_active": false,
+      "plan_uncertain": true,
+      "stop_reason": "PARSE_FAILURE"
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1237",
+      "question": "Was Woodrow Wilson sandwiched between two presidents from the opposing party?",
+      "question_only_requirements": "Wilson自身党派、紧邻的前任与后任总统身份及两者党派，核对相邻关系及反对党条件。",
+      "retained_evidence": [],
+      "diagnostic_status": "empty",
+      "complete_path_verified": false,
+      "note": "最终包为空；Wilson及相邻两位总统的身份/党派关系未保留。",
+      "program_declared_sufficient": false,
+      "final_gate_active": false,
+      "plan_uncertain": true,
+      "stop_reason": "PARSE_FAILURE"
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_2042",
+      "question": "Does Super Mario mainly focus on a man in green?",
+      "question_only_requirements": "Super Mario主要主角身份和衣着颜色，并区分主角与穿绿衣的其他角色。",
+      "retained_evidence": [
+        {
+          "global_id": 21,
+          "corpus_index": 3074968,
+          "sentence_id": 1,
+          "title": "Super Mario Bros.",
+          "sentence": "In \"\"Super Mario Bros.\"\", the player takes on the role of Mario, the protagonist of the series.",
+          "char_span": [
+            66,
+            161
+          ],
+          "sentence_sha256": "a8f57bb94010895fa08c5737427344b0d61e004716b172699219d94dbab03606"
+        },
+        {
+          "global_id": 2,
+          "corpus_index": 18554883,
+          "sentence_id": 1,
+          "title": "Mario Bros.",
+          "sentence": "The green coloring of the pipes, which Nintendo late president Satoru Iwata called an uncommon color, came from Miyamoto having a limited color palette and wanting to keep things colorful.",
+          "char_span": [
+            67,
+            255
+          ],
+          "sentence_sha256": "cb1fd55af8b50330bc1ef4f7f74a8a222de514ed833aa2a2a09c5f06cc36d39c"
+        }
+      ],
+      "diagnostic_status": "incomplete",
+      "complete_path_verified": false,
+      "note": "有Mario是主角；green属于pipes的颜色，未支持主角衣着颜色，存在属性归属错误。",
+      "program_declared_sufficient": true,
+      "final_gate_active": false,
+      "plan_uncertain": true,
+      "stop_reason": "SUFFICIENT"
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_2203",
+      "question": "Would a caracal be defeated by Javier Sotomayor in a high jump competition?",
+      "question_only_requirements": "caracal可比较的垂直跳跃能力与Javier Sotomayor跳高表现，统一量纲并处理动物能力泛化的不确定性。",
+      "retained_evidence": [],
+      "diagnostic_status": "empty",
+      "complete_path_verified": false,
+      "note": "最终包为空；缺动物与运动员可比跳高能力。",
+      "program_declared_sufficient": false,
+      "final_gate_active": true,
+      "plan_uncertain": false,
+      "stop_reason": "NO_NEW_EVIDENCE"
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_515",
+      "question": "Was United Airlines blameless in worst crash in history?",
+      "question_only_requirements": "明确题目所称worst crash的事件及时间/范围，并核对United Airlines在该事件中的参与和责任；另一事件或当时最严重不能直接替代。",
+      "retained_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 3604273,
+          "sentence_id": 0,
+          "title": "United Airlines Flight 521",
+          "sentence": "United Airlines Flight 521 United Airlines Flight 521, a Douglas DC-4, was a scheduled flight departing from LaGuardia Airport to Cleveland, Ohio on May 29, 1947.",
+          "char_span": [
+            29,
+            191
+          ],
+          "sentence_sha256": "f490646db7126bb3c9288dd10f9476d8deb88583cef9a9e5ec02885458512dad"
+        },
+        {
+          "global_id": 2,
+          "corpus_index": 3604273,
+          "sentence_id": 1,
+          "title": "United Airlines Flight 521",
+          "sentence": "While attempting to take off from runway 18, the aircraft failed to get airborne, overran the end of the runway, ripped through an airport fence onto traffic on the Grand Central Parkway, and slammed into an embankment, ultimately plunging into a pond and exploding.",
+          "char_span": [
+            192,
+            458
+          ],
+          "sentence_sha256": "1741f25e075afc63c9c9133d42ffe5d819ba1fcdeb87e686b404d13e1ebf6c76"
+        },
+        {
+          "global_id": 4,
+          "corpus_index": 3604273,
+          "sentence_id": 3,
+          "title": "United Airlines Flight 521",
+          "sentence": "It was the worst commercial aviation disaster in United States history at the time.",
+          "char_span": [
+            529,
+            612
+          ],
+          "sentence_sha256": "c9b8cb96a0a3fc2f0d812bc2711d8792f66485a875853ac9bd36d6b248d4a992"
+        }
+      ],
+      "diagnostic_status": "incomplete",
+      "complete_path_verified": false,
+      "note": "保留1947年Flight 521事故，worst带有美国历史/当时限定，且未保留United是否无责的因果/责任支持；题干范围歧义仍在。",
+      "program_declared_sufficient": true,
+      "final_gate_active": false,
+      "plan_uncertain": true,
+      "stop_reason": "SUFFICIENT"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_373",
+      "question": "Who was murdered by Fitzurse, de Tracy, de Morville and Le Breton ?",
+      "question_only_requirements": "同一受害者与Fitzurse、de Tracy、de Morville、Le Breton四名凶手的谋杀关系。",
+      "retained_evidence": [],
+      "diagnostic_status": "empty",
+      "complete_path_verified": false,
+      "note": "最终包为空；缺四名凶手与受害者的共同谋杀关系。",
+      "program_declared_sufficient": false,
+      "final_gate_active": true,
+      "plan_uncertain": false,
+      "stop_reason": "NO_NEW_QUERY"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_5934",
+      "question": "Tokay wine comes from which European country?",
+      "question_only_requirements": "Tokay酒名与所问欧洲国家的产地关系，区分酒、跨国葡萄酒产区及同名混淆。",
+      "retained_evidence": [],
+      "diagnostic_status": "empty",
+      "complete_path_verified": false,
+      "note": "最终包为空；缺Tokay酒与产地国家关系及消歧。",
+      "program_declared_sufficient": false,
+      "final_gate_active": false,
+      "plan_uncertain": true,
+      "stop_reason": "PARSE_FAILURE"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_6295",
+      "question": "Which ship, launched in 1860, was the Royal Navy’s first iron-hulled warship?",
+      "question_only_requirements": "同一舰船满足Royal Navy、1860下水、首艘铁壳军舰三个限定，并给出舰名。",
+      "retained_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 10480017,
+          "sentence_id": 0,
+          "title": "HMS Warrior (1860)",
+          "sentence": "HMS Warrior (1860) HMS \"\"Warrior\"\" is a 40-gun steam-powered armoured frigate built for the Royal Navy in 1859–1861.",
+          "char_span": [
+            21,
+            137
+          ],
+          "sentence_sha256": "4cccd2593e79d3518731e137b6bc77ecdf5c6d97fb7dde98dea30506651a4c1d"
+        },
+        {
+          "global_id": 3,
+          "corpus_index": 10480017,
+          "sentence_id": 2,
+          "title": "HMS Warrior (1860)",
+          "sentence": "\"\"Warrior\"\" and her sister ship were the first armour-plated, iron-hulled warships, and were built in response to France's launching in 1859 of the first ocean-going ironclad warship, the wooden-hulled \"\"Gloire\"\".",
+          "char_span": [
+            196,
+            409
+          ],
+          "sentence_sha256": "445c6eb3ae3cc7d890845433f4fc6f3b0caa72985887bcd6615e9fbd62756f91"
+        }
+      ],
+      "diagnostic_status": "incomplete",
+      "complete_path_verified": false,
+      "note": "保留Warrior为Royal Navy建造及铁壳舰信息，但句中为1859–1861建造跨度，未明说1860下水；标题括号年份不能直接等同下水年份。",
+      "program_declared_sufficient": false,
+      "final_gate_active": true,
+      "plan_uncertain": false,
+      "stop_reason": "PARSE_FAILURE"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_7369",
+      "question": "In 1984, which Liverpool FC player became the first Briton to be presented with the Adidas Golden Boot award?",
+      "question_only_requirements": "同一Liverpool FC球员在1984获得Adidas Golden Boot、且为首名英国获奖者；年份、球队和奖项不能跨人拼接。",
+      "retained_evidence": [],
+      "diagnostic_status": "empty",
+      "complete_path_verified": false,
+      "note": "最终包为空；缺球员、1984、奖项及首位英国人条件的关系。",
+      "program_declared_sufficient": false,
+      "final_gate_active": false,
+      "plan_uncertain": true,
+      "stop_reason": "MAX_CONTROL_CALLS"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_8791",
+      "question": "Robert Ludlum authored a series of best selling books featuring what retrograde amnesia stricken assassin?",
+      "question_only_requirements": "Robert Ludlum系列作品、其中刺客角色身份与逆行性失忆设定之间的关系。",
+      "retained_evidence": [
+        {
+          "global_id": 5,
+          "corpus_index": 13706202,
+          "sentence_id": 4,
+          "title": "Robert Ludlum",
+          "sentence": "Ludlum also published books under the pseudonyms Jonathan Ryder and Michael Shepherd.",
+          "char_span": [
+            492,
+            577
+          ],
+          "sentence_sha256": "28beab72103fd16af87e10402011e2113d22fafabdf80caa9397d8eb0b55e220"
+        },
+        {
+          "global_id": 7,
+          "corpus_index": 1099961,
+          "sentence_id": 0,
+          "title": "The Bourne Identity (novel)",
+          "sentence": "The Bourne Identity (novel) The Bourne Identity is a 1980 spy fiction thriller by Robert Ludlum that tells the story of Jason Bourne, a man with remarkable survival abilities who has retrograde amnesia, and must seek to discover his true identity.",
+          "char_span": [
+            30,
+            277
+          ],
+          "sentence_sha256": "725fff4e81135e2a1d2ae26e9b21830b244473ed6b1171bca6754c03a57da8e0"
+        },
+        {
+          "global_id": 9,
+          "corpus_index": 1099961,
+          "sentence_id": 2,
+          "title": "The Bourne Identity (novel)",
+          "sentence": "The story takes readers on a twisted and dangerous journey into a world of deceptions and conspiracies, offering a psychological portrait of Bourne, and giving them the chance to experience from his point of view the life-or-death decisions",
+          "char_span": [
+            398,
+            638
+          ],
+          "sentence_sha256": "354fc04fedb64b5dbc88804de3bdb8e37745e937d3f7dae5c7bcd78c07867031"
+        }
+      ],
+      "diagnostic_status": "incomplete",
+      "complete_path_verified": false,
+      "note": "保留Ludlum小说、Jason Bourne和逆行性失忆，是较强身份线索，但包内未明示刺客身份/系列条件，未将所有关键限定标为已验证。",
+      "program_declared_sufficient": false,
+      "final_gate_active": true,
+      "plan_uncertain": false,
+      "stop_reason": "PARSE_FAILURE"
+    }
+  ]
+}

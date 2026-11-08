@@ -1,0 +1,9 @@
+{
+  "canonical_original_files_verified": 6457,
+  "canonical_archive_unchanged": true,
+  "temporary_workstation_bytecode_excluded_from_archives_and_manifest": [
+    "predictions_and_calls\\source\\model\\__pycache__\\response_control.cpython-312.pyc",
+    "predictions_and_calls\\source\\research\\20261104\\retrieval_holdout_validation\\__pycache__\\run_holdout.cpython-312.pyc"
+  ],
+  "dependency_junction_not_traversed_or_packaged": true
+}

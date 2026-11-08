@@ -1,0 +1,144 @@
+{
+  "checked_at_beijing": "2026-11-03T17:47:30.506986+08:00",
+  "stage": "formal_API_failure_no_automatic_retry",
+  "queue_exit_code": 4,
+  "written_status_records": 800,
+  "completed_method_records": 526,
+  "unfinished_method_records": 274,
+  "per_method_status": {
+    "DRAG-NoRetDebate": {
+      "error": 259,
+      "completed": 141
+    },
+    "Relation-D-NoGate": {
+      "completed": 385,
+      "error": 15
+    }
+  },
+  "per_dataset_status": {
+    "2wiki": {
+      "DRAG-NoRetDebate|error": 88,
+      "DRAG-NoRetDebate|completed": 12,
+      "Relation-D-NoGate|completed": 96,
+      "Relation-D-NoGate|error": 4
+    },
+    "HotpotQA": {
+      "DRAG-NoRetDebate|error": 73,
+      "DRAG-NoRetDebate|completed": 27,
+      "Relation-D-NoGate|completed": 95,
+      "Relation-D-NoGate|error": 5
+    },
+    "StrategyQA": {
+      "DRAG-NoRetDebate|error": 53,
+      "DRAG-NoRetDebate|completed": 47,
+      "Relation-D-NoGate|completed": 99,
+      "Relation-D-NoGate|error": 1
+    },
+    "TriviaQA": {
+      "DRAG-NoRetDebate|error": 45,
+      "DRAG-NoRetDebate|completed": 55,
+      "Relation-D-NoGate|completed": 95,
+      "Relation-D-NoGate|error": 5
+    }
+  },
+  "failed_event_counts": [
+    {
+      "method": "DRAG-NoRetDebate",
+      "error_type": "blocked_after_InternalServerError",
+      "http_status": "None",
+      "usage_status": "not_sent",
+      "http_request_sent": false,
+      "count": 257
+    },
+    {
+      "method": "DRAG-NoRetDebate",
+      "error_type": "InternalServerError",
+      "http_status": "503",
+      "usage_status": "unknown",
+      "http_request_sent": true,
+      "count": 1
+    },
+    {
+      "method": "DRAG-NoRetDebate",
+      "error_type": "AttributeError",
+      "http_status": "None",
+      "usage_status": "unknown",
+      "http_request_sent": true,
+      "count": 1
+    },
+    {
+      "method": "Relation-D-NoGate",
+      "error_type": "blocked_after_InternalServerError",
+      "http_status": "None",
+      "usage_status": "not_sent",
+      "http_request_sent": false,
+      "count": 15
+    }
+  ],
+  "unknown_usage_events": [
+    {
+      "call_id": "DRAG-NoRetDebate/StrategyQA/train_1419/6",
+      "error_type": "InternalServerError",
+      "http_status": 503,
+      "usage_status": "unknown",
+      "http_request_sent": true,
+      "attempt": 1,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "total_tokens": null
+    },
+    {
+      "call_id": "DRAG-NoRetDebate/StrategyQA/train_2077/7",
+      "error_type": "AttributeError",
+      "http_status": null,
+      "usage_status": "unknown",
+      "http_request_sent": true,
+      "attempt": 1,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "total_tokens": null
+    }
+  ],
+  "physical_new": {
+    "sent_calls": 391,
+    "known_usage_calls": 389,
+    "known_tokens": 284335,
+    "unknown_usage_calls": 2
+  },
+  "known_new_API_fee_subtotal_CNY": {
+    "DRAG-NoRetDebate": 0.3606446399999998,
+    "Relation-D-NoGate": 0.06529408000000002
+  },
+  "known_new_API_fee_total_CNY": 0.4259387199999998,
+  "unpriced_known_usage_requests": {},
+  "unknown_usage_request_fees": "Unknown for 2 sent requests; do not report zero or a complete bill",
+  "known_logical_token_subtotals_including_old_cache": {
+    "DRAG-NoRetDebate": 945184,
+    "Relation-D-NoGate": 3276437
+  },
+  "fresh_successful_response_fingerprints": {
+    "bc19ba97cbe016479903222bb1578db6": 389
+  },
+  "answer_call_distribution": {
+    "DRAG-NoRetDebate|1": 244,
+    "DRAG-NoRetDebate|9": 141,
+    "DRAG-NoRetDebate|4": 2,
+    "DRAG-NoRetDebate|8": 3,
+    "DRAG-NoRetDebate|7": 5,
+    "DRAG-NoRetDebate|6": 2,
+    "DRAG-NoRetDebate|3": 2,
+    "DRAG-NoRetDebate|5": 1,
+    "Relation-D-NoGate|9": 385,
+    "Relation-D-NoGate|1": 14,
+    "Relation-D-NoGate|3": 1
+  },
+  "source_files_and_reference_files_unchanged": true,
+  "frozen_source_count": 32,
+  "frozen_reference_data_count": 806,
+  "initial_retrieval_and_control_prefix_checks_passed": 800,
+  "request_cache_quick_check": "ok",
+  "offline_quality_scoring_run": false,
+  "quality_Holm_results": "Not computed: required 400-pair successful grids are incomplete. Failed rows remain in original denominators.",
+  "retry_policy": "No new API request, health probe or automatic retry performed. 526 completed records and all 274 failed records retained. User authorization required before any continuation.",
+  "AttributeError_scope": "Only sanitized exception class was retained by the frozen client. Available logs do not establish whether it arose in SDK handling or response serialization; do not claim a diagnosed local code fix."
+}

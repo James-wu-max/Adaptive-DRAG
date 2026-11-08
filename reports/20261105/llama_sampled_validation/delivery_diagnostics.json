@@ -1,0 +1,82 @@
+{
+  "counts": {
+    "format4": {
+      "DRAG-Full": {
+        "records": 4,
+        "empty_predictions": 0,
+        "errors": 0,
+        "unknown_usage_calls": 0,
+        "empty_response_outputs": 0,
+        "api_calls": 0,
+        "query_debate_calls_9": 1,
+        "query_debate_calls_3": 3
+      },
+      "DRAG-NoRetDebate": {
+        "records": 4,
+        "empty_predictions": 0,
+        "errors": 0,
+        "unknown_usage_calls": 0,
+        "empty_response_outputs": 0,
+        "api_calls": 0
+      },
+      "NoRelation": {
+        "records": 4,
+        "empty_predictions": 0,
+        "errors": 0,
+        "unknown_usage_calls": 0,
+        "empty_response_outputs": 0,
+        "api_calls": 0
+      }
+    },
+    "formal1000": {
+      "DRAG-Full": {
+        "records": 1000,
+        "empty_predictions": 0,
+        "errors": 0,
+        "unknown_usage_calls": 0,
+        "empty_response_outputs": 0,
+        "api_calls": 0,
+        "query_debate_calls_3": 680,
+        "query_debate_calls_6": 164,
+        "query_debate_calls_9": 156
+      },
+      "DRAG-NoRetDebate": {
+        "records": 1000,
+        "empty_predictions": 0,
+        "errors": 0,
+        "unknown_usage_calls": 0,
+        "empty_response_outputs": 0,
+        "api_calls": 0
+      },
+      "NoRelation": {
+        "records": 1000,
+        "empty_predictions": 0,
+        "errors": 0,
+        "unknown_usage_calls": 0,
+        "empty_response_outputs": 0,
+        "api_calls": 0
+      }
+    }
+  },
+  "unique_requests_by_stage": {
+    "format4": {
+      "unique_request_keys": 108,
+      "unique_success_tokens": 95563,
+      "known_input_tokens": 85589,
+      "known_output_tokens": 9974
+    },
+    "formal1000": {
+      "unique_request_keys": 26960,
+      "unique_success_tokens": 24378647,
+      "known_input_tokens": 22004632,
+      "known_output_tokens": 2374015
+    }
+  },
+  "csv_text_cells_exact": true,
+  "csv_numeric_reconciled": true,
+  "no_new_model_calls": true,
+  "all_3000_raw_predictions_and_phase_usage_reconciled": true,
+  "all_datasets_500_paired_rows": true,
+  "all_rows_nine_answers": true,
+  "all_per_row_deltas_verified": true
+}

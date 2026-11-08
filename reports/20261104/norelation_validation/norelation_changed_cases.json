@@ -1,0 +1,5459 @@
+[
+  {
+    "dataset": "StrategyQA",
+    "id": "train_1416",
+    "question": "Does the name C-SPAN refer to a form of telecommunications that utilizes outer space?",
+    "gold": [
+      "yes"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "No",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "No",
+          "No",
+          "No"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/StrategyQA_train_1416.json",
+        "log_sha256": "1c0b8b4082f2528dc08f5e18889d565b1780bab5cf0f865f8129ffa0f0a2ebf1"
+      },
+      "norelation": {
+        "prediction": "Yes",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 3,
+        "retrieval_count": 1,
+        "stop": "NO_NEW_EVIDENCE",
+        "judges": [
+          "Yes",
+          "Yes",
+          "Yes"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/StrategyQA_train_1416.json",
+        "log_sha256": "f194cd564a5c34634c72629f23591a45a06521d29b3f145713ccd6c937baf540"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 1,
+        "title": "C-SPAN",
+        "text": "C-SPAN Cable-Satellite Public Affairs Network (C-SPAN; ) is an American cable and satellite television network that was created in 1979 by the cable television industry as a public service."
+      },
+      {
+        "id": 7,
+        "title": "C-SPAN",
+        "text": "Additionally, C-SPAN simulcasts NASA Space Shuttle mission launches and landings live, using video footage and audio sourced from NASA TV."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 22,
+        "title": "Communications satellite",
+        "text": "Communications satellite A communications satellite is an artificial satellite that relays and amplifies radio telecommunications signals via a transponder; it creates a communication channel between a source transmitter and a receiver at different locations on Earth."
+      },
+      {
+        "id": 16,
+        "title": "Satellite",
+        "text": "Satellite In the context of spaceflight, a satellite is an artificial object which has been intentionally placed into orbit."
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 3,
+        "title": "C-SPAN",
+        "text": "The C-SPAN network includes three television channels (C-SPAN, C-SPAN2 and C-SPAN3), one radio station (WCSP-FM) and a group of websites that provide streaming media and archives of C-SPAN programs."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "C-SPAN",
+          "is a",
+          "?t"
+        ],
+        [
+          "r2",
+          "?t",
+          "utilizes",
+          "?s"
+        ],
+        [
+          "r3",
+          "?s",
+          "is",
+          "outer space"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2",
+          "r3"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "StrategyQA",
+    "id": "train_926",
+    "question": "Can children become lieutenants?",
+    "gold": [
+      "yes"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Yes",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Yes",
+          "Yes",
+          "Yes"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/StrategyQA_train_926.json",
+        "log_sha256": "dc7e965ade1c0c4083056a92f77cbac91ba56151b965fb38d74d781d915e94e4"
+      },
+      "norelation": {
+        "prediction": "No",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 3,
+        "retrieval_count": 1,
+        "stop": "NO_NEW_EVIDENCE",
+        "judges": [
+          "No",
+          "No",
+          "No"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/StrategyQA_train_926.json",
+        "log_sha256": "885dd793b9c0850301d8b953670332b868ae15da274ec40aaf56f72c421bce36"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 1,
+        "title": "Boys' Brigade",
+        "text": "the rank of Lieutenant only when having completed additional formal training in youth leadership."
+      },
+      {
+        "id": 5,
+        "title": "Boys' Brigade",
+        "text": "An older boy can gain promotion from Private to become a Non-Commissioned Officer (NCO)."
+      },
+      {
+        "id": 12,
+        "title": "Cadet grades and insignia of the Civil Air Patrol",
+        "text": "Upon completing this award, cadets are eligible for direct promotion to Second Lieutenant as a Senior Member once they turn 21."
+      },
+      {
+        "id": 13,
+        "title": "Cadet grades and insignia of the Civil Air Patrol",
+        "text": "Cadet Second Lieutenants are to be referred to as \"\"Lieutenant\"\" (or \"\"Sir/Ma'am\"\") by other cadets and \"\"Cadet\"\" or \"\"Lieutenant\"\" by Senior Members."
+      },
+      {
+        "id": 14,
+        "title": "Cadet grades and insignia of the Civil Air Patrol",
+        "text": "The grade of Cadet First Lieutenant (C/1st Lt) is the second cadet officer grade of the Civil Air Patrol cadet program."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 6,
+        "title": "Children in the military",
+        "text": "Children in the military Children in the military are children (defined by the Convention on the Rights of the Child as persons under the age of 18) who are associated with military organisations, such as state armed forces and non-state armed groups."
+      },
+      {
+        "id": 2,
+        "title": "Boys' Brigade",
+        "text": "To avoid unnecessary leader hierarchy, all qualified officers are Lieutenants."
+      }
+    ],
+    "norelation_only": [],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": null
+  },
+  {
+    "dataset": "StrategyQA",
+    "id": "train_2203",
+    "question": "Would a caracal be defeated by Javier Sotomayor in a high jump competition?",
+    "gold": [
+      "no"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "No",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "No",
+          "No",
+          "No"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/StrategyQA_train_2203.json",
+        "log_sha256": "82deb7e7faf1aa66a8357811b9db7a716e10779ca091abd7e7fc01651c52455a"
+      },
+      "norelation": {
+        "prediction": "Yes",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 4,
+        "retrieval_count": 4,
+        "stop": "MAX_CONTROL_CALLS",
+        "judges": [
+          "Yes",
+          "Yes",
+          "Yes"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/StrategyQA_train_2203.json",
+        "log_sha256": "f21e7ef907c764f7878649fa62a7a631bc8c42bfe12c7455f58a4c8456d104b6"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 1,
+        "title": "Javier Sotomayor",
+        "text": "Javier Sotomayor Javier Sotomayor Sanabria (; born October 13, 1967) is a Cuban former track and field athlete, who specialized in the high jump and is the current world record holder."
+      },
+      {
+        "id": 2,
+        "title": "Javier Sotomayor",
+        "text": "The 1992 Olympic champion, he was the dominant high jumper of the 1990s; his personal best of 2.45 m (8 ft 1/2 in) makes him the only person ever to have cleared eight feet."
+      },
+      {
+        "id": 23,
+        "title": "Caracal",
+        "text": "It can leap higher than and catch birds in midair."
+      },
+      {
+        "id": 31,
+        "title": "Caracal",
+        "text": "The powerful hind legs allow it to leap more than in the air to catch birds on the wing."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [
+      {
+        "id": 30,
+        "title": "Caracal",
+        "text": "Its speed and agility make it an efficient hunter, able to take down prey two to three times its size."
+      },
+      {
+        "id": 32,
+        "title": "Caracal",
+        "text": "It can even twist and change its direction mid-air."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Javier Sotomayor",
+          "high jump personal best",
+          "?j"
+        ],
+        [
+          "r2",
+          "caracal",
+          "high jump ability",
+          "?c"
+        ]
+      ],
+      "paths": [
+        [
+          "r1"
+        ],
+        [
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_1941",
+    "question": "What is the first name of Jack Benny Binion's father?",
+    "gold": [
+      "Lester"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Lester",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "Lester",
+          "Lonnie",
+          "Lester"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/HotpotQA_dev_1941.json",
+        "log_sha256": "49fd9054252da32f26d792d0054aafe092fd60f878917fc37a38127e6805089a"
+      },
+      "norelation": {
+        "prediction": "Benny",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Benny",
+          "Benny",
+          "Benny"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/HotpotQA_dev_1941.json",
+        "log_sha256": "d8005062b34dc8a54d9718379c9c38f7f7765377c384fcd63983237fcc5c5b9d"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 2,
+        "title": "Jack Binion",
+        "text": "Binion is the son of casino magnate Benny Binion and worked for his father at Binion's Horseshoe, a casino and hotel in Las Vegas, Nevada."
+      },
+      {
+        "id": 11,
+        "title": "Jack Binion",
+        "text": "Binion is the son of casino magnate Benny Binion and worked for his father at Binion's Horseshoe, a casino and hotel in Las Vegas, Nevada."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 23,
+        "title": "Benny Binion",
+        "text": "Benny Binion Lester Ben Binion (November 20, 1904 – December 25, 1989) was an American gambling icon and mob boss."
+      },
+      {
+        "id": 26,
+        "title": "Benny Binion",
+        "text": "His father, a horse trader, let him accompany him on trips."
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 1,
+        "title": "Jack Binion",
+        "text": "Jack Binion Jack Benny Binion (born February 21, 1937 in Dallas, Texas) is an American businessman."
+      },
+      {
+        "id": 18,
+        "title": "Benny Binion",
+        "text": "Binion and his wife, Teddy Jane, had five children: two sons, Jack and Ted, and three daughters, Barbara, Brenda and Becky."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Jack Benny Binion",
+          "father",
+          "?f"
+        ],
+        [
+          "r2",
+          "?f",
+          "first name",
+          "?n"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_5402",
+    "question": "\"It Girl\" is musically classified in the middle of what terminology describing the speed or pace of a given piece?",
+    "gold": [
+      "tempo"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "tempo",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "tempo",
+          "tempo",
+          "tempo"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/HotpotQA_dev_5402.json",
+        "log_sha256": "083897b54c4c195c6168c3715ad9f35585c965f9f567971b60921e1ba9f5a405"
+      },
+      "norelation": {
+        "prediction": "mid-tempo",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "tempo",
+          "mid-tempo",
+          "mid-tempo"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/HotpotQA_dev_5402.json",
+        "log_sha256": "65b108c189f4c52ec077020090d85921c59eeedc42e8b7bde52b7cd1e59dba2c"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 1,
+        "title": "Tempo",
+        "text": "Music dictionaries: Examples of musical scores: Tempo In musical terminology, tempo (\"\"time\"\" in Italian) is the speed or pace of a given piece."
+      },
+      {
+        "id": 7,
+        "title": "It Girl (Jason Derulo song)",
+        "text": "My music has always been a representation of who I am and I guess I speak differently, my demeanour is different.\"\" \"\"It Girl\"\" is a mid-tempo pop and R&B love song, built on a finger-clicking beat."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [
+      {
+        "id": 8,
+        "title": "It Girl (Jason Derulo song)",
+        "text": "The song is set in common time with a moderate tempo of 95 beats per minute."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": null
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_1101",
+    "question": "Are Wolfgang Becker and Paul Andrew Williams both film directors?",
+    "gold": [
+      "yes"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Yes",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Yes.",
+          "Yes.",
+          "Yes."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/HotpotQA_dev_1101.json",
+        "log_sha256": "475ae115ceb5146d1361531575f2aa9c7a2c82a11936d402e54934befb88a491"
+      },
+      "norelation": {
+        "prediction": "Yes, both Wolfgang Becker and Paul Andrew Williams are film directors",
+        "em": 0.0,
+        "f1": 0.16666666666666669,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Yes, both Wolfgang Becker and Paul Andrew Williams are film directors.",
+          "Yes, both Wolfgang Becker and Paul Andrew Williams are film directors.",
+          "Yes, both Wolfgang Becker and Paul Andrew Williams are film directors."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/HotpotQA_dev_1101.json",
+        "log_sha256": "dc10ccf69a0695eea9190321d297a8b63d5b082da85188e954948d51e066e081"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 4,
+        "title": "Wolfgang Becker",
+        "text": "Wolfgang Becker Wolfgang Becker (born 22 June 1954) is a German film director and writer."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 1,
+        "title": "Paul Williams (director)",
+        "text": "Paul Williams (director) Paul Williams (born 1943, New York City), often credited as an actor as P.W."
+      },
+      {
+        "id": 2,
+        "title": "Paul Williams (director)",
+        "text": "Williams, is a director, writer, producer and actor best known for directing a series of films in the late-1960s to early-1970s exploring counterculture life: \"\"Out of It\"\" (1969), \"\"The Revolutionary\"\" (1970) and \"\"\"\" (1972)."
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 17,
+        "title": "Paul Andrew Williams",
+        "text": "Paul Andrew Williams Paul Andrew Williams is a British film writer and director, born in Portsmouth, England in 1973."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": null
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_2420",
+    "question": "What land elevation does Khunyang Chhish and Ismoil Somoni Peak have in common?",
+    "gold": [
+      "mountain"
+    ],
+    "score_changed": false,
+    "methods": {
+      "nogate": {
+        "prediction": "They do not share an identical summit elevation; what they have in common is that both are above 7,000 m (both are seven-thousanders)",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_EVIDENCE",
+        "judges": [
+          "There is no common land elevation stated in the documents; Khunyang Chhish is about 7,852 m and Ismoil Somoni Peak is about 7,495 m, so they do not share the same elevation.",
+          "They share no identical elevation; both are simply above 7,000 m (seven-thousanders).",
+          "They do not share an identical summit elevation; what they have in common is that both are above 7,000 m (both are seven-thousanders)."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/HotpotQA_dev_2420.json",
+        "log_sha256": "f137b3ed5a155d5d4083d0c8c3c7e5322b518437486611578e149db91adb4b32"
+      },
+      "norelation": {
+        "prediction": "They share no identical elevation; both are seven-thousanders, meaning both rise above 7,000 meters",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_EVIDENCE",
+        "judges": [
+          "Both are mountains with elevations above 7,000 meters (seven-thousanders).",
+          "They do not share an identical elevation; both are seven-thousanders, i.e., mountains with elevations above 7,000 meters.",
+          "They share no identical elevation; both are seven-thousanders, meaning both rise above 7,000 meters."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/HotpotQA_dev_2420.json",
+        "log_sha256": "779ed83c7cc46243c35979beca11b315e8e7e9e0a47537f4c89e573ba7593106"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 1,
+        "title": "Ismoil Somoni Peak",
+        "text": "Ismoil Somoni Peak Ismoil Somoni Peak (Tajik: Қуллаи Исмоили Сомонӣ, \"\"Qulla-i Ismō‘il-i Sōmōnî/Qullaji Ismojili Somonī\"\"; ; ) is the highest mountain in Tajikistan."
+      },
+      {
+        "id": 7,
+        "title": "Ismoil Somoni Peak",
+        "text": "Ismoil Somoni Peak Ismoil Somoni Peak (Tajik: Қуллаи Исмоили Сомонӣ, \"\"Qulla-i Ismō‘il-i Sōmōnî/Qullaji Ismojili Somonī\"\"; ; ) is the highest mountain in Tajikistan."
+      },
+      {
+        "id": 14,
+        "title": "Khunyang Chhish",
+        "text": "Its height, also sometimes given as , is ranked 21st in the world and 8th in Pakistan."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 12,
+        "title": "Khunyang Chhish",
+        "text": "Khunyang Chhish Khunyang Chhish or Kunyang Chhish ()is the second-highest mountain in the Hispar Muztagh, a subrange of the Karakoram mountains of Pakistan."
+      }
+    ],
+    "norelation_only": [],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Khunyang Chhish",
+          "elevation",
+          "?e1"
+        ],
+        [
+          "r2",
+          "Ismoil Somoni Peak",
+          "elevation",
+          "?e2"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_1627",
+    "question": "Are San Antonio International Airport and Yakutat Airport in the same country?",
+    "gold": [
+      "yes"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Yes, both airports are in the United States",
+        "em": 0.0,
+        "f1": 0.25,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Yes.",
+          "Yes, both airports are in the United States.",
+          "Yes, both airports are in the United States."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/HotpotQA_dev_1627.json",
+        "log_sha256": "5f56569bac667bb8fbf5db06915685fcba5f3355d24f25cf8345368925dc65e5"
+      },
+      "norelation": {
+        "prediction": "Yes",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Yes.",
+          "Yes.",
+          "Yes."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/HotpotQA_dev_1627.json",
+        "log_sha256": "801e87c3f9aef7c0940d0f5a1bb4993bd30abb4025540802a4f922a5916c40d7"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 1,
+        "title": "Yakutat Airport",
+        "text": "Yakutat Airport Yakutat Airport is a state owned, public use airport located three nautical miles (6 km) southeast of the central business district of Yakutat, a city and borough in the U.S."
+      },
+      {
+        "id": 19,
+        "title": "San Antonio International Airport",
+        "text": "San Antonio International Airport San Antonio International Airport is an international airport in San Antonio, Texas, that serves the Greater San Antonio metropolitan area."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [
+      {
+        "id": 2,
+        "title": "Yakutat Airport",
+        "text": "state of Alaska which has no road access to the outside world."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "San Antonio International Airport",
+          "country",
+          "?c1"
+        ],
+        [
+          "r2",
+          "Yakutat Airport",
+          "country",
+          "?c2"
+        ]
+      ],
+      "paths": [
+        [
+          "r1"
+        ],
+        [
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_3171",
+    "question": "Theme Park Inc is a video game that created what sequel in North America in 1999?",
+    "gold": [
+      "Sim Theme Park"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "SimTheme Park",
+        "em": 0.0,
+        "f1": 0.4,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Sim Theme Park",
+          "SimTheme Park",
+          "SimTheme Park"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/HotpotQA_dev_3171.json",
+        "log_sha256": "25dbdbc001feffe464a61d42faa447f7f9e13ec3869c7246c1d9a5be6c1abf2b"
+      },
+      "norelation": {
+        "prediction": "Sim Theme Park",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Sim Theme Park",
+          "Sim Theme Park",
+          "Sim Theme Park"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/HotpotQA_dev_3171.json",
+        "log_sha256": "6ac5a318e173b1bba5ddfbb3a8f0bf13c34a1b032798b81d2a4cfbfa4cb49573"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 2,
+        "title": "Theme Park Inc",
+        "text": "(known as SimCoaster in the United States and Australia and Theme Park Manager in Germany) is a construction and management simulation video game."
+      },
+      {
+        "id": 3,
+        "title": "Theme Park Inc",
+        "text": "It is the sequel to \"\"Theme Park World\"\" (1999)."
+      },
+      {
+        "id": 9,
+        "title": "Theme Park World",
+        "text": "Theme Park World Theme Park World, also known as Theme Park 2, and in North America as Sim Theme Park, is a 1999 construction and management simulation game developed by Bullfrog Productions and released by Electronic Arts."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [
+      {
+        "id": 1,
+        "title": "Theme Park Inc",
+        "text": "Theme Park Inc Theme Park Inc."
+      },
+      {
+        "id": 16,
+        "title": "Theme Park (video game)",
+        "text": "\"\"Theme Hospital\"\" is Bullfrog's thematic successor to the game, and two direct sequels followed: \"\"Theme Park World\"\" (known as \"\"Sim Theme Park\"\" in some territories) and \"\"Theme Park Inc\"\" (also known as \"\"SimCoaster\"\")."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Theme Park Inc",
+          "sequel",
+          "?s"
+        ],
+        [
+          "r2",
+          "?s",
+          "release",
+          "?t"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_2360",
+    "question": "What is the nickname of a professional German footballer as well as the name of a children's book?",
+    "gold": [
+      "The BFG"
+    ],
+    "score_changed": false,
+    "methods": {
+      "nogate": {
+        "prediction": "Balu",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Balu",
+          "Balu",
+          "Balu"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/HotpotQA_dev_2360.json",
+        "log_sha256": "bc7e3993e23a8b250c188fbb4ba21bcd8b829eca83595b4adb10be8915446a0a"
+      },
+      "norelation": {
+        "prediction": "Balu (Baloo)",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Balu (Baloo).",
+          "Balu (Baloo).",
+          "Balu (Baloo)."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/HotpotQA_dev_2360.json",
+        "log_sha256": "99d62320dd66219256b6468a4dd0b1da4776db36e85e528c92b8c52b251b5574"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 10,
+        "title": "Raimond Aumann",
+        "text": "Raimond Aumann Raimond Aumann (born 12 October 1963 in Augsburg (District Oberhausen), West Germany) is a retired German footballer."
+      },
+      {
+        "id": 11,
+        "title": "Raimond Aumann",
+        "text": "His nickname is Balu (Germanized version of Baloo the bear in the Jungle Book)."
+      },
+      {
+        "id": 3,
+        "title": "The Wild Soccer Bunch",
+        "text": "The Wild Soccer Bunch The Wild Soccer Bunch is a series of fourteen children's novels written by the German author Joachim Masannek, who was inspired to write the series during his years as a youth soccer coach."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 4,
+        "title": "The Wild Soccer Bunch",
+        "text": "The books, originally written in German and published under the title Die Wilden Fußballkerle, chronicle the adventures of a fictional youth soccer team"
+      }
+    ],
+    "norelation_only": [],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "?f",
+          "occupation",
+          "German footballer"
+        ],
+        [
+          "r2",
+          "?f",
+          "nickname",
+          "?n"
+        ],
+        [
+          "r3",
+          "?b",
+          "instance of",
+          "children's book"
+        ],
+        [
+          "r4",
+          "?b",
+          "title",
+          "?n"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ],
+        [
+          "r3",
+          "r4"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_4121",
+    "question": "Who does the current PFA Young Player of the Year currently play for?",
+    "gold": [
+      "Premier League club"
+    ],
+    "score_changed": false,
+    "methods": {
+      "nogate": {
+        "prediction": "Chelsea",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Manchester City.",
+          "Manchester City.",
+          "Chelsea"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/HotpotQA_dev_4121.json",
+        "log_sha256": "5a0c5712151eb5a016917ecafef84f54f7325cd1bcf58a1da7c643517cb800ea"
+      },
+      "norelation": {
+        "prediction": "Manchester City",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Manchester City.",
+          "Manchester City.",
+          "Manchester City."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/HotpotQA_dev_4121.json",
+        "log_sha256": "a5be514c02b3dffc619d038e29acec83edbc10e90d78aeb4af1897987edb953d"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 2,
+        "title": "PFA Young Player of the Year",
+        "text": "The current holder is Leroy Sané, who won the award for his performances throughout the 2017–18 campaign for Manchester City."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 13,
+        "title": "Leroy Sané",
+        "text": "Leroy Sané Leroy Aziz Sané (, ; born 11 January 1996) is a German professional footballer who plays as a winger and as an attacking midfielder for club Manchester City and the German national team."
+      },
+      {
+        "id": 25,
+        "title": "Leroy Sané",
+        "text": "On 2 August 2016, Sané joined Premier League club Manchester City, signing a five-year contract for a reported £37 million transfer fee, with performance-related add-ons potentially making the fee £46.5 million."
+      }
+    ],
+    "norelation_only": [],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "PFA Young Player of the Year",
+          "current holder",
+          "?p"
+        ],
+        [
+          "r2",
+          "?p",
+          "current club",
+          "?c"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_4389",
+    "question": "What service is an Amtrak flagship that includes BWI Rail Station as one of its Amtrak intercity services?",
+    "gold": [
+      "Acela Express"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Acela",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Acela",
+          "Acela Express.",
+          "Acela."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/HotpotQA_dev_4389.json",
+        "log_sha256": "31197b4bd3823b26a89d7aefbb9da8871be273932b535cd6840c55a6026f96e4"
+      },
+      "norelation": {
+        "prediction": "Acela Express",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "Acela Express.",
+          "Acela Express",
+          "Acela Express"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/HotpotQA_dev_4389.json",
+        "log_sha256": "50c516d1b49b772f13275a9b446243b0910714082869e0c584e1f447153489fc"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 2,
+        "title": "BWI Rail Station",
+        "text": "It is served by Amtrak Northeast Corridor intercity trains and MARC Penn Line regional rail trains."
+      },
+      {
+        "id": 7,
+        "title": "BWI Rail Station",
+        "text": "\"\"Palmetto\"\", as well as the MARC Penn Line commuter rail service, stop at the station."
+      },
+      {
+        "id": 8,
+        "title": "BWI Rail Station",
+        "text": "Amtrak long distance trains, as well as some \"\"Northeast Regional\"\" and \"\"Acela Express\"\" trains, bypass the station."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 20,
+        "title": "Northeast Corridor",
+        "text": "The corridor is used by many Amtrak trains, including the high-speed \"\"Acela Express\"\", intercity trains, and several long-distance trains."
+      },
+      {
+        "id": 25,
+        "title": "Northeast Corridor",
+        "text": "Amtrak operates intercity \"\"Northeast Regional\"\" and \"\"Keystone Service\"\" trains at up to , as well as North America's only high-speed train, the \"\"Acela"
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 19,
+        "title": "Amtrak",
+        "text": "Amtrak The National Railroad Passenger Corporation, doing business as Amtrak, is a passenger railroad service that provides medium- and long-distance intercity service in the contiguous United States and to nine Canadian cities."
+      },
+      {
+        "id": 26,
+        "title": "Acela Express",
+        "text": "Amtrak originally intended for this move to be part of a rebranding of the majority of their Northeast services, forming three levels: \"\"Acela Express\"\", \"\"Acela Regional\"\", and \"\"Acela Commuter\"\"."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "BWI Rail Station",
+          "served by",
+          "?s"
+        ],
+        [
+          "r2",
+          "?s",
+          "service type",
+          "Amtrak flagship"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_6973",
+    "question": " \"Collateral Damage\" is an episode of the television series \"Millennium\" and features the host of a late night talk show that airs how often?",
+    "gold": [
+      "seven nights a week"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "five nights a week (nightly on weeknights)",
+        "em": 0.0,
+        "f1": 0.4444444444444444,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "The late night talk show airs five nights a week.",
+          "five nights a week (nightly on weeknights).",
+          "five nights a week (nightly on weeknights)."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/HotpotQA_dev_6973.json",
+        "log_sha256": "5cce55f306275e8127e47c8b98ab744691fdc0c5f7ec7866b111d143f3233fb2"
+      },
+      "norelation": {
+        "prediction": "five nights a week",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "Mondays through Thursdays.",
+          "five nights a week",
+          "five nights a week"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/HotpotQA_dev_6973.json",
+        "log_sha256": "dd47f0105118f0ceea60933e3d9aa1195090d9c4da5e823584c94d97e34514f6"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 19,
+        "title": "Collateral Damage (Millennium)",
+        "text": "Collateral Damage (Millennium) \"\"Collateral Damage\"\" is the eleventh episode of the third season of the crime-thriller television series \"\"Millennium\"\"."
+      },
+      {
+        "id": 24,
+        "title": "Collateral Damage (Millennium)",
+        "text": "\"\"Collateral Damage\"\" featured guest appearances by O'Quinn, Jacinda Barrett, James Marsters, and radio host Art Bell as himself."
+      },
+      {
+        "id": 1,
+        "title": "Late Night (TV series)",
+        "text": "Late Night (TV series) Late Night is an American late-night talk and variety show airing on NBC since 1982."
+      },
+      {
+        "id": 2,
+        "title": "Late Night (TV series)",
+        "text": "Four men have hosted \"\"Late Night\"\": David Letterman (1982–93), Conan O'Brien (1993–2009), Jimmy Fallon (2009–14), and Seth Meyers (2014–present)."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 32,
+        "title": "Collateral Damage (Millennium)",
+        "text": "\"\"Coast to Coast AM\"\" radio show featured in the episode also served as an inspiration, and its host Art Bell agreed to appear as himself."
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 35,
+        "title": "Collateral Damage (Millennium)",
+        "text": "Bell's radio show \"\"Coast to Coast AM\"\" was among Perry's inspirations for the script."
+      },
+      {
+        "id": 5,
+        "title": "Late Night (TV series)",
+        "text": "The show replaced \"\"The Tomorrow Show\"\", hosted by Tom Snyder (and later co-hosted by Rona Barrett), on Mondays through Thursdays."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Collateral Damage",
+          "featured host",
+          "?h"
+        ],
+        [
+          "r2",
+          "?h",
+          "host of",
+          "?s"
+        ],
+        [
+          "r3",
+          "?s",
+          "airing frequency",
+          "?f"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2",
+          "r3"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_752",
+    "question": "Are David O. Russell and Tony Gatlif from the same country?",
+    "gold": [
+      "no"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "No",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_EVIDENCE",
+        "judges": [
+          "No.",
+          "No.",
+          "No."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/HotpotQA_dev_752.json",
+        "log_sha256": "88e9c95deaea391a7b67028ec5ea20f64252128df930d372dce23f543530d24b"
+      },
+      "norelation": {
+        "prediction": "No, they are not from the same country",
+        "em": 0.0,
+        "f1": 0.25,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "No, they are not from the same country.",
+          "No, they are not from the same country.",
+          "No, they are not from the same country."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/HotpotQA_dev_752.json",
+        "log_sha256": "9eca600cd85bad2fe7a14582b3189bb9085a0e73be3229c92f60888fbe5479f3"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 7,
+        "title": "Tony Gatlif",
+        "text": "Tony Gatlif Tony Gatlif (born as Michel Dahmani on 10 September 1948 in Algiers) is a French film director of Romani ethnicity who also works as a screenwriter, composer, actor, and producer."
+      },
+      {
+        "id": 11,
+        "title": "Tony Gatlif",
+        "text": "Tony Gatlif Tony Gatlif (born as Michel Dahmani on 10 September 1948 in Algiers) is a French film director of Romani ethnicity who also works as a screenwriter, composer, actor, and producer."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [
+      {
+        "id": 26,
+        "title": "David O. Russell",
+        "text": "Russell was born in Manhattan, to Maria (née Muzio) and Bernard (Markovski) Russell."
+      },
+      {
+        "id": 28,
+        "title": "David O. Russell",
+        "text": "His father was from a Russian Jewish family and his mother was Italian American (of Lucanian descent)."
+      },
+      {
+        "id": 8,
+        "title": "Tony Gatlif",
+        "text": "Gatlif was born in Algeria of Pied noir ancestry."
+      },
+      {
+        "id": 9,
+        "title": "Tony Gatlif",
+        "text": "After his childhood there, Gatlif arrived in France in 1960 following the Algerian War of Independence."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Tony Gatlif",
+          "country",
+          "?c1"
+        ],
+        [
+          "r2",
+          "David O. Russell",
+          "country",
+          "?c2"
+        ]
+      ],
+      "paths": [
+        [
+          "r1"
+        ],
+        [
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_6314",
+    "question": "The Trans-Tasman Challenge winning car was based off which second generation North american Ford compact car?",
+    "gold": [
+      "Ford Falcon"
+    ],
+    "score_changed": false,
+    "methods": {
+      "nogate": {
+        "prediction": "The second generation North American Ford Falcon",
+        "em": 0.0,
+        "f1": 0.5,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "the second generation North American Ford Falcon.",
+          "The second generation North American Ford Falcon.",
+          "The second generation North American Ford Falcon."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/HotpotQA_dev_6314.json",
+        "log_sha256": "be00c5fafc8245b20f8886c4744601de1c9ba6fb8d3540057a56f19babc00846"
+      },
+      "norelation": {
+        "prediction": "Ford Escort",
+        "em": 0.0,
+        "f1": 0.5,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "Ford Escort",
+          "Ford Escort.",
+          "Ford Escort"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/HotpotQA_dev_6314.json",
+        "log_sha256": "f8aa6d81ae6897846917ddc83c0ce2a09029e0583e3a6fa76aef5f486bb2b0dc"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 31,
+        "title": "2016 Touring Car Masters",
+        "text": "The Trans-Tasman Challenge featured over 50 cars from both championships with Glenn Seton winning the round in his Ford Mustang."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 33,
+        "title": "Ford Mustang",
+        "text": "Ford Mustang The Ford Mustang is an American car manufactured by Ford."
+      },
+      {
+        "id": 34,
+        "title": "Ford Mustang",
+        "text": "It was originally based on the platform of the second generation North American Ford Falcon, a compact car."
+      },
+      {
+        "id": 40,
+        "title": "Ford Mustang",
+        "text": "It was originally based on the platform of the second generation North American Ford Falcon, a compact car."
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 9,
+        "title": "Ford Escort (North America)",
+        "text": "For 1991, the North American Escort switched to a Mazda-derived platform and essentially became a twin of the Ford Laser, a compact car sold in Asia and Oceania that has always shared a platform and some powertrain options with the Mazda 323, and whose progenitor was"
+      },
+      {
+        "id": 7,
+        "title": "Ford Escort (North America)",
+        "text": "The Escort was Ford's first front-wheel-drive car built in North America, a design popularized by the Honda Civic and the Volkswagen Rabbit."
+      },
+      {
+        "id": 6,
+        "title": "Ford Escort (North America)",
+        "text": "car in its second year in the United States and during most of that decade."
+      },
+      {
+        "id": 8,
+        "title": "Ford Escort (North America)",
+        "text": "It also effectively replaced the smaller Ford Fiesta, which was imported from Europe from 1978 to 1980."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Trans-Tasman Challenge",
+          "winning car",
+          "?car"
+        ],
+        [
+          "r2",
+          "?car",
+          "based on",
+          "?ford"
+        ],
+        [
+          "r3",
+          "?ford",
+          "generation",
+          "second generation"
+        ],
+        [
+          "r4",
+          "?ford",
+          "class",
+          "North American Ford compact car"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2",
+          "r3",
+          "r4"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_4750",
+    "question": "What team is coached by former head college coach Connie Yori?",
+    "gold": [
+      "Nebraska Cornhuskers women's basketball"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "The Nebraska Cornhuskers women's basketball team",
+        "em": 0.0,
+        "f1": 0.888888888888889,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "the Nebraska Cornhuskers women's basketball team.",
+          "The Nebraska Cornhuskers women's basketball team.",
+          "The Nebraska Cornhuskers women's basketball team."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/HotpotQA_dev_4750.json",
+        "log_sha256": "43b2cbbe3bec030d14ae6d71f93fe807592bb1ed0661ea537c80fd963e8fb719"
+      },
+      "norelation": {
+        "prediction": "None — Connie Yori is not currently coaching any team; she is the former head coach of the Nebraska Cornhuskers women's basketball team",
+        "em": 0.0,
+        "f1": 0.32,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_EVIDENCE",
+        "judges": [
+          "The Nebraska Cornhuskers women's basketball team.",
+          "None — Connie Yori is not currently coaching any team; she is the former head coach of the Nebraska Cornhuskers women's basketball team.",
+          "None — Connie Yori is not currently coaching any team; she is the former head coach of the Nebraska Cornhuskers women's basketball team."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/HotpotQA_dev_4750.json",
+        "log_sha256": "9e5e7698b620ed0dc98317732d63fed2692946ae0842589f442e719decb1b778"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 4,
+        "title": "Connie Yori",
+        "text": "Connie Yori Connie Sue Yori (born October 3, 1963) is the former head coach of the Nebraska Cornhuskers women's basketball team representing the University of Nebraska in NCAA Division"
+      },
+      {
+        "id": 5,
+        "title": "Connie Yori",
+        "text": "Connie Yori Connie Sue Yori (born October 3, 1963) is the former head coach of the Nebraska Cornhuskers women's basketball team representing the University of Nebraska in NCAA Division I competition."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [
+      {
+        "id": 6,
+        "title": "Connie Yori",
+        "text": "She formerly coached Loras College (a Division III school) from 1990–92 and Creighton from 1992–2002."
+      },
+      {
+        "id": 11,
+        "title": "Connie Yori",
+        "text": "Yori's first head coaching job was at Loras College, a Division III institution in Dubuque, Iowa."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Connie Yori",
+          "coached team",
+          "?t"
+        ]
+      ],
+      "paths": [
+        [
+          "r1"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_5433",
+    "question": "What are both Eleutherococcus and Amaryllis?",
+    "gold": [
+      "genus"
+    ],
+    "score_changed": false,
+    "methods": {
+      "nogate": {
+        "prediction": "Both Eleutherococcus and Amaryllis are genera of plants",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Both Eleutherococcus and Amaryllis are genera of plants.",
+          "Both Eleutherococcus and Amaryllis are genera of plants.",
+          "Both Eleutherococcus and Amaryllis are genera of plants."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/HotpotQA_dev_5433.json",
+        "log_sha256": "cf2752e7a8da978a53d985e25fd1ac1187297f57e8d6e2b671339e11d2c5f5cf"
+      },
+      "norelation": {
+        "prediction": "Both Eleutherococcus and Amaryllis are genera of plants (taxonomic plant genera)",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 3,
+        "retrieval_count": 1,
+        "stop": "NO_NEW_EVIDENCE",
+        "judges": [
+          "Both Eleutherococcus and Amaryllis are plant genera.",
+          "Both Eleutherococcus and Amaryllis are genera of plants (plant genera).",
+          "Both Eleutherococcus and Amaryllis are genera of plants (taxonomic plant genera)."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/HotpotQA_dev_5433.json",
+        "log_sha256": "27a5a63598a8c50e1826c0b15c0c53c5843af58461556c41f9d01863823e9236"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 1,
+        "title": "Eleutherococcus",
+        "text": "Eleutherococcus Eleutherococcus is a genus of 38 species of thorny shrubs and trees in the family Araliaceae."
+      },
+      {
+        "id": 19,
+        "title": "Amaryllis",
+        "text": "Amaryllidinae are placed within Amaryllideae as follow: These are phylogenetically related as follows: The name \"\"Amaryllis\"\" is taken from a shepherdess in Virgil's pastoral \"\"Eclogues\"\", (from the Greek (\"\"\"\"), meaning \"\"to sparkle\"\") and also from \"\"Amarella\"\" for the bitterness of the bulb."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 16,
+        "title": "Eleutherococcus",
+        "text": "Eleutherococcus"
+      },
+      {
+        "id": 17,
+        "title": "Amaryllis",
+        "text": "1987 that \"\"Amaryllis\"\" should be a conserved name (i.e."
+      }
+    ],
+    "norelation_only": [],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Eleutherococcus",
+          "is a",
+          "?x"
+        ],
+        [
+          "r2",
+          "Amaryllis",
+          "is a",
+          "?y"
+        ]
+      ],
+      "paths": [
+        [
+          "r1"
+        ],
+        [
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_5143",
+    "question": "Where will the student which pass the exam  for which Le Rêve de Rico has to pass progress to? ",
+    "gold": [
+      "secondary school study"
+    ],
+    "score_changed": false,
+    "methods": {
+      "nogate": {
+        "prediction": "The student would progress to the next grade, but the exact grade cannot be determined because the document does not identify which exam \"Le Rêve de Rico\" refers to",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "The next grade.",
+          "The student would progress to the next grade, but the exact grade cannot be determined without knowing which exam “Le Rêve de Rico” refers to.",
+          "The student would progress to the next grade, but the exact grade cannot be determined because the document does not identify which exam \"Le Rêve de Rico\" refers to."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/HotpotQA_dev_5143.json",
+        "log_sha256": "570876f9371fc0e047b414015ffa2b692b4fb32ce586f185281063c163045344"
+      },
+      "norelation": {
+        "prediction": "The available information does not identify the exam or its progression rules, so the student's next stage cannot be determined",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 4,
+        "retrieval_count": 4,
+        "stop": "MAX_CONTROL_CALLS",
+        "judges": [
+          "The provided documents do not contain information to answer this question.",
+          "The available information does not identify the exam or its progression rules, so the student’s next stage cannot be determined.",
+          "The available information does not identify the exam or its progression rules, so the student's next stage cannot be determined."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/HotpotQA_dev_5143.json",
+        "log_sha256": "4d08593a2e5038e70d7544e557f18d258fee0aaa4774fa1f4d922717f9dc8999"
+      }
+    },
+    "common_evidence": [],
+    "nogate_only": [
+      {
+        "id": 30,
+        "title": "Education in Haiti",
+        "text": "For example, the Haitian educational system has two exams that the government requires for a student to be promoted to the next grade."
+      },
+      {
+        "id": 31,
+        "title": "Education in Haiti",
+        "text": "These exams are taken at the end of the 5th and 7th grades."
+      },
+      {
+        "id": 33,
+        "title": "Education in Haiti",
+        "text": "The successful result will allow a promotion to the next grade- this includes public as well as private schools."
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 5,
+        "title": "Progress testing",
+        "text": "Progress testing Progress tests are longitudinal, feedback oriented educational assessment tools for the evaluation of development and sustainability of cognitive knowledge during a learning process."
+      },
+      {
+        "id": 6,
+        "title": "Progress testing",
+        "text": "A progress test is a written knowledge exam (usually involving multiple choice questions) that is usually administered to all students in the \"\"A\"\" program at the same time and at regular intervals (usually twice to four times yearly) throughout the entire academic program."
+      },
+      {
+        "id": 7,
+        "title": "Progress testing",
+        "text": "The test samples the complete knowledge domain expected of new graduates upon completion of their courses, regardless of the year level of the student)."
+      },
+      {
+        "id": 14,
+        "title": "Progress testing",
+        "text": "Progress Testing removes the need for resit examinations: every new test occasion is a renewed opportunity to demonstrate growth of knowledge."
+      },
+      {
+        "id": 16,
+        "title": "Progress testing",
+        "text": "they might have had relevant previous other training) and, depending on their performance, individual and more speeded pathways through the curriculum could be offered."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Le Rêve de Rico",
+          "has to pass",
+          "?exam"
+        ],
+        [
+          "r2",
+          "?student",
+          "passes",
+          "?exam"
+        ],
+        [
+          "r3",
+          "?student",
+          "progresses to",
+          "?next"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2",
+          "r3"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_7100",
+    "question": "Edwyn Collins and Ian Gillan both have which profession in common?",
+    "gold": [
+      "singer"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "singer (musician)",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "musician",
+          "singer (musician)",
+          "singer (musician)"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/HotpotQA_dev_7100.json",
+        "log_sha256": "9f99b9f61df28e83ccd6c899d50731de7f2f163db84033b8234e3a3e320ab0de"
+      },
+      "norelation": {
+        "prediction": "singer",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "musician",
+          "singer",
+          "singer"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/HotpotQA_dev_7100.json",
+        "log_sha256": "7155c0ff22cabaeca4124489e2e09221d37e29989ab63470dffaa9662380f989"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 6,
+        "title": "Edwyn Collins",
+        "text": "Edwyn Collins Edwyn Stephen Collins (born 23 August 1959) is a Scottish musician, producer and record label owner"
+      },
+      {
+        "id": 19,
+        "title": "Ian Gillan",
+        "text": "with Deep Purple with Black Sabbath with The Javelins with Ian Gillan Band & Gillan solo with WhoCares Citations Sources Further reading Ian Gillan Ian Gillan (born 19 August 1945) is an English singer and songwriter."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 9,
+        "title": "Edwyn Collins",
+        "text": "Collins has also worked as an illustrator, television actor, television producer and record producer."
+      }
+    ],
+    "norelation_only": [],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Edwyn Collins",
+          "profession",
+          "?p"
+        ],
+        [
+          "r2",
+          "Ian Gillan",
+          "profession",
+          "?p"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_6546",
+    "question": "Were Guillermo Cabrera Infante and Guillaume Apollinaire of the same nationality?",
+    "gold": [
+      "no"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "No",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "No.",
+          "No.",
+          "No."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/HotpotQA_dev_6546.json",
+        "log_sha256": "0c3e5b1fa19a5090b127fd6104c7ef4c3375ee3bb50407e38070f150ad0c7feb"
+      },
+      "norelation": {
+        "prediction": "No, they were not of the same nationality",
+        "em": 0.0,
+        "f1": 0.25,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "No, they were not of the same nationality.",
+          "No, they were not of the same nationality.",
+          "No, they were not of the same nationality."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/HotpotQA_dev_6546.json",
+        "log_sha256": "01afa957276d817490c080976c996be5fce9326b3fdda2250ed4f2c6c22e5395"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 13,
+        "title": "Guillaume Apollinaire",
+        "text": "Guillaume Apollinaire Guillaume Apollinaire (; 26 August 1880 – 9 November 1918) was a French poet, playwright, short story writer, novelist, and art critic of Polish-Belarusian descent."
+      },
+      {
+        "id": 15,
+        "title": "Guillermo Cabrera Infante",
+        "text": "Havana, which would be the setting of nearly all of his writings other than his critical works."
+      },
+      {
+        "id": 16,
+        "title": "Guillermo Cabrera Infante",
+        "text": "His parents were founding members of the Cuban Communist Party."
+      },
+      {
+        "id": 30,
+        "title": "Guillermo Cabrera Infante",
+        "text": "With the triumph of the Cuban Revolution in 1959 he was named director of the Instituto del Cine."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [
+      {
+        "id": 18,
+        "title": "Guillermo Cabrera Infante",
+        "text": "Starting in 1950, he studied journalism at the University of Havana."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Guillaume Apollinaire",
+          "nationality",
+          "?n1"
+        ],
+        [
+          "r2",
+          "Guillermo Cabrera Infante",
+          "nationality",
+          "?n2"
+        ]
+      ],
+      "paths": [
+        [
+          "r1"
+        ],
+        [
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_5542",
+    "question": "The W. H. Shipman House is in what Hawaii county?",
+    "gold": [
+      "Hawaii County"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Hawaii County",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Hawaii County",
+          "Hawaii County",
+          "Hawaii County"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/HotpotQA_dev_5542.json",
+        "log_sha256": "62bbf6c735f14ef9707e3cdd8596522428fd9504d075157e3d7c2ec9b63acf01"
+      },
+      "norelation": {
+        "prediction": "Hawaiʻi County",
+        "em": 0.0,
+        "f1": 0.5,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_EVIDENCE",
+        "judges": [
+          "Hawaii County",
+          "Hawaiʻi County.",
+          "Hawaiʻi County"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/HotpotQA_dev_5542.json",
+        "log_sha256": "a6a5138208d70f2a60fd4575cec4bd6465fb91b4d519e28c8a8a23bde55fa7ad"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 2,
+        "title": "W. H. Shipman House",
+        "text": "The Hilo house was listed on the state register of historic places on December 5, 1973 as site 10-35-7405, and the National Register of Historic Places listings on the island of Hawaii on June 23, 1978 as site 78001013."
+      },
+      {
+        "id": 10,
+        "title": "W. H. Shipman House",
+        "text": "Shipman House is a historic home used by William Herbert Shipman."
+      },
+      {
+        "id": 17,
+        "title": "W. H. Shipman House",
+        "text": "It is located at 141 Kaiulani Street, named for Princess Kaiulani, the last crown princess of the Kingdom and Liliuokalani's niece."
+      },
+      {
+        "id": 28,
+        "title": "William Herbert Shipman",
+        "text": "Shipman House in Hilo, Hawaii."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 24,
+        "title": "William Herbert Shipman",
+        "text": "William Herbert Shipman William Herbert Shipman (1854–1943) was a wealthy businessman on the island of Hawaii."
+      }
+    ],
+    "norelation_only": [],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "W. H. Shipman House",
+          "located in",
+          "?county"
+        ]
+      ],
+      "paths": [
+        [
+          "r1"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_3659",
+    "question": "Near what ocean does the highway carried by the Long-Allen bridge terminate near?",
+    "gold": [
+      "the Atlantic Ocean"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Atlantic Ocean",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 4,
+        "retrieval_count": 4,
+        "stop": "MAX_CONTROL_CALLS",
+        "judges": [
+          "the Gulf of Mexico.",
+          "Atlantic Ocean",
+          "Atlantic Ocean"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/HotpotQA_dev_3659.json",
+        "log_sha256": "e6d21784f16cf89f53e7d60ffe6d34e22e7392c11d1ed1df22efc835e7002730"
+      },
+      "norelation": {
+        "prediction": "The Gulf of Mexico",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 4,
+        "retrieval_count": 3,
+        "stop": "MAX_CONTROL_CALLS",
+        "judges": [
+          "The Gulf of Mexico.",
+          "The Gulf of Mexico.",
+          "The Gulf of Mexico."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/HotpotQA_dev_3659.json",
+        "log_sha256": "b62c1be80c1f32809c93c796f44693174ce74b19a6a39b10723eb05c4767761f"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 17,
+        "title": "Huey P. Long Bridge (Baton Rouge)",
+        "text": "Allen Bridge is a truss cantilever bridge over the Mississippi River carrying US 190 (Airline Highway) and one rail line between East Baton Rouge Parish, Louisiana and West Baton Rouge Parish, Louisiana."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 44,
+        "title": "Airline Highway",
+        "text": "Highway 190 from Baton Rouge west over the Mississippi River on the Huey P."
+      },
+      {
+        "id": 45,
+        "title": "Airline Highway",
+        "text": "Long Bridge."
+      },
+      {
+        "id": 46,
+        "title": "Airline Highway",
+        "text": "US 190 continues west towards Opelousas on an extension built at roughly the same time."
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 48,
+        "title": "U.S. Route 190",
+        "text": "The highway's eastern terminus is in the bayous near Slidell, at an intersection with US 90."
+      },
+      {
+        "id": 51,
+        "title": "U.S. Route 190",
+        "text": "The western terminus was in Baton Rouge, Louisiana, meeting US 71 at the Baton Rouge–Port Allen ferry across the Mississippi River."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Long-Allen bridge",
+          "carries",
+          "?h"
+        ],
+        [
+          "r2",
+          "?h",
+          "terminates near",
+          "?o"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_6052",
+    "question": "What type of fruit is a bullace?",
+    "gold": [
+      "Plum.",
+      "PLUM",
+      "Charles Plumier",
+      "Plumier, Charles"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "A variety of plum",
+        "em": 0.0,
+        "f1": 0.5,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "A bullace is a variety of plum.",
+          "A bullace is a variety of plum.",
+          "A variety of plum."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/TriviaQA_dev_6052.json",
+        "log_sha256": "5ed2f960e49f11b0931d4429175bff9ab93238e974a6ace3cbaf517a07418d4d"
+      },
+      "norelation": {
+        "prediction": "A bullace is a variety of plum",
+        "em": 0.0,
+        "f1": 0.33333333333333337,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "A bullace is a type of plum.",
+          "A bullace is a type of plum.",
+          "A bullace is a variety of plum."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/TriviaQA_dev_6052.json",
+        "log_sha256": "54e405173a1a2c807e40ce82c23d44a335bab49a54f2b42b0c2b9f1aaee18936"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 1,
+        "title": "Bullace",
+        "text": "Bullace The bullace is a variety of plum."
+      },
+      {
+        "id": 2,
+        "title": "Bullace",
+        "text": "It bears edible fruit similar to those of the damson, and like the damson is considered to be a strain of the \"\"insititia\"\" subspecies of \"\"Prunus domestica\"\"."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [
+      {
+        "id": 3,
+        "title": "Bullace",
+        "text": "Although the term has regionally been applied to several different kinds of \"\"wild plum\"\" found in the United Kingdom, it is usually taken to refer to varieties with a spherical shape, as opposed to the oval damsons."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 2,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Bullace",
+          "type of fruit",
+          "?t"
+        ]
+      ],
+      "paths": [
+        [
+          "r1"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_3498",
+    "question": "All or part of Eritrea, Somaliland, Tientsin, Libya, the Dodecanese Islands, Ethiopia and Albania were ruled by what country in 1942?",
+    "gold": [
+      "Environment of Italy",
+      "Italiën",
+      "Subdivisions of Italy",
+      "Republic of Italy",
+      "ItalY",
+      "ISO 3166-1:IT",
+      "Etymology of Italy",
+      "Itali",
+      "Pollution in Italy",
+      "Administrative divisions of Italy",
+      "Austrian Empire (Italy)",
+      "Italija",
+      "Italie",
+      "Italia",
+      "Italian Republic",
+      "Second Italian Republic",
+      "Italy",
+      "Italio",
+      "Repubblica Italiana",
+      "Itàlia",
+      "The Italian republic"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Kingdom of Italy",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Italy",
+          "Kingdom of Italy",
+          "Kingdom of Italy."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/TriviaQA_dev_3498.json",
+        "log_sha256": "8118edd2febbec804dff6499cee55377bd51ce011db1640a535c676bc587d950"
+      },
+      "norelation": {
+        "prediction": "Italy",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Italy",
+          "Italy",
+          "Italy"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/TriviaQA_dev_3498.json",
+        "log_sha256": "6d4f322f25aaac96dea0a784c72c2e1bee553b00ce69082433101f0d5baca460"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 2,
+        "title": "Kingdom of Italy",
+        "text": "These included Eritrea, Italian Somaliland, Libya, Ethiopia (occupied by Italy from 1936 to 1941), Albania, British Somaliland, Greece (occupied in World War II), Tunisia, Croatia (Italian and German client state in World War II), Kosovo (occupied in World War II), Montenegro (occupied in World War II) and a 46-hectare concession from China in Tientsin (see Italian concession in Tianjin)."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 1,
+        "title": "Kingdom of Italy",
+        "text": "end of World War II through colonies, protectorates, military occupations and puppet states."
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 8,
+        "title": "Italian Empire",
+        "text": "In Albania, Yugoslavia, the Dodecanese, and other territories still held by the Italians, German military forces successfully attacked their former Italian allies and ended Italy's rule."
+      },
+      {
+        "id": 10,
+        "title": "Italian Empire",
+        "text": "In China, the Imperial Japanese Army occupied Italy's concession in Tientsin after getting news of the armistice."
+      },
+      {
+        "id": 13,
+        "title": "East African Campaign (World War II)",
+        "text": "In January 1942, with the final official surrender of the Italians, the British, under American pressure, signed an interim Anglo-Ethiopian Agreement with Selassie, acknowledging Ethiopian sovereignty."
+      },
+      {
+        "id": 15,
+        "title": "East African Campaign (World War II)",
+        "text": "Eritrea was placed under British military administration for the duration and in 1950, it became part of Ethiopia."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "?c",
+          "ruled",
+          "Eritrea"
+        ],
+        [
+          "r2",
+          "?c",
+          "ruled",
+          "Somaliland"
+        ],
+        [
+          "r3",
+          "?c",
+          "ruled",
+          "Tientsin"
+        ],
+        [
+          "r4",
+          "?c",
+          "ruled",
+          "Libya"
+        ],
+        [
+          "r5",
+          "?c",
+          "ruled",
+          "Dodecanese Islands"
+        ],
+        [
+          "r6",
+          "?c",
+          "ruled",
+          "Albania"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_1167",
+    "question": "Which religion calls outsiders ‘The English’?",
+    "gold": [
+      "Amish",
+      "Amish cuisine",
+      "The Ahmish",
+      "Amisch",
+      "The Amish",
+      "Amish Church",
+      "Amish Christian",
+      "Amish faith",
+      "Amische",
+      "Amish country",
+      "Ahmish",
+      "Omish",
+      "Amish food",
+      "Amish people",
+      "Amish church",
+      "Christian - Amish"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "The Amish, an Anabaptist Christian community, call outsiders \"the English.\"",
+        "em": 0.0,
+        "f1": 0.4444444444444445,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_EVIDENCE",
+        "judges": [
+          "The Amish (an Anabaptist Christian community) refer to outsiders as “the English.”",
+          "The Amish, an Anabaptist Christian community, call outsiders “the English.”",
+          "The Amish, an Anabaptist Christian community, call outsiders \"the English.\""
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/TriviaQA_dev_1167.json",
+        "log_sha256": "522e2283a9f3cd5606889dae635f5e3c575fdc3902cca16a9d8d0f4ac8839148"
+      },
+      "norelation": {
+        "prediction": "The Amish, an Anabaptist Christian community, call outsiders “the English.”",
+        "em": 0.0,
+        "f1": 0.4,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_EVIDENCE",
+        "judges": [
+          "The Amish (an Anabaptist Christian community) refer to outsiders as “the English.”",
+          "The Amish, an Anabaptist Christian community, call outsiders “the English.”",
+          "The Amish, an Anabaptist Christian community, call outsiders “the English.”"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/TriviaQA_dev_1167.json",
+        "log_sha256": "03733ac834c1c83f129624c7a62bb36707470558510ccd3e47ccc6f1418bdc12"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 1,
+        "title": "English people",
+        "text": "MORI on behalf of The Catholic Agency For Overseas Development found the population of England and Wales to be 47.0% affiliated with the Church of England, which is also the state church, 9.6% with the Roman Catholic Church and 8.7% were other Christians, mainly Free church Protestants and Eastern Orthodox Christians."
+      },
+      {
+        "id": 5,
+        "title": "English people",
+        "text": "The first people to be called 'English' were the Anglo-Saxons, a group of closely related Germanic tribes that began migrating to eastern and southern Great Britain, from southern Denmark and northern Germany, in the 5th century AD, after the Romans had withdrawn from Britain."
+      },
+      {
+        "id": 6,
+        "title": "English people",
+        "text": "The Anglo-Saxons gave their name to England (\"\"Engla land\"\", meaning \"\"Land of the Angles\"\") and to the English."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 2,
+        "title": "English people",
+        "text": "4.8% were Muslim, 3.4% were members of other religions, 5.3% were Agnostics, 6.8% were Atheists and 15.0% were not sure about their religious affiliation or refused to answer to the question."
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 12,
+        "title": "English people",
+        "text": "The established religion of the realm is the Church"
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "?religion",
+          "calls_outsiders",
+          "The English"
+        ]
+      ],
+      "paths": [
+        [
+          "r1"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_5801",
+    "question": "Give a year in the life of Flemish artist Anthony Van Dyck?",
+    "gold": [
+      "1599 - 1641"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "1599",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "1632",
+          "1632",
+          "1599"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/TriviaQA_dev_5801.json",
+        "log_sha256": "02453d591aeb2d512297229a923c22e301dcba05ce632ebf4cb59bcc9d68ee5a"
+      },
+      "norelation": {
+        "prediction": "1632",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "1632",
+          "1632",
+          "1632"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/TriviaQA_dev_5801.json",
+        "log_sha256": "3b015b10e1997343b75a7d75c5112ad06b120933ad944c699fd4e6a95891ff68"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 1,
+        "title": "Anthony van Dyck",
+        "text": "Anthony van Dyck Sir Anthony van Dyck (, many variant spellings; 22 March 1599 – 9 December 1641) was a Flemish Baroque artist who became the leading court painter in England after success in the Southern Netherlands and Italy."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 3,
+        "title": "Anthony van Dyck",
+        "text": "In his late teens he was already enjoying success as an independent painter, becoming a master in the Antwerp guild in 1618."
+      }
+    ],
+    "norelation_only": [],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 2,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Anthony Van Dyck",
+          "life year",
+          "?y"
+        ]
+      ],
+      "paths": [
+        [
+          "r1"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_5758",
+    "question": "In which war were the battles of Blenheim and Ramillies fought?",
+    "gold": [
+      "Head of State of Spain",
+      "Spanish monarchs",
+      "Kings of Spain",
+      "Spanish royalty",
+      "List of Spanish Monarchs",
+      "List of Spanish kings",
+      "List of spanish kings",
+      "List of Kings of Spain",
+      "Royal House of Spain",
+      "List of kings of Spain",
+      "Queen of Spain",
+      "Kings of spain",
+      "List of monarchs of Spain",
+      "Monarchs of Spain",
+      "President of the Executive Power",
+      "Heads of State of Spain",
+      "List of heads of state of Spain",
+      "Yo El Rey",
+      "Spanish Succession"
+    ],
+    "score_changed": false,
+    "methods": {
+      "nogate": {
+        "prediction": "The War of the Spanish Succession",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "the War of the Spanish Succession.",
+          "the War of the Spanish Succession.",
+          "The War of the Spanish Succession."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/TriviaQA_dev_5758.json",
+        "log_sha256": "a00fde05e7052bc6121db98a09a1a116afef22a3a91eddab44fea855795e1064"
+      },
+      "norelation": {
+        "prediction": "the War of the Spanish Succession",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "the War of the Spanish Succession.",
+          "the War of the Spanish Succession.",
+          "the War of the Spanish Succession."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/TriviaQA_dev_5758.json",
+        "log_sha256": "7c89a2c47bff2053e6866a7cf72ab61d6a749c0e3521249fbe05abfca21e0a8f"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 3,
+        "title": "History of France",
+        "text": "They inflicted a few resounding defeats on the French army; the Battle of Blenheim in 1704 was the first major land battle lost by France since its victory at Rocroi in 1643."
+      },
+      {
+        "id": 6,
+        "title": "Battle of Ramillies",
+        "text": "Battle of Ramillies The Battle of Ramillies (), fought on 23 May 1706, was a battle of the War of the Spanish Succession."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 14,
+        "title": "Blenheim order of battle",
+        "text": "Blenheim order of battle The following units and commanders fought in the Battle of Blenheim during the War of the Spanish Succession on August 13, 1704."
+      },
+      {
+        "id": 16,
+        "title": "Blenheim order of battle",
+        "text": "Marquis de Rosel Field Marshal Johann Baptist, Count d'Arco Blenheim order of battle The following units and commanders fought in the Battle of Blenheim during the War of the Spanish Succession on August 13, 1704."
+      },
+      {
+        "id": 20,
+        "title": "Battle of Blenheim",
+        "text": "Battle of Blenheim The Battle of Blenheim (German: \"\"Zweite Schlacht bei Höchstädt\"\"; French \"\"Bataille de Höchstädt\"\"), fought on"
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 4,
+        "title": "History of France",
+        "text": "Yet, the extremely bloody battles of Ramillies (1706) and Malplaquet (1709) proved to be Pyrrhic victories for the allies, as they had lost too many men to continue the war."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": null
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_6929",
+    "question": "Politics. Who was the Russian President after Yuri Andropov and before Mikhail Gorbachev?",
+    "gold": [
+      "Constantin Chernenko",
+      "Konstantin Chernenko",
+      "Konstantin Černenko",
+      "Konstantin Ustinovich Chernenko",
+      "Konstatin Ustinovic Cernenko",
+      "Constantine Chernenko",
+      "Konstantin Ustinovič Černenko",
+      "Konstatin Cernenko",
+      "Константи́н Усти́нович Черне́нко",
+      "KONSTANTIN CHERNENKO"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Konstantin Chernenko (as Soviet General Secretary; no \"Russian President\" existed at that time)",
+        "em": 0.0,
+        "f1": 0.2666666666666667,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Konstantin Chernenko",
+          "Konstantin Chernenko",
+          "Konstantin Chernenko (as Soviet General Secretary; no \"Russian President\" existed at that time)."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/TriviaQA_dev_6929.json",
+        "log_sha256": "16bccac0523425066be79f816cd3c66968898aa15cdf2eea98bac4b6117de62d"
+      },
+      "norelation": {
+        "prediction": "Konstantin Chernenko",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Konstantin Chernenko",
+          "Konstantin Chernenko",
+          "Konstantin Chernenko"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/TriviaQA_dev_6929.json",
+        "log_sha256": "522ec8b00bb77ab72f4a2c3a193f1b04e23ec4d77e735ae88ffdec8a14beb2cd"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 10,
+        "title": "President of the Soviet Union",
+        "text": "Starting with Leonid Brezhnev in 1977, the last four General Secretaries—Brezhnev, Yuri Andropov, Konstantin Chernenko and Gorbachev—simultaneously served as \"\"de jure\"\" head of state during their time in office."
+      },
+      {
+        "id": 27,
+        "title": "Konstantin Chernenko",
+        "text": "At the Central Committee plenary session on 13 February 1984, four days after Andropov's death, the Chairman of the Council of Ministers, Premier, and Politburo member Nikolai Tikhonov moved that Chernenko be elected general secretary, and the Committee duly voted him in."
+      },
+      {
+        "id": 2,
+        "title": "Mikhail Gorbachev",
+        "text": "He was the eighth and last leader of the Soviet Union, having been General Secretary of the governing Communist Party of the Soviet Union from 1985 until 1991."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [
+      {
+        "id": 18,
+        "title": "Konstantin Chernenko",
+        "text": "Yuri Andropov died in February 1984, after just 15 months in office."
+      },
+      {
+        "id": 19,
+        "title": "Konstantin Chernenko",
+        "text": "Chernenko was then elected to replace Andropov even though Andropov himself stated he wanted Gorbachev to succeed him."
+      },
+      {
+        "id": 26,
+        "title": "Grigory Romanov",
+        "text": "In 1985, he was considered Mikhail Gorbachev's main rival in the succession struggle after the death of Konstantin Chernenko in March 1985, the third Soviet leader to die in just a few short years."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Yuri Andropov",
+          "successor",
+          "?p"
+        ],
+        [
+          "r2",
+          "?p",
+          "predecessor",
+          "Mikhail Gorbachev"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_3494",
+    "question": "What condition, often painful especially when standing or walking, is most common in the legs, because of higher blood pressure there when standing?",
+    "gold": [
+      "Sublingual varicosities",
+      "Varicose Veins",
+      "Palmar varices",
+      "Abdominal due to portal hypertension varicosities",
+      "Varicose",
+      "Venous reflux",
+      "Varicose veins",
+      "Varixes",
+      "Varicose veins of leg in pregnancy",
+      "Varocities",
+      "Antivaricose",
+      "Vericose veins",
+      "Varicosities",
+      "Varicose vein",
+      "Sublingual varicosis",
+      "Vericose vein"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Varicose veins",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 4,
+        "retrieval_count": 4,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Varicose veins.",
+          "Varicose veins.",
+          "Varicose veins."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/TriviaQA_dev_3494.json",
+        "log_sha256": "30f8c7d04e5f5ebb7ecb2388c3bf66c14d43cdd2aa124e4c4664b6c1c71215e0"
+      },
+      "norelation": {
+        "prediction": "Chronic venous insufficiency",
+        "em": 0.0,
+        "f1": 0.4,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "Claudication.",
+          "chronic venous insufficiency",
+          "Chronic venous insufficiency"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/TriviaQA_dev_3494.json",
+        "log_sha256": "3967f34514e3cfc165db905b1dfff63e29445bc16ae26bd2961576e4d1f1d292"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 13,
+        "title": "Long-term complications of standing",
+        "text": "Prolonged standing increases the risk for hospitalization from varicose veins."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 32,
+        "title": "Varicose veins",
+        "text": "Varicose veins Varicose veins are veins that have become enlarged and twisted."
+      },
+      {
+        "id": 33,
+        "title": "Varicose veins",
+        "text": "The term commonly refers to the veins on the leg, although varicose veins can occur elsewhere."
+      },
+      {
+        "id": 38,
+        "title": "Varicose veins",
+        "text": "Varicose veins are most common in the"
+      },
+      {
+        "id": 44,
+        "title": "Varicose veins",
+        "text": "superficial veins of the legs, subject to high pressure when standing."
+      },
+      {
+        "id": 45,
+        "title": "Varicose veins",
+        "text": "Besides being a cosmetic problem, varicose veins can be painful, especially when standing."
+      },
+      {
+        "id": 43,
+        "title": "Varicose veins",
+        "text": "It has been seen in smokers, those who have chronic constipation and in people with occupations which necessitate long periods of standing such as lecturers, nurses, conductors (musical and bus), stage actors, umpires (cricket, javelin, etc.),"
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 26,
+        "title": "Claudication",
+        "text": "Claudication Claudication is a medical term usually referring to impairment in walking, or pain, discomfort, numbness, or tiredness in the legs that occurs during walking or standing and is relieved by rest."
+      },
+      {
+        "id": 28,
+        "title": "Claudication",
+        "text": "Claudication is most common in the calves but it can also affect the feet, thighs, hips, buttocks, or arms."
+      },
+      {
+        "id": 18,
+        "title": "Claudication",
+        "text": "Intermittent vascular (or arterial) claudication (Latin: \"\"claudicatio intermittens\"\") most often refers to cramping pains in the buttock or leg muscles, especially the calves."
+      },
+      {
+        "id": 19,
+        "title": "Claudication",
+        "text": "It is caused by poor circulation of the blood to the affected area, called peripheral arterial disease."
+      },
+      {
+        "id": 12,
+        "title": "Long-term complications of standing",
+        "text": "Varicose veins have also been associated with chronic heart and circulatory disorders and hypertension as well as complications related to pregnancy."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": null
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_3357",
+    "question": "\"\"\"The Unsinkable Seven\"\" is a nickname given to the only competitors to finish what rally, in both 1963 and 1968?\"",
+    "gold": [
+      "Safari rally",
+      "Safari Rally",
+      "Sameer Safari Rally Kenya",
+      "Kenya Safari Rally",
+      "East African Safari Rally",
+      "Safari Rally Kenya"
+    ],
+    "score_changed": false,
+    "methods": {
+      "nogate": {
+        "prediction": "the East African Safari Rally",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "The East African Safari Rally.",
+          "the East African Safari Rally",
+          "the East African Safari Rally."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/TriviaQA_dev_3357.json",
+        "log_sha256": "0dca12d0cb08f837decb2df2218d2954279ee05c473a252814224b72851f8a3f"
+      },
+      "norelation": {
+        "prediction": "The East African Safari Rally",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "The East African Safari Rally.",
+          "The East African Safari Rally.",
+          "The East African Safari Rally."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/TriviaQA_dev_3357.json",
+        "log_sha256": "68de71c80da939c373d6b1125f315e3bbdfdc14ef574c05ac2412d7b372f4203"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 7,
+        "title": "Unsinkable Seven",
+        "text": "The \"\"Unsinkable Seven\"\" nickname was awarded on two occasions, in 1963 and 1968, when a number of mishaps were caused by heavy rainfall, both before and during the rally."
+      },
+      {
+        "id": 12,
+        "title": "Unsinkable Seven",
+        "text": "Unsinkable Seven Unsinkable Seven was a nickname given to the seven drivers and co-drivers who managed to survive to finish the notoriously difficult East African Safari Rally that began and ended in Kenya, in the unusually difficult rallies of 1963 and 1968."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [
+      {
+        "id": 3,
+        "title": "Unsinkable Seven",
+        "text": "At that rate of those who finished, only 8% completed the rally, matching the 1963 record for the highest attrition rate of finishers."
+      },
+      {
+        "id": 9,
+        "title": "Unsinkable Seven",
+        "text": "So only 8% finished, making it the lowest rate ever."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Unsinkable Seven",
+          "nickname_for",
+          "?r"
+        ],
+        [
+          "r2",
+          "?r",
+          "finish_years",
+          "1963 and 1968"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_4622",
+    "question": "In Australia what is nicknamed the Coathanger?",
+    "gold": [
+      "BridgeClimb",
+      "The sydney harbour bridge",
+      "Sydney Harbor Bridge",
+      "Sydney Harbour Bridge",
+      "Sydney harbour bridge",
+      "Sydney Bridge",
+      "Sydney bridge"
+    ],
+    "score_changed": false,
+    "methods": {
+      "nogate": {
+        "prediction": "The Sydney Harbour Bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "The Sydney Harbour Bridge.",
+          "the Sydney Harbour Bridge.",
+          "The Sydney Harbour Bridge."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/TriviaQA_dev_4622.json",
+        "log_sha256": "06d4605fcf2f3fd4639053acfa56be71dfe03881a2847a85ba547fbe9d20aae6"
+      },
+      "norelation": {
+        "prediction": "the Sydney Harbour Bridge",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "the Sydney Harbour Bridge.",
+          "The Sydney Harbour Bridge.",
+          "the Sydney Harbour Bridge."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/TriviaQA_dev_4622.json",
+        "log_sha256": "73363e1ecc0e10e968a22e6f5d20a1831ef183b4f502fbe284d6aa21f86bf303"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 1,
+        "title": "Sydney Harbour Bridge",
+        "text": "Sydney Harbour Bridge The Sydney Harbour Bridge is a heritage-listed steel through arch bridge across Sydney Harbour that carries rail, vehicular, bicycle, and pedestrian traffic between the Sydney central business district (CBD) and the North Shore."
+      },
+      {
+        "id": 3,
+        "title": "Sydney Harbour Bridge",
+        "text": "The bridge is nicknamed \"\"The Coathanger\"\" because of its arch-based design."
+      },
+      {
+        "id": 12,
+        "title": "Sydney Harbour Bridge",
+        "text": "The bridge is nicknamed \"\"The Coathanger\"\" because of its arch-based design."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "?x",
+          "nickname",
+          "The Coathanger"
+        ],
+        [
+          "r2",
+          "?x",
+          "located_in",
+          "Australia"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_6532",
+    "question": "What popular condiment in which egg yolk is the chief emulsifier originates from it being called as the 'sauce of Mahon'?",
+    "gold": [
+      "Mayoneise",
+      "Nayonaise",
+      "Mayonaisse",
+      "Maonesa",
+      "Papas mayo",
+      "Vegenaise",
+      "Mayonnaise",
+      "Salsa mahonesa",
+      "Myonnaise",
+      "Spicy mayo"
+    ],
+    "score_changed": false,
+    "methods": {
+      "nogate": {
+        "prediction": "Mayonnaise",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Mayonnaise.",
+          "Mayonnaise.",
+          "Mayonnaise"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/TriviaQA_dev_6532.json",
+        "log_sha256": "582d2b90aaa994f2cd1dea34fce143274fde18ad443f251e2a91e01ed2fcb42e"
+      },
+      "norelation": {
+        "prediction": "mayonnaise",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "mayonnaise",
+          "mayonnaise",
+          "mayonnaise"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/TriviaQA_dev_6532.json",
+        "log_sha256": "fdf22a07a8bc5f85fc4ec1b3044124076d45b61064b68977a9aa0dfb84bb6f43"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 12,
+        "title": "Mayonnaise",
+        "text": "Mayonnaise Mayonnaise (, , also ), informally mayo (), is a thick cold sauce or dressing usually used in sandwiches and composed salads."
+      },
+      {
+        "id": 13,
+        "title": "Mayonnaise",
+        "text": "It is a stable emulsion of oil, egg yolk, and acid, either vinegar or lemon juice."
+      },
+      {
+        "id": 15,
+        "title": "Mayonnaise",
+        "text": "The proteins and lecithin in the egg yolk serve as emulsifiers in mayonnaise (and hollandaise sauce)."
+      },
+      {
+        "id": 20,
+        "title": "Mayonnaise",
+        "text": "A common theory is that it is named for Port Mahon in Menorca, in honor of the 3rd Duke of Richelieu's victory over the British in 1756, and in fact the name \"\"mahonnaise\"\" is used by some authors."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [
+      {
+        "id": 21,
+        "title": "Mayonnaise",
+        "text": "But the name is only attested long after that event."
+      },
+      {
+        "id": 23,
+        "title": "Mayonnaise",
+        "text": "known as \"\"salsa mahonesa\"\" in Spanish, but that spelling is only attested later."
+      },
+      {
+        "id": 24,
+        "title": "Mayonnaise",
+        "text": "Grimod de La Reynière rejected the name \"\"mayonnaise\"\" because the word \"\"is not French\"\"; he rejected \"\"mahonnaise\"\" because Port Mahon \"\"is not known for good food\"\", and thus he preferred \"\"bayonnaise\"\", after the city of Bayonne, which \"\"has many innovative gourmands and ..."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "?c",
+          "origin_name",
+          "sauce of Mahon"
+        ],
+        [
+          "r2",
+          "?c",
+          "chief_emulsifier",
+          "egg yolk"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_2674",
+    "question": "Sage, thyme, rosemary, and marjoram are members of the plant genus?",
+    "gold": [
+      "Mint (plant)",
+      "Mint (botany)",
+      "The Mint",
+      "Mint",
+      "The Mint (disambiguation)",
+      "Mint (disambiguation)",
+      "Mint (herb)",
+      ".mint",
+      "MINT",
+      "Mint plant"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "No single genus contains all four; they belong to different genera within the family Lamiaceae (mint family)",
+        "em": 0.0,
+        "f1": 0.11764705882352941,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "There is no single genus that contains sage, thyme, rosemary, and marjoram; they belong to different genera within the family Lamiaceae.",
+          "No single genus contains all four; they belong to different genera within the family Lamiaceae (mint family).",
+          "No single genus contains all four; they belong to different genera within the family Lamiaceae (mint family)."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/TriviaQA_dev_2674.json",
+        "log_sha256": "7b531f7e94dd4913bfa433c6a19efa6fb28a88a6f302047636703170976c2bad"
+      },
+      "norelation": {
+        "prediction": "They are not all members of a single plant genus; they belong to different genera within the mint family, Lamiaceae",
+        "em": 0.0,
+        "f1": 0.19999999999999998,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "There is no single genus that contains sage, thyme, rosemary, and marjoram; they belong to different genera within the family Lamiaceae.",
+          "They are not all members of a single plant genus; they belong to different genera within the mint family, Lamiaceae.",
+          "They are not all members of a single plant genus; they belong to different genera within the mint family, Lamiaceae."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/TriviaQA_dev_2674.json",
+        "log_sha256": "da2070e4d0b4aa665aefbaa7856a707d00a9a192b5c1d4a00942be0e6178390f"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 1,
+        "title": "Rosmarinic acid",
+        "text": "as culinary herbs such as \"\"Ocimum basilicum\"\" (basil), \"\"Ocimum tenuiflorum\"\" (holy basil), \"\"Melissa officinalis\"\" (lemon balm), \"\"Rosmarinus officinalis\"\" (rosemary), \"\"Origanum majorana\"\" (marjoram), \"\"Salvia officinalis\"\" (sage), thyme and peppermint or in plants with medicinal properties such as common self-heal (\"\"Prunella vulgaris\"\") or species in the genus \"\"Stachys\"\"."
+      },
+      {
+        "id": 8,
+        "title": "Lamiaceae",
+        "text": "Lamiaceae The Lamiaceae () or Labiatae are a family of flowering plants commonly known as the mint or deadnettle family."
+      },
+      {
+        "id": 9,
+        "title": "Lamiaceae",
+        "text": "Many of the plants are aromatic in all parts and include widely used culinary herbs, such as basil, mint, rosemary, sage, savory, marjoram, oregano, hyssop, thyme, lavender, and perilla."
+      },
+      {
+        "id": 13,
+        "title": "Rosemary",
+        "text": "It is a member of the mint family Lamiaceae, which includes many other herbs."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 17,
+        "title": "Rosemary",
+        "text": "\"\"Rosmarinus officinalis\"\" is one of 2–4 species in the genus \"\"Rosmarinus\"\"."
+      }
+    ],
+    "norelation_only": [],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "sage",
+          "genus",
+          "?g"
+        ],
+        [
+          "r2",
+          "thyme",
+          "genus",
+          "?g"
+        ],
+        [
+          "r3",
+          "rosemary",
+          "genus",
+          "?g"
+        ],
+        [
+          "r4",
+          "marjoram",
+          "genus",
+          "?g"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2",
+          "r3",
+          "r4"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_7517",
+    "question": "Which town is the administrative centre of South Yorkshire?",
+    "gold": [
+      "Barnsley",
+      "County Borough of Barnsley",
+      "Barnsley, England",
+      "Cawthorne church of england voluntary controlled primary school",
+      "Cawthorne Church of England Voluntary Controlled Primary School",
+      "Burton Road Primary School",
+      "Brierley church of england voluntary controlled primary school",
+      "Barnsley, South Yorkshire",
+      "Athersley South Primary School",
+      "Athersley North Primary School",
+      "Birdwell Primary School",
+      "Barugh Green Primary School",
+      "Birkwood Primary School"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Sheffield",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Barnsley",
+          "Sheffield",
+          "Sheffield"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/TriviaQA_dev_7517.json",
+        "log_sha256": "3eb66f91bc576dce7b5ef6c3d36ec8146ebfa8fb0eeda7e4afe8bef6c5010f24"
+      },
+      "norelation": {
+        "prediction": "Barnsley",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "Barnsley",
+          "Barnsley",
+          "Barnsley"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/TriviaQA_dev_7517.json",
+        "log_sha256": "a3a73dd9617a415e5ef1faaae09ef6149e79e06bd66ca17d474ec2df71033490"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 13,
+        "title": "South Yorkshire",
+        "text": "South Yorkshire South Yorkshire is a metropolitan county in England."
+      },
+      {
+        "id": 15,
+        "title": "South Yorkshire",
+        "text": "It has an area of and consists of four metropolitan boroughs, Barnsley, Doncaster, Rotherham and Sheffield."
+      },
+      {
+        "id": 16,
+        "title": "South Yorkshire",
+        "text": "South Yorkshire was created on 1 April 1974 as a result of the Local Government Act 1972.Its largest settlement is Sheffield."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [
+      {
+        "id": 25,
+        "title": "South Yorkshire",
+        "text": "Although the county council was abolished, South Yorkshire remains a metropolitan and ceremonial county with a Lord Lieutenant of South Yorkshire and a High Sheriff."
+      },
+      {
+        "id": 32,
+        "title": "Barnsley",
+        "text": "Barnsley is surrounded by several smaller settlements which together form the Metropolitan Borough of Barnsley, of which Barnsley is the largest and its administrative centre."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "South Yorkshire",
+          "administrative centre",
+          "?t"
+        ]
+      ],
+      "paths": [
+        [
+          "r1"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_2364",
+    "question": "The fixing of what to bridges and street furniture by courting couples became a nuisance craze for authorities in Italy (spreading elsewhere), prompted by Frederico Moccia's 2006 novel I Want You?",
+    "gold": [
+      "Padlock",
+      "D-Lock",
+      "Padlocks"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "love padlocks",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "love padlocks",
+          "love padlocks",
+          "love padlocks"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/TriviaQA_dev_2364.json",
+        "log_sha256": "c2ab2211eb2b15665c27d655151c2b5d314c0fb4033b0dfd05255e049834c50b"
+      },
+      "norelation": {
+        "prediction": "love padlocks (love locks)",
+        "em": 0.0,
+        "f1": 0.4,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "love locks",
+          "love padlocks",
+          "love padlocks (love locks)"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/TriviaQA_dev_2364.json",
+        "log_sha256": "6669c8dcb50c824d0f924b934b6653b79c3056785e80f97c53fd7a273210fc6f"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 2,
+        "title": "Ponte Milvio",
+        "text": "Following the release of the popular book and movie \"\"I Want You\"\" (\"\"Ho voglia di te\"\" 2006) by author Federico Moccia, couples started - as a token of love - to attach padlocks to a lamppost on the bridge."
+      },
+      {
+        "id": 11,
+        "title": "Federico Moccia",
+        "text": "Following his successful book and film \"\"I Want You\"\" many people put love padlocks on Ponte Milvio in Rome and other places around the world."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 7,
+        "title": "Federico Moccia",
+        "text": "In 2006 he published \"\"I want you\"\" (\"\"Ho Voglia di Te\"\"/\"\"Tengo ganas de ti\"\"), sequel to the previous novel, which was so successful that it was decided, again, to adapt it to film."
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 3,
+        "title": "Ponte Milvio",
+        "text": "After attaching the lock, they throw the key behind them into the Tiber."
+      },
+      {
+        "id": 4,
+        "title": "Ponte Milvio",
+        "text": "However, after the lamppost partially collapsed in 2007 because of the weight of the padlocks, all parts of the bridge including its balustrades,"
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": null
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_2657",
+    "question": "Latin 'Libens Volens Potens' means?",
+    "gold": [
+      "Ready Willing Able"
+    ],
+    "score_changed": false,
+    "methods": {
+      "nogate": {
+        "prediction": "“Libens Volens Potens” literally means “willing, wishing, powerful” (or “gladly, willingly, able/powerful”), often understood as “willing and able/powerful”; it is not a standard classical idiom with a single fixed meaning",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "The correct final answer is: “Libens Volens Potens” literally means “willing, wishing, powerful” (or “gladly, willingly, able/powerful”), often understood as “willing and able/powerful.”",
+          "“Libens Volens Potens” literally means “willing, wishing, powerful” (or “gladly, willingly, able/powerful”), often understood as “willing and able/powerful”; it is not a standard classical Latin idiom with a single fixed meaning.",
+          "“Libens Volens Potens” literally means “willing, wishing, powerful” (or “gladly, willingly, able/powerful”), often understood as “willing and able/powerful”; it is not a standard classical idiom with a single fixed meaning."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/TriviaQA_dev_2657.json",
+        "log_sha256": "7bf724db76ed3b86522aec98716de40d76779a5f320bc507c5989062323a8ee7"
+      },
+      "norelation": {
+        "prediction": "“Libens Volens Potens” literally means “willing, wishing, powerful” (or “gladly, willingly, able/powerful”), commonly understood as “willing and able/powerful”; it is not a standard fixed Latin idiom",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "The correct final answer is: “Libens Volens Potens” literally means “willing, wishing, powerful” (or “gladly, willingly, able/powerful”), often understood as “willing and able/powerful.”",
+          "“Libens Volens Potens” literally means “willing, wishing, powerful” (or “gladly, willingly, able/powerful”), commonly understood as “willing and able/powerful.”",
+          "“Libens Volens Potens” literally means “willing, wishing, powerful” (or “gladly, willingly, able/powerful”), commonly understood as “willing and able/powerful”; it is not a standard fixed Latin idiom."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/TriviaQA_dev_2657.json",
+        "log_sha256": "a912ba063818af0603ca4225fbe97c745efc4a22bf343bd7c7d12764704b9c57"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 7,
+        "title": "Nil volentibus arduum",
+        "text": "Nil volentibus arduum Nil volentibus arduum is a Latin expression meaning \"\"nothing is impossible for those willing\"\", and the name of a 17th-century Dutch literary society that tried to bring French literature to the Dutch Republic."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [
+      {
+        "id": 15,
+        "title": "Volens",
+        "text": "Volens In law, volens is a state of mind, referring to voluntary acceptance of a specific risk."
+      },
+      {
+        "id": 16,
+        "title": "Volens",
+        "text": "It is usually pleaded by way of defence, and often employs the legal Latin \"\"volenti non fit injuria\"\"."
+      },
+      {
+        "id": 17,
+        "title": "Volens",
+        "text": "The term \"\"volens\"\" itself is often used in contradistinction to the terms \"\"sciens\"\" (meaning mere knowledge of the risk, without any voluntary assumption of it)."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Libens Volens Potens",
+          "meaning",
+          "?m"
+        ]
+      ],
+      "paths": [
+        [
+          "r1"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_2456",
+    "question": "Sir Patrick Moore, world-leading expert on astronomy for six decades who died in 2012, was technically qualified at what academic level?",
+    "gold": [
+      "Amateur",
+      "Amateurs",
+      "Amatuer",
+      "Amature",
+      "Amateurism"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "He had no earned university degree—he was technically an amateur astronomer, largely self-taught, holding only honorary distinctions rather than a formal academic qualification",
+        "em": 0.0,
+        "f1": 0.0909090909090909,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_EVIDENCE",
+        "judges": [
+          "He had no university degree in astronomy (he was largely self-taught, holding only honorary doctorates).",
+          "He had no formal academic degree in astronomy—he was technically an amateur astronomer (self-taught), holding only honorary doctorates and fellowships rather than earned university qualifications.",
+          "He had no earned university degree—he was technically an amateur astronomer, largely self-taught, holding only honorary distinctions rather than a formal academic qualification."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/TriviaQA_dev_2456.json",
+        "log_sha256": "223d92ca442beadcbd3b5b579769981588396e8c7524a80c5a545cd84bab529a"
+      },
+      "norelation": {
+        "prediction": "He had no university degree or earned academic qualification in astronomy—he was technically an \"amateur astronomer,\" largely self-taught, holding only honorary doctorates/fellowships rather than an earned degree",
+        "em": 0.0,
+        "f1": 0.07692307692307693,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "He was technically an amateur astronomer with no formal academic degree—educated at home by private tutors and largely self-taught.",
+          "He had no formal academic qualification or university degree in astronomy—he was technically an \"amateur astronomer,\" largely self-taught and educated at home by tutors (later holding only honorary doctorates).",
+          "He had no university degree or earned academic qualification in astronomy—he was technically an \"amateur astronomer,\" largely self-taught, holding only honorary doctorates/fellowships rather than an earned degree."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/TriviaQA_dev_2456.json",
+        "log_sha256": "bfe9fad1fbdb974d7e52d02bd20e6053c4a5d6ef25fd9376a545398688f61765"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 3,
+        "title": "Patrick Moore",
+        "text": "Therefore, the list below is not exhaustive: Patrick Moore Sir Patrick Alfred Caldwell-Moore, (4 March 19239 December 2012) was an English amateur astronomer who attained prominent status in that field as a writer, researcher, radio commentator and television presenter."
+      },
+      {
+        "id": 5,
+        "title": "Patrick Moore",
+        "text": "Patrick Moore Sir Patrick Alfred Caldwell-Moore, (4 March 19239 December 2012) was an English amateur astronomer who attained prominent status in that field as a writer, researcher, radio commentator and television presenter."
+      },
+      {
+        "id": 10,
+        "title": "Patrick Moore",
+        "text": "In 2001, he was appointed an Honorary Fellow of the Royal Society (HonFRS), the only amateur astronomer ever to achieve the distinction."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 14,
+        "title": "Patrick Moore",
+        "text": "Moore had a long association with the University of Leicester and its Department of Physics and"
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 25,
+        "title": "Patrick Moore",
+        "text": "His youth was marked by heart problems, which left him in poor health and he was educated at home by private tutors."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Sir Patrick Moore",
+          "academic qualification",
+          "?q"
+        ]
+      ],
+      "paths": [
+        [
+          "r1"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_10020",
+    "question": "Where was the father of Ruth Hanna Mccormick born?",
+    "gold": [
+      "Lisbon, Ohio",
+      "Lisbon"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "New Lisbon, Ohio",
+        "em": 0.0,
+        "f1": 0.8,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "New Lisbon, Ohio.",
+          "New Lisbon, Ohio.",
+          "New Lisbon, Ohio."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/2wiki_dev_10020.json",
+        "log_sha256": "a9b785e94b70e4f5fceb6e9a57a3a4774bd67354a1e0605be394a236b4959d9d"
+      },
+      "norelation": {
+        "prediction": "New Lisbon (now Lisbon), Ohio",
+        "em": 0.0,
+        "f1": 0.5714285714285715,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "New Lisbon (today Lisbon), Ohio.",
+          "New Lisbon (now Lisbon), Ohio",
+          "New Lisbon (now Lisbon), Ohio."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/2wiki_dev_10020.json",
+        "log_sha256": "be0a67d662e14e336c2a7c5378a56e5f7c0744392f16a687d1a304c073294e95"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 2,
+        "title": "Ruth Hanna McCormick",
+        "text": "Ruth Hanna McCormick Simms was the daughter of Senator Mark Hanna and the wife of Senator Joseph Medill McCormick and later of Congressman Albert Gallatin Simms, hence her maiden name, Ruth Hanna, and name upon death, Ruth Hanna McCormick Simms, are also seen in the literature."
+      },
+      {
+        "id": 20,
+        "title": "Mark Hanna",
+        "text": "Marcus Alonzo Hanna was born on September 24, 1837, in New Lisbon (in 1895 renamed Lisbon), Ohio, to Dr."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [
+      {
+        "id": 25,
+        "title": "Mark Hanna",
+        "text": "Hanna was born in New Lisbon (today Lisbon), Ohio, in 1837."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Ruth Hanna McCormick",
+          "father",
+          "?f"
+        ],
+        [
+          "r2",
+          "?f",
+          "birthplace",
+          "?p"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_11700",
+    "question": "Who is the paternal grandfather of Sigismund I, Prince Of Anhalt-Dessau?",
+    "gold": [
+      "Albert II, Prince of Anhalt-Zerbst"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Albert II, Prince of Anhalt-Zerbst",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Albert II, Prince of Anhalt-Zerbst.",
+          "Albert II, Prince of Anhalt-Zerbst.",
+          "Albert II, Prince of Anhalt-Zerbst."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/2wiki_dev_11700.json",
+        "log_sha256": "5812d33f8e31703d35c860745b2b36d250aaddcf4c18f6780851a06c4e7cb45e"
+      },
+      "norelation": {
+        "prediction": "Albert I, Prince of Anhalt-Zerbst",
+        "em": 0.0,
+        "f1": 0.8000000000000002,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Albert I, Prince of Anhalt-Zerbst.",
+          "Albert I, Prince of Anhalt-Zerbst.",
+          "Albert I, Prince of Anhalt-Zerbst."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/2wiki_dev_11700.json",
+        "log_sha256": "b1b5dc8bc4c2d4fd1eda4fbc2e0360b63a559d295adf79769304776be715f2c4"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 6,
+        "title": "Sigismund I, Prince of Anhalt-Dessau",
+        "text": "Sigismund I, Prince of Anhalt-Dessau Sigismund I, Prince of Anhalt-Dessau (died Coswig, 19 January 1405), was a German prince of the House of Ascania and ruler of the principality of Anhalt-Zerbst until 1396, when he became the first ruler of the principality of Anhalt-Dessau."
+      },
+      {
+        "id": 7,
+        "title": "Sigismund I, Prince of Anhalt-Dessau",
+        "text": "He was the eldest son of John II, Prince of Anhalt-Zerbst, by his wife Elisabeth, daughter of John I, Count of Henneberg-Schleusingen."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 13,
+        "title": "John II, Prince of Anhalt-Zerbst",
+        "text": "John II, Prince of Anhalt-Zerbst John II, Prince of Anhalt-Zerbst (died 11 April 1382) was a German prince of the House of Ascania and ruler of the principality of Anhalt-Zerbst."
+      },
+      {
+        "id": 14,
+        "title": "John II, Prince of Anhalt-Zerbst",
+        "text": "He was the youngest son of Albert II, Prince of Anhalt-Zerbst, by his second wife Beatrix, daughter of Rudolf I, Elector of Saxony and Duke of Saxe-Wittemberg."
+      }
+    ],
+    "norelation_only": [],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Sigismund I, Prince of Anhalt-Dessau",
+          "father",
+          "?f"
+        ],
+        [
+          "r2",
+          "?f",
+          "father",
+          "?g"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_9851",
+    "question": "Who is the maternal grandmother of Janusz Aleksander Sanguszko?",
+    "gold": [
+      "Teofila Ludwika Zasławska"
+    ],
+    "score_changed": false,
+    "methods": {
+      "nogate": {
+        "prediction": "Zofia Krasińska",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_EVIDENCE",
+        "judges": [
+          "The document does not provide that information.",
+          "Zofia Krasińska",
+          "Zofia Krasińska"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/2wiki_dev_9851.json",
+        "log_sha256": "55a8e48f4d1ab747ed4887a469fc1e6f5da1daae878d930ee9493cad7f981089"
+      },
+      "norelation": {
+        "prediction": "Zofia Krasińska (Zofia z Krasińskich Duninowa)",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_EVIDENCE",
+        "judges": [
+          "The document does not provide enough information to identify the maternal grandmother of Janusz Aleksander Sanguszko.",
+          "Zofia Krasińska (Zofia z Krasińskich Duninowa).",
+          "Zofia Krasińska (Zofia z Krasińskich Duninowa)."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/2wiki_dev_9851.json",
+        "log_sha256": "adb41ca2082b3d3e0a281559e39c778c78886d4d440544ecf5624bc2468dbe20"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 4,
+        "title": "Janusz Aleksander Sanguszko",
+        "text": "Indebted, in 1753 he agreed to divide the \"\"ordynacja ostrogoska\"\" he inherited from his mother, Marianna Lubomirska, among the members and allies of the \"\"familia\"\"."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [
+      {
+        "id": 1,
+        "title": "Janusz Aleksander Sanguszko",
+        "text": "Janusz Aleksander Sanguszko Janusz Aleksander Sanguszko (5 May 1712, Lubartów – 14 September 1775, Dubno) was a magnate in the Polish-Lithuanian Commonwealth."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Janusz Aleksander Sanguszko",
+          "mother",
+          "?m"
+        ],
+        [
+          "r2",
+          "?m",
+          "mother",
+          "?g"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_4971",
+    "question": "Who is the child of Mutnofret?",
+    "gold": [
+      "Hatsehpsut",
+      "Hatchepsut",
+      "Hatshepsut"
+    ],
+    "score_changed": false,
+    "methods": {
+      "nogate": {
+        "prediction": "Thutmose II",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Thutmose II",
+          "Thutmose II",
+          "Thutmose II"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/2wiki_dev_4971.json",
+        "log_sha256": "cfda67e24b94dba98fe16a072acae55f3c6ce8bf13ef3326d1b9bf08e8598da0"
+      },
+      "norelation": {
+        "prediction": "Thutmose II (and likely also Amenmose, Wadjmose, and Ramose)",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Thutmose II",
+          "Thutmose II.",
+          "Thutmose II (and likely also Amenmose, Wadjmose, and Ramose)."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/2wiki_dev_4971.json",
+        "log_sha256": "9160b7c52b582fc165248ee3bce1a5761df2f41055cf06102d28211366b0e70f"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 2,
+        "title": "Mutnofret",
+        "text": "She was a secondary wife of Thutmose I—Queen Ahmose was the chief wife—and the mother of Thutmose II."
+      },
+      {
+        "id": 4,
+        "title": "Mutnofret",
+        "text": "It is likely that she was also the mother of Thutmose I's other sons, Amenmose, Wadjmose and Ramose."
+      },
+      {
+        "id": 9,
+        "title": "Mutnofret",
+        "text": "She was a secondary wife of Thutmose I—Queen Ahmose was the chief wife—and the mother of Thutmose II."
+      },
+      {
+        "id": 12,
+        "title": "Hatshepsut",
+        "text": "Her husband Thutmose II was the son of Thutmose I and a secondary wife named Mutnofret, who carried the title King's daughter and was probably a child of Ahmose I."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 6,
+        "title": "Mutnofret",
+        "text": "found at the Ramesseum; on the colossus of her son; and a statue of her bearing a dedication by Thutmose II was found in Wadjmose's chapel."
+      }
+    ],
+    "norelation_only": [],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Mutnofret",
+          "child",
+          "?c"
+        ]
+      ],
+      "paths": [
+        [
+          "r1"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_8782",
+    "question": "Are both directors of films Pavam Pavam Rajakumaran and Loafer (2011 Film) from the same country?",
+    "gold": [
+      "yes"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Yes, both directors are from India",
+        "em": 0.0,
+        "f1": 0.2857142857142857,
+        "control_count": 4,
+        "retrieval_count": 4,
+        "stop": "MAX_CONTROL_CALLS",
+        "judges": [
+          "Yes.",
+          "Yes, both directors are from India.",
+          "Yes, both directors are from India."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/2wiki_dev_8782.json",
+        "log_sha256": "750a82eea1fffc7b9826afad9b0c88ab8a0b41263859abbb091d492d646d4585"
+      },
+      "norelation": {
+        "prediction": "Yes",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 4,
+        "retrieval_count": 4,
+        "stop": "MAX_CONTROL_CALLS",
+        "judges": [
+          "Yes, both directors are from India.",
+          "Yes",
+          "Yes"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/2wiki_dev_8782.json",
+        "log_sha256": "5bad93e2b6fcb51a971be98f89977dd2f0ac9557b61356ff15ad48a35a8cfe1a"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 1,
+        "title": "Loafer (2011 film)",
+        "text": "Loafer (2011 film) Loafer is a 2011 Oriya film written & directed by Ashok Pati."
+      },
+      {
+        "id": 24,
+        "title": "Pavam Pavam Rajakumaran",
+        "text": "Pavam Pavam Rajakumaran Pavam Pavam Rajakumaran is a 1990 Malayalam film directed by Kamal and written by Sreenivasan."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 31,
+        "title": "Ram (director)",
+        "text": "Ram (director) Ram is an Indian film director, who works in Tamil cinema."
+      }
+    ],
+    "norelation_only": [],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Pavam Pavam Rajakumaran",
+          "director",
+          "?d1"
+        ],
+        [
+          "r2",
+          "?d1",
+          "country",
+          "?c1"
+        ],
+        [
+          "r3",
+          "Loafer (2011 film)",
+          "director",
+          "?d2"
+        ],
+        [
+          "r4",
+          "?d2",
+          "country",
+          "?c2"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ],
+        [
+          "r3",
+          "r4"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_2810",
+    "question": "Who is the paternal grandmother of David Pigot (Cricketer, Born 1929)?",
+    "gold": [
+      "Alice Maud Knox"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Alice Maud Knox",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "Alice Maud Knox.",
+          "Alice Maud Knox",
+          "Alice Maud Knox"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/2wiki_dev_2810.json",
+        "log_sha256": "c8bf5ff71042eca82f4ddd26324e4d09736b7ea7d6a340b56a79334fd2668769"
+      },
+      "norelation": {
+        "prediction": "The paternal grandmother is not established by the provided sources",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_EVIDENCE",
+        "judges": [
+          "Alice Maud Knox.",
+          "Alice Maud Knox is the paternal great-grandmother, not the paternal grandmother; the paternal grandmother’s identity is not established by the provided reasoning.",
+          "The paternal grandmother is not established by the provided sources."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/2wiki_dev_2810.json",
+        "log_sha256": "26ff7706152c58ef9fa137fbf0eb7c4f8e6884310d9ced671b18645883d5e1ed"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 4,
+        "title": "David Pigot (cricketer, born 1929)",
+        "text": "Pigot was born at Dublin to Meta Violet Blood-Smyth, and her husband, the cricketer David Pigot, Sr.."
+      },
+      {
+        "id": 8,
+        "title": "David Pigot (cricketer, born 1929)",
+        "text": "Pigot was born at Dublin to Meta Violet Blood-Smyth, and her husband, the cricketer David Pigot, Sr.."
+      },
+      {
+        "id": 2,
+        "title": "David Pigot (cricketer, born 1929)",
+        "text": "His great great grandfather was the judge David Richard Pigot, while his grandfather, John Henry Pigot, was the president of the Irish Cricket Union from 1925–1928."
+      },
+      {
+        "id": 18,
+        "title": "David Pigot (cricketer, born 1900)",
+        "text": "Pigot was born at Dublin to Alice Maud Knox, and her husband, John Henry Pigot, who would serve as president of the Irish Cricket Union from 1925–1928."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "David Pigot (cricketer, born 1929)",
+          "father",
+          "?f"
+        ],
+        [
+          "r2",
+          "?f",
+          "mother",
+          "?m"
+        ],
+        [
+          "r3",
+          "?f",
+          "father",
+          "?gf"
+        ],
+        [
+          "r4",
+          "?gf",
+          "wife",
+          "?gm"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r3",
+          "r4"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_9787",
+    "question": "Which film has the director died earlier, Who Hesitates Is Lost or Snapshot Of A Crime?",
+    "gold": [
+      "Istantanea per un delitto",
+      "Snapshot of a Crime",
+      "Snapshot Of A Crime"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Snapshot Of A Crime",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "NO_NEW_EVIDENCE",
+        "judges": [
+          "Snapshot Of A Crime",
+          "Snapshot Of A Crime.",
+          "Snapshot Of A Crime."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/2wiki_dev_9787.json",
+        "log_sha256": "03a32cb88de278f7a42f8e02e531024595b5f5b5bf2db5bf425401af62a17841"
+      },
+      "norelation": {
+        "prediction": "Who Hesitates Is Lost",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "Who Hesitates Is Lost",
+          "Who Hesitates Is Lost",
+          "Who Hesitates Is Lost"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/2wiki_dev_9787.json",
+        "log_sha256": "5303b03676600b99f8fce007115cc9c09b9c6d1e42dcb7f104768751b39b0b0f"
+      }
+    },
+    "common_evidence": [],
+    "nogate_only": [],
+    "norelation_only": [
+      {
+        "id": 1,
+        "title": "All Is Lost",
+        "text": "All Is Lost All Is Lost is a 2013 survival drama film written and directed by J."
+      },
+      {
+        "id": 2,
+        "title": "All Is Lost",
+        "text": "C."
+      },
+      {
+        "id": 3,
+        "title": "All Is Lost",
+        "text": "Chandor."
+      },
+      {
+        "id": 6,
+        "title": "All Is Lost",
+        "text": "\"\"All Is Lost\"\" is Chandor's second feature film, following his 2011 debut \"\"Margin Call\"\"."
+      },
+      {
+        "id": 9,
+        "title": "A Crime",
+        "text": "A Crime A Crime (French title: Un crime) is a 2006 thriller film directed by Manuel Pradal, written by Pradal and Tonino Benacquista, and starring Emmanuelle Béart."
+      },
+      {
+        "id": 20,
+        "title": "The Lost People",
+        "text": "The Lost People The Lost People is a 1949 British drama film directed by Muriel Box and Bernard Knowles and starring Dennis Price, Mai Zetterling and Richard Attenborough."
+      },
+      {
+        "id": 25,
+        "title": "Claude Chabrol",
+        "text": "on 12 September 2010 of leukemia."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Who Hesitates Is Lost",
+          "director",
+          "?d1"
+        ],
+        [
+          "r2",
+          "?d1",
+          "death date",
+          "?t1"
+        ],
+        [
+          "r3",
+          "Snapshot Of A Crime",
+          "director",
+          "?d2"
+        ],
+        [
+          "r4",
+          "?d2",
+          "death date",
+          "?t2"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ],
+        [
+          "r3",
+          "r4"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_7167",
+    "question": "Where does Jane Williams (Theologian)'s husband work at?",
+    "gold": [
+      "University of Oxford",
+      "Oxf",
+      "Universitas Oxoniensis",
+      "Oxford",
+      "Oxon.",
+      "Oxford University"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Her husband, Rowan Williams, most recently worked as Master of Magdalene College, Cambridge (having previously served as Archbishop of Canterbury at Lambeth Palace)",
+        "em": 0.0,
+        "f1": 0.07692307692307691,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Her husband, Rowan Williams, worked as Master of Magdalene College, Cambridge (after serving as Archbishop of Canterbury at Lambeth Palace).",
+          "Her husband, Rowan Williams, most recently worked as Master of Magdalene College, Cambridge (having previously served as Archbishop of Canterbury).",
+          "Her husband, Rowan Williams, most recently worked as Master of Magdalene College, Cambridge (having previously served as Archbishop of Canterbury at Lambeth Palace)."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/2wiki_dev_7167.json",
+        "log_sha256": "36dd3a0ed078a3228fac7d540875db1fb9dc98b0fae5242f9e790be2ea655980"
+      },
+      "norelation": {
+        "prediction": "He worked as the Archbishop of Canterbury",
+        "em": 0.0,
+        "f1": 0.2222222222222222,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "He worked as the Archbishop of Canterbury (and later sat in the House of Lords as Baron Williams of Oystermouth).",
+          "Her husband, Rowan Williams, worked at Lambeth Palace as Archbishop of Canterbury (2002–2012) and later at Magdalene College, Cambridge as Master (2013–2020).",
+          "He worked as the Archbishop of Canterbury."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/2wiki_dev_7167.json",
+        "log_sha256": "cac5d29e6143385373c76b286d49dd4247877dbba62569e2cf3d541ec4d6b641"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 3,
+        "title": "Jane Williams (theologian)",
+        "text": "Williams has been married since July 1981 to Rowan Williams, who was appointed as the 104th Archbishop of Canterbury in 2002."
+      },
+      {
+        "id": 18,
+        "title": "Rowan Williams",
+        "text": "creation of his title on 8 January and its gazetting on 11 January 2013, he was introduced to the temporal benches of the House of Lords as Baron Williams of Oystermouth on 15 January 2013, sitting as a crossbencher."
+      },
+      {
+        "id": 28,
+        "title": "Rowan Williams",
+        "text": "In addition, he is president of WaveLength Charity, a UK-wide organisation which gives TVs and radios to isolated and vulnerable people; every Archbishop of Canterbury since the charity's inception in 1939 has actively participated in this role."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 24,
+        "title": "Rowan Williams",
+        "text": "On 5 December 1991, Williams was elected Bishop of Monmouth in the Church in Wales: he was consecrated a bishop on 1 May 1992 at St Asaph Cathedral and enthroned at Newport Cathedral on 14 May."
+      },
+      {
+        "id": 25,
+        "title": "Rowan Williams",
+        "text": "He continued to serve as Bishop of Monmouth after he was elected to also be the Archbishop of Wales in December 1999, in which capacity he was enthroned again at Newport Cathedral on 26 February 2000."
+      },
+      {
+        "id": 26,
+        "title": "Rowan Williams",
+        "text": "In 2002, he was"
+      },
+      {
+        "id": 34,
+        "title": "Rowan Williams",
+        "text": "Williams was also patron of the Birmingham-based charity The Feast, from 2010 until his retirement as Archbishop of Canterbury in December 2012."
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 5,
+        "title": "Jane Williams (theologian)",
+        "text": "Following her husband's retirement as Archbishop of Canterbury and his subsequent peerage, Williams is entitled to"
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Jane Williams (theologian)",
+          "husband",
+          "?h"
+        ],
+        [
+          "r2",
+          "?h",
+          "workplace",
+          "?w"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_1523",
+    "question": "Where was the place of burial of the performer of song Honky-Tonk Man?",
+    "gold": [
+      "Louisiana",
+      "18th State",
+      "State of Louisiana",
+      "LA",
+      "Louisiana, United States"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Hillcrest Memorial Park and Mausoleum in Haughton, east of Bossier City in northwestern Louisiana",
+        "em": 0.0,
+        "f1": 0.23529411764705882,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Hillcrest Memorial Park and Mausoleum in Haughton, east of Bossier City in northwestern Louisiana.",
+          "Hillcrest Memorial Park and Mausoleum in Haughton, east of Bossier City in northwestern Louisiana.",
+          "Hillcrest Memorial Park and Mausoleum in Haughton, east of Bossier City in northwestern Louisiana."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/2wiki_dev_1523.json",
+        "log_sha256": "40b365a57529727a0b20232700b5a6bb16d4cec2d9e359330e64045974fb323a"
+      },
+      "norelation": {
+        "prediction": "Hillcrest Memorial Park and Mausoleum in Haughton, Louisiana",
+        "em": 0.0,
+        "f1": 0.2222222222222222,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Hillcrest Memorial Park and Mausoleum in Haughton, Louisiana.",
+          "Hillcrest Memorial Park and Mausoleum in Haughton, Louisiana.",
+          "Hillcrest Memorial Park and Mausoleum in Haughton, Louisiana."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/2wiki_dev_1523.json",
+        "log_sha256": "c8295f974db4c1a97a3ad20e1512dce80f3a9aa7aed295318724cff5614f749f"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 1,
+        "title": "Honky-Tonk Man",
+        "text": "Honky-Tonk Man \"\"Honky-Tonk Man\"\" is a song co-written and recorded by American country music singer Johnny Horton."
+      },
+      {
+        "id": 21,
+        "title": "Johnny Horton",
+        "text": "Horton is interred,"
+      },
+      {
+        "id": 26,
+        "title": "Johnny Horton",
+        "text": "with a cemetery bench in his honor, at the Hillcrest Memorial Park and Mausoleum in Haughton, east of Bossier City in northwestern Louisiana."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [
+      {
+        "id": 19,
+        "title": "Johnny Horton",
+        "text": "The funeral was held in Shreveport on November 8, 1960, officiated by Tillman Franks' younger brother, William Derrel \"\"Billy\"\" Franks, a Church of God minister."
+      },
+      {
+        "id": 22,
+        "title": "Johnny Horton",
+        "text": "Johnny Horton Johnny Horton (born as John LaGale Horton, April 30, 1925 – November 5, 1960) was an American country music, honky tonk and rockabilly singer and musician, during the 1950s and early 1960s, best known for his international hits beginning with the 1959 single \"\"The Battle of New Orleans\"\", which was awarded the 1960 Grammy Award for Best Country & Western Recording."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Honky-Tonk Man",
+          "performer",
+          "?p"
+        ],
+        [
+          "r2",
+          "?p",
+          "place of burial",
+          "?b"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_5746",
+    "question": "Where was the creator of Junkin' With Val And Dave born?",
+    "gold": [
+      "Gloucester"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "The documents do not provide this information",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 3,
+        "retrieval_count": 2,
+        "stop": "NO_NEW_EVIDENCE",
+        "judges": [
+          "The documents do not provide this information.",
+          "The available information does not establish where the creator of *Junkin' With Val And Dave* was born.",
+          "The documents do not provide this information."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/2wiki_dev_5746.json",
+        "log_sha256": "470e9bad27b3224341538057855297ca6c23fa0701430f7cea10893d520ca0b1"
+      },
+      "norelation": {
+        "prediction": "Gloucester",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Gloucester.",
+          "Gloucester.",
+          "Gloucester"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/2wiki_dev_5746.json",
+        "log_sha256": "878f3e77c2b8b398be7a1311b784181aa3ceec25eb459de884f8e52a07a42ddf"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 3,
+        "title": "Junkin' with Val and Dave",
+        "text": "The show followed hosts Val Myers and Dave Bird (who was also the show's creator and executive producer) as they traveled throughout the Southeast visiting flea markets and yard sales, each episode based in a different city."
+      },
+      {
+        "id": 9,
+        "title": "Junkin' with Val and Dave",
+        "text": "The show followed hosts Val Myers and Dave Bird (who was also the show's creator and executive producer) as they traveled throughout the Southeast visiting flea markets and yard sales, each episode based in a different city."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 14,
+        "title": "Dave Diamond",
+        "text": "He was born in Howard, South Dakota in 1936, the son of the owners of a local newspaper, the \"\"Miner County Pioneer\"\"."
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 18,
+        "title": "Dave Bird",
+        "text": "Born in Gloucester, Bird grew up in Cinderford attending Heywood School and playing for Cinderford Town from the age of 14."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Junkin' with Val and Dave",
+          "creator",
+          "?c"
+        ],
+        [
+          "r2",
+          "?c",
+          "birthplace",
+          "?p"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_11904",
+    "question": "Who is the maternal grandmother of Margaret De Clare?",
+    "gold": [
+      "Eleanor of Castile"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Maud de Prendergast",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Maud de Prendergast.",
+          "Maud de Prendergast.",
+          "Maud de Prendergast."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/2wiki_dev_11904.json",
+        "log_sha256": "cc597579f804a1cd96009a508a3ac0577b4d44c298bc4214fbe18604695f2ca8"
+      },
+      "norelation": {
+        "prediction": "Eleanor of Castile",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "Eleanor of Castile.",
+          "Eleanor of Castile.",
+          "Eleanor of Castile."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/2wiki_dev_11904.json",
+        "log_sha256": "ed4a2e492b5b7350f62bb3c82a6d3c35653f0fc29b29b86a0804ed827e2f1a0d"
+      }
+    },
+    "common_evidence": [],
+    "nogate_only": [
+      {
+        "id": 3,
+        "title": "Margaret de Clare, Baroness Badlesmere",
+        "text": "Margaret was born at an unrecorded place in either Ireland or England on or about 1 April 1287, the youngest child of Thomas de Clare, Lord of Thomond and Juliana FitzGerald of Offaly, and was a granddaughter of Richard de Clare, Earl of Hertford and Gloucester."
+      },
+      {
+        "id": 22,
+        "title": "Juliana FitzGerald, Lady of Thomond",
+        "text": "Juliana FitzGerald, Lady of Thomond Juliana FitzMaurice, Lady of Thomond (12 April 1266 - 29 September 1300) was a Norman-Irish noblewoman, the daughter of Maurice FitzGerald, 3rd Lord of Offaly, and the wife of Thomas de Clare, Lord of Thomond, a powerful Anglo-Norman baron in Ireland, who was a younger brother of Gilbert de Clare, 6th Earl of Hertford."
+      },
+      {
+        "id": 28,
+        "title": "Thomas de Clare, Lord of Thomond",
+        "text": "In February 1275, he married Juliana FitzGerald, the 12-year-old daughter of Maurice FitzGerald, 3rd Lord of Offaly and Maud de Prendergast."
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 5,
+        "title": "Margaret de Clare",
+        "text": "Margaret de Clare Margaret de Clare, Countess of Gloucester, Countess of Cornwall (12 October 1293 – 9 April 1342) was an English noblewoman, heiress, and the second-eldest of the three daughters of Gilbert de Clare, 6th Earl of Hertford and his wife Joan of Acre, making her a granddaughter of King Edward I of England."
+      },
+      {
+        "id": 11,
+        "title": "Margaret de Clare",
+        "text": "Margaret de Clare Margaret de Clare, Countess of Gloucester, Countess of Cornwall (12 October 1293 – 9 April 1342) was an English noblewoman, heiress, and the second-eldest of the three daughters of Gilbert de Clare, 6th Earl of Hertford and his wife Joan of Acre, making her a granddaughter of King Edward I of England."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Margaret De Clare",
+          "mother",
+          "?m"
+        ],
+        [
+          "r2",
+          "?m",
+          "mother",
+          "?g"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_10150",
+    "question": "Which country John, Duke Of Durazzo's father is from?",
+    "gold": [
+      "Sicily, Kingdom of",
+      "Regno di Napoli",
+      "Kingdom of Sicily",
+      "Kingdom of Naples"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Italy (the Kingdom of Naples)",
+        "em": 0.0,
+        "f1": 0.8571428571428571,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Italy (Naples).",
+          "Italy (the Kingdom of Naples).",
+          "Italy (the Kingdom of Naples)."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/2wiki_dev_10150.json",
+        "log_sha256": "4c7f19bee27f330471a1c9a1ad561cdd9df1612b04dd4fb5b603d215ac28ed92"
+      },
+      "norelation": {
+        "prediction": "Italy",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Italy",
+          "Italy",
+          "Italy"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/2wiki_dev_10150.json",
+        "log_sha256": "31d66aea0ae029499bd641549220e5e45d2455d1698dd2c7426e3a6c7e65b586"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 5,
+        "title": "John, Duke of Durazzo",
+        "text": "John, Duke of Durazzo John of Gravina (1294 – 5 April 1336), Count of Gravina 1315–1336, Prince of Achaea 1318-1332, Duke of Durazzo 1332–1336 and ruler of the Kingdom of Albania (although he never used a royal title), was a younger son of Charles II of Naples and Maria of Hungary."
+      },
+      {
+        "id": 13,
+        "title": "Charles II of Naples",
+        "text": "Charles II of Naples Charles II, also known as Charles the Lame (; ; 1254 – 5 May 1309), was King of Naples, Count of Provence and Forcalquier (1285–1309), Prince of Achaea (1285–1289), and Count of Anjou and Maine (1285–1290); he also styled himself King of Albania and claimed the Kingdom of Jerusalem from 1285."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [
+      {
+        "id": 22,
+        "title": "Charles II of Naples",
+        "text": "He was the son of Charles I of Anjouone of the most powerful European monarchs in the second half of the 13th centuryand Beatrice of Provence."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "John, Duke of Durazzo",
+          "father",
+          "?f"
+        ],
+        [
+          "r2",
+          "?f",
+          "country",
+          "?c"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_982",
+    "question": "Who is the mother-in-law of Ada Of Scotland?",
+    "gold": [
+      "Sophia of Rheineck"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "The provided documents do not contain enough information to identify the mother-in-law of Ada of Scotland",
+        "em": 0.0,
+        "f1": 0.11764705882352941,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "The provided documents do not contain information to identify the mother-in-law of Ada of Scotland.",
+          "Elizabeth of Vermandois.",
+          "The provided documents do not contain enough information to identify the mother-in-law of Ada of Scotland."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/2wiki_dev_982.json",
+        "log_sha256": "a870bddc787b34611ae492076c6fbc90236f10ecb3b39e0e4f7fa0c863d3d8fa"
+      },
+      "norelation": {
+        "prediction": "Sophia of Rheineck",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "The documents do not provide this information.",
+          "The mother-in-law of Ada of Scotland (Ada of Huntingdon) was Sophia of Rheineck.",
+          "Sophia of Rheineck"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/2wiki_dev_982.json",
+        "log_sha256": "2b66ad8e51c97651c7bef80e7cf4a0dcb554b6abb45f56be4abefdfddc87acbf"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 3,
+        "title": "Ada of Huntingdon",
+        "text": "Ada was born in Scotland, the daughter of Henry of Huntingdon (1114–1152) and Ada de Warenne (died )."
+      },
+      {
+        "id": 15,
+        "title": "Ada de Warenne",
+        "text": "Ada de Warenne Ada de Warenne (or Adeline de Varenne) ( 1120 – 1178) was a Scottish princess, the Anglo-Norman wife of Henry of Scotland, Earl of Northumbria and Earl of Huntingdon."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 16,
+        "title": "Ada de Warenne",
+        "text": "She was the daughter of William de Warenne, 2nd Earl of Surrey by Elizabeth of Vermandois, and a great-granddaughter of Henry I of France."
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 2,
+        "title": "Ada of Huntingdon",
+        "text": "Ada of Huntingdon Ada of Huntingdon ( – after 1206) was a Scottish noblewoman and Countess of Holland by marriage to Floris III, Count of Holland."
+      },
+      {
+        "id": 4,
+        "title": "Ada of Huntingdon",
+        "text": "Henry was the son of King David I of Scotland and Maud, Countess of Huntingdon, and Ada's siblings include the Scottish kings Malcolm IV, William the Lion, and David of Scotland, Earl of Huntingdon."
+      },
+      {
+        "id": 17,
+        "title": "Ada de Warenne",
+        "text": "She became mother to two Kings of Scots, Malcolm the Maiden and William the Lion."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Ada of Scotland",
+          "mother",
+          "?m"
+        ],
+        [
+          "r2",
+          "?m",
+          "mother-in-law",
+          "Ada Of Scotland"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_10133",
+    "question": "Who is Mary Of Bourbon's paternal grandfather?",
+    "gold": [
+      "Francis, Count of Vendôme",
+      "Francis"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "François de Bourbon, Count of Vendôme",
+        "em": 0.0,
+        "f1": 0.6,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Francis de Bourbon, Count of Vendôme.",
+          "Francis de Bourbon, Count of Vendôme (François, Count of Vendôme).",
+          "François de Bourbon, Count of Vendôme"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/2wiki_dev_10133.json",
+        "log_sha256": "e7fb8cb76a669174e47bf89239c33f9cddd304872dae201c2cb8cf351dec68c4"
+      },
+      "norelation": {
+        "prediction": "Francis (François) de Bourbon, Count of Vendôme",
+        "em": 0.0,
+        "f1": 0.7272727272727273,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Francis de Bourbon, Count of Vendôme.",
+          "Francis (François) de Bourbon, Count of Vendôme.",
+          "Francis (François) de Bourbon, Count of Vendôme."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/2wiki_dev_10133.json",
+        "log_sha256": "c9a96c3f34f198d70b310543f2484660e3c2d7cf9ade4f6a952e878a9cc39b0c"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 1,
+        "title": "Mary of Bourbon",
+        "text": "Mary of Bourbon Mary of Bourbon or Marie de Bourbon (29 October 1515 – 28 September 1538) was a daughter of Charles, Duke of Vendôme and Françoise d'Alençon, daughter of René, Duke of Alençon."
+      },
+      {
+        "id": 20,
+        "title": "Charles, Duke of Vendôme",
+        "text": "Charles was born at the Château de Vendôme, eldest son of Francis de Bourbon, Count of Vendôme and Marie of Luxembourg."
+      },
+      {
+        "id": 27,
+        "title": "Charles, Duke of Vendôme",
+        "text": "Charles was born at the Château de Vendôme, eldest son of Francis de Bourbon, Count of Vendôme and Marie of Luxembourg."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 11,
+        "title": "Mary of Bourbon",
+        "text": "Mary of Bourbon Mary of Bourbon or Marie de Bourbon (29 October 1515 – 28 September 1538) was a daughter of Charles, Duke of Vendôme and Françoise d'Alençon, daughter of René,"
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 18,
+        "title": "Charles, Duke of Vendôme",
+        "text": "Charles, Duke of Vendôme Charles de Bourbon (2 June 1489 – 25 March 1537) was a French \"\"prince du sang\"\" and military commander at the court of Francis I of France."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Mary of Bourbon",
+          "father",
+          "?f"
+        ],
+        [
+          "r2",
+          "?f",
+          "father",
+          "?g"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_154",
+    "question": "Do Alice Mary Dowd and Richard N. Palmer have the same nationality?",
+    "gold": [
+      "yes"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Yes, Alice Mary Dowd and Richard N. Palmer have the same nationality; both are American",
+        "em": 0.0,
+        "f1": 0.13333333333333333,
+        "control_count": 1,
+        "retrieval_count": 1,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "Yes, they have the same nationality (American).",
+          "Yes, Alice Mary Dowd and Richard N. Palmer have the same nationality; both are American.",
+          "Yes, Alice Mary Dowd and Richard N. Palmer have the same nationality; both are American."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/2wiki_dev_154.json",
+        "log_sha256": "332aca46baa5a4c4a3fce05666316bb230a0c225c5938deb04d5d252450daffa"
+      },
+      "norelation": {
+        "prediction": "Yes, they have the same nationality (American)",
+        "em": 0.0,
+        "f1": 0.2857142857142857,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "Yes, both are American.",
+          "Yes, they have the same nationality (American).",
+          "Yes, they have the same nationality (American)."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/2wiki_dev_154.json",
+        "log_sha256": "59ed0dd8e46cc18e1f89e2738171584330775b7942c3547aa84556856c80b4c9"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 5,
+        "title": "Alice Mary Dowd",
+        "text": "Alice Mary Dowd Alice Mary Dowd (December 16, 1855 – July 2, 1943) was an American educator and author."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 9,
+        "title": "Alice Palmer (politician)",
+        "text": "Palmer (, born June 20, 1939) is an American educator and politician, a former Democratic member of the Illinois Senate."
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 25,
+        "title": "Richard N. Palmer",
+        "text": "Palmer (born May 27, 1950) is an Associate Justice of the Connecticut Supreme Court."
+      },
+      {
+        "id": 26,
+        "title": "Richard N. Palmer",
+        "text": "Palmer was born in Hartford, Connecticut."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Alice Mary Dowd",
+          "nationality",
+          "?n1"
+        ],
+        [
+          "r2",
+          "Richard N. Palmer",
+          "nationality",
+          "?n2"
+        ]
+      ],
+      "paths": [
+        [
+          "r1"
+        ],
+        [
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_11556",
+    "question": "When did Sporus's wife die?",
+    "gold": [
+      "9 June 68"
+    ],
+    "score_changed": false,
+    "methods": {
+      "nogate": {
+        "prediction": "There is no record of Sporus having a wife, so no such death date exists; Sporus himself died in 69 AD",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "There is no record of Sporus having a wife, so no such death date exists; Sporus himself died in 69 AD.",
+          "There is no record of Sporus having a wife, so no such death date exists; Sporus himself died in 69 AD.",
+          "There is no record of Sporus having a wife, so no such death date exists; Sporus himself died in 69 AD."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/2wiki_dev_11556.json",
+        "log_sha256": "79bb35be1df84352d86cb4e36d9ade7ad77d8fc13d32b872192e02d4d3b8afb6"
+      },
+      "norelation": {
+        "prediction": "The question rests on a false premise: Sporus had no wife. Sporus was a young man whom Nero married as a replacement for Poppaea Sabina; Sporus served as Nero's \"wife,\" not as a husband. Poppaea Sabina, Nero's wife, died in 65, but she was not Sporus's wife. Therefore, there is no death date for a wife of Sporus",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_EVIDENCE",
+        "judges": [
+          "There is no record of Sporus having a wife, so no such death date exists; Sporus himself died in 69 AD.",
+          "Sporus had no wife, so there is no such death date; if the question means Poppaea Sabina (Nero's wife whom Sporus replaced), she died in 65 AD.",
+          "The question rests on a false premise: Sporus had no wife. Sporus was a young man whom Nero married as a replacement for Poppaea Sabina; Sporus served as Nero's \"wife,\" not as a husband. Poppaea Sabina, Nero's wife, died in 65, but she was not Sporus's wife. Therefore, there is no death date for a wife of Sporus."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/2wiki_dev_11556.json",
+        "log_sha256": "7c53253bdf23f1d069f1b7103471e13cdb0751637f8250181c1b871bd773af2d"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 6,
+        "title": "Sporus",
+        "text": "Nero's wife, Poppaea Sabina, died in 65, supposedly kicked to death by Nero."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 21,
+        "title": "Poppaea Sabina",
+        "text": "Poppaea Sabina Poppaea Sabina (AD 30 – AD 65)—known as Poppaea Sabina the Younger (to differentiate her from her mother) and, after AD 63, as Poppaea Augusta Sabina—was a Roman Empress as the second wife of the Emperor Nero."
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 7,
+        "title": "Sporus",
+        "text": "In the beginning of 66, Nero married Statilia Messalina."
+      },
+      {
+        "id": 9,
+        "title": "Sporus",
+        "text": "resemblance to Sabina and that Nero called Sporus by her name."
+      },
+      {
+        "id": 13,
+        "title": "Sporus",
+        "text": "It was to him, and not to his wife Messalina, that Nero turned as he began"
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "Sporus",
+          "wife",
+          "?w"
+        ],
+        [
+          "r2",
+          "?w",
+          "death date",
+          "?d"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_8229",
+    "question": "Where was the place of burial of John De Ferrers, 1St Baron Ferrers Of Chartley's father?",
+    "gold": [
+      "Staffordshire",
+      "Staffs"
+    ],
+    "score_changed": false,
+    "methods": {
+      "nogate": {
+        "prediction": "Merevale Abbey, Warwickshire",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "Merevale Abbey, Warwickshire.",
+          "Merevale Abbey, Warwickshire.",
+          "Merevale Abbey, Warwickshire."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/2wiki_dev_8229.json",
+        "log_sha256": "5b561c5d0727125d7ad153f0608a6d54ef72928dc8d8f71dc9fcf98600e0860b"
+      },
+      "norelation": {
+        "prediction": "The documents do not provide information about the place of burial of John de Ferrers, 1st Baron Ferrers of Chartley's father",
+        "em": 0.0,
+        "f1": 0.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_EVIDENCE",
+        "judges": [
+          "Merevale Abbey, Warwickshire.",
+          "Merevale Abbey, Warwickshire.",
+          "The documents do not provide information about the place of burial of John de Ferrers, 1st Baron Ferrers of Chartley's father."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/2wiki_dev_8229.json",
+        "log_sha256": "cfadfd514ed1637e821586c639383d307dacd6ee739febaa812557d567bad822"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 11,
+        "title": "Robert de Ferrers, 2nd Baron Ferrers of Chartley",
+        "text": "Robert de Ferrers, 2nd Baron Ferrers of Chartley Robert de Ferrers, 2nd Baron Ferrers of Chartley (Chartley, Staffordshire, 25 March 1309 – 28 August 1350), was the son of John de Ferrers, 1st Baron Ferrers of Chartley and Hawise de Muscegros, a daughter of Robert de Muscegros."
+      },
+      {
+        "id": 12,
+        "title": "Robert de Ferrers, 2nd Baron Ferrers of Chartley",
+        "text": "He inherited the title Baron Ferrers of Chartley upon his father's death from poisoning in Gascony in 1324 and was summoned to parliament on 25 February 1342."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 17,
+        "title": "Robert de Ferrers, 6th Earl of Derby",
+        "text": "The couple had two children: John born at Cardiff, Wales 20 June 1271 (who later became 1st Baron Ferrers of Chartley), and Eleanor, wife of Robert Fitz Walter, Knt., 1st Lord Fitz Walter."
+      },
+      {
+        "id": 18,
+        "title": "Robert de Ferrers, 6th Earl of Derby",
+        "text": "Sir Robert de Ferrers, sometime Earl of Derby, died shortly before 27 April 1279, and was buried at"
+      }
+    ],
+    "norelation_only": [
+      {
+        "id": 5,
+        "title": "John de Ferrers, 3rd Baron Ferrers of Chartley",
+        "text": "1331 – 3 April 1367) was the son of Robert de Ferrers, 2nd Baron Ferrers of Chartley"
+      },
+      {
+        "id": 7,
+        "title": "John de Ferrers, 3rd Baron Ferrers of Chartley",
+        "text": "1331 – 3 April 1367) was the son of Robert de Ferrers, 2nd Baron Ferrers of Chartley and a woman named Margaret."
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "John de Ferrers, 1st Baron Ferrers of Chartley",
+          "father",
+          "?f"
+        ],
+        [
+          "r2",
+          "?f",
+          "place of burial",
+          "?b"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_6711",
+    "question": "Which country the director of film !Women Art Revolution is from?",
+    "gold": [
+      "U.S.A.",
+      "US of A",
+      "US",
+      "United States of America",
+      "USA",
+      "the United States of America",
+      "United States",
+      "the US",
+      "🇺🇸",
+      "the United States",
+      "U.S.",
+      "America",
+      "the USA"
+    ],
+    "score_changed": false,
+    "methods": {
+      "nogate": {
+        "prediction": "The United States",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "The United States.",
+          "The United States.",
+          "The United States."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/2wiki_dev_6711.json",
+        "log_sha256": "0c8e360ed48f7a1148133d5db65e1f769767e59da67bb36e3c3ffec508aa10a3"
+      },
+      "norelation": {
+        "prediction": "the United States",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 2,
+        "retrieval_count": 2,
+        "stop": "SUFFICIENT",
+        "judges": [
+          "The United States.",
+          "the United States",
+          "the United States"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/2wiki_dev_6711.json",
+        "log_sha256": "fe5c0f40e9636da63f1705c3290f75e11f01f18a7885caee786f8247214584e5"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 2,
+        "title": "!Women Art Revolution",
+        "text": "\"\" !Women Art Revolution !Women Art Revolution is a 2010 documentary film directed by Lynn Hershman Leeson and distributed by Zeitgeist Films."
+      },
+      {
+        "id": 18,
+        "title": "Lynn Hershman Leeson",
+        "text": "Los Angeles CA Lynn Hershman Leeson Lynn Hershman Leeson (born 1941) is an American artist and filmmaker."
+      },
+      {
+        "id": 33,
+        "title": "Lynn Hershman Leeson",
+        "text": "Lynn Hershman Leeson Lynn Hershman Leeson (born 1941) is an American artist and filmmaker."
+      }
+    ],
+    "nogate_only": [
+      {
+        "id": 12,
+        "title": "!Women Art Revolution",
+        "text": "!Women Art Revolution !Women Art Revolution is a 2010 documentary film directed by Lynn Hershman Leeson and distributed by Zeitgeist Films."
+      },
+      {
+        "id": 14,
+        "title": "!Women Art Revolution",
+        "text": "\"\"!Women Art Revolution\"\" is a documentary film, created by Lynn Hershman Leeson, to examine the under-recognized world of feminist art."
+      }
+    ],
+    "norelation_only": [],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "!Women Art Revolution",
+          "director",
+          "?d"
+        ],
+        [
+          "r2",
+          "?d",
+          "country",
+          "?c"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_5863",
+    "question": "What is the place of birth of the performer of song I Believe In Music (Song)?",
+    "gold": [
+      "Lubbock",
+      "Lubbock, Texas"
+    ],
+    "score_changed": true,
+    "methods": {
+      "nogate": {
+        "prediction": "Lubbock, Texas",
+        "em": 1.0,
+        "f1": 1.0,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "Lubbock, Texas",
+          "Lubbock, Texas",
+          "Lubbock, Texas"
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400/records/Relation-D-NoGate/2wiki_dev_5863.json",
+        "log_sha256": "e66e7ccea54abb291baabd8e945340624a6dd03cb924b0ad8bdf518211550938"
+      },
+      "norelation": {
+        "prediction": "Lubbock, Texas, USA",
+        "em": 0.0,
+        "f1": 0.8,
+        "control_count": 3,
+        "retrieval_count": 3,
+        "stop": "NO_NEW_QUERY",
+        "judges": [
+          "Lubbock, Texas",
+          "Lubbock, Texas, USA.",
+          "Lubbock, Texas, USA."
+        ],
+        "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/norelation_dev400_20261104/norelation_records/records/NoRelation/2wiki_dev_5863.json",
+        "log_sha256": "156c3b23e9ab5eed0896f2d5bd8884611f56393a48d100fed3315e5c84eeef38"
+      }
+    },
+    "common_evidence": [
+      {
+        "id": 1,
+        "title": "I Believe in Music (song)",
+        "text": "I Believe in Music (song) \"\"I Believe in Music\"\" is a 1972 song by Gallery, written and originally recorded by Mac Davis."
+      },
+      {
+        "id": 14,
+        "title": "I Believe in Music (song)",
+        "text": "I Believe in Music (song) \"\"I Believe in Music\"\" is a 1972 song by Gallery, written and originally recorded by Mac Davis."
+      }
+    ],
+    "nogate_only": [],
+    "norelation_only": [
+      {
+        "id": 8,
+        "title": "I Believe in Music (song)",
+        "text": "Mac Davis's original version had been released as a single a year earlier and made a minor dent in the pop charts (US No."
+      },
+      {
+        "id": 24,
+        "title": "Mac Davis",
+        "text": "I joined Golden Gloves, but didn't do good even in my (own) division.\"\" After he finished high school, Davis moved to Atlanta, Georgia, where his mother lived, to get out of Lubbock."
+      },
+      {
+        "id": 41,
+        "title": "Mac Davis",
+        "text": "Oh, man, I got beat up so much while I was growing up in Lubbock,\"\" Davis said in a March 2, 2008, interview with the \"\"Lubbock"
+      }
+    ],
+    "same_request_different_output": 0,
+    "identical_answer_inputs": 1,
+    "nogate_plan": {
+      "need": [
+        [
+          "r1",
+          "I Believe in Music (song)",
+          "performer",
+          "?p"
+        ],
+        [
+          "r2",
+          "?p",
+          "place of birth",
+          "?b"
+        ]
+      ],
+      "paths": [
+        [
+          "r1",
+          "r2"
+        ]
+      ]
+    }
+  }
+]

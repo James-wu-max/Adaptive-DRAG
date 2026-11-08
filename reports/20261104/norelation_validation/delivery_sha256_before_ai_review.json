@@ -1,0 +1,22 @@
+{
+  "analysis_report_v2.md": "723608177d52321deea4644d4c6a8b42d26663c58f87b1d83fdaa9ee2bf3b918",
+  "analysis_results_v2.json": "92c6b55a3f2846b01f0c57e86fdcfd469c79ff38348a9e86af3814fd0506bc12",
+  "paired_matrix.json": "e255e52b8555e5e9ed695fc72ae5ddd86e1bf633decf0548cb35172e2a5d7212",
+  "nogate_vs_norelation.csv": "1dfc8efb89170f8d4d031a3f380b6d6361d4038cc036f5c97de96253d8167cdd",
+  "nogate_vs_norelation_authoring_qa.json": "3da168a6fd952ac7ae66822569bcbd799d7b7a5673deecb82b6c77da44e6414b",
+  "gate_audit_human_reviewed.csv": "e6735cce7208f8cefeb9b970dead23ed7ddbf19b7249ae1adff3ebbd4517531a",
+  "gate_audit_human_reviewed_authoring_qa.json": "8bd0bd253fdf24ca81387a218449e0112fbbf6f23ec6f0d1d4ee81b32a256b35",
+  "human_review_priority5.md": "b98fb32f6b0ad4ff5c74626bd9c321e58339f8adb739ae8ed361ea1ecc769531",
+  "human_review_guide.md": "efdf8ce342b80b816c657e6f6946d6fd877318a57eb61a21d634e9fa4c8695c5",
+  "human_review_simple.md": "50e7bfc59e610c4fd7c6a071035509e78d212b0ada936413bdf06ccef0abf794",
+  "build_human_material.py": "31006b5e7f06d1e2dd06896bfcf720977e1e86c28af4aa4b578cf3553b707ab2",
+  "build_report.py": "3d4bbbd4f9fe0bb0844e70047b8c562d75a8f410be91f41cb643163c5655b87c",
+  "complete_norelation.py": "9b00e3e2744c8bd29016ce69a0bb1d03cb78dc8805410e314b424871c9728bc3",
+  "state_contract_audit.py": "d93d1a6ecc179ac8c1dda9ad1a3b133699a43a7709dd16fcb9b9cdf4f756f66b",
+  "test_state_contract.py": "42975f2f04ddfdb733da03454b3fd868981a216788f9156b5058bd02d9625ad0",
+  "NoRelation_protocol.md": "4cd3fbf5bc25b588c4eea54c959354e842cc53ebc731fa90f7ec9850edef994f",
+  "physical_cost_breakdown.json": "447b53a7c988153ac5e6f41c7c3c41ab828ee64827ed7fe3e892f534479a825c",
+  "norelation_records_sha256.json": "21745f34544f3ad1f3927a7b51450247a10caa9e5d1c9bf7b73fa8e7cf56536f",
+  "delivery_checks.json": "10048e02b45fb7aee5dd3952a1e753b590bd92387b501ad1762db6736dd9f386",
+  "norelation_records.zip": "e479c6ac3171af046d36d72b49df51bcf904bd9fbbab434d62f7cf11e68d4d5b"
+}

@@ -1,0 +1,11 @@
+{
+  "at_utc": "2026-10-30T09:37:58.070491+00:00",
+  "stage": "prelaunch_validation",
+  "formal_run_started": false,
+  "issue": "One CLI wiring test patched package-qualified adapter while runner imported a separate top-level module alias. Fake replacement did not intercept real NativeRuntime; model load attempted and exited on CUDA OOM before generation.",
+  "model_prediction_calls": 0,
+  "api_calls": 0,
+  "own_test_process_exited": true,
+  "fix": "Use package-qualified imports consistently; require VRAM>=36000MiB and RAM>=90GiB inside the runtime factory as a second barrier, not only in the launch waiter.",
+  "reporting": "Excluded from model quality/cost-savings results; initialization compute is a diagnostic overhead with zero generation tokens, not zero GPU work."
+}

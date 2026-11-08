@@ -1,0 +1,269 @@
+{
+  "files": {
+    "prepare_attribution.py": {
+      "sha256": "270aa65f1579d9bb07cd595a83c8749975868e7daa10482c029d4548afb6f815",
+      "bytes": 14908
+    },
+    "quantitative_analysis.json": {
+      "sha256": "b2a2cd8592998a025afe01c096c6811a37b5b1ab7c0137c97bdd365ed52a8773",
+      "bytes": 35327
+    },
+    "all400_features.json": {
+      "sha256": "f8324c663697c8ce16ac4a6cbd65e0a73ec87cdd0bf30f86c2b9544e67d9e1a3",
+      "bytes": 9524941
+    },
+    "review_dossiers.json": {
+      "sha256": "16e5cea69dd877113b1d9a3c8c5387727c6b3bf684008d132b05d63962b23992",
+      "bytes": 1879252
+    },
+    "input_record_sha256.json": {
+      "sha256": "be4d4aa3741993d8fe3082394963988bcdfecc355aa633a6fc8c925a683859ae",
+      "bytes": 561467
+    },
+    "preparation.log": {
+      "sha256": "03163932ef9f12e8e79a52aaf45d345abfd8408a94fdeae53b02d66ef328a18f",
+      "bytes": 20518
+    },
+    "extend_attribution.py": {
+      "sha256": "2e04dc39bf61d2ed6467f0a1a25a7930bdcb77679208dd639aff7cc42db98c43",
+      "bytes": 3504
+    },
+    "quantitative_extra.json": {
+      "sha256": "067cb1b128b6ae717e73226d6939342a67d32c737c429360c2730928fd093ee4",
+      "bytes": 7017
+    },
+    "extension.log": {
+      "sha256": "f3ef87b0662597c62ba57df9c7337452e320278445a2f922d60b974e3e2ff925",
+      "bytes": 8865
+    },
+    "write_semantic_review.py": {
+      "sha256": "1db397d45f52f2fd32419314e0788bbcf584da323bf03091aea6e1934dfa53e4",
+      "bytes": 17709
+    },
+    "semantic_review.json": {
+      "sha256": "85513fdb6a66c60f5edb67d915d46dc9c01f32c74b9eff99babe36309c8f1879",
+      "bytes": 71615
+    },
+    "same_evidence_counterexample.json": {
+      "sha256": "6980980d4ee3d0761d4ddcf92f12243f902833f4cb0a5f0b79e964b53e1cf15d",
+      "bytes": 6272
+    },
+    "render_attribution.py": {
+      "sha256": "c8bfd0fe71fd47fc09c07efaa4af386ed4eb896b1f64e8a0f0e398d80fe3216a",
+      "bytes": 24990
+    },
+    "ATTRIBUTION_REPORT_ZH.md": {
+      "sha256": "792041211f4baa08afdfae0cd1f9abcd798c1d7749962c25bc88f7a467e5394d",
+      "bytes": 17912
+    },
+    "audit_validation.json": {
+      "sha256": "5247a8a82435f9020104071cc96d8f96fb62dc645c00c6655d296b6f3d2850a1",
+      "bytes": 2237
+    },
+    "ATTRIBUTION_RESULTS.json": {
+      "sha256": "a52f48d40d7c69aff28932914afafe069be2803117d128cb383812a5b3896bf1",
+      "bytes": 129088
+    },
+    "cases/StrategyQA_train_2221.md": {
+      "sha256": "06bd502ffb8adb38911e4d34eb3a3fd3635227e8ddab2babe578badf3d3642c5",
+      "bytes": 4913
+    },
+    "cases/StrategyQA_train_1364.md": {
+      "sha256": "772fd05afbc2bf57dbfe1c808022cbe9bc77104e440e04d7b9936909907aeb93",
+      "bytes": 9508
+    },
+    "cases/StrategyQA_train_500.md": {
+      "sha256": "4f31d7cc2ad96593b5588df5735b61e7601e172e1f209190d360c76e967c241f",
+      "bytes": 6069
+    },
+    "cases/StrategyQA_train_1595.md": {
+      "sha256": "1efb9d86ee7604a14027c91441f50abd5cfb653fd790321e95544c2414404d58",
+      "bytes": 5902
+    },
+    "cases/StrategyQA_train_1413.md": {
+      "sha256": "a5b88183b7bbe421fcda2acc998b279da2b099bc701ca26d8e6eaf028beef2a9",
+      "bytes": 12212
+    },
+    "cases/StrategyQA_train_1491.md": {
+      "sha256": "29fb1c3dd0a0b1efdefc6da778ed1e4dab118ee62b44e6f3cef098d50dc5159e",
+      "bytes": 6368
+    },
+    "cases/StrategyQA_train_1200.md": {
+      "sha256": "2437f98eb370aee99632a1a364ee2527d1885e67085abc801da39e76b0fb703e",
+      "bytes": 8982
+    },
+    "cases/StrategyQA_train_1146.md": {
+      "sha256": "587d24ba0884258415ede3c772e07ba26966f8a24d6394c3a4b4dad0863b8815",
+      "bytes": 5735
+    },
+    "cases/StrategyQA_train_1952.md": {
+      "sha256": "435984faf893e15c52b30c8fadd201765c1d02ee7612ca6270453dd80dcdd41c",
+      "bytes": 10018
+    },
+    "cases/StrategyQA_train_1103.md": {
+      "sha256": "f183033b290d3cf788bea6d70c80fce1836cb18d7eb0ca3d309840b37c6f05c9",
+      "bytes": 5953
+    },
+    "cases/StrategyQA_train_2055.md": {
+      "sha256": "dc34294a80e5d3abee84734a6788f174bdd8f3481390351ae37bd68fefdaab2d",
+      "bytes": 5863
+    },
+    "cases/StrategyQA_train_2203.md": {
+      "sha256": "587d845e96b87eb2ff6f2433ab5a9072569bca7bfcfc6ea6a7a872131f4baf76",
+      "bytes": 10980
+    },
+    "cases/HotpotQA_dev_1941.md": {
+      "sha256": "7f0bc3e52eb7ffc57aa7d3c9a1d64f34ab80b4494db08b89f91d3ad96490ce25",
+      "bytes": 6943
+    },
+    "cases/HotpotQA_dev_1399.md": {
+      "sha256": "185cbf8a8157e4e39168f53dda2311fd1fafa3f244242e18cca5b13a4cd87566",
+      "bytes": 9833
+    },
+    "cases/HotpotQA_dev_4389.md": {
+      "sha256": "1283b67351d6231dcccbece5f3361a5c0694738cd37f93137e62a195e36ece40",
+      "bytes": 7555
+    },
+    "cases/HotpotQA_dev_2086.md": {
+      "sha256": "c39e5f8e8d04780fbe2dbc81f502473f2f5b18d6a57a554275d04a3f94d23872",
+      "bytes": 7222
+    },
+    "cases/HotpotQA_dev_7100.md": {
+      "sha256": "5a93bef63c216fd5a408b42de4d8c671fb8d8ee5984721bddfdf161d648041de",
+      "bytes": 7435
+    },
+    "cases/TriviaQA_dev_6771.md": {
+      "sha256": "90f30cfa1268bd7d010fbde79523a9d69d7b2f233f45598a4f0eba6d4d5529b6",
+      "bytes": 5862
+    },
+    "cases/TriviaQA_dev_288.md": {
+      "sha256": "ca52243e4ff5ebd25be8bf1c07447c472beb8271d37f2053cdcd4ea68062e0ea",
+      "bytes": 6533
+    },
+    "cases/TriviaQA_dev_8713.md": {
+      "sha256": "d1fa915904913cdf221b6c47c68cfa475227d4fa9ccc8d58c56871199a605bce",
+      "bytes": 9154
+    },
+    "cases/TriviaQA_dev_4756.md": {
+      "sha256": "aa61ca0100cb6e34bbe83a33f714001410306ed31f5f645aefc7bac7f985f7cb",
+      "bytes": 6080
+    },
+    "cases/TriviaQA_dev_3498.md": {
+      "sha256": "33b4657971bbef24c22d5823f0acdeacbe246e2f86935184a0b3480d7798cbcd",
+      "bytes": 8934
+    },
+    "cases/TriviaQA_dev_1798.md": {
+      "sha256": "7b4256ff04ec55cd397aa7d6afbb51c930809e916f4fbe62b3b738a7eaf0e495",
+      "bytes": 5492
+    },
+    "cases/TriviaQA_dev_5688.md": {
+      "sha256": "f5e5792a14e76f0c0911ab057b1bcb919a2e073b8275f738e58fc3b77546dd00",
+      "bytes": 6000
+    },
+    "cases/TriviaQA_dev_1380.md": {
+      "sha256": "f2781132dcb889988a7d83b172d168e4f1aee0645ba46d91a84323f0766d6549",
+      "bytes": 7163
+    },
+    "cases/2wiki_dev_8782.md": {
+      "sha256": "dcacf63a3cbb397af6a4c7757d248d4279663b00244cac88d5735078bab25a29",
+      "bytes": 10230
+    },
+    "cases/2wiki_dev_11939.md": {
+      "sha256": "925574e10391f84352891cbc7dbd95c18dcc765f76c64331e4273c6921c840ab",
+      "bytes": 7788
+    },
+    "cases/2wiki_dev_9412.md": {
+      "sha256": "cef19239cf954004124d5f42099e45b42abf62f4bb09d5c7ccf65b7a9881bd47",
+      "bytes": 8671
+    },
+    "cases/2wiki_dev_184.md": {
+      "sha256": "832479df27c1a0cf49b5d1a245bf061554707993146036bc9e7891484fe4f166",
+      "bytes": 7949
+    },
+    "cases/2wiki_dev_6093.md": {
+      "sha256": "b9726d25475580fe7e6cf73789f60d32fe1da97e7aafe6349bf9ee717d02d0b1",
+      "bytes": 8163
+    },
+    "cases/2wiki_dev_8838.md": {
+      "sha256": "d1f39f3e2fa2f19d2fff5c1930a42d8eb104be3ca1fe7b0104666a10eea3e714",
+      "bytes": 6946
+    },
+    "cases/2wiki_dev_115.md": {
+      "sha256": "e0051a3535cf22b21ca1893e78914c7b1777afa0114538d4d407e5f13815dde8",
+      "bytes": 6842
+    },
+    "cases/2wiki_dev_962.md": {
+      "sha256": "8282d4e569da09305467ff85d54d0ce419b43d6f9a7a713fe639de63e85c506a",
+      "bytes": 8281
+    },
+    "cases/2wiki_dev_10133.md": {
+      "sha256": "3f0e9ea521b4f7ddcae6b53855044dcf894866af8742f828e05a5244ac545919",
+      "bytes": 7446
+    },
+    "cases/2wiki_dev_2683.md": {
+      "sha256": "8419a4086e39329b0e76b084e03ddbb44132f27ccc15cd82c0d97691f60bf2f4",
+      "bytes": 12083
+    },
+    "cases/2wiki_dev_12410.md": {
+      "sha256": "311ecb89274e577af32973b337a553bfaed40362afa27b60f692fd33cb769559",
+      "bytes": 5992
+    },
+    "cases/2wiki_dev_11861.md": {
+      "sha256": "31b1c39fad4cd4382d9c8eba3144e59e23444421b3d402ff6eceebc9d1061298",
+      "bytes": 7388
+    },
+    "cases/2wiki_dev_8724.md": {
+      "sha256": "0a2f89c050a026f6fd838d09d57f92da7c40cfbe5e1222fcbb7382acfe69c13c",
+      "bytes": 7824
+    },
+    "cases/2wiki_dev_7377.md": {
+      "sha256": "9afc70277c2741122d9023f7fed78bd7be9ecd1e2645d46cbf46d75f7057eb71",
+      "bytes": 7403
+    },
+    "cases/2wiki_dev_2381.md": {
+      "sha256": "9a3a99eb534c9b74a75be305d75c8d85b1cf4b951be2cf39eeafd2859ecd5142",
+      "bytes": 7478
+    },
+    "cases/StrategyQA_train_1828.md": {
+      "sha256": "8f1c9fb942e5d09e7e91fc9e13288c9a0d0b77b0d795ba3d4e84acc5672f43e3",
+      "bytes": 7419
+    },
+    "cases/HotpotQA_dev_396.md": {
+      "sha256": "9f4486b5400e9985fb807675c2f01230db13b63f890775d072ac22cb48a1fe50",
+      "bytes": 7031
+    },
+    "cases/TriviaQA_dev_1950.md": {
+      "sha256": "4782a691b5d8b9c4e1390af73eeef69fcd6fabec0f8b3a352302f9bfb1607c2d",
+      "bytes": 7213
+    },
+    "cases/2wiki_dev_11435.md": {
+      "sha256": "cae5daafc23eee77652d745121272ac077e63aa1cc05db21b827535f567a6f51",
+      "bytes": 6879
+    },
+    "cases/HotpotQA_dev_6830.md": {
+      "sha256": "82087d7dd6f24e1c69733e3c12812e2bd310cd1a8cfc65930e57c6a998a09778",
+      "bytes": 7516
+    },
+    "cases/HotpotQA_dev_3100.md": {
+      "sha256": "b92f851b62ba9d64317d07c9283adc794d590f37353bffbee603a71cb0165774",
+      "bytes": 8029
+    },
+    "cases/TriviaQA_dev_3629.md": {
+      "sha256": "1d728f7c397b06b74399879efb6e6a4613086d3e137f75194efc53adef4ac521",
+      "bytes": 7382
+    },
+    "cases/TriviaQA_dev_1167.md": {
+      "sha256": "1ba0abea4c8cdc3c59e72635869c1415a382358e0db9a96b4207e2aa0df52bb3",
+      "bytes": 5851
+    },
+    "cases/2wiki_dev_5863.md": {
+      "sha256": "b170c94cbdcbe551f53f84420fadb6657622f1500430eb64baa6af232475ceab",
+      "bytes": 9682
+    },
+    "cases/2wiki_dev_7055.md": {
+      "sha256": "b2036519d6188eaf4aa63fef43def6a473b47279459084212c8ba61529090dcc",
+      "bytes": 8329
+    }
+  },
+  "input_records_remain_in_original_run": true
+}

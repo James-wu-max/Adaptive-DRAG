@@ -1,0 +1,15 @@
+{
+  "created_at_utc": "2026-11-05T06:31:33.437200+00:00",
+  "queue_pid": 3179703,
+  "experiment_directory": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_llama_sampled_validation_20261105",
+  "datasets": {
+    "HotpotQA": 500,
+    "2wiki": 500
+  },
+  "formal_records": 3000,
+  "format4_records": 12,
+  "backend": "local Llama-3.1-8B-Instruct",
+  "DeepSeek_API_calls": 0,
+  "source_freeze_sha256": "4f967a4a57f337d5124cd001f0fc8bb8e8faf033be3e6228d9687d18da76f4e9",
+  "no_full_source_run": true
+}

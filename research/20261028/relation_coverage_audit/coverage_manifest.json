@@ -1,0 +1,244 @@
+{
+  "files": {
+    "check_relations.py": {
+      "sha256": "179aa3090b4528cc9d6be3f51f19944fd7e536ebec70ae5f8363c7927556febf",
+      "bytes": 24950
+    },
+    "relation_coverage_review.json": {
+      "sha256": "f3b4e2d47e9b87c08525c420a0654a1274856d23e68b0d179f5d4042b54b81f0",
+      "bytes": 347536
+    },
+    "all400_coverage_screen.json": {
+      "sha256": "e81dbc3f9d8b347ac98e30a0e89c93f31dede0d26a7810a3a4a0eb5a612ae12e",
+      "bytes": 841249
+    },
+    "coverage_summary.json": {
+      "sha256": "47a865c9e5203f14c26ad0795897eab6a912baf642f4c331e2a97770c898da5f",
+      "bytes": 3837
+    },
+    "input_record_sha256.json": {
+      "sha256": "7c21a6c8f08ad1a2ed9eca10677b745344da35e24a02d40befa39d1ae5276db0",
+      "bytes": 140869
+    },
+    "render_relation_report.py": {
+      "sha256": "ed63b9cbf872b8b9d518d9f73d8c631e1067c88109fe5d6c86d592fd0e086be6",
+      "bytes": 15174
+    },
+    "required_followups.json": {
+      "sha256": "26fddf3b8ab0a5a0e27c29561454e6b5b02eafe894ac2cff89242944d8eab32a",
+      "bytes": 29967
+    },
+    "RELATION_COVERAGE_REPORT_ZH.md": {
+      "sha256": "4fb8fe52bd8ba888034b093676c5203daab5c5ba070bc5e739a737cf1ae54b6c",
+      "bytes": 17521
+    },
+    "coverage_validation.json": {
+      "sha256": "dac88c80c45357d166f944d792738068e9d43e9c052e42aa14eba277536d3bf7",
+      "bytes": 699
+    },
+    "cases/StrategyQA_train_2221.md": {
+      "sha256": "32d7793de77ef03bb2fb33df6141d5634c39040c29fc2ed4fb63216657abf17d",
+      "bytes": 3731
+    },
+    "cases/StrategyQA_train_1364.md": {
+      "sha256": "f4e9f3641af654fcdd74ac7412903e39517d0a39bb33f87b835ad3aecdae12de",
+      "bytes": 3949
+    },
+    "cases/StrategyQA_train_500.md": {
+      "sha256": "38364d89f31874cf1d8cb6c5749431f4f5014fb0a295d0a341ba7c17bcdf3cff",
+      "bytes": 4615
+    },
+    "cases/StrategyQA_train_1595.md": {
+      "sha256": "21730c17814cf397cf5036586990a193ef5ad82300dea5d08ec0813c2cab6ee3",
+      "bytes": 4778
+    },
+    "cases/StrategyQA_train_1413.md": {
+      "sha256": "d51a8f7845df9e6c9e4b4ce45e1cc6a6417b8778eb748d7f8681f5305f96d52e",
+      "bytes": 5984
+    },
+    "cases/StrategyQA_train_1491.md": {
+      "sha256": "a04aedc142d810f4a90c655f260ce8090df027c32086cd5c6c8182c4fa470dfa",
+      "bytes": 6026
+    },
+    "cases/StrategyQA_train_1200.md": {
+      "sha256": "178de5ccf3895fc3489611a74960478c4d608df2488ac30046687baec1c7f567",
+      "bytes": 4870
+    },
+    "cases/StrategyQA_train_1146.md": {
+      "sha256": "5ee8a8595e596edb81e5516b0c47145e59cf184d1334374ce5c6ca0ee8739040",
+      "bytes": 4171
+    },
+    "cases/StrategyQA_train_1952.md": {
+      "sha256": "d2f806a10aabbddb305f4512a0c08b05d3f2fb9f6f87f68e6a6bd2ddf4956621",
+      "bytes": 3912
+    },
+    "cases/StrategyQA_train_1103.md": {
+      "sha256": "b6bef8005eb762a9853faa4be60355e6cce7c7a0d91a89a71dfdac9ca53241ec",
+      "bytes": 3398
+    },
+    "cases/StrategyQA_train_2055.md": {
+      "sha256": "40dfef21c3a0782087dcdab445f0019dc97dd06f41cbd606cda97791406d009d",
+      "bytes": 4218
+    },
+    "cases/StrategyQA_train_2203.md": {
+      "sha256": "ce91702913c363b82721bc4822161f9db6bb72e0f80734669528025c117be00e",
+      "bytes": 3708
+    },
+    "cases/HotpotQA_dev_1941.md": {
+      "sha256": "cac0d42fd92ea6d3e9acc8b48f3883647f605bab266daa4ee844ba00babf1043",
+      "bytes": 2802
+    },
+    "cases/HotpotQA_dev_1399.md": {
+      "sha256": "63cac8ae89321bf0e00a52314ee5eb5583eebe2c786ea705b54db0d83664d763",
+      "bytes": 4395
+    },
+    "cases/HotpotQA_dev_4389.md": {
+      "sha256": "3bac64d1f0d6eb5d51f9d111ec4fd98ce0bb7b8c711a640d701da7e643c94763",
+      "bytes": 3165
+    },
+    "cases/HotpotQA_dev_2086.md": {
+      "sha256": "9effe73fff9b33da5fedd605b135fe2559719875ae677c698b81dce0085b5db7",
+      "bytes": 3150
+    },
+    "cases/HotpotQA_dev_7100.md": {
+      "sha256": "4cdbe7b5d03d640d68778cd5bcb684893812a2419475e78fc5ddf29ad41ef61e",
+      "bytes": 3640
+    },
+    "cases/TriviaQA_dev_6771.md": {
+      "sha256": "e44a436486e0c51ea7fd6eaae76cb6131b19436c3338c78f4cc7a1075247c81c",
+      "bytes": 3157
+    },
+    "cases/TriviaQA_dev_288.md": {
+      "sha256": "0161447552388154057df0612617a0bd002d3a8ea864279c851a4db128b00d0e",
+      "bytes": 2538
+    },
+    "cases/TriviaQA_dev_8713.md": {
+      "sha256": "f441384b4189e8950bb2960d4df48b215c841f168bf16caef2997809cf0270c5",
+      "bytes": 5410
+    },
+    "cases/TriviaQA_dev_4756.md": {
+      "sha256": "d93817bd0aef9b78e2ac55d3b001f1a9e5f83a62897756bae17010d5082384f7",
+      "bytes": 3522
+    },
+    "cases/TriviaQA_dev_3498.md": {
+      "sha256": "df20f57ec104d755b2c698504322f654859951d54594c5871a316813a72a8247",
+      "bytes": 6541
+    },
+    "cases/TriviaQA_dev_1798.md": {
+      "sha256": "d3f89ab8b8d843a9b5b92b9402d7b39e64ba48f06630bf54fe188a960c8a20f3",
+      "bytes": 3086
+    },
+    "cases/TriviaQA_dev_5688.md": {
+      "sha256": "9a4ca9eb2b721a1b4c387d45ec5cf3677d8702e4154ea21de0d3c1e4228eef8f",
+      "bytes": 3827
+    },
+    "cases/TriviaQA_dev_1380.md": {
+      "sha256": "e7765e43a1d98e5cd3a93865e91590a08a9224eaab838ff008033f409bf17936",
+      "bytes": 4049
+    },
+    "cases/2wiki_dev_8782.md": {
+      "sha256": "294853d9071123ec6e81bdd2a225a6f3b38d1d70b2157f024f8a982f5c992fbb",
+      "bytes": 4624
+    },
+    "cases/2wiki_dev_11939.md": {
+      "sha256": "745d2df8f44c053c2ec50722c7ef5b8bb6be1ab020d58a593dfb7ea354150131",
+      "bytes": 2885
+    },
+    "cases/2wiki_dev_9412.md": {
+      "sha256": "ab2aea1078e1e4fe8b9d9e0c3b8d6ae4ffbe156033873f2581e2c13ee4098b6f",
+      "bytes": 4030
+    },
+    "cases/2wiki_dev_184.md": {
+      "sha256": "da8339a62320b64ea1495814b98621fe30f07fcbeca8a16cc45d70a0a26091cc",
+      "bytes": 5210
+    },
+    "cases/2wiki_dev_6093.md": {
+      "sha256": "f24757bad6f0ace933fc198ef305faccb13538e41868eb916d407fadb985382d",
+      "bytes": 4268
+    },
+    "cases/2wiki_dev_8838.md": {
+      "sha256": "1c973b947281ba1aa72ba3d3ed188c061a573985df664075ce8236f72572ef9a",
+      "bytes": 2947
+    },
+    "cases/2wiki_dev_115.md": {
+      "sha256": "dd79246583f65debebb7900dab05ca954490defceea0119e0999137e890b0248",
+      "bytes": 3323
+    },
+    "cases/2wiki_dev_962.md": {
+      "sha256": "e98621a47b2fd788a5cf43f938c6bd734248e60f6a0a10b77a0a3fb8c5529a00",
+      "bytes": 3008
+    },
+    "cases/2wiki_dev_10133.md": {
+      "sha256": "d08a003acbffeca5b6f534fc6687c0599d7928f22260c9ea1a18d0cd6cfb7608",
+      "bytes": 3512
+    },
+    "cases/2wiki_dev_2683.md": {
+      "sha256": "1eea7030e1d0cfd41240db072f3b710b24b807c7eff26030d365747d10d789b7",
+      "bytes": 4708
+    },
+    "cases/2wiki_dev_12410.md": {
+      "sha256": "e2a7ad9c1515057b219b515d346377bd5c8e7e067f6f54b37bb095113bc1d079",
+      "bytes": 3272
+    },
+    "cases/2wiki_dev_11861.md": {
+      "sha256": "602d7e077607e6d67a105c5a7adb91b9a50731cd2e8c6ffc8c53179e79978fb1",
+      "bytes": 4590
+    },
+    "cases/2wiki_dev_8724.md": {
+      "sha256": "970909b9d06b3860048318291fe4205513b4f9db7ebf9b72de0a78b874135456",
+      "bytes": 2954
+    },
+    "cases/2wiki_dev_7377.md": {
+      "sha256": "31325d8cef5ae52a4c848f10fb21de64f5c3a202b63bc2ca852ffe552b192d5c",
+      "bytes": 3590
+    },
+    "cases/2wiki_dev_2381.md": {
+      "sha256": "42a90ce00260fb731ccde72ddb747649449e766e852e48e9be8c94a61a8e54c4",
+      "bytes": 4016
+    },
+    "cases/StrategyQA_train_1828.md": {
+      "sha256": "d095dc6609e3ee4e701b2538d683bd8e642e600a9c9026f18f2e8691877684d4",
+      "bytes": 4061
+    },
+    "cases/HotpotQA_dev_396.md": {
+      "sha256": "4cbf1e11486d5fe70861439ab76e546ca62e08405e0a19160fa331a0bdf51c35",
+      "bytes": 3852
+    },
+    "cases/TriviaQA_dev_1950.md": {
+      "sha256": "806694852cc1ebbc7cc0885e2ebda1952f6410677ef0c6a697a93ba5cade5c8d",
+      "bytes": 3728
+    },
+    "cases/2wiki_dev_11435.md": {
+      "sha256": "01bfc3d0b65551cf79ce424115f49d714e59719af1f2d2eb8314aec6f8050763",
+      "bytes": 3093
+    },
+    "cases/HotpotQA_dev_6830.md": {
+      "sha256": "de149a321a9e7434c1461239c5d5b61f380af367558fe499349596ad55372a99",
+      "bytes": 3063
+    },
+    "cases/HotpotQA_dev_3100.md": {
+      "sha256": "4f7247a24e1cf7dc9681a052c9f138fcf1eb33d78e8645e6524477def89f9251",
+      "bytes": 5353
+    },
+    "cases/TriviaQA_dev_3629.md": {
+      "sha256": "594efc0396373674ddb43666f21ae8cef0a57573a2a3ebb9169ddd77e5d987ff",
+      "bytes": 3742
+    },
+    "cases/TriviaQA_dev_1167.md": {
+      "sha256": "677dd66ad6571770213cc8d92790f0c3df27c94fcdb4f646266a3cd0757f80ee",
+      "bytes": 3701
+    },
+    "cases/2wiki_dev_5863.md": {
+      "sha256": "007724b83c78a389fdb045b88815a86abc92b2118034e4be978ae15c60b29e5f",
+      "bytes": 2851
+    },
+    "cases/2wiki_dev_7055.md": {
+      "sha256": "fc55f8e9838efea3943e8e7cbd0ae7cb8d8d2b34cac17722af695056c0b48d65",
+      "bytes": 4214
+    },
+    "cases/HotpotQA_dev_6112.md": {
+      "sha256": "37b015b817b576c3e8e1b556b575cd0179ecd2f2ec0360dc256e0e015832b6db",
+      "bytes": 3030
+    }
+  }
+}

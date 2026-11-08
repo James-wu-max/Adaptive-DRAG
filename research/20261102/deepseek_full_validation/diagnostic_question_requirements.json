@@ -1,0 +1,14 @@
+{
+  "created_at_utc": "2026-11-02T06:59:04.192268+00:00",
+  "scope": "Question-only criteria recorded before reviewing selected retained evidence;8 post-completion gain/loss-stratified cases, not random semantic-rate audit.",
+  "requirements": {
+    "StrategyQA/train_1350": "Robert Downey Jr.实际持有枪械的口径与Barry Burton所用枪械口径，并按同一量纲比较；不能只凭人物或枪名判同。",
+    "StrategyQA/train_127": "题目所指Beatles游戏的版本/名称消歧、其年龄分级或内容适龄要求，以及美国三年级通常年龄；不只凭音乐题材推定适合。",
+    "HotpotQA/dev_1816": "Chris Summers在数据语境中的NHL球队身份，以及该队主场场馆；区分历史球队/AHL附属队与current相对时间。",
+    "HotpotQA/dev_3809": "Viacom所属动画工作室、其前任Production VP人物身份、该人物在数据语境中的当前雇主，三段身份/时间一致。",
+    "TriviaQA/dev_8810": "sea horse对应生物实体，并在mammal/fish/mollusk三个类别中有明确分类支持。",
+    "TriviaQA/dev_745": "墨西哥bolillo与其食品类别的直接关系，区分原料与食品种类，允许具体面包卷和上位面包类的解释性讨论。",
+    "2wiki/dev_11043": "Our Hearts Were Growing Up的导演身份及同一导演出生地；不能用演员、拍摄地或同名导演替代。",
+    "2wiki/dev_9508": "Christiane of Saxe-Merseburg的母亲身份及同一母亲出生地；区分母女相似姓名和孩子出生地。"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "raw_files_SHA256_verified": 467,
+  "paired_CSV_rows": 400,
+  "paired_CSV_unique_ids": 400,
+  "human_confirmed_count": 0,
+  "human_records_preserved": 30,
+  "phase_sums_verified": true,
+  "archive_SHA256_verified": true
+}

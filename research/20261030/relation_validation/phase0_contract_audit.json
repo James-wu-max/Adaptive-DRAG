@@ -1,0 +1,555 @@
+{
+  "checked_at_utc": "2026-10-30T05:35:02.544578+00:00",
+  "protocol_version": "2026-10-30 plan v1.0",
+  "status": "phase0_cpu_audit_passed_with_documented_resource_hash_todo",
+  "source_checks": {
+    "model/drag.py": {
+      "archived_matches": true,
+      "live_matches": true,
+      "expected_sha256": "75cb4a2a5893a8f03faf884560ac3aba787a371025436d05a53badb62011a550"
+    },
+    "model/s2g_drag.py": {
+      "archived_matches": true,
+      "live_matches": true,
+      "expected_sha256": "db9b70988beb13a845ef0f98a1af9d11d47e614feb33cb0e4df32e55e5637b44"
+    },
+    "model/gap_controlled_drag.py": {
+      "archived_matches": true,
+      "live_matches": true,
+      "expected_sha256": "ca4ddd490508e6015bc427ffe102ae3ca6677879f61158156e579eba83d4ad1e"
+    },
+    "model/retrieval_reranking.py": {
+      "archived_matches": true,
+      "live_matches": true,
+      "expected_sha256": "32e06f1fd2cc7944f44e6c52711afec5c0b5f933ae5778a81c86598bb4cce2bf"
+    },
+    "model/coverage_budget_drag.py": {
+      "archived_matches": true,
+      "live_matches": true,
+      "expected_sha256": "e296ee134faac834555b9176b48e3c74a900408aa20757f0635a04c69e702b70"
+    },
+    "model/merged_coverage_drag.py": {
+      "archived_matches": true,
+      "live_matches": true,
+      "expected_sha256": "e862e4dbe672027e1ff7406b1e3f95236de96d9708be0cd7afec418081f86694"
+    },
+    "research/20261016/matched_e2e/original_drag.py": {
+      "archived_matches": true,
+      "live_matches": true,
+      "expected_sha256": "7cb46d008bd440f858c09df9e5fa7cc33817960dc47552295e2aa885f5ef74be"
+    },
+    "scripts/run_matched_end_to_end.py": {
+      "archived_matches": true,
+      "live_matches": true,
+      "expected_sha256": "ed393e77b948b212e33a01845aa82ac73a740353d2f5caa0e231e692781ace02"
+    },
+    "scripts/matched_e2e_runtime.py": {
+      "archived_matches": true,
+      "live_matches": true,
+      "expected_sha256": "44cd407361bfded668a56bf25dfa5fa184476f848fd3cdeee6e21ce7d6fabfb8"
+    }
+  },
+  "answer_and_format_helper_ast_equality": {
+    "answer_stage_debate": true,
+    "_answer_stage_system_message": true,
+    "_answer_stage_debate_message": true,
+    "_answer_stage_moderator_message": true,
+    "_format_messages": true,
+    "format_query_pool": true,
+    "_format_reference": true
+  },
+  "cache_contract_sha256": "bef1d28464204119afffe1fdd351459aea1795c225e781a41b7a0702c9d27d2c",
+  "legacy_runtime_fingerprints": {
+    "model": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/config.json",
+      "bytes": 854,
+      "mtime_ns": 1784439594494935564,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "075ac4f6f9f924f362b884784ef41cced59196a7d19cf5466f29afed1be08123"
+    },
+    "generation_config": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/generation_config.json",
+      "bytes": 184,
+      "mtime_ns": 1784433627521010569,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd"
+    },
+    "corpus": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/wiki_corpus/wiki18_100w.jsonl",
+      "bytes": 14393573105,
+      "mtime_ns": 1784296773333730821,
+      "matches_legacy_fingerprint": true
+    },
+    "index": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/wiki_corpus/e5_flat_inner.index",
+      "bytes": 64559075373,
+      "mtime_ns": 1719372807000000000,
+      "matches_legacy_fingerprint": true
+    },
+    "samples": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261026/retrieval_stages/samples100.jsonl",
+      "bytes": 90792,
+      "mtime_ns": 1793030789322038096,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "353be5d8f6a70f302169d25c963ec733015b94b8da25489417df1cba001e1119"
+    },
+    "model_files/README.md": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/README.md",
+      "bytes": 44044,
+      "mtime_ns": 1784428201319078776,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "ed0e2e86f7a40c38b793b0a04dfd993b2c1dfb34906804f96b999f0bbd8d70e6"
+    },
+    "model_files/LICENSE": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/LICENSE",
+      "bytes": 7627,
+      "mtime_ns": 1784428202461078762,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "64e1b2889b7892e6bbe7a7ed5bfe6ff793c61f9d584345f8f41cf9f5cb30a369"
+    },
+    "model_files/config.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/config.json",
+      "bytes": 854,
+      "mtime_ns": 1784439594494935564,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "075ac4f6f9f924f362b884784ef41cced59196a7d19cf5466f29afed1be08123"
+    },
+    "model_files/.gitattributes": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/.gitattributes",
+      "bytes": 1519,
+      "mtime_ns": 1784433627479010570,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+    },
+    "model_files/configuration.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/configuration.json",
+      "bytes": 48,
+      "mtime_ns": 1784433627483010569,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "a78221ae93dd8977b26fcd1d106fa5ad7e7f1fd3a7d93bfd9d6fba5ed00ec4d2"
+    },
+    "model_files/generation_config.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/generation_config.json",
+      "bytes": 184,
+      "mtime_ns": 1784433627521010569,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd"
+    },
+    "model_files/model-00001-of-00004.safetensors": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/model-00001-of-00004.safetensors",
+      "bytes": 4976698672,
+      "mtime_ns": 1784433797983008426,
+      "matches_legacy_fingerprint": true
+    },
+    "model_files/model-00002-of-00004.safetensors": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/model-00002-of-00004.safetensors",
+      "bytes": 4999802720,
+      "mtime_ns": 1784433799223008411,
+      "matches_legacy_fingerprint": true
+    },
+    "model_files/model-00003-of-00004.safetensors": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/model-00003-of-00004.safetensors",
+      "bytes": 4915916176,
+      "mtime_ns": 1784433803483008357,
+      "matches_legacy_fingerprint": true
+    },
+    "model_files/model.safetensors.index.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/model.safetensors.index.json",
+      "bytes": 23950,
+      "mtime_ns": 1784433818189008172,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b"
+    },
+    "model_files/special_tokens_map.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/special_tokens_map.json",
+      "bytes": 296,
+      "mtime_ns": 1784433818440008169,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec"
+    },
+    "model_files/tokenizer.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/tokenizer.json",
+      "bytes": 9085657,
+      "mtime_ns": 1784433819052008161,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4"
+    },
+    "model_files/tokenizer_config.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/tokenizer_config.json",
+      "bytes": 55351,
+      "mtime_ns": 1784433819451008156,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424"
+    },
+    "model_files/USE_POLICY.md": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/USE_POLICY.md",
+      "bytes": 4691,
+      "mtime_ns": 1784433819575008155,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "a568f2ebc73cec3fd74ba2afd992d4e945a8c7a9d851f9b66163aac834b7b859"
+    },
+    "model_files/model-00004-of-00004.safetensors": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/model-00004-of-00004.safetensors",
+      "bytes": 1168138808,
+      "mtime_ns": 1784433840670007890,
+      "matches_legacy_fingerprint": true
+    },
+    "model_files/config.json.bf16.backup": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/config.json.bf16.backup",
+      "bytes": 855,
+      "mtime_ns": 1784439594476935565,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e"
+    },
+    "encoder_files/.gitattributes": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.gitattributes",
+      "bytes": 1477,
+      "mtime_ns": 1784290760898806397,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "db7c0371f46f0840b8f25794c1e3321c9b5820a8cb6ba9694a46fc64b8fae5a6"
+    },
+    "encoder_files/config.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/config.json",
+      "bytes": 650,
+      "mtime_ns": 1784290760899806397,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "01cc39aa39538a8179aa131c8a16adc03b506c92009f091502e4eb0c702f5f78"
+    },
+    "encoder_files/sentence_bert_config.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/sentence_bert_config.json",
+      "bytes": 57,
+      "mtime_ns": 1784290760899806397,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "948201d8329907aae938fa62f9ceeed53f5694dacc2b87b9f3b78b37ee986529"
+    },
+    "encoder_files/model.safetensors": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/model.safetensors",
+      "bytes": 437955512,
+      "mtime_ns": 1784290965176803830,
+      "matches_legacy_fingerprint": true
+    },
+    "encoder_files/modules.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/modules.json",
+      "bytes": 387,
+      "mtime_ns": 1784290760900806397,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "c6e29747481e8b5dd2b58401966aeac910de39092f90cda9a704b1545f902b04"
+    },
+    "encoder_files/README.md": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/README.md",
+      "bytes": 67561,
+      "mtime_ns": 1784290760902806397,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "127d92b493963c5e7f74fcad5190546e19e404e5ff5b5c0c606dbcda57ca530e"
+    },
+    "encoder_files/special_tokens_map.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/special_tokens_map.json",
+      "bytes": 125,
+      "mtime_ns": 1784290760903806397,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3"
+    },
+    "encoder_files/tokenizer.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/tokenizer.json",
+      "bytes": 711396,
+      "mtime_ns": 1784290762680806375,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+    },
+    "encoder_files/tokenizer_config.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/tokenizer_config.json",
+      "bytes": 314,
+      "mtime_ns": 1784290760906806397,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "ae83fa6ca0333117ff12606020af925d648667ef70d92ff7f27d781ba0ca4544"
+    },
+    "encoder_files/vocab.txt": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/vocab.txt",
+      "bytes": 231508,
+      "mtime_ns": 1784290760906806397,
+      "matches_legacy_fingerprint": true,
+      "current_sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    }
+  },
+  "download_metadata": {
+    "model": [
+      {
+        "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/.cache/huggingface/download/LICENSE.metadata",
+        "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+        "etag": "a7c3ca16cee30425ed6ad841a809590f2bcbf290"
+      },
+      {
+        "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/.cache/huggingface/download/README.md.metadata",
+        "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+        "etag": "bbd5630a05b65c1a8b25141bd11ec44844107d58"
+      }
+    ],
+    "encoder": [
+      {
+        "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/.gitattributes.metadata",
+        "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+        "etag": "c7d9f3332a950355d5a77d85000f05e6f45435ea"
+      },
+      {
+        "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/README.md.metadata",
+        "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+        "etag": "8129f8744fe3605534961d7585b4826052818e49"
+      },
+      {
+        "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/config.json.metadata",
+        "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+        "etag": "24b4776266ab6abf7a9d6672f42b77f06ef77b87"
+      },
+      {
+        "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/model.safetensors.metadata",
+        "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+        "etag": "d0d559c47d5f71b1d280b13b62a2657f3e3bc70c0786f9ab91a36545e6a8f693"
+      },
+      {
+        "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/modules.json.metadata",
+        "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+        "etag": "ac2039abdf6ff023b27c919bb9675cfe378cb10f"
+      },
+      {
+        "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/pytorch_model.bin.metadata",
+        "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+        "etag": "5b119cd34c663c26fcd8bbe82e9873e9a16c6588b9817a4243947a6de478c273"
+      },
+      {
+        "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/sentence_bert_config.json.metadata",
+        "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+        "etag": "4eca68d85ecd3034cf4174d8a4033a75344ea62d"
+      },
+      {
+        "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/special_tokens_map.json.metadata",
+        "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+        "etag": "a8b3208c2884c4efb86e49300fdd3dc877220cdf"
+      },
+      {
+        "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/tokenizer.json.metadata",
+        "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+        "etag": "688882a79f44442ddc1f60d70334a7ff5df0fb47"
+      },
+      {
+        "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/tokenizer_config.json.metadata",
+        "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+        "etag": "8046d4d4aff4529a10e0ad47043bdabd6304fb58"
+      },
+      {
+        "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/vocab.txt.metadata",
+        "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+        "etag": "fb140275c155a9c7c5a3b3e0e77a9e839594a938"
+      }
+    ]
+  },
+  "encoder_pooling_config": {
+    "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/1_Pooling/config.json",
+    "sha256": "f586ab6c734af7b8d14d898bfa7faa886f23b46f86dd1730514309893af13d75",
+    "mtime_ns": 1784290762143806382,
+    "covered_by_legacy_runtime_fingerprint": false
+  },
+  "runtime_versions": {
+    "torch": "2.5.1+cu121",
+    "transformers": "4.57.6",
+    "vllm": "0.6.6.post1"
+  },
+  "legacy_run_engine_initialization": "INFO 10-27 16:33:59 llm_engine.py:234] Initializing an LLM engine (v0.6.6.post1) with config: model='/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct', speculative_config=None, tokenizer='/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4352, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=True, quantization=None, enforce_eager=True, kv_cache_dtype=auto, quantization_param_path=None, device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='xgrammar'), observability_config=ObservabilityConfig(otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=2024, served_model_name=/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=False, use_async_output_proc=False, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={\"splitting_ops\":[\"vllm.unified_attention\",\"vllm.unified_attention_with_output\"],\"candidate_compile_sizes\":[],\"compile_sizes\":[],\"capture_sizes\":[],\"max_capture_size\":0}, use_cached_outputs=False, ",
+  "context_checks": {
+    "max_model_len": 4352,
+    "answer_max_input": 4096,
+    "answer_max_output": 256,
+    "answer_fits": true,
+    "relation_512_only_with_input_at_most": 3840,
+    "proposed_relation_input_3800_plus_output512": 4312,
+    "relation_fits": true
+  },
+  "cache_key_audit": {
+    "generation": "SHA256(legacy_runtime_contract_digest + JSON(actual_sent_input_token_ids)); max_output=256,temp0,seed2024 are fixed in legacy runtime digest",
+    "retrieval": "SHA256(legacy_runtime_contract_digest + retrieval_topK: + exact query); Top3/Top20 separate",
+    "caveats": [
+      "Changing control output to512 requires a different generation key/parameter contract; do not reuse a256-capped output as512.",
+      "Legacy model/corpus/index identities are size+mtime fingerprints, not content hashes; root must compute actual large-asset hashes before new experiment freeze.",
+      "Legacy encoder fingerprint omitted1_Pooling/config.json; include recursive relevant encoder configuration in new resource identity.",
+      "PromptTemplate can truncate before AsyncGeneration: log raw rendering and formatted/sent token lengths separately.",
+      "Legacy contract contains the DEV400 sample fingerprint; new experiment must keep question/label manifests explicit and separate from inference-cache compatibility."
+    ]
+  },
+  "sample_selection": "For each dataset, stable ID sort, shuffle with Random(20261030+dataset_index), Original first and D second; add StrategyQA third Original and HotpotQA third D;10 distinct question IDs.",
+  "cached_replays": [
+    {
+      "dataset": "StrategyQA",
+      "id": "train_2203",
+      "variant": "Original_DRAG",
+      "source_record": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/StrategyQA_train_2203.json",
+      "exact_prediction_metrics_calls_token_and_output": true,
+      "answer_calls": 9,
+      "llm_calls": 12,
+      "retrieval_calls": 1,
+      "total_tokens": 12328,
+      "stop_reason": "original_query_debate",
+      "generation_requests_checked": 12,
+      "raw_prompt_formatting_checks": 12
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_515",
+      "variant": "Gap_DRAG_D900",
+      "source_record": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/StrategyQA_train_515.json",
+      "exact_prediction_metrics_calls_token_and_output": true,
+      "answer_calls": 9,
+      "llm_calls": 10,
+      "retrieval_calls": 1,
+      "total_tokens": 6180,
+      "stop_reason": "sufficient",
+      "generation_requests_checked": 10,
+      "raw_prompt_formatting_checks": 10
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_2042",
+      "variant": "Original_DRAG",
+      "source_record": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/StrategyQA_train_2042.json",
+      "exact_prediction_metrics_calls_token_and_output": true,
+      "answer_calls": 9,
+      "llm_calls": 15,
+      "retrieval_calls": 2,
+      "total_tokens": 10602,
+      "stop_reason": "original_query_debate",
+      "generation_requests_checked": 15,
+      "raw_prompt_formatting_checks": 15
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_6189",
+      "variant": "Original_DRAG",
+      "source_record": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/HotpotQA_dev_6189.json",
+      "exact_prediction_metrics_calls_token_and_output": true,
+      "answer_calls": 9,
+      "llm_calls": 12,
+      "retrieval_calls": 1,
+      "total_tokens": 9665,
+      "stop_reason": "original_query_debate",
+      "generation_requests_checked": 12,
+      "raw_prompt_formatting_checks": 12
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_1157",
+      "variant": "Gap_DRAG_D900",
+      "source_record": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/HotpotQA_dev_1157.json",
+      "exact_prediction_metrics_calls_token_and_output": true,
+      "answer_calls": 9,
+      "llm_calls": 10,
+      "retrieval_calls": 1,
+      "total_tokens": 6204,
+      "stop_reason": "sufficient",
+      "generation_requests_checked": 10,
+      "raw_prompt_formatting_checks": 10
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_3887",
+      "variant": "Gap_DRAG_D900",
+      "source_record": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/HotpotQA_dev_3887.json",
+      "exact_prediction_metrics_calls_token_and_output": true,
+      "answer_calls": 9,
+      "llm_calls": 10,
+      "retrieval_calls": 1,
+      "total_tokens": 8256,
+      "stop_reason": "sufficient",
+      "generation_requests_checked": 10,
+      "raw_prompt_formatting_checks": 10
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_3713",
+      "variant": "Original_DRAG",
+      "source_record": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/TriviaQA_dev_3713.json",
+      "exact_prediction_metrics_calls_token_and_output": true,
+      "answer_calls": 9,
+      "llm_calls": 12,
+      "retrieval_calls": 1,
+      "total_tokens": 10252,
+      "stop_reason": "original_query_debate",
+      "generation_requests_checked": 12,
+      "raw_prompt_formatting_checks": 12
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_3357",
+      "variant": "Gap_DRAG_D900",
+      "source_record": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/TriviaQA_dev_3357.json",
+      "exact_prediction_metrics_calls_token_and_output": true,
+      "answer_calls": 9,
+      "llm_calls": 10,
+      "retrieval_calls": 1,
+      "total_tokens": 5500,
+      "stop_reason": "sufficient",
+      "generation_requests_checked": 10,
+      "raw_prompt_formatting_checks": 10
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_12095",
+      "variant": "Original_DRAG",
+      "source_record": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/2wiki_dev_12095.json",
+      "exact_prediction_metrics_calls_token_and_output": true,
+      "answer_calls": 9,
+      "llm_calls": 18,
+      "retrieval_calls": 4,
+      "total_tokens": 24265,
+      "stop_reason": "original_query_debate",
+      "generation_requests_checked": 18,
+      "raw_prompt_formatting_checks": 18
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_9078",
+      "variant": "Gap_DRAG_D900",
+      "source_record": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/2wiki_dev_9078.json",
+      "exact_prediction_metrics_calls_token_and_output": true,
+      "answer_calls": 9,
+      "llm_calls": 10,
+      "retrieval_calls": 1,
+      "total_tokens": 6411,
+      "stop_reason": "sufficient",
+      "generation_requests_checked": 10,
+      "raw_prompt_formatting_checks": 10
+    }
+  ],
+  "cached_replays_passed": 10,
+  "NoRetDebate_zero_round_branch_probe": {
+    "dataset": "StrategyQA",
+    "id": "train_2203",
+    "max_query_debate_rounds": 0,
+    "original_zero_round_branch_exists": true,
+    "control_calls": 0,
+    "answer_calls": 9,
+    "retrieval_calls": 1,
+    "candidate_topk": 3,
+    "reranking": false,
+    "raw_paragraphs": true,
+    "answer_output_exact_original_one_query_case": true,
+    "scope": "CPU cached interface probe, not a new NoRetDebate benchmark quality result"
+  },
+  "generation_requests_checked_total": 128,
+  "retrieval_requests_checked_total": 15,
+  "prompt_truncation_observations": {
+    "format_calls": 128,
+    "raw_above4096": 0,
+    "formatted_above4096": 0,
+    "generation_request_clip_above4096": 0,
+    "max_raw_rendered_tokens": 2299,
+    "max_sent_tokens": 2299
+  },
+  "new_gpu_generation_calls": 0,
+  "new_retrieval_calls": 0,
+  "cache_file_unchanged": true,
+  "cuda_initialized": false,
+  "blocking_issues": [],
+  "pre_freeze_todo": [
+    "Compute actual content hashes for corpus,index,and all active Llama weights.",
+    "Pin exact local model/encoder asset identities; Llama README revision alone does not prove weight revision.",
+    "Preserve max_model_len4352 and log role-specific output limits;512 controls require input<=3840."
+  ]
+}

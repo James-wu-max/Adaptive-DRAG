@@ -1,0 +1,178 @@
+[
+  {
+    "hash_seed": 0,
+    "selected": [
+      5094561,
+      5094562,
+      20781187
+    ],
+    "tied_docs": [
+      {
+        "index": 20781187,
+        "lexical_score": 5.34020315124646,
+        "lexical_rank": 9,
+        "fused_score": 0.030117753623188408
+      },
+      {
+        "index": 8444820,
+        "lexical_score": 5.773912185008302,
+        "lexical_rank": 8,
+        "fused_score": 0.030090497737556562
+      }
+    ]
+  },
+  {
+    "hash_seed": 1,
+    "selected": [
+      5094561,
+      5094562,
+      8444820
+    ],
+    "tied_docs": [
+      {
+        "index": 8444820,
+        "lexical_score": 5.773912185008302,
+        "lexical_rank": 7,
+        "fused_score": 0.030309988518943745
+      },
+      {
+        "index": 20781187,
+        "lexical_score": 5.34020315124646,
+        "lexical_rank": 9,
+        "fused_score": 0.030117753623188408
+      }
+    ]
+  },
+  {
+    "hash_seed": 2,
+    "selected": [
+      5094561,
+      5094562,
+      8444820
+    ],
+    "tied_docs": [
+      {
+        "index": 8444820,
+        "lexical_score": 5.773912185008302,
+        "lexical_rank": 7,
+        "fused_score": 0.030309988518943745
+      },
+      {
+        "index": 20781187,
+        "lexical_score": 5.340203151246459,
+        "lexical_rank": 9,
+        "fused_score": 0.030117753623188408
+      }
+    ]
+  },
+  {
+    "hash_seed": 3,
+    "selected": [
+      5094561,
+      5094562,
+      8444820
+    ],
+    "tied_docs": [
+      {
+        "index": 8444820,
+        "lexical_score": 5.773912185008303,
+        "lexical_rank": 7,
+        "fused_score": 0.030309988518943745
+      },
+      {
+        "index": 20781187,
+        "lexical_score": 5.34020315124646,
+        "lexical_rank": 9,
+        "fused_score": 0.030117753623188408
+      }
+    ]
+  },
+  {
+    "hash_seed": 4,
+    "selected": [
+      5094561,
+      5094562,
+      8444820
+    ],
+    "tied_docs": [
+      {
+        "index": 8444820,
+        "lexical_score": 5.773912185008302,
+        "lexical_rank": 7,
+        "fused_score": 0.030309988518943745
+      },
+      {
+        "index": 20781187,
+        "lexical_score": 5.340203151246459,
+        "lexical_rank": 9,
+        "fused_score": 0.030117753623188408
+      }
+    ]
+  },
+  {
+    "hash_seed": 5,
+    "selected": [
+      5094561,
+      5094562,
+      8444820
+    ],
+    "tied_docs": [
+      {
+        "index": 8444820,
+        "lexical_score": 5.773912185008302,
+        "lexical_rank": 7,
+        "fused_score": 0.030309988518943745
+      },
+      {
+        "index": 20781187,
+        "lexical_score": 5.34020315124646,
+        "lexical_rank": 9,
+        "fused_score": 0.030117753623188408
+      }
+    ]
+  },
+  {
+    "hash_seed": 6,
+    "selected": [
+      5094561,
+      5094562,
+      8444820
+    ],
+    "tied_docs": [
+      {
+        "index": 8444820,
+        "lexical_score": 5.773912185008303,
+        "lexical_rank": 7,
+        "fused_score": 0.030309988518943745
+      },
+      {
+        "index": 20781187,
+        "lexical_score": 5.34020315124646,
+        "lexical_rank": 9,
+        "fused_score": 0.030117753623188408
+      }
+    ]
+  },
+  {
+    "hash_seed": 7,
+    "selected": [
+      5094561,
+      5094562,
+      8444820
+    ],
+    "tied_docs": [
+      {
+        "index": 8444820,
+        "lexical_score": 5.773912185008303,
+        "lexical_rank": 7,
+        "fused_score": 0.030309988518943745
+      },
+      {
+        "index": 20781187,
+        "lexical_score": 5.34020315124646,
+        "lexical_rank": 9,
+        "fused_score": 0.030117753623188408
+      }
+    ]
+  }
+]

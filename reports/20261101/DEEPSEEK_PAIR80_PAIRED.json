@@ -1,0 +1,71 @@
+{
+  "DRAG-Full": {
+    "n_pairs": 80,
+    "datasets": {
+      "TriviaQA": {
+        "n": 20,
+        "gained_correct": 1,
+        "lost_correct": 0,
+        "delta_em": 0.05,
+        "delta_f1": 0.01666666666666667,
+        "token_ratio": 0.4957948822822669
+      },
+      "StrategyQA": {
+        "n": 20,
+        "gained_correct": 0,
+        "lost_correct": 0,
+        "delta_em": 0.0,
+        "delta_f1": 0.0,
+        "token_ratio": 0.43753588982147085
+      },
+      "HotpotQA": {
+        "n": 20,
+        "gained_correct": 2,
+        "lost_correct": 1,
+        "delta_em": 0.05,
+        "delta_f1": 0.1126984126984127,
+        "token_ratio": 0.47230721539406534
+      },
+      "2wiki": {
+        "n": 20,
+        "gained_correct": 0,
+        "lost_correct": 3,
+        "delta_em": -0.15,
+        "delta_f1": -0.10977955377955377,
+        "token_ratio": 0.46564353671582204
+      }
+    },
+    "delta_macro_em": -0.012499999999999997,
+    "delta_macro_f1": 0.004896381396381402,
+    "total_token_ratio": 0.46548631068416435,
+    "ci95_unadjusted_stratified_bootstrap": {
+      "em_delta": [
+        -0.075,
+        0.05
+      ],
+      "f1_delta": [
+        -0.0425219468031968,
+        0.04973534451659452
+      ],
+      "token_ratio": [
+        0.4327298316385007,
+        0.5043215626851634
+      ]
+    },
+    "p_one_sided_unadjusted": {
+      "em": 0.7734375,
+      "f1": 0.42415758424157585,
+      "tokens": 9.999000099990002e-05
+    },
+    "p_holm_family3": {
+      "tokens": 0.00029997000299970003,
+      "f1": 0.8483151684831517,
+      "em": 0.8483151684831517
+    },
+    "point_target_em_f1_up_token_ratio_at_most_point80": false,
+    "all_three_direction_tests_holm_below_point05": false,
+    "statistical_seed": 20261030,
+    "iterations": 10000,
+    "scope": "Within each comparison the EM/F1/token tests form one Holm family. Intervals unadjusted; token null tests any decrease, not the population20percent margin. Paired bootstrap stratified by dataset; permutation preserves pairs and dataset weights."
+  }
+}

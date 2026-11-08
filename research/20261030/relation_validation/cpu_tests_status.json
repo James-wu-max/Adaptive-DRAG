@@ -1,0 +1,6 @@
+{
+  "checked_at_utc": "2026-10-30T07:12:50.365465+00:00",
+  "exit_code": 0,
+  "tests_expected": 54,
+  "scope": "CPU protocol/usage/statistical checks, not QA quality or APIgeneration"
+}

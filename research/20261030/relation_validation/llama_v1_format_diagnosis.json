@@ -1,0 +1,186 @@
+{
+  "created_at_utc": "2026-10-30T14:37:34.902685+00:00",
+  "backend": "Llama-3.1-8B-Instruct",
+  "stage": "FORMAT20",
+  "quality_evaluation_performed": false,
+  "PILOT80_started": false,
+  "DEV400_started": false,
+  "TEST800_started": false,
+  "failure_kind": "systematic_model_JSON_and_schema_nonconformance",
+  "archive": "experiments/relation_llama_validation_20261030/format_v1_failure_20261030T143734Z",
+  "runs": {
+    "llama_v1_format256": {
+      "health": {
+        "questions": 20,
+        "controller_calls": 21,
+        "length_questions": 10,
+        "parse_failure_questions": 17,
+        "plan_uncertain_questions": 18,
+        "unhandled_errors": 0,
+        "accepted_invalid_pointer_events": 0,
+        "raw_input_over_cap": 0,
+        "evidence_over_budget": 0,
+        "systematic_length_issue": true,
+        "systematic_schema_issue": true
+      },
+      "summary": {
+        "status": "completed",
+        "completed": 20,
+        "target": 20,
+        "errors": 0,
+        "physical_new_generation_calls": 21,
+        "physical_new_generation_tokens": 26782,
+        "physical_new_retrieval_queries": 0,
+        "physical_unknown_usage_calls": 0,
+        "elapsed_seconds": 39.41162246908061,
+        "shared_time_limit": "Batch/cache wall time is not per-method deployment latency."
+      },
+      "by_dataset": {
+        "2wiki": {
+          "questions": 5,
+          "parse_failure_questions": 4,
+          "length_questions": 3,
+          "plan_uncertain_questions": 5,
+          "logical_calls": 5,
+          "logical_tokens": 6520
+        },
+        "HotpotQA": {
+          "questions": 5,
+          "parse_failure_questions": 4,
+          "length_questions": 1,
+          "plan_uncertain_questions": 4,
+          "logical_calls": 6,
+          "logical_tokens": 7375
+        },
+        "StrategyQA": {
+          "questions": 5,
+          "parse_failure_questions": 5,
+          "length_questions": 4,
+          "plan_uncertain_questions": 5,
+          "logical_calls": 5,
+          "logical_tokens": 6492
+        },
+        "TriviaQA": {
+          "questions": 5,
+          "parse_failure_questions": 4,
+          "length_questions": 2,
+          "plan_uncertain_questions": 4,
+          "logical_calls": 5,
+          "logical_tokens": 6395
+        }
+      },
+      "syntactically_invalid_outputs": 15,
+      "conflicting_duplicate_key_outputs": 2,
+      "planning_errors": {
+        "requirement_count_or_type": 17,
+        "invalid_requirement": 2
+      },
+      "binding_errors": {
+        "binding_not_grounded": 2,
+        "invalid_binding": 2,
+        "binding_has_no_source": 3
+      },
+      "examples": [
+        {
+          "dataset": "2wiki",
+          "id": "dev_12401",
+          "raw_output": "{\"need\":[[\"r1\",\"Polly Redhead\",\"died\",\"?x\"],[\"r2\",\"A Foreign Affair\",\"director\",\"?y\"],[\"r3\",\"?y\",\"birth year\",\"?z\"],[\"r4\",\"?x\",\"birth year\",\"?w\"],[\"r5\",\"?w\",\"?\",\"?u\"],[\"r6\",\"?u\",\"?\",\"?v\"],[\"r7\",\"?v\",\"?\",\"?t\"]],\"paths\":[[\"r1\",\"r2\",\"r3\"],[\"r4\",\"r5\",\"r6\",\"r7\"]],\"pick\":[1,2,12,13,14,15],\"cover\":{\"r1\":[1],\"r2\":[2],\"r3\":[12],\"r4\":[13],\"r5\":[14],\"r6\":[15],\"r7\":[]},\"bind\":{\"?x\":\"Polly Redhead\",\"?y\":\"Billy Wilder\",\"?z\":\"1906\",\"?w\":\"1906\",\"?u\":null,\"?v\":null,\"?t\":null},\"state\":{\"r1\":\"S\",\"r2\":\"S\",\"r3\":\"S\",\"r4\":\"S\",\"r5\":\"M\",\"r6\":\"M\",\"r7\":\"M\"},\"enough\":false,\"gap\":[\"r5\",\""
+        },
+        {
+          "dataset": "2wiki",
+          "id": "dev_2381",
+          "raw_output": "{\"need\":[[\"r1\",\"The Child's Eye\",\"release year\",\"?x\"],[\"r2\",\"Belgrade (Film)\",\"release year\",\"?y\"],[\"r3\",\"The Child's Eye\",\"?x\",\"Belgrade (Film)\"],[\"r4\",\"Belgrade (Film)\",\"?y\",\"The Child's Eye\"],[\"r5\",\"The Child's Eye\",\"release date\",\"?x\"],[\"r6\",\"Belgrade (Film)\",\"release date\",\"?y\"]],\"paths\":[[\"r1\",\"r5\"],[\"r2\",\"r6\"]],\"pick\":[1,14],\"cover\":{\"r1\":[1],\"r5\":[14],\"r2\":[],\"r6\":[],\"r3\":[],\"r4\":[],\"r5\":[14],\"r6\":[]},\"bind\":{\"?x\":[\"2010\",\"[1]\"],\"?y\":[\"2010\",\"[14]\"},\"state\":{\"r1\":\"S\",\"r2\":\"S\",\"r3\":\"M\",\"r4\":\"M\",\"r5\":\"S\",\"r6\":\"S\"},\"enough\":false,\"gap\":[\"r3\",\"search\"]}"
+        }
+      ],
+      "all_source_snapshots_match": true
+    },
+    "llama_v1_format512": {
+      "health": {
+        "questions": 20,
+        "controller_calls": 22,
+        "length_questions": 5,
+        "parse_failure_questions": 15,
+        "plan_uncertain_questions": 18,
+        "unhandled_errors": 0,
+        "accepted_invalid_pointer_events": 0,
+        "raw_input_over_cap": 0,
+        "evidence_over_budget": 0,
+        "systematic_length_issue": true,
+        "systematic_schema_issue": true
+      },
+      "summary": {
+        "status": "completed",
+        "completed": 20,
+        "target": 20,
+        "errors": 0,
+        "physical_new_generation_calls": 22,
+        "physical_new_generation_tokens": 29372,
+        "physical_new_retrieval_queries": 1,
+        "physical_unknown_usage_calls": 0,
+        "elapsed_seconds": 50.29947384796105,
+        "shared_time_limit": "Batch/cache wall time is not per-method deployment latency."
+      },
+      "by_dataset": {
+        "2wiki": {
+          "questions": 5,
+          "parse_failure_questions": 3,
+          "length_questions": 1,
+          "plan_uncertain_questions": 5,
+          "logical_calls": 6,
+          "logical_tokens": 8041
+        },
+        "HotpotQA": {
+          "questions": 5,
+          "parse_failure_questions": 3,
+          "length_questions": 0,
+          "plan_uncertain_questions": 4,
+          "logical_calls": 6,
+          "logical_tokens": 7375
+        },
+        "StrategyQA": {
+          "questions": 5,
+          "parse_failure_questions": 5,
+          "length_questions": 3,
+          "plan_uncertain_questions": 5,
+          "logical_calls": 5,
+          "logical_tokens": 7267
+        },
+        "TriviaQA": {
+          "questions": 5,
+          "parse_failure_questions": 4,
+          "length_questions": 1,
+          "plan_uncertain_questions": 4,
+          "logical_calls": 5,
+          "logical_tokens": 6689
+        }
+      },
+      "syntactically_invalid_outputs": 13,
+      "conflicting_duplicate_key_outputs": 2,
+      "planning_errors": {
+        "requirement_count_or_type": 16,
+        "invalid_requirement": 3
+      },
+      "binding_errors": {
+        "invalid_binding": 13,
+        "binding_not_grounded": 2,
+        "binding_has_no_source": 6
+      },
+      "examples": [
+        {
+          "dataset": "2wiki",
+          "id": "dev_2381",
+          "raw_output": "{\"need\":[[\"r1\",\"The Child's Eye\",\"release year\",\"?x\"],[\"r2\",\"Belgrade (Film)\",\"release year\",\"?y\"],[\"r3\",\"The Child's Eye\",\"?x\",\"Belgrade (Film)\"],[\"r4\",\"Belgrade (Film)\",\"?y\",\"The Child's Eye\"],[\"r5\",\"The Child's Eye\",\"release date\",\"?x\"],[\"r6\",\"Belgrade (Film)\",\"release date\",\"?y\"]],\"paths\":[[\"r1\",\"r5\"],[\"r2\",\"r6\"]],\"pick\":[1,14],\"cover\":{\"r1\":[1],\"r5\":[14],\"r2\":[],\"r6\":[],\"r3\":[],\"r4\":[],\"r5\":[14],\"r6\":[]},\"bind\":{\"?x\":[\"2010\",\"[1]\"],\"?y\":[\"2010\",\"[14]\"},\"state\":{\"r1\":\"S\",\"r2\":\"S\",\"r3\":\"M\",\"r4\":\"M\",\"r5\":\"S\",\"r6\":\"S\"},\"enough\":false,\"gap\":[\"r3\",\"search\"]}"
+        },
+        {
+          "dataset": "2wiki",
+          "id": "dev_9292",
+          "raw_output": "{\"need\":[[\"r1\",\"director\",\"birth year\",\"?x\"],[\"r2\",\"film\",\"title\",\"?y\"],[\"r3\",\"film\",\"title\",\"?z\"],[\"r4\",\"director\",\"birth year\",\"?w\"],[\"r5\",\"film\",\"title\",\"?v\"],[\"r6\",\"film\",\"title\",\"?u\"],[\"r7\",\"film\",\"title\",\"?t\"],[\"r8\",\"film\",\"title\",\"?s\"],[\"r9\",\"film\",\"title\",\"?r\"],[\"r10\",\"film\",\"title\",\"?q\"],[\"r11\",\"film\",\"title\",\"?p\"],[\"r12\",\"film\",\"title\",\"?o\"],[\"r13\",\"film\",\"title\",\"?n\"],[\"r14\",\"film\",\"title\",\"?m\"],[\"r15\",\"film\",\"title\",\"?l\"],[\"r16\",\"film\",\"title\",\"?k\"],[\"r17\",\"film\",\"title\",\"?j\"],[\"r18\",\"film\",\"title\",\"?i\"],[\"r19\",\"film\",\"title\",\"?h\"],[\"r20\",\"film\",\"title\",\"?g\"],[\"r21\",\"film\",\"title\",\"?f\"],[\"r22\",\"film\",\"title\",\"?e\"],[\"r23\",\"film\",\"title\",\"?d\"],[\"r24\",\"film\",\"title\",\"?c\"],[\"r25\",\"film\",\"title\",\"?b\"],[\"r26\",\"film\",\"title\",\"?a\"],[\"r27\",\"film\",\"title\",\"?a\"],[\"r28\",\"film\",\"title\",\"?a\"],[\"r29\",\"film\",\"title\",\"?a\"],[\"r30\",\"film\",\"title\",\"?a\"],[\"r31\",\"film\",\"title\",\"?a\"],[\"r32\",\"film\",\"title\",\"?a\"],[\"r33\",\"film\",\"title\",\"?a\"],[\"r34\",\"film\",\"title\",\"?a\"],[\"r35\",\"film\",\"title\",\"?a\"],[\"r36\",\"film\",\"title\",\"?a\"],[\"r37\",\"film\",\"title\",\"?a\"],[\"r38\",\"film\",\"title\",\"?a\"],[\"r39\",\"film\",\"title\",\"?a\"],[\"r40\",\"film\",\"title\",\"?a\"],[\"r41\",\"film\",\"title\",\"?a\"],[\"r42\",\"film\",\"title\",\"?a\"],[\"r43\",\"film\",\"title\",\"?a\"],[\"r44\",\"film\",\"title\",\"?a\"],[\"r45\",\"film\",\"title\",\"?a\"],[\"r46\",\"film\",\"title\",\"?a\"],[\"r47\",\"film\",\"title\",\"?a\"],[\"r48\",\"film\",\"title\",\"?a\"],[\"r49\",\"film\",\"title\",\"?a\"],[\"r50\",\"film\",\"title\",\"?a\"],[\"r51\",\"film\",\"title"
+        }
+      ],
+      "all_source_snapshots_match": true
+    }
+  },
+  "physical_new_generation_calls": 43,
+  "physical_new_generation_tokens": 56154,
+  "revision_scope": "One FORMAT-only prompt revision with explicit valid synthetic JSON examples; existing schema/parser/gates/answer generation unchanged. Keep control cap512 already selected under the protocol. No scoring or sample selection."
+}

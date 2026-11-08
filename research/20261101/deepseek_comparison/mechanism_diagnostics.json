@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "questions": 80,
+    "plan_uncertain_questions": 11,
+    "final_sufficient": 42,
+    "empty_final_packages": 0,
+    "controls": 198,
+    "gate_veto_events": 58,
+    "regroup_success": 0,
+    "accepted_under_active_gate": 34,
+    "accepted_under_fallback": 8
+  },
+  "reasons": {
+    "stop|NO_NEW_EVIDENCE": 9,
+    "planning|requirement_entity_not_question_grounded": 15,
+    "stop|SUFFICIENT": 42,
+    "stop|NO_NEW_QUERY": 12,
+    "stop|MAX_CONTROL_CALLS": 17
+  },
+  "mean_evidence_tokens": 172.5,
+  "max_evidence_tokens": 408,
+  "Full_query_judge_top_outputs": [
+    [
+      "Opponent Agent 0",
+      136
+    ],
+    [
+      "Proponent Agent 0",
+      41
+    ]
+  ],
+  "scope": "Structural counters, not semantic correctness labels."
+}

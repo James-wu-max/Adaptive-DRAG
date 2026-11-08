@@ -1,0 +1,8 @@
+{
+  "passed": 38,
+  "new": 6,
+  "unchanged": 32,
+  "paid_calls": 0,
+  "framework": "pytest",
+  "no_resource_or_API_initialization_in_tests": true
+}

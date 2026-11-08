@@ -6,8 +6,10 @@ from concurrent.futures import ThreadPoolExecutor,as_completed
 import hashlib
 import importlib.util
 import json
+import os
 from pathlib import Path
 import statistics
+import sqlite3
 import sys
 import time
 import traceback
@@ -21,6 +23,10 @@ from model.adaptive_drag import AdaptiveDebateAugmentedRAG
 from model.evidence_controlled_drag import EvidenceControlledDRAG
 from model.response_control import extract_answer
 from model.s2g_drag import S2GDRAG
+from model.gap_controlled_drag import GapControlledDRAG
+from model.retrieval_reranking import rerank_e5_candidates
+from model.coverage_budget_drag import CoverageBudgetDRAG,C_SETTINGS
+from model.merged_coverage_drag import MergedCoverageDRAG
 from flashrag.prompt import PromptTemplate
 from run_cached_response_ablation import answer_scores
 from pcrr_core import anchored_title_rrf,select_minimal_proof_set,validate_anchored_query
@@ -31,7 +37,7 @@ from matched_e2e_runtime import AsyncGeneration,BatchedRetriever,CorpusReader,Re
 VARIANTS=["Original_DRAG","DRAG_ParserFix","Adaptive_DRAG","Notes_Fixed1","Notes_Fixed3",
           "Notes_Agreement","Notes_Controller_NoVerifier","Notes_Controller_Verifier","Notes_Gated",
           "Naive_Notes_Fixed1","PCRR_Legacy_Fixed1","PCRR_Anchored_Fixed1",
-          "PCRR_SourceBound_Fixed1","PCRR_SourceBound_Protected","S2G_DRAG"]
+          "PCRR_SourceBound_Fixed1","PCRR_SourceBound_Protected","S2G_DRAG","Gap_DRAG_A","Original_DRAG_Dense20","Gap_DRAG_B_Dense20","Gap_DRAG_B"]+list(C_SETTINGS)+["Gap_DRAG_D900"]
 
 
 def write_json(path,value):
@@ -81,9 +87,17 @@ def make_pipeline(cls,row,runtime,mode="fixed",rounds=3,disable_verifier=False):
                            {"phase":self.phase,"reused_physical_request":hit})
         return prompt,event["output"]
     def search(self,query):
-        hits,reused,key=runtime.retrieval.search(str(query))
+        topk=getattr(self,"retrieval_candidate_topk",3)
+        hits,reused,key=(runtime.retrieval.search(str(query),topk=topk) if topk!=3
+                         else runtime.retrieval.search(str(query)))
+        candidates=hits
+        hits=(rerank_e5_candidates(row["question"],str(query),candidates,3)
+              if getattr(self,"rerank_retrieval_candidates",False) else candidates[:3])
         self.retriever_call_count+=1
-        self.search_events.append({"query":str(query),"key":key,"reused_physical_request":reused})
+        self.search_events.append({"query":str(query),"key":key,"reused_physical_request":reused,
+            "candidate_topk":topk,"candidate_indices":[int(h["corpus_index"]) for h in candidates],
+            "selected_indices":[int(h["corpus_index"]) for h in hits],
+            "local_reranking":getattr(self,"rerank_retrieval_candidates",False)})
         return hits
     def reset(self):
         self.llm_call_count=0;self.llm_attempt_count=0;self.retriever_call_count=0
@@ -157,16 +171,19 @@ def candidate_round(item,dataset):
 
 def run_variant(variant,row,runtime,original):
     started=time.perf_counter()
-    cls=original if variant=="Original_DRAG" else DebateAugmentedRAG if variant=="DRAG_ParserFix" else AdaptiveDebateAugmentedRAG if variant=="Adaptive_DRAG" else S2GDRAG if variant=="S2G_DRAG" else EvidenceControlledDRAG
+    cls=original if variant in {"Original_DRAG","Original_DRAG_Dense20"} else DebateAugmentedRAG if variant=="DRAG_ParserFix" else AdaptiveDebateAugmentedRAG if variant=="Adaptive_DRAG" else S2GDRAG if variant=="S2G_DRAG" else MergedCoverageDRAG if variant=="Gap_DRAG_D900" else CoverageBudgetDRAG if variant in C_SETTINGS else GapControlledDRAG if variant in {"Gap_DRAG_A","Gap_DRAG_B_Dense20","Gap_DRAG_B"} else EvidenceControlledDRAG
     mode={"Notes_Agreement":"agreement","Notes_Controller_NoVerifier":"evidence",
           "Notes_Controller_Verifier":"evidence","Notes_Gated":"gated"}.get(variant,"fixed")
     rounds=1 if variant in {"Notes_Fixed1","Naive_Notes_Fixed1"} or variant.startswith("PCRR_") else 3
     p=make_pipeline(cls,row,runtime,mode,rounds,variant=="Notes_Controller_NoVerifier")
+    p.retrieval_candidate_topk=20 if variant in {"Original_DRAG_Dense20","Gap_DRAG_B_Dense20","Gap_DRAG_B","Gap_DRAG_D900"} or variant in C_SETTINGS else 3
+    p.rerank_retrieval_candidates=variant in {"Gap_DRAG_B","Gap_DRAG_D900"} or variant in C_SETTINGS
+    if variant in C_SETTINGS:p.evidence_token_budget,p.protect_coverage=C_SETTINGS[variant]
     item=Item(row);status="completed";error=None
     try:
         if variant=="Adaptive_DRAG":
             p.run([item],do_eval=False)
-        elif variant=="Original_DRAG":
+        elif variant in {"Original_DRAG","Original_DRAG_Dense20"}:
             pool=official_pool(p,item,original);p.phase="response";p.answer_stage_debate(item,pool)
         elif variant=="DRAG_ParserFix":
             p.phase="retrieval_debate";pool=p.query_stage_debate(item)
@@ -193,7 +210,7 @@ def run_variant(variant,row,runtime,original):
         elif variant.startswith("PCRR_"):
             pool=pcrr_pool(p,item,runtime,variant)
             p.phase="response";p.answer_stage_debate(item,pool)
-        elif variant=="S2G_DRAG":
+        elif variant in {"S2G_DRAG","Gap_DRAG_A","Gap_DRAG_B_Dense20","Gap_DRAG_B","Gap_DRAG_D900"} or variant in C_SETTINGS:
             pool=p.s2g_query_pool(item)
             item.update_output("QueryStage_QueryPool",pool)
             p.phase="response";p.answer_stage_debate(item,pool)
@@ -236,6 +253,9 @@ def summarize(records,total,variants,runtime,started,datasets=None):
             rows=[r for r in records if r["dataset"]==dataset and r["variant"]==variant]
             if rows:
                 groups[dataset][variant]={"n":len(rows),"errors":sum(r["status"]!="completed" for r in rows),
+                    "sum_total_tokens":sum(r["total_tokens"] for r in rows),
+                    "sum_prompt_tokens":sum(r["prompt_tokens"] for r in rows),
+                    "sum_completion_tokens":sum(r["completion_tokens"] for r in rows),
                     **{key:statistics.mean(r[key] for r in rows) for key in ["em","f1","llm_calls","retriever_calls","total_tokens","generation_cap_calls"]}}
     return {"completed_method_samples":len(records),"target_method_samples":total,"groups":groups,
             "physical_generation_calls":runtime.generation.physical_calls,
@@ -250,6 +270,7 @@ def main():
     parser.add_argument("--samples",type=Path,default=ROOT/"research/20261016/matched_e2e/samples500.jsonl")
     parser.add_argument("--per-dataset",type=int,default=500)
     parser.add_argument("--variants",nargs="+",choices=VARIANTS,default=VARIANTS)
+    parser.add_argument("--seed-cache-from",type=Path)
     parser.add_argument("--workers",type=int,default=128)
     parser.add_argument("--output-dir",type=Path,required=True)
     parser.add_argument("--model",type=Path,default=ROOT/"models/Llama-3.1-8B-Instruct")
@@ -269,8 +290,36 @@ def main():
               "corpus":fingerprint(args.corpus),"index":fingerprint(args.index),"samples":fingerprint(args.samples),"topk":3,
               "max_input":4096,"max_new_tokens":256,"seed":2024,"temperature":0,"backend":"vllm0.6.6","gpu_memory_utilization":0.70,"max_num_seqs":16}
     digest=hashlib.sha256(json.dumps(contract,sort_keys=True).encode()).hexdigest()
-    write_json(args.output_dir/"comparison_contract.json",{"runtime":contract,"cache_contract_sha256":digest,
-        "variants":args.variants,"ordered_ids":{d:[r["id"] for r in rows if r["dataset"]==d] for d in datasets}})
+    source_names=["model/drag.py","model/s2g_drag.py","model/gap_controlled_drag.py","model/retrieval_reranking.py","model/coverage_budget_drag.py","model/merged_coverage_drag.py",
+                  "research/20261016/matched_e2e/original_drag.py",
+                  "scripts/run_matched_end_to_end.py","scripts/matched_e2e_runtime.py"]
+    comparison={"runtime":contract,"cache_contract_sha256":digest,
+        "source_sha256":{name:hashlib.sha256((ROOT/name).read_bytes()).hexdigest() for name in source_names},
+        "variants":args.variants,"ordered_ids":{d:[r["id"] for r in rows if r["dataset"]==d] for d in datasets}}
+    if args.seed_cache_from:
+        seed=args.seed_cache_from.resolve()
+        seed_contract=json.loads((seed.parent/"comparison_contract.json").read_text())
+        if seed_contract["cache_contract_sha256"]!=digest:
+            raise ValueError("Seed cache runtime contract differs")
+        comparison["seed_cache"]={"path":str(seed),"contract_sha256":digest}
+    comparison["retrieval_settings"]={variant:{
+        "candidate_topk":20 if variant in {"Original_DRAG_Dense20","Gap_DRAG_B_Dense20","Gap_DRAG_B","Gap_DRAG_D900"} or variant in C_SETTINGS else 3,
+        "sources_per_query":3,"local_reranking":variant in {"Gap_DRAG_B","Gap_DRAG_D900"} or variant in C_SETTINGS} for variant in args.variants}
+    comparison["evidence_settings"]={variant:{"token_budget":C_SETTINGS[variant][0],
+        "protect_coverage":C_SETTINGS[variant][1],"global_max_sentences":8,"selector_input_cap":3800}
+        for variant in args.variants if variant in C_SETTINGS}
+    if "Gap_DRAG_D900" in args.variants:
+        comparison["evidence_settings"]["Gap_DRAG_D900"]={"token_budget":900,"protect_coverage":True,
+            "global_max_sentences":8,"selector_input_cap":3800,"controller":"merged_selection_sufficiency"}
+    comparison["execution_environment"]={key:os.environ.get(key) for key in ["PYTHONHASHSEED","OMP_NUM_THREADS","OPENBLAS_NUM_THREADS","MKL_NUM_THREADS"]}
+    contract_path=args.output_dir/"comparison_contract.json"
+    if contract_path.exists() and json.loads(contract_path.read_text())!=comparison:
+        raise ValueError("Existing run contract differs; use a new output directory")
+    write_json(contract_path,comparison)
+    if args.seed_cache_from and not (args.output_dir/"requests.sqlite").exists():
+        with sqlite3.connect("file:"+str(seed)+"?mode=ro",uri=True) as source_cache:
+            with sqlite3.connect(args.output_dir/"requests.sqlite") as destination_cache:
+                source_cache.backup(destination_cache)
     started=time.perf_counter();runtime=Runtime(args,digest)
     records=[];total=len(rows)*len(args.variants);last_report=0
     try:

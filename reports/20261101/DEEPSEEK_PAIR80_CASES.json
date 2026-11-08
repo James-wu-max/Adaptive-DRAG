@@ -1,0 +1,503 @@
+{
+  "created_at_utc": "2026-11-01T15:48:58.241269+00:00",
+  "scope": "All7 strict-EM discordant pairs, selected after scoring. Single-assistant unblinded qualitative diagnostic; not independent semantic grading, not AUDIT100, and not used to change primary scores. No claims about semantic accuracy of all80 questions.",
+  "surface_or_alias_explained_pairs": 6,
+  "clear_factual_difference_pairs": 1,
+  "rows": [
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_1798",
+      "question": "Who was born Amy Lyon near Neston in Cheshire, in May 1765?",
+      "question_requirements": "Amy Lyon这一出生名与人物身份的同一关系，并核对Neston/Cheshire及1765年5月出生限定。",
+      "Full_prediction": "Emma, Lady Hamilton (born Amy/Emy Lyon)",
+      "Relation_prediction": "Emma, Lady Hamilton",
+      "Full_scores": {
+        "em": 0.0,
+        "f1": 0.6666666666666666
+      },
+      "Relation_scores": {
+        "em": 1.0,
+        "f1": 1.0
+      },
+      "diagnostic_category": "surface_form",
+      "note": "Full加上born Amy/Emy Lyon的括注，D给出Emma, Lady Hamilton；核心人物相同，严格EM/F1因附加词不同。D所选洗礼句存在1761/1765文字差异，不能据得分直接宣称全部限定得到验证。",
+      "Relation_plan": null,
+      "Relation_evidence": [
+        {
+          "global_id": 7,
+          "corpus_index": 17150882,
+          "sentence_id": 6,
+          "title": "St Mary's and St Helen's Church, Neston",
+          "sentence": "This is the font in which Lady Hamilton was baptised as Emy Lyon on 12 May 1765.",
+          "char_span": [
+            465,
+            545
+          ],
+          "sentence_sha256": "4882ecd12f5f2a0f1081154ec965236d3e52dbd35ccdd36bc0d365a2e697b1b2"
+        },
+        {
+          "global_id": 9,
+          "corpus_index": 17150884,
+          "sentence_id": 0,
+          "title": "St Mary's and St Helen's Church, Neston",
+          "sentence": "record the baptism in the church in 1761 of Emma Lyon, who was later to become Lady Hamilton.",
+          "char_span": [
+            42,
+            135
+          ],
+          "sentence_sha256": "6b03581881db0dbdc2aca1fdc0b2af3d0e00748be8d71afcacf8fb0f80eeb5bd"
+        }
+      ],
+      "Relation_stop": "SUFFICIENT",
+      "Relation_plan_uncertain": true
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_8782",
+      "question": "Are both directors of films Pavam Pavam Rajakumaran and Loafer (2011 Film) from the same country?",
+      "question_requirements": "两部指定电影各自导演身份、两位导演国籍/来自国家的关系，比较是否同国；影片语言/演员国籍不能替代。",
+      "Full_prediction": "Yes",
+      "Relation_prediction": "Yes, both directors are from India",
+      "Full_scores": {
+        "em": 1.0,
+        "f1": 1.0
+      },
+      "Relation_scores": {
+        "em": 0.0,
+        "f1": 0.2857142857142857
+      },
+      "diagnostic_category": "surface_form_with_evidence_gap",
+      "note": "Full为Yes，D为Yes, both directors are from India，核心布尔结论相同，严格2wiki评分按完整字符串。D包保留两部电影的导演，但国籍句属于Ram，未支撑Kamal和Ashok Pati；路径还把两侧链写成替代OR，比较需求不完整。",
+      "Relation_plan": {
+        "need": [
+          [
+            "r1",
+            "Pavam Pavam Rajakumaran",
+            "director",
+            "?d1"
+          ],
+          [
+            "r2",
+            "?d1",
+            "country",
+            "?c1"
+          ],
+          [
+            "r3",
+            "Loafer (2011 film)",
+            "director",
+            "?d2"
+          ],
+          [
+            "r4",
+            "?d2",
+            "country",
+            "?c2"
+          ]
+        ],
+        "paths": [
+          [
+            "r1",
+            "r2"
+          ],
+          [
+            "r3",
+            "r4"
+          ]
+        ]
+      },
+      "Relation_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 10854734,
+          "sentence_id": 0,
+          "title": "Loafer (2011 film)",
+          "sentence": "Loafer (2011 film) Loafer is a 2011 Oriya film written & directed by Ashok Pati.",
+          "char_span": [
+            21,
+            101
+          ],
+          "sentence_sha256": "462eb548f79d53baa9eef8a40670cbfc3cc74a9d268101c4070145b33b3afdd1"
+        },
+        {
+          "global_id": 24,
+          "corpus_index": 8653216,
+          "sentence_id": 0,
+          "title": "Pavam Pavam Rajakumaran",
+          "sentence": "Pavam Pavam Rajakumaran Pavam Pavam Rajakumaran is a 1990 Malayalam film directed by Kamal and written by Sreenivasan.",
+          "char_span": [
+            26,
+            144
+          ],
+          "sentence_sha256": "51dd4479c04eac661869be02e59edf3d03df8d419ca0873c16281986b81d60a2"
+        },
+        {
+          "global_id": 31,
+          "corpus_index": 4277461,
+          "sentence_id": 0,
+          "title": "Ram (director)",
+          "sentence": "Ram (director) Ram is an Indian film director, who works in Tamil cinema.",
+          "char_span": [
+            17,
+            90
+          ],
+          "sentence_sha256": "6d4507266d902af53a318a36a7ad184d74cfaa543457b2b2c9edfc582bfa4841"
+        }
+      ],
+      "Relation_stop": "MAX_CONTROL_CALLS",
+      "Relation_plan_uncertain": false
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_6819",
+      "question": "Where was the place of death of Murad Bakhsh's mother?",
+      "question_requirements": "Murad Bakhsh与母亲身份的关系，以及同一母亲的死亡地点；儿子死亡地或母亲出生地不能替代。",
+      "Full_prediction": "Burhanpur",
+      "Relation_prediction": "Burhanpur, Deccan (present-day Madhya Pradesh)",
+      "Full_scores": {
+        "em": 1.0,
+        "f1": 1.0
+      },
+      "Relation_scores": {
+        "em": 0.0,
+        "f1": 0.33333333333333337
+      },
+      "diagnostic_category": "surface_form",
+      "note": "D链条正确保留Murad Bakhsh—Mumtaz Mahal—Burhanpur；D答案附加Deccan/现今Madhya Pradesh，Full只答Burhanpur。主要是答案粒度/附加限定造成严格EM和F1差异。",
+      "Relation_plan": {
+        "need": [
+          [
+            "r1",
+            "Murad Bakhsh",
+            "mother",
+            "?m"
+          ],
+          [
+            "r2",
+            "?m",
+            "place of death",
+            "?p"
+          ]
+        ],
+        "paths": [
+          [
+            "r1",
+            "r2"
+          ]
+        ]
+      },
+      "Relation_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 8479839,
+          "sentence_id": 0,
+          "title": "Murad Bakhsh",
+          "sentence": "Murad Bakhsh Muhammad Murad Bakhsh (), (9 October 1624 – 14 December 1661) was a Mughal prince as the youngest son of Mughal Emperor Shah Jahan and Empress Mumtaz Mahal.",
+          "char_span": [
+            15,
+            184
+          ],
+          "sentence_sha256": "886604d927bc2d85eb2e966adc75c9cb63033c93e19ee815fcff8dd1b37f2fa8"
+        },
+        {
+          "global_id": 3,
+          "corpus_index": 8479839,
+          "sentence_id": 2,
+          "title": "Murad Bakhsh",
+          "sentence": "Muhammad Murad Bakhsh was born on 9 October 1624, at the Rohtasgarh Fort in Bihar, as the youngest son of Emperor Shah Jahan and his beloved wife Mumtaz Mahal.",
+          "char_span": [
+            284,
+            443
+          ],
+          "sentence_sha256": "b92d64016d9d7bc5f8799c1395563a1022babc4213223248adeb8a06ba25a0dd"
+        },
+        {
+          "global_id": 21,
+          "corpus_index": 13284719,
+          "sentence_id": 2,
+          "title": "Mumtaz Mahal",
+          "sentence": "Mumtaz Mahal died in 1631 in Burhanpur, Deccan (present-day Madhya Pradesh), during the birth of her fourteenth child, a daughter named Gauhar Ara Begum.",
+          "char_span": [
+            289,
+            442
+          ],
+          "sentence_sha256": "d1ca1508791e8f4d89916c0009f601a8cb2f3febcdf5e5f502b4103fbaeb67cb"
+        }
+      ],
+      "Relation_stop": "SUFFICIENT",
+      "Relation_plan_uncertain": false
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_5634",
+      "question": "Was the film Splash released before the film Tangled? ",
+      "question_requirements": "Splash和Tangled各自发行年份及电影版本消歧，按先后比较。",
+      "Full_prediction": "Yes, Splash (1984) was released before Tangled (2010)",
+      "Relation_prediction": "Yes",
+      "Full_scores": {
+        "em": 0.0,
+        "f1": 0.2222222222222222
+      },
+      "Relation_scores": {
+        "em": 1.0,
+        "f1": 1.0
+      },
+      "diagnostic_category": "surface_form",
+      "note": "Full为带1984/2010解释的Yes，D只答Yes；同一布尔结论。D证据覆盖两片年份，但充分性来自规划不确定回退。",
+      "Relation_plan": null,
+      "Relation_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 15805724,
+          "sentence_id": 0,
+          "title": "Splash (film)",
+          "sentence": "Splash (film) Splash is a 1984 American fantasy romantic comedy film directed by Ron Howard, written by Lowell Ganz and Babaloo Mandel, and starring Tom Hanks, Daryl Hannah, John Candy, and Eugene Levy.",
+          "char_span": [
+            16,
+            218
+          ],
+          "sentence_sha256": "9e0388339344e21fb6639421a1a400804ca06ad1f4a961cf598aceea0900c90f"
+        },
+        {
+          "global_id": 9,
+          "corpus_index": 18835402,
+          "sentence_id": 1,
+          "title": "Tangled (franchise)",
+          "sentence": "Tangled is a 2010 American 3D computer-animated musical fantasy-comedy film produced by Walt Disney Animation Studios and released by Walt Disney Pictures.",
+          "char_span": [
+            60,
+            215
+          ],
+          "sentence_sha256": "ee57e2e2922294b282a665fc3bbde1def5118609af413f7257e562543a5dc3c9"
+        }
+      ],
+      "Relation_stop": "SUFFICIENT",
+      "Relation_plan_uncertain": true
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_556",
+      "question": "Are the flowering plants Ecballium and Elatostema in the same family?",
+      "question_requirements": "Ecballium与Elatostema分别属于的植物科，比较是否同科；不能混用目/属。",
+      "Full_prediction": "No, they are not in the same family",
+      "Relation_prediction": "No",
+      "Full_scores": {
+        "em": 0.0,
+        "f1": 0.25
+      },
+      "Relation_scores": {
+        "em": 1.0,
+        "f1": 1.0
+      },
+      "diagnostic_category": "surface_form",
+      "note": "Full为No, they are not in the same family，D为No；语义均否。实际两植物科名Urticaceae/Cucurbitaceae都保留，但计划将两侧视为OR路径，不能把门槛程序通过当需求分解正确。",
+      "Relation_plan": {
+        "need": [
+          [
+            "r1",
+            "Ecballium",
+            "family",
+            "?f1"
+          ],
+          [
+            "r2",
+            "Elatostema",
+            "family",
+            "?f2"
+          ]
+        ],
+        "paths": [
+          [
+            "r1"
+          ],
+          [
+            "r2"
+          ]
+        ]
+      },
+      "Relation_evidence": [
+        {
+          "global_id": 4,
+          "corpus_index": 6661507,
+          "sentence_id": 3,
+          "title": "Elatostema",
+          "sentence": "Elatostema Elatostema is a genus of flowering plants containing approximately 350 known species in the nettle family Urticaceae, native to tropical forest clearings throughout Australasia, Asia and Africa.",
+          "char_span": [
+            116,
+            321
+          ],
+          "sentence_sha256": "febeb7cbbc587293da898069998842911c105a008d56d01da2b7ce0a7c616804"
+        },
+        {
+          "global_id": 9,
+          "corpus_index": 10313432,
+          "sentence_id": 0,
+          "title": "Ecballium",
+          "sentence": "Ecballium Ecballium is a genus of flowering plants in the family Cucurbitaceae containing a single species, Ecballium elaterium, also called the squirting cucumber or exploding cucumber (but not to be confused with \"\"Cyclanthera brachystachya\"\").",
+          "char_span": [
+            10,
+            256
+          ],
+          "sentence_sha256": "711acae1759c24f1bfd4b6e94136b736f3efd141216105ff0c62db179e321941"
+        }
+      ],
+      "Relation_stop": "SUFFICIENT",
+      "Relation_plan_uncertain": false
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_982",
+      "question": "Who is the mother-in-law of Ada Of Scotland?",
+      "question_requirements": "Ada of Scotland的配偶身份，以及配偶的母亲身份，形成婆母/岳母关系；不能用Ada自身母亲替代。",
+      "Full_prediction": "Sophia of Rheineck",
+      "Relation_prediction": "Joan de Meschines",
+      "Full_scores": {
+        "em": 1.0,
+        "f1": 1.0
+      },
+      "Relation_scores": {
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "diagnostic_category": "factual_relation_error",
+      "note": "应建立Ada—配偶—配偶母亲关系。D冻结计划却是Ada—mother及其逆关系，检索围绕自身家族展开，最后答Joan de Meschines而非Sophia of Rheineck；Joan不在最终证据包中。",
+      "Relation_plan": {
+        "need": [
+          [
+            "r1",
+            "Ada of Scotland",
+            "mother",
+            "?m"
+          ],
+          [
+            "r2",
+            "?m",
+            "child",
+            "Ada of Scotland"
+          ]
+        ],
+        "paths": [
+          [
+            "r1"
+          ],
+          [
+            "r2"
+          ]
+        ]
+      },
+      "Relation_evidence": [
+        {
+          "global_id": 3,
+          "corpus_index": 8357301,
+          "sentence_id": 2,
+          "title": "Ada of Huntingdon",
+          "sentence": "Ada was born in Scotland, the daughter of Henry of Huntingdon (1114–1152) and Ada de Warenne (died ).",
+          "char_span": [
+            237,
+            338
+          ],
+          "sentence_sha256": "d278ec49d65c8335cecae766c7d8d948cdc08444d37b5cec434f18ef90267403"
+        },
+        {
+          "global_id": 4,
+          "corpus_index": 8357301,
+          "sentence_id": 3,
+          "title": "Ada of Huntingdon",
+          "sentence": "Henry was the son of King David I of Scotland and Maud, Countess of Huntingdon, and Ada's siblings include the Scottish kings Malcolm IV, William the Lion, and David of Scotland, Earl of Huntingdon.",
+          "char_span": [
+            339,
+            537
+          ],
+          "sentence_sha256": "861804d4105e921e0cb081fd3cead6df677091610bb729d6f3cfb903207f22d9"
+        },
+        {
+          "global_id": 15,
+          "corpus_index": 2301077,
+          "sentence_id": 0,
+          "title": "Ada de Warenne",
+          "sentence": "Ada de Warenne Ada de Warenne (or Adeline de Varenne) ( 1120 – 1178) was a Scottish princess, the Anglo-Norman wife of Henry of Scotland, Earl of Northumbria and Earl of Huntingdon.",
+          "char_span": [
+            17,
+            198
+          ],
+          "sentence_sha256": "1c1c190427266c35dd90ed6d26585124bd2e8c1fafdbe0ac993281ad1829b859"
+        },
+        {
+          "global_id": 17,
+          "corpus_index": 2301077,
+          "sentence_id": 2,
+          "title": "Ada de Warenne",
+          "sentence": "She became mother to two Kings of Scots, Malcolm the Maiden and William the Lion.",
+          "char_span": [
+            338,
+            419
+          ],
+          "sentence_sha256": "45237c617266d496118dd7b07d0fd16ca40633b2cf365e4f24dccdede26329e7"
+        }
+      ],
+      "Relation_stop": "MAX_CONTROL_CALLS",
+      "Relation_plan_uncertain": false
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_3845",
+      "question": "Teacher's Pet was both a movie and what?",
+      "question_requirements": "确定Teacher's Pet的电影版本及与之关联的另一媒介；同名影视、歌曲或漫画不能自动视为同一作品。",
+      "Full_prediction": "a television series",
+      "Relation_prediction": "a TV series",
+      "Full_scores": {
+        "em": 1.0,
+        "f1": 1.0
+      },
+      "Relation_scores": {
+        "em": 0.0,
+        "f1": 0.5
+      },
+      "diagnostic_category": "surface_form",
+      "note": "D的TV series与Full的television series是通常同义表述，严格别名表未展开TV。D包有2004电影直接基于2000电视剧的原句，也混入无关1958同名歌曲。",
+      "Relation_plan": {
+        "need": [
+          [
+            "r1",
+            "Teacher's Pet",
+            "instance_of",
+            "?x"
+          ]
+        ],
+        "paths": [
+          [
+            "r1"
+          ]
+        ]
+      },
+      "Relation_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 3525780,
+          "sentence_id": 0,
+          "title": "Teacher's Pet (2004 film)",
+          "sentence": "Teacher's Pet (2004 film) Teacher's Pet is a 2004 American animated musical comedy film based on the 2000 television series of the same name created by artist Gary Baseman.",
+          "char_span": [
+            28,
+            200
+          ],
+          "sentence_sha256": "4980c229d151111e9c2624107325c25fbbb065ff4ef04ed78503d3b294c97fe7"
+        },
+        {
+          "global_id": 5,
+          "corpus_index": 9515210,
+          "sentence_id": 0,
+          "title": "Teacher's Pet (song)",
+          "sentence": "Teacher's Pet (song) \"\"Teacher's Pet\"\" is a popular song written by Joe Lubin and published in 1958.",
+          "char_span": [
+            23,
+            123
+          ],
+          "sentence_sha256": "17db0772a9d7016de2a5318bd781b250abcda9944414417d75b01ba3359cce96"
+        }
+      ],
+      "Relation_stop": "SUFFICIENT",
+      "Relation_plan_uncertain": false
+    }
+  ]
+}

@@ -1,0 +1,748 @@
+{
+  "scope": "Predeclared descriptive dataset paired CIs and all-method quality level CIs; no new reported p-values, no changed primary Holm15",
+  "seed": 20261030,
+  "iterations": 10000,
+  "dataset_paired": {
+    "Relation-D-NoGate__minus__NoRelation": {
+      "StrategyQA": {
+        "n_pairs": 400,
+        "delta_macro_em": 0.005,
+        "delta_macro_f1": 0.005,
+        "total_token_ratio": 1.1188061922995831,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.015,
+            0.025
+          ],
+          "f1_delta": [
+            -0.015,
+            0.025
+          ],
+          "token_ratio": [
+            1.0946282493444162,
+            1.1427213404301424
+          ]
+        }
+      },
+      "HotpotQA": {
+        "n_pairs": 400,
+        "delta_macro_em": -0.01,
+        "delta_macro_f1": -0.005209302933293374,
+        "total_token_ratio": 1.0977396097917351,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.035,
+            0.015
+          ],
+          "f1_delta": [
+            -0.026501569766394364,
+            0.015911957589553057
+          ],
+          "token_ratio": [
+            1.0756729565686083,
+            1.1209151873143883
+          ]
+        }
+      },
+      "TriviaQA": {
+        "n_pairs": 400,
+        "delta_macro_em": 0.0,
+        "delta_macro_f1": -0.008554444573939083,
+        "total_token_ratio": 1.0606932616894462,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.0125,
+            0.0125
+          ],
+          "f1_delta": [
+            -0.018966103298589727,
+            0.00013694263453797664
+          ],
+          "token_ratio": [
+            1.0400899522817406,
+            1.0811147645128882
+          ]
+        }
+      },
+      "2wiki": {
+        "n_pairs": 400,
+        "delta_macro_em": 0.0,
+        "delta_macro_f1": -0.011346173826243484,
+        "total_token_ratio": 1.0910698578111153,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.0275,
+            0.0275
+          ],
+          "f1_delta": [
+            -0.03177429980109933,
+            0.008008133641613707
+          ],
+          "token_ratio": [
+            1.069407183595828,
+            1.1124597355891452
+          ]
+        }
+      }
+    },
+    "Relation-D-NoGate__minus__DRAG-NoRetDebate": {
+      "StrategyQA": {
+        "n_pairs": 400,
+        "delta_macro_em": 0.01,
+        "delta_macro_f1": 0.01,
+        "total_token_ratio": 1.4670318869409604,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.0125,
+            0.0325
+          ],
+          "f1_delta": [
+            -0.0125,
+            0.0325
+          ],
+          "token_ratio": [
+            1.433429110122787,
+            1.5001455784998632
+          ]
+        }
+      },
+      "HotpotQA": {
+        "n_pairs": 400,
+        "delta_macro_em": 0.0325,
+        "delta_macro_f1": 0.03581640098138778,
+        "total_token_ratio": 1.2014624532925762,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            0.005,
+            0.06
+          ],
+          "f1_delta": [
+            0.01360679275222715,
+            0.05948965719956763
+          ],
+          "token_ratio": [
+            1.17020728410554,
+            1.2324010563802323
+          ]
+        }
+      },
+      "TriviaQA": {
+        "n_pairs": 400,
+        "delta_macro_em": 0.0125,
+        "delta_macro_f1": -0.012140687875663055,
+        "total_token_ratio": 1.0142793499806668,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.0075,
+            0.0325
+          ],
+          "f1_delta": [
+            -0.02982238038331242,
+            0.0037504282940532484
+          ],
+          "token_ratio": [
+            0.9881804337899512,
+            1.040950141152309
+          ]
+        }
+      },
+      "2wiki": {
+        "n_pairs": 400,
+        "delta_macro_em": 0.0375,
+        "delta_macro_f1": 0.020293661139443194,
+        "total_token_ratio": 1.3409255175090673,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            0.005,
+            0.07
+          ],
+          "f1_delta": [
+            -0.004523300248078585,
+            0.0447413369164982
+          ],
+          "token_ratio": [
+            1.3077437874134914,
+            1.3736996891900863
+          ]
+        }
+      }
+    },
+    "NoRelation__minus__DRAG-NoRetDebate": {
+      "StrategyQA": {
+        "n_pairs": 400,
+        "delta_macro_em": 0.005,
+        "delta_macro_f1": 0.005,
+        "total_token_ratio": 1.3112475574752027,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.015,
+            0.025
+          ],
+          "f1_delta": [
+            -0.015,
+            0.025
+          ],
+          "token_ratio": [
+            1.2859562311602384,
+            1.33575384688511
+          ]
+        }
+      },
+      "HotpotQA": {
+        "n_pairs": 400,
+        "delta_macro_em": 0.0425,
+        "delta_macro_f1": 0.04102570391468116,
+        "total_token_ratio": 1.0944876567955122,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            0.0125,
+            0.0725
+          ],
+          "f1_delta": [
+            0.014728778922976882,
+            0.06753179012461617
+          ],
+          "token_ratio": [
+            1.0694042050852657,
+            1.119659748737886
+          ]
+        }
+      },
+      "TriviaQA": {
+        "n_pairs": 400,
+        "delta_macro_em": 0.0125,
+        "delta_macro_f1": -0.0035862433017239685,
+        "total_token_ratio": 0.95624190952731,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.01,
+            0.035
+          ],
+          "f1_delta": [
+            -0.020885721129146318,
+            0.012561238962669901
+          ],
+          "token_ratio": [
+            0.9337177502468703,
+            0.9798304865270323
+          ]
+        }
+      },
+      "2wiki": {
+        "n_pairs": 400,
+        "delta_macro_em": 0.0375,
+        "delta_macro_f1": 0.03163983496568668,
+        "total_token_ratio": 1.2290006069814887,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            0.01,
+            0.065
+          ],
+          "f1_delta": [
+            0.009012168141898461,
+            0.0551466516758366
+          ],
+          "token_ratio": [
+            1.2044661568585258,
+            1.2524230920133395
+          ]
+        }
+      }
+    },
+    "Relation-D-NoGate__minus__DRAG-Full": {
+      "StrategyQA": {
+        "n_pairs": 400,
+        "delta_macro_em": 0.0075,
+        "delta_macro_f1": 0.0075,
+        "total_token_ratio": 0.42139107711924156,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.015,
+            0.03
+          ],
+          "f1_delta": [
+            -0.015,
+            0.03
+          ],
+          "token_ratio": [
+            0.4080015057318317,
+            0.43517409402798907
+          ]
+        }
+      },
+      "HotpotQA": {
+        "n_pairs": 400,
+        "delta_macro_em": 0.015,
+        "delta_macro_f1": 0.0013486098972479753,
+        "total_token_ratio": 0.4273243069200961,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.0125,
+            0.045
+          ],
+          "f1_delta": [
+            -0.023233958990800684,
+            0.02657978628041297
+          ],
+          "token_ratio": [
+            0.4136910711158563,
+            0.4416374129810608
+          ]
+        }
+      },
+      "TriviaQA": {
+        "n_pairs": 400,
+        "delta_macro_em": 0.02,
+        "delta_macro_f1": -0.005169913766568974,
+        "total_token_ratio": 0.4860969784574717,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.0025,
+            0.0425
+          ],
+          "f1_delta": [
+            -0.023126766971319507,
+            0.011160672964962055
+          ],
+          "token_ratio": [
+            0.466828688198415,
+            0.5062784772239916
+          ]
+        }
+      },
+      "2wiki": {
+        "n_pairs": 400,
+        "delta_macro_em": 0.0175,
+        "delta_macro_f1": -0.006657085478251526,
+        "total_token_ratio": 0.4023656038744884,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.0175,
+            0.0525
+          ],
+          "f1_delta": [
+            -0.03356468840575293,
+            0.01925388868597355
+          ],
+          "token_ratio": [
+            0.39232981391810257,
+            0.41280257850909835
+          ]
+        }
+      }
+    },
+    "NoRelation__minus__DRAG-Full": {
+      "StrategyQA": {
+        "n_pairs": 400,
+        "delta_macro_em": 0.0025,
+        "delta_macro_f1": 0.0025,
+        "total_token_ratio": 0.37664349734525376,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.0225,
+            0.0275
+          ],
+          "f1_delta": [
+            -0.0225,
+            0.0275
+          ],
+          "token_ratio": [
+            0.366509975305324,
+            0.3874011756596036
+          ]
+        }
+      },
+      "HotpotQA": {
+        "n_pairs": 400,
+        "delta_macro_em": 0.025,
+        "delta_macro_f1": 0.006557912830541348,
+        "total_token_ratio": 0.3892765671461639,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.0025,
+            0.055
+          ],
+          "f1_delta": [
+            -0.01865875368394902,
+            0.0313769902419617
+          ],
+          "token_ratio": [
+            0.37747423695474736,
+            0.40147617885084175
+          ]
+        }
+      },
+      "TriviaQA": {
+        "n_pairs": 400,
+        "delta_macro_em": 0.02,
+        "delta_macro_f1": 0.0033845308073701115,
+        "total_token_ratio": 0.4582823291280538,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.0025,
+            0.0425
+          ],
+          "f1_delta": [
+            -0.013941200989149579,
+            0.019579918652292118
+          ],
+          "token_ratio": [
+            0.44145392921876814,
+            0.4762630950774197
+          ]
+        }
+      },
+      "2wiki": {
+        "n_pairs": 400,
+        "delta_macro_em": 0.0175,
+        "delta_macro_f1": 0.004689088347991959,
+        "total_token_ratio": 0.3687807897852728,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.015,
+            0.05
+          ],
+          "f1_delta": [
+            -0.017605280192274773,
+            0.027364392012107792
+          ],
+          "token_ratio": [
+            0.36054468919325433,
+            0.3772454536896859
+          ]
+        }
+      }
+    }
+  },
+  "quality_levels": {
+    "Relation-D-NoGate": {
+      "StrategyQA": {
+        "em": {
+          "mean": 0.84,
+          "CI95_unadjusted": [
+            0.8025,
+            0.875
+          ]
+        },
+        "f1": {
+          "mean": 0.84,
+          "CI95_unadjusted": [
+            0.8025,
+            0.875
+          ]
+        }
+      },
+      "HotpotQA": {
+        "em": {
+          "mean": 0.4725,
+          "CI95_unadjusted": [
+            0.4225,
+            0.5225
+          ]
+        },
+        "f1": {
+          "mean": 0.6257895104585312,
+          "CI95_unadjusted": [
+            0.5845778453078024,
+            0.6660839681940182
+          ]
+        }
+      },
+      "TriviaQA": {
+        "em": {
+          "mean": 0.6975,
+          "CI95_unadjusted": [
+            0.6525,
+            0.7425
+          ]
+        },
+        "f1": {
+          "mean": 0.799914156863707,
+          "CI95_unadjusted": [
+            0.7650453071778276,
+            0.8333095073252024
+          ]
+        }
+      },
+      "2wiki": {
+        "em": {
+          "mean": 0.5325,
+          "CI95_unadjusted": [
+            0.485,
+            0.58
+          ]
+        },
+        "f1": {
+          "mean": 0.6502068042251866,
+          "CI95_unadjusted": [
+            0.6082531551781553,
+            0.6910151223062069
+          ]
+        }
+      },
+      "macro": {
+        "em": {
+          "mean": 0.6356249999999999,
+          "CI95_unadjusted": [
+            0.6125,
+            0.658125
+          ]
+        },
+        "f1": {
+          "mean": 0.7289776178868563,
+          "CI95_unadjusted": [
+            0.7097214487807885,
+            0.7480960966051543
+          ]
+        }
+      }
+    },
+    "NoRelation": {
+      "StrategyQA": {
+        "em": {
+          "mean": 0.835,
+          "CI95_unadjusted": [
+            0.7975,
+            0.87
+          ]
+        },
+        "f1": {
+          "mean": 0.835,
+          "CI95_unadjusted": [
+            0.7975,
+            0.87
+          ]
+        }
+      },
+      "HotpotQA": {
+        "em": {
+          "mean": 0.4825,
+          "CI95_unadjusted": [
+            0.4325,
+            0.53
+          ]
+        },
+        "f1": {
+          "mean": 0.6309988133918246,
+          "CI95_unadjusted": [
+            0.5891875369063985,
+            0.6704936467974113
+          ]
+        }
+      },
+      "TriviaQA": {
+        "em": {
+          "mean": 0.6975,
+          "CI95_unadjusted": [
+            0.6525,
+            0.7425
+          ]
+        },
+        "f1": {
+          "mean": 0.8084686014376462,
+          "CI95_unadjusted": [
+            0.7749117769669237,
+            0.8410568129620066
+          ]
+        }
+      },
+      "2wiki": {
+        "em": {
+          "mean": 0.5325,
+          "CI95_unadjusted": [
+            0.4825,
+            0.58
+          ]
+        },
+        "f1": {
+          "mean": 0.66155297805143,
+          "CI95_unadjusted": [
+            0.6198437935676133,
+            0.700566144919415
+          ]
+        }
+      },
+      "macro": {
+        "em": {
+          "mean": 0.6368749999999999,
+          "CI95_unadjusted": [
+            0.61375,
+            0.659375
+          ]
+        },
+        "f1": {
+          "mean": 0.7340050982202253,
+          "CI95_unadjusted": [
+            0.714733305831636,
+            0.7527325802333229
+          ]
+        }
+      }
+    },
+    "DRAG-NoRetDebate": {
+      "StrategyQA": {
+        "em": {
+          "mean": 0.83,
+          "CI95_unadjusted": [
+            0.7925,
+            0.865
+          ]
+        },
+        "f1": {
+          "mean": 0.83,
+          "CI95_unadjusted": [
+            0.7925,
+            0.865
+          ]
+        }
+      },
+      "HotpotQA": {
+        "em": {
+          "mean": 0.44,
+          "CI95_unadjusted": [
+            0.39,
+            0.4875
+          ]
+        },
+        "f1": {
+          "mean": 0.5899731094771434,
+          "CI95_unadjusted": [
+            0.5475888618218006,
+            0.6316431202443809
+          ]
+        }
+      },
+      "TriviaQA": {
+        "em": {
+          "mean": 0.685,
+          "CI95_unadjusted": [
+            0.64,
+            0.73
+          ]
+        },
+        "f1": {
+          "mean": 0.8120548447393701,
+          "CI95_unadjusted": [
+            0.7796036906410313,
+            0.84380088450823
+          ]
+        }
+      },
+      "2wiki": {
+        "em": {
+          "mean": 0.495,
+          "CI95_unadjusted": [
+            0.445,
+            0.5425
+          ]
+        },
+        "f1": {
+          "mean": 0.6299131430857434,
+          "CI95_unadjusted": [
+            0.5874068227648661,
+            0.671083590403268
+          ]
+        }
+      },
+      "macro": {
+        "em": {
+          "mean": 0.6125,
+          "CI95_unadjusted": [
+            0.5893750000000001,
+            0.635
+          ]
+        },
+        "f1": {
+          "mean": 0.7154852743255645,
+          "CI95_unadjusted": [
+            0.6961587269409387,
+            0.7344274616357809
+          ]
+        }
+      }
+    },
+    "DRAG-Full": {
+      "StrategyQA": {
+        "em": {
+          "mean": 0.8325,
+          "CI95_unadjusted": [
+            0.795,
+            0.8675
+          ]
+        },
+        "f1": {
+          "mean": 0.8325,
+          "CI95_unadjusted": [
+            0.795,
+            0.8675
+          ]
+        }
+      },
+      "HotpotQA": {
+        "em": {
+          "mean": 0.4575,
+          "CI95_unadjusted": [
+            0.4075,
+            0.5050624999999991
+          ]
+        },
+        "f1": {
+          "mean": 0.6244409005612832,
+          "CI95_unadjusted": [
+            0.5835815578013054,
+            0.6650577463315906
+          ]
+        }
+      },
+      "TriviaQA": {
+        "em": {
+          "mean": 0.6775,
+          "CI95_unadjusted": [
+            0.63,
+            0.7225
+          ]
+        },
+        "f1": {
+          "mean": 0.8050840706302759,
+          "CI95_unadjusted": [
+            0.7714498748307604,
+            0.8376734962730621
+          ]
+        }
+      },
+      "2wiki": {
+        "em": {
+          "mean": 0.515,
+          "CI95_unadjusted": [
+            0.4675,
+            0.5625624999999991
+          ]
+        },
+        "f1": {
+          "mean": 0.6568638897034381,
+          "CI95_unadjusted": [
+            0.6156638577625195,
+            0.6964040471053369
+          ]
+        }
+      },
+      "macro": {
+        "em": {
+          "mean": 0.620625,
+          "CI95_unadjusted": [
+            0.5975,
+            0.6431406249999998
+          ]
+        },
+        "f1": {
+          "mean": 0.7297222152237495,
+          "CI95_unadjusted": [
+            0.7109775022673023,
+            0.7483466526751895
+          ]
+        }
+      }
+    }
+  },
+  "primary_statistics_SHA256_unchanged": "9e5beb54ebc364d466dcc3cfc1135fe1a84903ee89c70abacc4ab4af8999ed39"
+}

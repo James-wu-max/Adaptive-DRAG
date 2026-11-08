@@ -1,0 +1,15 @@
+{
+  "checked_at_utc": "2026-10-30T14:48:19.603614+00:00",
+  "returncode": 0,
+  "stdout": "..........................................                               [100%]\n=============================== warnings summary ===============================\n<frozen importlib._bootstrap>:241\n  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute\n\n<frozen importlib._bootstrap>:241\n  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:241\n  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n42 passed, 3 warnings in 7.41s\n",
+  "stderr": "",
+  "source_sha256": {
+    "model/relation_mapped_drag.py": "5f712be2482f93556ff6a67f02c1ac4ab8005fcd8a0b52c495e5d5ef3d2e8c6a",
+    "scripts/run_relation_validation.py": "61205043dd66c320c2ffbdfc34638e4f66efee3320c2f0ed1d604fdede1cd2d7",
+    "research/20261030/relation_validation/launch_llama.py": "db7539d8aeca5a1261bc4f72af8a88d8ffec44ac4bfcaae888359946632c0e8d",
+    "tests/test_relation_mapped_drag.py": "08ca405854f064b480d784db7683f88855467a2da68357830f53870f108c6094",
+    "tests/test_llama_relation_wiring.py": "c729c9ec92eb3bbb2381625859e08d9e09e22d6b86d446e55d33836c2917fb2d"
+  },
+  "GPU_hidden_during_CPU_checks": true,
+  "initial_stub_failure": "Existing fake generator recognized the controller by its original identifying prefix. The prompt retains that prefix; initial failing check archived separately. No actual model was initialized by tests."
+}

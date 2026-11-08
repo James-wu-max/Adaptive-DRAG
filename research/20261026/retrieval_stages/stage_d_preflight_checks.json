@@ -1,0 +1,170 @@
+{
+  "parent_cache_replay": [
+    {
+      "dataset": "StrategyQA",
+      "variant": "Original_DRAG",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "StrategyQA",
+      "variant": "S2G_DRAG",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "StrategyQA",
+      "variant": "Gap_DRAG_A",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "StrategyQA",
+      "variant": "Gap_DRAG_B",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "StrategyQA",
+      "variant": "Gap_DRAG_C_Plain900",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "StrategyQA",
+      "variant": "Gap_DRAG_C600",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "StrategyQA",
+      "variant": "Gap_DRAG_C900",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "HotpotQA",
+      "variant": "Original_DRAG",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "HotpotQA",
+      "variant": "S2G_DRAG",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "HotpotQA",
+      "variant": "Gap_DRAG_A",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "HotpotQA",
+      "variant": "Gap_DRAG_B",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "HotpotQA",
+      "variant": "Gap_DRAG_C_Plain900",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "HotpotQA",
+      "variant": "Gap_DRAG_C600",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "HotpotQA",
+      "variant": "Gap_DRAG_C900",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "TriviaQA",
+      "variant": "Original_DRAG",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "TriviaQA",
+      "variant": "S2G_DRAG",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "TriviaQA",
+      "variant": "Gap_DRAG_A",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "TriviaQA",
+      "variant": "Gap_DRAG_B",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "TriviaQA",
+      "variant": "Gap_DRAG_C_Plain900",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "TriviaQA",
+      "variant": "Gap_DRAG_C600",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "TriviaQA",
+      "variant": "Gap_DRAG_C900",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "2wiki",
+      "variant": "Original_DRAG",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "2wiki",
+      "variant": "S2G_DRAG",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "2wiki",
+      "variant": "Gap_DRAG_A",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "2wiki",
+      "variant": "Gap_DRAG_B",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "2wiki",
+      "variant": "Gap_DRAG_C_Plain900",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "2wiki",
+      "variant": "Gap_DRAG_C600",
+      "exact_prediction_metrics_and_cost": true
+    },
+    {
+      "dataset": "2wiki",
+      "variant": "Gap_DRAG_C900",
+      "exact_prediction_metrics_and_cost": true
+    }
+  ],
+  "parent_cache_replay_passed": 28,
+  "actual_tokenizer_stub_checks": [
+    {
+      "dataset": "StrategyQA",
+      "llm_calls": 10,
+      "evidence_tokens": 57
+    },
+    {
+      "dataset": "HotpotQA",
+      "llm_calls": 10,
+      "evidence_tokens": 78
+    },
+    {
+      "dataset": "TriviaQA",
+      "llm_calls": 10,
+      "evidence_tokens": 57
+    },
+    {
+      "dataset": "2wiki",
+      "llm_calls": 10,
+      "evidence_tokens": 74
+    }
+  ],
+  "actual_tokenizer_stub_checks_passed": 4,
+  "new_gpu_generation_calls": 0,
+  "scope": "Stub checks validate protocol and token accounting, not QA quality"
+}

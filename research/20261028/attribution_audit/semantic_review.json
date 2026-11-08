@@ -1,0 +1,1369 @@
+{
+  "reviewer": "Current assistant, inline shared-context semantic assessment; not independent human annotation or a blinded reviewer.",
+  "scope": "All40 Original-correct/D-wrong cases, four deterministically selected gains, six additional largest both-EM-wrong F1 loss examples (purposive examples, not a prevalence sample).",
+  "interpretation": "Primary bins describe the most prominent observed bottleneck. They are judgement calls, may have co-occurring causes, and are not causal effects or recoverable-question guarantees. Flags overlap and must not be summed as unique causes.",
+  "primary_bins_Original_regressions": {
+    "answer_reasoning": 5,
+    "evidence_gap": 27,
+    "selection_loss": 4,
+    "uncertain": 1,
+    "answer_form": 3
+  },
+  "flags_Original_regressions": {
+    "moderator_regression": 18,
+    "missing_bridge": 2,
+    "sufficiency_gap": 26,
+    "duplicate_slots": 9,
+    "premise_ambiguity": 1,
+    "query_drift": 3,
+    "wrong_entity_attribute": 5,
+    "wrong_relation": 2,
+    "entity_mismatch": 6,
+    "query_topic_mismatch": 1,
+    "abbreviation_fragment": 2,
+    "numeric_text_loss": 1,
+    "ranked_passage_gap": 7,
+    "entity_version_confusion": 2,
+    "granularity": 1,
+    "abstention_after_sufficient": 6,
+    "temporal_overqualification": 1,
+    "alias_or_specific_name": 1,
+    "name_variant": 1,
+    "direct_link_omitted": 1,
+    "wrong_temporal_relation": 1,
+    "lexical_presence_not_relation": 1,
+    "one_sided_comparison": 7,
+    "missing_second_hop": 5,
+    "missing_comparison_attribute": 1
+  },
+  "cases": [
+    {
+      "dataset": "StrategyQA",
+      "id": "train_2221",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "answer_reasoning",
+      "confidence": "high",
+      "overlapping_flags": [
+        "moderator_regression"
+      ],
+      "review_note_zh": "E1明确Earth Day为April 22，E3说明春分/秋分。裁判首轮No，后两轮改Yes；保留证据并未支持夏季。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/StrategyQA_train_2221.json",
+          "sha256": "1bf3f03f34177ae85dbde9321c6c5d2ba1c5954ff69e815a2de64b961d829fef"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/StrategyQA_train_2221.json",
+          "sha256": "7d39743167f789707262b0884cac1b74fbc82f62ad767289cc7cd0831a7933d3"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/StrategyQA_train_2221.json",
+          "sha256": "dab0f8981b135f1a9883b3b4d218700c19b112cd974574a913bf99a798bd752e"
+        }
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1364",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "medium",
+      "overlapping_flags": [
+        "moderator_regression",
+        "missing_bridge"
+      ],
+      "review_note_zh": "保留了吉他使用Mother of Pearl的句子，但没有保留牡蛎产生nacre/mother-of-pearl的直接桥接事实；3轮检索后stalled。前两轮裁判Yes最终No，不能唯一归因为早停。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/StrategyQA_train_1364.json",
+          "sha256": "2d5f083eaf051e41790d639e9873722f2b952c6afacfa409a760032808849ffa"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/StrategyQA_train_1364.json",
+          "sha256": "7272d16c0c546546b2aca24644a07b0709cc4ede0f3d84ea22436bb8aa8b391d"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/StrategyQA_train_1364.json",
+          "sha256": "b5c03be821ac21b98ca3d86578ab7dafe524dd2e8343ac0a22927d6f22790c41"
+        }
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_500",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "selection_loss",
+      "confidence": "high",
+      "overlapping_flags": [
+        "moderator_regression",
+        "sufficiency_gap",
+        "duplicate_slots"
+      ],
+      "review_note_zh": "两个已取回Laxative原文均有They are used to treat and prevent constipation，但最终8句未保留用途句，反而重复保留通便定义和高剂量腹泻；首轮No后改Yes。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/StrategyQA_train_500.json",
+          "sha256": "2d653a99717088fbea860b54dde95c1cb53f72274ac6f13ac991cc1b42a41c52"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/StrategyQA_train_500.json",
+          "sha256": "f6b4218fd61dc19b5357101176c00aa6103b8a809586889c24a7df05f341ccfa"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/StrategyQA_train_500.json",
+          "sha256": "5f5e26a628483966314a93ee1d6be9797dad01a3433df7b2e069e7ad7f0b06fa"
+        }
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1595",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "uncertain",
+      "confidence": "low",
+      "overlapping_flags": [
+        "moderator_regression",
+        "premise_ambiguity"
+      ],
+      "review_note_zh": "保留了watchmaker修表职业和Apple Watch软件信息，但没有直接说明其电子维修能力。likely表述及职业技能先验较强，无法从日志唯一判断是证据缺口还是推理/问题假设；裁判Yes→No→Yes。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/StrategyQA_train_1595.json",
+          "sha256": "5bd68e9305a4ae8bd72068a449c59715d3319dd4b348f11131e353e3532a4f9c"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/StrategyQA_train_1595.json",
+          "sha256": "b1a8f9c839bb25a55fc81e0cc14de91b3f1a9247d99682d666ddc5898c74e705"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/StrategyQA_train_1595.json",
+          "sha256": "64186a73845fa9953f13d94a1005c6a8230b8b183099682128490d9c713acd88"
+        }
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1413",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "answer_reasoning",
+      "confidence": "high",
+      "overlapping_flags": [
+        "query_drift",
+        "wrong_entity_attribute"
+      ],
+      "review_note_zh": "保留了Wycheproof为最小登记山体及Hillary攀登技术山峰的事实，最终论证却把Aoraki的挑战性转给Wycheproof。第4条查询已写成Hillary would find Mount Wycheproof challenging；末轮反方仍答Yes而裁判No。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/StrategyQA_train_1413.json",
+          "sha256": "c383dbceaf4439bc5418a40df3860dfee41edce8e85edb54ff291e6a8baaed39"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/StrategyQA_train_1413.json",
+          "sha256": "2e295d4817d4adb1f5cb973734d19295e7d615bfcda2565fbefbcd306fe6a75c"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/StrategyQA_train_1413.json",
+          "sha256": "d1a5d4d419d114dd972ff70e158d9ef10b81742b6a10375af997b1758f291845"
+        }
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1491",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "wrong_entity_attribute"
+      ],
+      "review_note_zh": "前三篇和最终证据只给盐风险、健康饮食及olive oil，不含整颗olives的钠含量；将橄榄油/地中海饮食代替问题中的咸橄榄。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/StrategyQA_train_1491.json",
+          "sha256": "7c0bf91721bd8ed9119dc796dcb2695414204b1a733a9f65fae89a125cc68d28"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/StrategyQA_train_1491.json",
+          "sha256": "fb10be2c73d3351338abaabd4b35b442c4561160926653be0ee6c235d2c0c048"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/StrategyQA_train_1491.json",
+          "sha256": "736a7f9b4d215672da6efa20a2bdbaacbd36654466bba4156d1a1665a1a43519"
+        }
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1200",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "query_drift",
+        "wrong_relation"
+      ],
+      "review_note_zh": "查询从可能导致相同死因转成Immersion Baptism connection to Jeff Buckley death及no direct link；保留内容只有Buckley溺亡，回答讨论他本人是否受洗死亡，偏离类比风险问题。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/StrategyQA_train_1200.json",
+          "sha256": "eefe69a5e69ef4cc5572d27be3fc220f23416efc5aaef1b851161288e61e251e"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/StrategyQA_train_1200.json",
+          "sha256": "8aecd8e8f8539b0839a595e02d0e5b84aa088ff4ffa12ad935967e981ff403cc"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/StrategyQA_train_1200.json",
+          "sha256": "bcb61938a1d6cdd9eb736225fe3b1511088874785894f3016bf6f91a0c819841"
+        }
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1146",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "moderator_regression",
+        "duplicate_slots",
+        "wrong_entity_attribute"
+      ],
+      "review_note_zh": "取回内容主要为孵化保温和中世纪食物消费，缺少食用蛋保存/bloom信息。孵化与食品储存混淆；首轮No后改Yes，孵化灰烬句还重复占位。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/StrategyQA_train_1146.json",
+          "sha256": "79c83f3f4ca060a74dd0b1de5f0a8d0c66f5d08b6f1a9d6b37161d751919ae79"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/StrategyQA_train_1146.json",
+          "sha256": "0ce99442734939960c5a0c7ebebf60020f48779a10960d2ec779233c48eaf61e"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/StrategyQA_train_1146.json",
+          "sha256": "a59d591ca71d8b21917ab1b22a1337d93503ef4abcba619cd74c963f71047f44"
+        }
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1952",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "query_drift",
+        "entity_mismatch"
+      ],
+      "review_note_zh": "缺少Hilux质量及Mr. Ed为马的事实；Mr. Ed weight查询落到Ed Savitz、Ed Coan和人体体重。3轮后stalled，不能归为判充分过早停止。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/StrategyQA_train_1952.json",
+          "sha256": "38dfea9307241a59a680dbbd0869861b7b3177b363bbb6a67329cea13fecf2c9"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/StrategyQA_train_1952.json",
+          "sha256": "c7584ab613a93db298d6d9c5226613e6469d34b9066de2f901b2a546267f35fa"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/StrategyQA_train_1952.json",
+          "sha256": "73caba2f108c603f94803bf4293b0ad80835b74663361aa39d97e7ea6065579d"
+        }
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1103",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "query_topic_mismatch"
+      ],
+      "review_note_zh": "前三篇和最终证据为Atkins摔冰、低温治疗和商业冰荒，未覆盖只吃冰缺乏营养的问题关系，仍一轮判充分。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/StrategyQA_train_1103.json",
+          "sha256": "6e81ab62b43cb9c7be6f1350f0e753dd3bd3ee092b65d786e135de3581bbf45e"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/StrategyQA_train_1103.json",
+          "sha256": "bfb02367116f47adeac771f544e08155ef7a82f4d937c9cffaa4dd6497f9f43d"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/StrategyQA_train_1103.json",
+          "sha256": "726cf809efb643d1d257ff66c0e9cde085bf59dce88db484f37c8115c798fa72"
+        }
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_2055",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "medium",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "moderator_regression",
+        "abbreviation_fragment"
+      ],
+      "review_note_zh": "没有取回/保留题目所需的多个圣人颂歌实例；raw Christmas carol中St. Basil被句切分成to St.和后续部分，保留包只留下前半句。前两轮Yes最终No。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/StrategyQA_train_2055.json",
+          "sha256": "140e7f37d43fdeb544569560962b4c981e360e84e4d285271da25517b7085967"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/StrategyQA_train_2055.json",
+          "sha256": "645143708edbd24388d619ba0fa95a14d7a3fbebfd4fb0d4863d8aecc06e0eb7"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/StrategyQA_train_2055.json",
+          "sha256": "4b7b6bf03b57fe2da72258d81a166e515634c3098eef88d30f78c7c0346c5e02"
+        }
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_2203",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "moderator_regression",
+        "numeric_text_loss"
+      ],
+      "review_note_zh": "保留caracal leap more than / leap higher than后均缺数字，原始片段也可见数值空缺；Sotomayor的2.45m在包中。4轮后仍不充分，前两轮No最终Yes；需区分语料数值缺失与控制早停。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/StrategyQA_train_2203.json",
+          "sha256": "f92cff6b3e8c570939f637f8d215167ec33f51aa3938e7501aa750023b492baf"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/StrategyQA_train_2203.json",
+          "sha256": "93bf2f12356af875f2224c20decae9291ecfdf542a7bf4ce7b7e9bed4d8e3b69"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/StrategyQA_train_2203.json",
+          "sha256": "13ed0609dbd31e37e3cc6b6de1704623212b2b7f568dde74477640c4d4c52c66"
+        }
+      }
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_1941",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "ranked_passage_gap",
+        "duplicate_slots"
+      ],
+      "review_note_zh": "Top20有Benny Binion Lester Ben Binion的直接姓名句，实际前三篇选到另一段Benny生活/子女文字，缺Lester；保留Jack是Benny之子两次，最后将Benny猜成Benjamin。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/HotpotQA_dev_1941.json",
+          "sha256": "2872550d189b8accab8b196e53d2a7b9914d33ebfd6ee73f70d0bf066792d7d6"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/HotpotQA_dev_1941.json",
+          "sha256": "dcd574fa545dafc29f508c8633096acc0996d4af7c2aee87d1e26ce1d12104cb"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/HotpotQA_dev_1941.json",
+          "sha256": "dbb736466116231006bf7c1da61153cbc35d2c4440185858be4f28008ee7df83"
+        }
+      }
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_1399",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "answer_reasoning",
+      "confidence": "high",
+      "overlapping_flags": [
+        "moderator_regression",
+        "entity_version_confusion"
+      ],
+      "review_note_zh": "包中明确给Pocahontas版本1994和Born in China 2016，两者支持before；裁判Yes后改No。取回另一个Pocahontas版本及人物传记造成混杂，但现有两个年份本身不支持No。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/HotpotQA_dev_1399.json",
+          "sha256": "5e839ba43d77cb6e88e079bae7ed766fdde068f66f61f21409f82e85fb882dba"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/HotpotQA_dev_1399.json",
+          "sha256": "36d71205c4f870ad1cb0d1f86e7a88e2fc9ad03f1407449aaf8188b9ef3265b6"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/HotpotQA_dev_1399.json",
+          "sha256": "f23d86c8329fab61464508a50336db26cb70007f1f78a77443f9d4cc8aa74cf2"
+        }
+      }
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_4389",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "ranked_passage_gap"
+      ],
+      "review_note_zh": "最终包只含BWI服务和Palmetto，缺少flagship归属关系。Top20有Acela相关片段，保留内容不足以把Palmetto确定为Amtrak旗舰。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/HotpotQA_dev_4389.json",
+          "sha256": "b184e67894b7e6e6fd2f51f69d8a1468fb6b95a1b4edc7d32bf2bbb136fcea72"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/HotpotQA_dev_4389.json",
+          "sha256": "3479a7ea66ced396bca015549bc47cda40e9d98e180ae70bb6bb1f1479c22dcf"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/HotpotQA_dev_4389.json",
+          "sha256": "a6734bf16ddf959c511c3bebdc64b187653ca9afb8b7f91be0e5ad761dfcfaef"
+        }
+      }
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_2086",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "ranked_passage_gap",
+        "missing_bridge"
+      ],
+      "review_note_zh": "Top20有Glen Campbell及CBS 1969–1972的直接句，实际前三篇却是Johnny Cash/Eddy Arnold/Andy Williams的节目；专辑→歌手桥接被绕过，ABC后改NBC。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/HotpotQA_dev_2086.json",
+          "sha256": "fcb20815c3c7fda4ab41846bef2352a57c3ce3bca43c746d2ca56a2e49d35512"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/HotpotQA_dev_2086.json",
+          "sha256": "1363f5efee562225b67a28cb905615a4d21c178b3b04b0295c621f2a8a4253e2"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/HotpotQA_dev_2086.json",
+          "sha256": "1459a3fb64da81770304d8211b90a9715c47f4d2df1533c7ba99ab0b3744f405"
+        }
+      }
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_7100",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "answer_form",
+      "confidence": "medium",
+      "overlapping_flags": [
+        "granularity",
+        "ranked_passage_gap"
+      ],
+      "review_note_zh": "Musician是比singer更宽的共同职业类别；严格标注只接受singer。Top20确有Collins lead singer句，但前三篇只给Collins musician和Gillan singer，既有细粒度证据不足也有评分粒度敏感。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/HotpotQA_dev_7100.json",
+          "sha256": "b673222d70f40ad9130a7c8cc97434bf8efe8b3347f7b6c8e703d830e4ec3d6d"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/HotpotQA_dev_7100.json",
+          "sha256": "b01424b83f706be3e0ef9687b4347347ec2f5d4bdff6e47f23215d1cb35cd255"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/HotpotQA_dev_7100.json",
+          "sha256": "27d4babc93c480137cd157d503be1ee1b9f02d6afc50e699bedbd19e606914bd"
+        }
+      }
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_6771",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "ranked_passage_gap",
+        "duplicate_slots"
+      ],
+      "review_note_zh": "前三篇是Olympus/Lykaion，缺Greek I burn→Etna的词源关系。把Greek词源问题转成希腊境内山峰，不能因候选里出现Mount Etna标题就称答案已受支持。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/TriviaQA_dev_6771.json",
+          "sha256": "bd74b4133825fca06404d46921345a8319e9b0729f670022806799115f5b7715"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/TriviaQA_dev_6771.json",
+          "sha256": "fd78f34b130353219b18565c1da6d61bfa24106098463cdea0b37b43e020036d"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/TriviaQA_dev_6771.json",
+          "sha256": "30383198619a98e26b970981f222a6e7334cc1d2a4abef2aed469ec76f642608"
+        }
+      }
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_288",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "answer_reasoning",
+      "confidence": "high",
+      "overlapping_flags": [
+        "moderator_regression",
+        "wrong_entity_attribute"
+      ],
+      "review_note_zh": "E1直接写McCoy referred to Spock as green-blooded，E2电影特效最终色violet属于另一血液对象；裁判Green后改Violet，错误在实体属性归属。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/TriviaQA_dev_288.json",
+          "sha256": "21d095725183777ac63d98b41d184eb3c0930ac9bf05d601b3a86a41516dc52b"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/TriviaQA_dev_288.json",
+          "sha256": "bf244658e90732c97dc30ee396ca6c164c03f86a0d83332409f3822833bf9d3f"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/TriviaQA_dev_288.json",
+          "sha256": "95e57473dc813b315035621ec8d34fbba4d79f026ec492419679e803d9c5365a"
+        }
+      }
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_8713",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "answer_reasoning",
+      "confidence": "high",
+      "overlapping_flags": [
+        "moderator_regression",
+        "abstention_after_sufficient",
+        "temporal_overqualification"
+      ],
+      "review_note_zh": "E1直接写书由Roald Dahl创作，前两轮均答对；最终因94th birthday/Monday的时态信息拒答，丢掉已明确的作者识别事实。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/TriviaQA_dev_8713.json",
+          "sha256": "13d2878378bb5b49ebf609eb7ba5c53f4f9e340ca9e137da0e1241fe7eccad8d"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/TriviaQA_dev_8713.json",
+          "sha256": "a4b2607f4f38cdffcbc84b24778c6c4199458968d8e63e3404b047a94dc10349"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/TriviaQA_dev_8713.json",
+          "sha256": "892380f4a16a4f69af90a407e539acdcf965b3a0220cb4b12312faeabd658fc4"
+        }
+      }
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_4756",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "moderator_regression",
+        "wrong_relation"
+      ],
+      "review_note_zh": "前三篇和保留包没有John Balliol为前任的关系，只有Edward Bruce为王位继承人。前两轮凭其他知识答John Balliol，最后把heir当predecessor而改错。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/TriviaQA_dev_4756.json",
+          "sha256": "fdf728f68ad082a549e0fbad5d33681cef859a6cdb54f417b33cde9dc2236714"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/TriviaQA_dev_4756.json",
+          "sha256": "4c6f6bf14c186b12e183ca1955d6fff7c80af1e2f19c478dd44c71f412ae2269"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/TriviaQA_dev_4756.json",
+          "sha256": "ca37d785cc853814929459be4b74d9d784282e375ccf7fd37e8d76824c17218b"
+        }
+      }
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_3498",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "answer_form",
+      "confidence": "high",
+      "overlapping_flags": [
+        "alias_or_specific_name"
+      ],
+      "review_note_zh": "The Kingdom of Italy与问题的历史国家指代相容，严格别名列表不含该表述，EM0/F1 2/3。保留原分数，作为实体称谓/别名敏感案例，不计为新的评分规则。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/TriviaQA_dev_3498.json",
+          "sha256": "926bdbb61261e612a4540376109ce92edde82296cbc5eb72e126a550d127c9e0"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/TriviaQA_dev_3498.json",
+          "sha256": "825611b4a3ab4048e068d4941f56dee01a5430d97d0714ef567e3b932db40891"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/TriviaQA_dev_3498.json",
+          "sha256": "0c717ae958c97374d4b4b092a7a035ad5329b952c1377baeda3d059ceabc12a1"
+        }
+      }
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_1798",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "answer_form",
+      "confidence": "medium",
+      "overlapping_flags": [
+        "moderator_regression",
+        "name_variant"
+      ],
+      "review_note_zh": "同一保留句已经写Lady Hamilton baptised as Emy Lyon。首轮Emma Hamilton正确，后改成来源中的Emy Lyon；别名列表接受Emma Lyon但不接受Emy Lyon，含来源姓名变体与回答身份粒度问题。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/TriviaQA_dev_1798.json",
+          "sha256": "e8db4d7a1de7a62ae977d0d83fccc4eb1d8b4e9c8ea0f99d05b163ae43e71d7c"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/TriviaQA_dev_1798.json",
+          "sha256": "a5ac541c4b19c7f4e70b4e26054cff55423f87a2f75a230c9a95a321090132ad"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/TriviaQA_dev_1798.json",
+          "sha256": "447f75ae440e382c7ccf08bec3e90e3b7c189a79bcb54490e4b226f8eef378d8"
+        }
+      }
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_5688",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "selection_loss",
+      "confidence": "high",
+      "overlapping_flags": [
+        "direct_link_omitted",
+        "wrong_temporal_relation"
+      ],
+      "review_note_zh": "已取回原文明确After Day retired, Peter Sissons took over，但未选入包；选择了Dimbleby在1994接替Sissons的句子，最后回答错到下一任主持人。仅4句，非900预算删除。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/TriviaQA_dev_5688.json",
+          "sha256": "c124f5b88bdc67d141e1a193b08e565c06e68d6d11fbe09179234e71aca1f44b"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/TriviaQA_dev_5688.json",
+          "sha256": "16837257888e7379c0886dbf3496353886b8ead07979bdd675aca33ded9113a9"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/TriviaQA_dev_5688.json",
+          "sha256": "29201766c98364790b3b36c09e4344093b99d9a5cec1b1da6bbb50bf05b00e4e"
+        }
+      }
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_1380",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "lexical_presence_not_relation"
+      ],
+      "review_note_zh": "取回/保留内容仅有通用berries定义和strawberry例举，没有德语Earth Berry对应strawberry的关系。答案词出现不等于词源证据完整。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/TriviaQA_dev_1380.json",
+          "sha256": "451abb340fc8e462f146fde58e555d76f892e11e32f14d589c2ce6a4fd16bdf8"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/TriviaQA_dev_1380.json",
+          "sha256": "6378dfd1a7c52c3e7deecf243afcd11c2922f96a08bdbe37bf8f675c2d0617d6"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/TriviaQA_dev_1380.json",
+          "sha256": "3ca0d66b1bef9d2bc4ee7cf5af2e83220738c0f192b026e4f57cc4d5895b812d"
+        }
+      }
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_8782",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "moderator_regression",
+        "one_sided_comparison",
+        "entity_version_confusion"
+      ],
+      "review_note_zh": "只保留Loafer及语言信息，混入2015版，没有Pavam/Kamal一侧国籍证据；未闭合两个导演国家比较，前两轮Yes最终No。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/2wiki_dev_8782.json",
+          "sha256": "5a7f107d3fce35fd1d650d37ed9187701868abf7e5d700da1082bbff296d3756"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/2wiki_dev_8782.json",
+          "sha256": "54853d3241db766bce8bc40ba63025ca3dc6432ff900246ee48896a7818ad324"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/2wiki_dev_8782.json",
+          "sha256": "fc21d6c655eb21e495f713017d0d1fff5df96064aa67b808b43eac32b988eba9"
+        }
+      }
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_11939",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "missing_second_hop"
+      ],
+      "review_note_zh": "只取到/保留Dianne婚配Robert Bentley，缺丈夫出生地。Original经过4次查询有Columbiana片段，D一轮即判充分并猜Auburndale。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/2wiki_dev_11939.json",
+          "sha256": "a9e226984c83de0a177e8493263e63fc74c0d1be8ce2ed9e04a46def9b90d948"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/2wiki_dev_11939.json",
+          "sha256": "9139d0c2e78aa6261cbe7dc79c2f198537b0c456967e7907228c91537742c8dd"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/2wiki_dev_11939.json",
+          "sha256": "cbce35a8993eedef22328bf265c3c269e061661097455b40ea6cad79656ba84a"
+        }
+      }
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_9412",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "moderator_regression",
+        "one_sided_comparison",
+        "entity_mismatch"
+      ],
+      "review_note_zh": "初始取回Another Woman而非One Woman to Another，第二轮仅补BaadAsssss/Isaac并混入Baadasssss!；两位导演生日均未在包中，前两轮正确最后改错。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/2wiki_dev_9412.json",
+          "sha256": "4e3ed3f7c0c315ec3a23819bc2ab63f9b4406a0f1540d3e2c2fc4956ba2b9c8b"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/2wiki_dev_9412.json",
+          "sha256": "55889e1b86d4cfee4b020e8ccee406611313f57271f765140a28d3a7528c5056"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/2wiki_dev_9412.json",
+          "sha256": "b976138b4f2f0f9bfa5fcf20240354b76aa993e5c696a18a5b8930be8b371402"
+        }
+      }
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_184",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "one_sided_comparison",
+        "entity_mismatch",
+        "duplicate_slots"
+      ],
+      "review_note_zh": "前三篇只有Ride Lonesome及Ride(2014)，缺Jesse James Women导演及双方出生日期，仍判充分；重复保留Ride Lonesome开头，首轮甚至回答Ride(2014)。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/2wiki_dev_184.json",
+          "sha256": "9ed5d4fd2a2f638243ce518687a5304c2c04d70fed017d754e4d0b42e77c90f0"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/2wiki_dev_184.json",
+          "sha256": "26f3278503262cb284a745e6b04daf3db3dde821e901a19e99c22449c2a60a7e"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/2wiki_dev_184.json",
+          "sha256": "0e292e11bdaff63658e6a717c9f1dd2055383213fa15703e5082bfcafd3f27d0"
+        }
+      }
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_6093",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "moderator_regression",
+        "missing_comparison_attribute",
+        "duplicate_slots"
+      ],
+      "review_note_zh": "两片导演名在包中，但双方出生年都缺失，不能用电影1970/1983替代导演1935/1946；次轮答对后最终改Local Hero。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/2wiki_dev_6093.json",
+          "sha256": "c717d230b5eb50d8e5d16a7f57bc33a8328da16dd0b675249ef88f7357148c7c"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/2wiki_dev_6093.json",
+          "sha256": "ad479cc712115d78304bcbbf6aceed6032fa058cd707bc5577e8ee0ba07af42a"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/2wiki_dev_6093.json",
+          "sha256": "acee849f0decd3e9b136c8e99784bb8b096a611a2b9efda63e955eb6e8132ecf"
+        }
+      }
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_8838",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "missing_second_hop",
+        "abstention_after_sufficient"
+      ],
+      "review_note_zh": "包仅有电影→Jean-Marie Poiré，无导演→父亲Alain；一轮判充分后最终明确表示无法确认父亲，C900多一轮补证后正确。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/2wiki_dev_8838.json",
+          "sha256": "7522367ca9b4282de67e44bfa56c9b4204e231711245cf78b2434c65750acf64"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/2wiki_dev_8838.json",
+          "sha256": "7f116dbb773c1448f9fc8f92ccf5ec6aecced9d907823bc7e0634e3f8e168219"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/2wiki_dev_8838.json",
+          "sha256": "878b381445c8b2ef4084bf3ad042cd4b4ee561f530d2f1785e6c4607a38889db"
+        }
+      }
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_115",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "ranked_passage_gap",
+        "missing_second_hop",
+        "abstention_after_sufficient"
+      ],
+      "review_note_zh": "Top20有Peter Matthiessen leukemia句，但前三篇是Alex人物和同名小说；包仅建立父亲身份，缺死因且仍判充分，最终拒答。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/2wiki_dev_115.json",
+          "sha256": "86e25ff5f36930fe4547d275f13eb1a6a76285362ac897208c48449aa5c689c6"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/2wiki_dev_115.json",
+          "sha256": "58ae9d7fa64bf5a55b3eac5437ab7c71c44efa42197f26c2226cef0ef19f03cc"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/2wiki_dev_115.json",
+          "sha256": "25d734ecf2f41f4effe75245d231caee4b0d456ce43f8526776bf49e45f14776"
+        }
+      }
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_962",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "selection_loss",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "one_sided_comparison"
+      ],
+      "review_note_zh": "实际前三篇同时包含An Unreasonable Man 2006与Lay the Favorite 2012；最终4句全部来自后者，漏了2006比较端，回答反而选前者。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/2wiki_dev_962.json",
+          "sha256": "ec84e89538e4b8f104265e561a54e2e0b9d3e61350264b8a95a2100c64c785d0"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/2wiki_dev_962.json",
+          "sha256": "07d838f5274beddf1844c9e82a09b0ca93a53096189f2b16eeeb48b52b51b263"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/2wiki_dev_962.json",
+          "sha256": "6624edb6dc7dcc70fe6dd8172b9703c376850f689b45d7f25476a57ec21e84df"
+        }
+      }
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_10133",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "wrong_entity_attribute",
+        "missing_second_hop"
+      ],
+      "review_note_zh": "包没有Mary→Charles→Francis的完整父系链；把Antoinette条目的Her paternal grandparents John VIII用于Mary，跨人物指代错配。raw Antoinette虽出现Francis，但它并非Charles父亲链的直接证明。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/2wiki_dev_10133.json",
+          "sha256": "7f4288287b4fd1657f5869f863a624b58f707ed26085938872ff43961e70b59c"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/2wiki_dev_10133.json",
+          "sha256": "bb71c71e40478be30802971e6f37dc6dee09437dabc37c729639c76cc74eaac4"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/2wiki_dev_10133.json",
+          "sha256": "be5da9337658ae75b5fe7e3c30efa660b9cb4120f54c067233a7918731eb4a17"
+        }
+      }
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_2683",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "moderator_regression",
+        "entity_mismatch",
+        "abbreviation_fragment",
+        "duplicate_slots"
+      ],
+      "review_note_zh": "原始片段有两片导演身份，但未补双方生日；后续查询引入无关Priyadarshan，并从包中丢掉Heaven Soldiers一侧。A. Kodandarami Reddy被按句拆开，最终用错导演信息。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/2wiki_dev_2683.json",
+          "sha256": "df866c092fb74870e4c1a55a942ed647ddff5630ca09eae2229f84663a30477f"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/2wiki_dev_2683.json",
+          "sha256": "8ae64b872650c17d8ca3d3540007f4309ee75f37618c4869a898b4a367b1e849"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/2wiki_dev_2683.json",
+          "sha256": "043f3537dafdc62c55684491d5f9dc56ed65f085d1da82e023d8cad0696bd6ab"
+        }
+      }
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_12410",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "moderator_regression",
+        "entity_mismatch",
+        "abstention_after_sufficient"
+      ],
+      "review_note_zh": "初始片段为This Little Light及A Lil Light，两个问题专辑的日期都不在包中；仍判充分，次轮曾给正确题名但最终拒答。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/2wiki_dev_12410.json",
+          "sha256": "a73560d3475714aeee9a215f94d68309ed9258fe3199d7804ffcc02ce36a1369"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/2wiki_dev_12410.json",
+          "sha256": "b5ff93bd70e3b539f2805a288f1cb2a54d299f74d5360019778a849771f3320c"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/2wiki_dev_12410.json",
+          "sha256": "5283f7d725541571b3453d425c636579e2cb54a8b2ef00db1fbbeacea869b77b"
+        }
+      }
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_11861",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "one_sided_comparison"
+      ],
+      "review_note_zh": "前三篇只有A Day of Fury和Day of the Panther，缺Raiders of Red Gap及双方导演生日；保留剧情替代比较属性，未补证即停止。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/2wiki_dev_11861.json",
+          "sha256": "8c66f280102afa1a573a699255b237fdd6d4f64c77a1b4f53f4cfcfd0695ef93"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/2wiki_dev_11861.json",
+          "sha256": "9b36c8e87cc34d7644baa448ebca4801b85a26ece59789defeddff83b29879af"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/2wiki_dev_11861.json",
+          "sha256": "0f7831fa6706e96e07116b6787b8ac4c5fca4b371af97f2a7c48364dedde7763"
+        }
+      }
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_8724",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "selection_loss",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "missing_second_hop",
+        "duplicate_slots",
+        "entity_mismatch",
+        "abstention_after_sufficient"
+      ],
+      "review_note_zh": "前三篇明确有Charlie Chaplin 2→Amresh Ganesh，但保留包4句全来自1992版Chaplin，含两组重复句；目标电影和作曲家第一跳被丢，且母亲第二跳未检索。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/2wiki_dev_8724.json",
+          "sha256": "efee54dcec03ab3cafe78eae5f3a321ba290ea89d619930fdec34b8cc9bf6248"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/2wiki_dev_8724.json",
+          "sha256": "21e2cd56a338aec06cb457c4ebc119066f4e7862084182ad5c033f57c5945fa0"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/2wiki_dev_8724.json",
+          "sha256": "138d55d4192d9d38a55877def68737c2dbf6e3169df4465d0ef910edc8d86ded"
+        }
+      }
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_7377",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "one_sided_comparison",
+        "duplicate_slots"
+      ],
+      "review_note_zh": "全部前三篇是My Brother Jonathan，缺Picture Brides/Phil Rosen及两位导演生日；6句中3句为跨chunk重复，证据仍被判充分。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/2wiki_dev_7377.json",
+          "sha256": "848a69494d4d90b592f06263b9390f3b3f0a1dc08fb181c96d3e382b184210b4"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/2wiki_dev_7377.json",
+          "sha256": "7f2b1be7f1058ac8c503b89a287b6429f38c5d732a66e3e7da23b4f2fce8b20f"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/2wiki_dev_7377.json",
+          "sha256": "37423ee4045fccce88b5e00f6f3f164bf5c7e3db3c87634b01c18aae06dcbc78"
+        }
+      }
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_2381",
+      "cohort": "Original_correct_D_wrong",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "moderator_regression",
+        "ranked_passage_gap",
+        "one_sided_comparison",
+        "abstention_after_sufficient"
+      ],
+      "review_note_zh": "Top20含Belgrade 2013，但前三篇和保留包全是Child Eye 2010。少了一侧比较日期，前两轮正确后最终拒答。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/2wiki_dev_2381.json",
+          "sha256": "e54c919a4ee818ecf42b1305571499b794b97642ec86d175e13dd94a0006dd6c"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/2wiki_dev_2381.json",
+          "sha256": "0663ba7620772d80472d07386c610b33aa88ff9eda8844ae6a0834328e0c875d"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/2wiki_dev_2381.json",
+          "sha256": "b1419a74226f9acc159af725a42a40f11523572881943ebe96d688b1cd7502d6"
+        }
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1828",
+      "cohort": "D_gain_contrast",
+      "primary_observed_issue": "gain_partial_evidence",
+      "confidence": "medium",
+      "overlapping_flags": [
+        "debate_recovery"
+      ],
+      "review_note_zh": "E1直接支持山羊胫骨用于逾越节盘，其余提供欧芹配菜信息；首轮No经辩论转Yes。未直接保留欧芹在seder plate上的专门事实，正确结果不等于完整的标注事实链。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/StrategyQA_train_1828.json",
+          "sha256": "99162e4d9584b301f5debfa766b5ed48683151a017dafae21df57a73a5bc2571"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/StrategyQA_train_1828.json",
+          "sha256": "ab5eeb8df7b348ebd284959fa6874de4b5753bc2c274d155ada4b5689693db83"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/StrategyQA_train_1828.json",
+          "sha256": "dd96b47032192e0f31bbf37fa0f7fbd1ff09223a596de9a91d257057f66faa20"
+        }
+      }
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_396",
+      "cohort": "D_gain_contrast",
+      "primary_observed_issue": "gain_direct_evidence",
+      "confidence": "high",
+      "overlapping_flags": [],
+      "review_note_zh": "Ernst Heinrich Lindemann条目中明确写孙子Ernst是Bismarck指挥官；D三轮稳定答Bismarck，说明短证据在直接关联完整时有效。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/HotpotQA_dev_396.json",
+          "sha256": "4ac5598b95d0a7123456e92c235b7fa9c1cbda151f2d609f68bd936d7fda54da"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/HotpotQA_dev_396.json",
+          "sha256": "2b2d54ddfab6cbe70dbda0ce5a9cebcfc0b0cc204629b2accf72558d9dd468fd"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/HotpotQA_dev_396.json",
+          "sha256": "d0aecd1335441342a5ddf2aacb078814d08bf0a976a9a6dc9bdcd747b4c798b8"
+        }
+      }
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_1950",
+      "cohort": "D_gain_contrast",
+      "primary_observed_issue": "gain_direct_evidence",
+      "confidence": "high",
+      "overlapping_flags": [
+        "duplicate_slots"
+      ],
+      "review_note_zh": "E1直接写concert organised by Take That singer-songwriter Gary Barlow；三轮稳定正确。存在重复句但未妨碍该次回答，不能据重复与错误共现直接推因果。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/TriviaQA_dev_1950.json",
+          "sha256": "8575e4f2933e2e764dd13beb0af6090e79d987555e6795990ede3bfdbfba0c05"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/TriviaQA_dev_1950.json",
+          "sha256": "51a9e26ba0b0cd7815981eb1e815dcf7984e58ea2c75177f1fb8fb82df005b6a"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/TriviaQA_dev_1950.json",
+          "sha256": "84016abff4fb533122c06bd488b668bad1bf1c22c376cff2fe9bb76c34036712"
+        }
+      }
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_11435",
+      "cohort": "D_gain_contrast",
+      "primary_observed_issue": "gain_incomplete_evidence",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "entity_mismatch"
+      ],
+      "review_note_zh": "D包内是Lois与无关Tsvia Walden，没有Dovid Katz生日；最终答案正确，但末轮论证自行引入未在证据中的1950（数据集为1956）。C900则继续检索补Dovid 1956；此为正确答案但证据不完整的反例。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/2wiki_dev_11435.json",
+          "sha256": "6a21d62e309fe128568ca067ad119915b8c417482cce2f0b46a59484be64869b"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/2wiki_dev_11435.json",
+          "sha256": "8b6482daa3e9786db9d369b4d7bc15facf03fd2bcd3418686a8caf079e97cbf2"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/2wiki_dev_11435.json",
+          "sha256": "b6c75a59d8db08e95bdc5ab0e00800918164d4bb263397355c12385bdbe11484"
+        }
+      }
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_6830",
+      "cohort": "partial_F1_regression",
+      "primary_observed_issue": "selection_loss",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "wrong_entity_attribute",
+        "wrong_relation"
+      ],
+      "review_note_zh": "raw前两篇明确生父为Metternich，却选入法定父亲Pyotr Bagration的赌博债务，把卖地产偿债混成外相辞职原因；未补1848革命关系。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/HotpotQA_dev_6830.json",
+          "sha256": "7f8a13cd52e5950a5e0f5713d242fd0b09738bccd063400253ae0f81c86457b9"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/HotpotQA_dev_6830.json",
+          "sha256": "ab45ee9773b9746921463cf2742c7829ff859d0c6ac24a7703a5d3ee42ec5e5e"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/HotpotQA_dev_6830.json",
+          "sha256": "d973d7e4f2cd45bff37d247df850bd28ebc59e408504600eb72369b97339285d"
+        }
+      }
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_3100",
+      "cohort": "partial_F1_regression",
+      "primary_observed_issue": "answer_form",
+      "confidence": "medium",
+      "overlapping_flags": [
+        "granularity"
+      ],
+      "review_note_zh": "film and television industry与entertainment为相关层级/表述，C的entertainment industry有词重合而D完全无词重合；F1下降包含答案粒度，不可等同于行业事实完全改变。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/HotpotQA_dev_3100.json",
+          "sha256": "974fc4ee24b92c87c95b7c70480d5eef4e8c1b9a178e96585bdf491ee17bebe3"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/HotpotQA_dev_3100.json",
+          "sha256": "012b31cf7548048f3c6b42a218caa4e5c4c978f5d77deb31fba97dd5ebc39486"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/HotpotQA_dev_3100.json",
+          "sha256": "a7b538c262a6bb31e5e6d0de2f8d93178fc773851397b442004994929ca55c36"
+        }
+      }
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_3629",
+      "cohort": "partial_F1_regression",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "semantic_earlier_answer_regression",
+        "sufficiency_gap"
+      ],
+      "review_note_zh": "包里只有ME/XP等早期版本，没有Vista→7关系；前两轮Windows7语义正确但EM0，最终Windows8变成真正版本错误。说明只统计EM正确后改错会漏掉部分语义改错。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/TriviaQA_dev_3629.json",
+          "sha256": "fd8447c175c0bd5318421f38604d2c933880202193f115fec12cd93a4cb849b9"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/TriviaQA_dev_3629.json",
+          "sha256": "c16786de07350779b0b9aac366056bc25f648079007cdfa97e4bea846e04b6b7"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/TriviaQA_dev_3629.json",
+          "sha256": "c4a7d5430ae7ec304dd93f41c3ccc6a48d02a0d3ebbce75777f12fb0b033c7bb"
+        }
+      }
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_1167",
+      "cohort": "partial_F1_regression",
+      "primary_observed_issue": "lexical_metric_artifact",
+      "confidence": "high",
+      "overlapping_flags": [
+        "query_topic_mismatch"
+      ],
+      "review_note_zh": "C答Church of England与Amish别名Amish Church共享church得到F1 0.4，但两者仍为不同宗教；D答Sikhism同样错误，F1变0不意味着可按该差值量化语义恶化。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/TriviaQA_dev_1167.json",
+          "sha256": "3af19a8c032b414aca21ad52eddc9dab55193617eb0470547de827d4881e30d2"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/TriviaQA_dev_1167.json",
+          "sha256": "4752f790b1e64f39ddeba62af474e9b18a0dba3b2ae042cd1d1cd7cfdf0f0586"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/TriviaQA_dev_1167.json",
+          "sha256": "a0eb8f37a597876a73ee41b647afda4be2e90750187492d80e31e45993ae238e"
+        }
+      }
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_5863",
+      "cohort": "partial_F1_regression",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "wrong_entity_attribute",
+        "fragmented_passage",
+        "semantic_earlier_answer_regression"
+      ],
+      "review_note_zh": "取回Mac Davis生涯碎片但未给直接出生地句；将孤立Goldsboro in 1971当出生城市，而这本是相关歌手姓名片段。先给Lubbock Texas USA，最后丢掉已有部分正确答案。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/2wiki_dev_5863.json",
+          "sha256": "6ed035d097c87259de48ed8a531acc0ab171420515b500257ba8d83ff8bff840"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/2wiki_dev_5863.json",
+          "sha256": "302e78e1abc0d4310e8bf5c8575f405de451c1fa125b17a976f72037950c065d"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/2wiki_dev_5863.json",
+          "sha256": "768fd89c520fea2808a45cb3f5f00c38d652c84a47ff6a0c41910fc20eff0d99"
+        }
+      }
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_7055",
+      "cohort": "partial_F1_regression",
+      "primary_observed_issue": "evidence_gap",
+      "confidence": "high",
+      "overlapping_flags": [
+        "sufficiency_gap",
+        "missing_second_hop",
+        "granularity"
+      ],
+      "review_note_zh": "仅建立Isabella与Edmund婚配关系，没有其出生地Kings Langley；D回答England比C的Kings Langley Palace更粗，混入妻子/婚礼地点不能补第二跳。",
+      "record_references": {
+        "Original": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Original_DRAG/2wiki_dev_7055.json",
+          "sha256": "0c439201ed35b416be9de026404aab434cd1f1ff99ecff353bef48531f40dbe4"
+        },
+        "C900": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/2wiki_dev_7055.json",
+          "sha256": "ccaf92231bbbe471c85ab882ff6544c539412ca4b26a221b2435acb3b35d9647"
+        },
+        "D": {
+          "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/2wiki_dev_7055.json",
+          "sha256": "84aabe9b0ea4b77dafd687fc25d0ab6a9f0c1be67465d312fb62005b28259157"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "server_and_local_delivery_hashes_match": true,
+  "top_level_verified_files": 39,
+  "raw_verified_files": 467,
+  "paired_rows_verified": 400,
+  "AI_prediction_different_cases_reviewed": 56,
+  "AI_gate_cases_reviewed": 30,
+  "previous_statistics_scores_Holm_and_raw_package_unchanged": true,
+  "human_confirmed_count": 0,
+  "human_stage": "deferred_by_user_not_a_delivery_blocker",
+  "all_current_requested_work_complete": true
+}

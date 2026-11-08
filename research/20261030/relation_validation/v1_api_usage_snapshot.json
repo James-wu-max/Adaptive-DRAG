@@ -1,0 +1,14 @@
+{
+  "checked_at_utc": "2026-10-30T07:49:09.196790+00:00",
+  "through": "v1_FORMAT20_FORMAT8_PILOT80",
+  "usage": {
+    "physical_successful_generation_requests": 2836,
+    "prompt_tokens": 2556654,
+    "completion_tokens": 219764,
+    "total_tokens": 2776418,
+    "provider_cache_hit_tokens": 1117312,
+    "provider_cache_miss_tokens": 1439342
+  },
+  "estimated_CNY_using_peak_reference": 4.6814884800000005,
+  "scope": "Known successful provider usage; provider cache hitsincluded. Peak-rate cost estimate, not accountbill. No key/accountbalance recorded."
+}

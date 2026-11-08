@@ -186,3 +186,18 @@ cython_debug/
 /research/20261009/*.txt
 /research/20261016/matched_e2e/existing_tracked_changes.patch
 /research/20261016/pcrr_source_evidence/pcrr_core.before.py
+
+# Retrieval research: generated artifacts stay on the experiment host.
+*.sqlite
+*.sqlite-*
+*.zip
+*.bundle
+*.pid
+*.lock
+node_modules/
+/reports/**/predictions_and_calls/
+/reports/**/norelation_records/
+/reports/**/authoring_previews/
+/reports/**/run_receipts/
+.env.*
+!.env.example

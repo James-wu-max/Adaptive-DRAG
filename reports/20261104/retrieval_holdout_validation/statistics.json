@@ -1,0 +1,634 @@
+{
+  "scope": "Independent project HOLDOUT1600; primary two-sided Holm15, not old families",
+  "groups": {
+    "Relation-D-NoGate": {
+      "StrategyQA": {
+        "n": 400,
+        "em": 0.84,
+        "f1": 0.84,
+        "prompt_tokens": 3420580,
+        "completion_tokens": 325794,
+        "total_tokens": 3746374,
+        "llm_calls": 4691,
+        "retrieval_calls": 1057
+      },
+      "HotpotQA": {
+        "n": 400,
+        "em": 0.4725,
+        "f1": 0.6257895104585313,
+        "prompt_tokens": 2993271,
+        "completion_tokens": 366495,
+        "total_tokens": 3359766,
+        "llm_calls": 4424,
+        "retrieval_calls": 808
+      },
+      "TriviaQA": {
+        "n": 400,
+        "em": 0.6975,
+        "f1": 0.7999141568637071,
+        "prompt_tokens": 2349430,
+        "completion_tokens": 305219,
+        "total_tokens": 2654649,
+        "llm_calls": 4178,
+        "retrieval_calls": 567
+      },
+      "2wiki": {
+        "n": 400,
+        "em": 0.5325,
+        "f1": 0.6502068042251868,
+        "prompt_tokens": 3310100,
+        "completion_tokens": 372587,
+        "total_tokens": 3682687,
+        "llm_calls": 4580,
+        "retrieval_calls": 973
+      }
+    },
+    "NoRelation": {
+      "StrategyQA": {
+        "n": 400,
+        "em": 0.835,
+        "f1": 0.835,
+        "prompt_tokens": 3083911,
+        "completion_tokens": 264635,
+        "total_tokens": 3348546,
+        "llm_calls": 4669,
+        "retrieval_calls": 1009
+      },
+      "HotpotQA": {
+        "n": 400,
+        "em": 0.4825,
+        "f1": 0.6309988133918246,
+        "prompt_tokens": 2753565,
+        "completion_tokens": 307057,
+        "total_tokens": 3060622,
+        "llm_calls": 4426,
+        "retrieval_calls": 788
+      },
+      "TriviaQA": {
+        "n": 400,
+        "em": 0.6975,
+        "f1": 0.8084686014376463,
+        "prompt_tokens": 2236248,
+        "completion_tokens": 266501,
+        "total_tokens": 2502749,
+        "llm_calls": 4193,
+        "retrieval_calls": 578
+      },
+      "2wiki": {
+        "n": 400,
+        "em": 0.5325,
+        "f1": 0.6615529780514305,
+        "prompt_tokens": 3069524,
+        "completion_tokens": 305775,
+        "total_tokens": 3375299,
+        "llm_calls": 4627,
+        "retrieval_calls": 1000
+      }
+    },
+    "DRAG-NoRetDebate": {
+      "StrategyQA": {
+        "n": 400,
+        "em": 0.83,
+        "f1": 0.83,
+        "prompt_tokens": 2325119,
+        "completion_tokens": 228591,
+        "total_tokens": 2553710,
+        "llm_calls": 3600,
+        "retrieval_calls": 400
+      },
+      "HotpotQA": {
+        "n": 400,
+        "em": 0.44,
+        "f1": 0.5899731094771434,
+        "prompt_tokens": 2496529,
+        "completion_tokens": 299868,
+        "total_tokens": 2796397,
+        "llm_calls": 3600,
+        "retrieval_calls": 400
+      },
+      "TriviaQA": {
+        "n": 400,
+        "em": 0.685,
+        "f1": 0.8120548447393705,
+        "prompt_tokens": 2350107,
+        "completion_tokens": 267169,
+        "total_tokens": 2617276,
+        "llm_calls": 3600,
+        "retrieval_calls": 400
+      },
+      "2wiki": {
+        "n": 400,
+        "em": 0.495,
+        "f1": 0.6299131430857438,
+        "prompt_tokens": 2458609,
+        "completion_tokens": 287768,
+        "total_tokens": 2746377,
+        "llm_calls": 3600,
+        "retrieval_calls": 400
+      }
+    },
+    "DRAG-Full": {
+      "StrategyQA": {
+        "n": 400,
+        "em": 0.8325,
+        "f1": 0.8325,
+        "prompt_tokens": 8360202,
+        "completion_tokens": 530290,
+        "total_tokens": 8890492,
+        "llm_calls": 6747,
+        "retrieval_calls": 1338
+      },
+      "HotpotQA": {
+        "n": 400,
+        "em": 0.4575,
+        "f1": 0.6244409005612833,
+        "prompt_tokens": 7339440,
+        "completion_tokens": 522893,
+        "total_tokens": 7862333,
+        "llm_calls": 6378,
+        "retrieval_calls": 1100
+      },
+      "TriviaQA": {
+        "n": 400,
+        "em": 0.6775,
+        "f1": 0.8050840706302763,
+        "prompt_tokens": 5030981,
+        "completion_tokens": 430170,
+        "total_tokens": 5461151,
+        "llm_calls": 5556,
+        "retrieval_calls": 737
+      },
+      "2wiki": {
+        "n": 400,
+        "em": 0.515,
+        "f1": 0.6568638897034385,
+        "prompt_tokens": 8601752,
+        "completion_tokens": 550837,
+        "total_tokens": 9152589,
+        "llm_calls": 6738,
+        "retrieval_calls": 1296
+      }
+    }
+  },
+  "paired": {
+    "Relation-D-NoGate__minus__NoRelation": {
+      "n_pairs": 1600,
+      "datasets": {
+        "StrategyQA": {
+          "n": 400,
+          "gained_correct": 9,
+          "lost_correct": 7,
+          "delta_em": 0.005,
+          "delta_f1": 0.005,
+          "token_ratio": 1.1188061922995831
+        },
+        "HotpotQA": {
+          "n": 400,
+          "gained_correct": 10,
+          "lost_correct": 14,
+          "delta_em": -0.01,
+          "delta_f1": -0.005209302933293374,
+          "token_ratio": 1.0977396097917351
+        },
+        "TriviaQA": {
+          "n": 400,
+          "gained_correct": 3,
+          "lost_correct": 3,
+          "delta_em": 0.0,
+          "delta_f1": -0.008554444573939083,
+          "token_ratio": 1.0606932616894462
+        },
+        "2wiki": {
+          "n": 400,
+          "gained_correct": 15,
+          "lost_correct": 15,
+          "delta_em": 0.0,
+          "delta_f1": -0.011346173826243484,
+          "token_ratio": 1.0910698578111153
+        }
+      },
+      "delta_macro_em": -0.00125,
+      "delta_macro_f1": -0.005027480333368985,
+      "total_token_ratio": 1.0941026836347632,
+      "ci95_unadjusted_stratified_bootstrap": {
+        "em_delta": [
+          -0.011875,
+          0.009375
+        ],
+        "f1_delta": [
+          -0.014065627361259422,
+          0.003870434757553529
+        ],
+        "token_ratio": [
+          1.0829764038365677,
+          1.1054407380538471
+        ]
+      },
+      "statistical_seed": 20261030,
+      "iterations": 10000,
+      "scope": "Two-sided paired tests; authoritative Holm family15 across all five comparisons. Stratified paired bootstrap95% intervals unadjusted. No equivalence/noninferiority test.",
+      "p_two_sided_unadjusted": {
+        "em": 0.9087769252754921,
+        "f1": 0.29057094290570945,
+        "tokens": 0.00019998000199980003
+      },
+      "p_holm_family15": {
+        "em": 1,
+        "f1": 1,
+        "tokens": 0.0029997000299970007
+      }
+    },
+    "Relation-D-NoGate__minus__DRAG-NoRetDebate": {
+      "n_pairs": 1600,
+      "datasets": {
+        "StrategyQA": {
+          "n": 400,
+          "gained_correct": 13,
+          "lost_correct": 9,
+          "delta_em": 0.01,
+          "delta_f1": 0.01,
+          "token_ratio": 1.4670318869409604
+        },
+        "HotpotQA": {
+          "n": 400,
+          "gained_correct": 23,
+          "lost_correct": 10,
+          "delta_em": 0.0325,
+          "delta_f1": 0.03581640098138778,
+          "token_ratio": 1.2014624532925762
+        },
+        "TriviaQA": {
+          "n": 400,
+          "gained_correct": 12,
+          "lost_correct": 7,
+          "delta_em": 0.0125,
+          "delta_f1": -0.012140687875663055,
+          "token_ratio": 1.0142793499806668
+        },
+        "2wiki": {
+          "n": 400,
+          "gained_correct": 29,
+          "lost_correct": 14,
+          "delta_em": 0.0375,
+          "delta_f1": 0.020293661139443194,
+          "token_ratio": 1.3409255175090673
+        }
+      },
+      "delta_macro_em": 0.023125,
+      "delta_macro_f1": 0.013492343561291982,
+      "total_token_ratio": 1.254785994832813,
+      "ci95_unadjusted_stratified_bootstrap": {
+        "em_delta": [
+          0.010624999999999999,
+          0.036875
+        ],
+        "f1_delta": [
+          0.002572483972631915,
+          0.02445640188332677
+        ],
+        "token_ratio": [
+          1.2393426170328716,
+          1.2699827101897447
+        ]
+      },
+      "statistical_seed": 20261030,
+      "iterations": 10000,
+      "scope": "Two-sided paired tests; authoritative Holm family15 across all five comparisons. Stratified paired bootstrap95% intervals unadjusted. No equivalence/noninferiority test.",
+      "p_two_sided_unadjusted": {
+        "em": 0.0007995844433963207,
+        "f1": 0.015398460153984602,
+        "tokens": 0.00019998000199980003
+      },
+      "p_holm_family15": {
+        "em": 0.007196259990566886,
+        "f1": 0.10778922107789221,
+        "tokens": 0.0029997000299970007
+      }
+    },
+    "NoRelation__minus__DRAG-NoRetDebate": {
+      "n_pairs": 1600,
+      "datasets": {
+        "StrategyQA": {
+          "n": 400,
+          "gained_correct": 10,
+          "lost_correct": 8,
+          "delta_em": 0.005,
+          "delta_f1": 0.005,
+          "token_ratio": 1.3112475574752027
+        },
+        "HotpotQA": {
+          "n": 400,
+          "gained_correct": 29,
+          "lost_correct": 12,
+          "delta_em": 0.0425,
+          "delta_f1": 0.04102570391468116,
+          "token_ratio": 1.0944876567955122
+        },
+        "TriviaQA": {
+          "n": 400,
+          "gained_correct": 13,
+          "lost_correct": 8,
+          "delta_em": 0.0125,
+          "delta_f1": -0.0035862433017239685,
+          "token_ratio": 0.95624190952731
+        },
+        "2wiki": {
+          "n": 400,
+          "gained_correct": 24,
+          "lost_correct": 9,
+          "delta_em": 0.0375,
+          "delta_f1": 0.03163983496568668,
+          "token_ratio": 1.2290006069814887
+        }
+      },
+      "delta_macro_em": 0.024375,
+      "delta_macro_f1": 0.018519823894660968,
+      "total_token_ratio": 1.146863099416078,
+      "ci95_unadjusted_stratified_bootstrap": {
+        "em_delta": [
+          0.01125,
+          0.036875000000000005
+        ],
+        "f1_delta": [
+          0.007573776654443881,
+          0.029387410131577578
+        ],
+        "token_ratio": [
+          1.13460463253431,
+          1.1588718534252935
+        ]
+      },
+      "statistical_seed": 20261030,
+      "iterations": 10000,
+      "scope": "Two-sided paired tests; authoritative Holm family15 across all five comparisons. Stratified paired bootstrap95% intervals unadjusted. No equivalence/noninferiority test.",
+      "p_two_sided_unadjusted": {
+        "em": 0.00030960246353573076,
+        "f1": 0.0007999200079992001,
+        "tokens": 0.00019998000199980003
+      },
+      "p_holm_family15": {
+        "em": 0.0030960246353573077,
+        "f1": 0.007196259990566886,
+        "tokens": 0.0029997000299970007
+      }
+    },
+    "Relation-D-NoGate__minus__DRAG-Full": {
+      "n_pairs": 1600,
+      "datasets": {
+        "StrategyQA": {
+          "n": 400,
+          "gained_correct": 12,
+          "lost_correct": 9,
+          "delta_em": 0.0075,
+          "delta_f1": 0.0075,
+          "token_ratio": 0.42139107711924156
+        },
+        "HotpotQA": {
+          "n": 400,
+          "gained_correct": 21,
+          "lost_correct": 15,
+          "delta_em": 0.015,
+          "delta_f1": 0.0013486098972479753,
+          "token_ratio": 0.4273243069200961
+        },
+        "TriviaQA": {
+          "n": 400,
+          "gained_correct": 14,
+          "lost_correct": 6,
+          "delta_em": 0.02,
+          "delta_f1": -0.005169913766568974,
+          "token_ratio": 0.4860969784574717
+        },
+        "2wiki": {
+          "n": 400,
+          "gained_correct": 30,
+          "lost_correct": 23,
+          "delta_em": 0.0175,
+          "delta_f1": -0.006657085478251526,
+          "token_ratio": 0.4023656038744884
+        }
+      },
+      "delta_macro_em": 0.015,
+      "delta_macro_f1": -0.0007445973368931315,
+      "total_token_ratio": 0.42859254751038245,
+      "ci95_unadjusted_stratified_bootstrap": {
+        "em_delta": [
+          0.0012500000000000002,
+          0.02875
+        ],
+        "f1_delta": [
+          -0.012246641010641617,
+          0.010290474887133926
+        ],
+        "token_ratio": [
+          0.421901729754627,
+          0.4354433075166814
+        ]
+      },
+      "statistical_seed": 20261030,
+      "iterations": 10000,
+      "scope": "Two-sided paired tests; authoritative Holm family15 across all five comparisons. Stratified paired bootstrap95% intervals unadjusted. No equivalence/noninferiority test.",
+      "p_two_sided_unadjusted": {
+        "em": 0.04325513078582877,
+        "f1": 0.9017098290170983,
+        "tokens": 0.00019998000199980003
+      },
+      "p_holm_family15": {
+        "em": 0.21627565392914386,
+        "f1": 1,
+        "tokens": 0.0029997000299970007
+      }
+    },
+    "NoRelation__minus__DRAG-Full": {
+      "n_pairs": 1600,
+      "datasets": {
+        "StrategyQA": {
+          "n": 400,
+          "gained_correct": 13,
+          "lost_correct": 12,
+          "delta_em": 0.0025,
+          "delta_f1": 0.0025,
+          "token_ratio": 0.37664349734525376
+        },
+        "HotpotQA": {
+          "n": 400,
+          "gained_correct": 23,
+          "lost_correct": 13,
+          "delta_em": 0.025,
+          "delta_f1": 0.006557912830541348,
+          "token_ratio": 0.3892765671461639
+        },
+        "TriviaQA": {
+          "n": 400,
+          "gained_correct": 15,
+          "lost_correct": 7,
+          "delta_em": 0.02,
+          "delta_f1": 0.0033845308073701115,
+          "token_ratio": 0.4582823291280538
+        },
+        "2wiki": {
+          "n": 400,
+          "gained_correct": 25,
+          "lost_correct": 18,
+          "delta_em": 0.0175,
+          "delta_f1": 0.004689088347991959,
+          "token_ratio": 0.3687807897852728
+        }
+      },
+      "delta_macro_em": 0.01625,
+      "delta_macro_f1": 0.004282882996475855,
+      "total_token_ratio": 0.3917297287732973,
+      "ci95_unadjusted_stratified_bootstrap": {
+        "em_delta": [
+          0.0024999999999999996,
+          0.03
+        ],
+        "f1_delta": [
+          -0.007208597449266325,
+          0.015254898902088108
+        ],
+        "token_ratio": [
+          0.38628232638254595,
+          0.3973632455585697
+        ]
+      },
+      "statistical_seed": 20261030,
+      "iterations": 10000,
+      "scope": "Two-sided paired tests; authoritative Holm family15 across all five comparisons. Stratified paired bootstrap95% intervals unadjusted. No equivalence/noninferiority test.",
+      "p_two_sided_unadjusted": {
+        "em": 0.02554336402978297,
+        "f1": 0.45535446455354467,
+        "tokens": 0.00019998000199980003
+      },
+      "p_holm_family15": {
+        "em": 0.15326018417869783,
+        "f1": 1,
+        "tokens": 0.0029997000299970007
+      }
+    }
+  },
+  "p_holm_family15": {
+    "NoRelation__minus__DRAG-Full|tokens": 0.0029997000299970007,
+    "NoRelation__minus__DRAG-NoRetDebate|tokens": 0.0029997000299970007,
+    "Relation-D-NoGate__minus__DRAG-Full|tokens": 0.0029997000299970007,
+    "Relation-D-NoGate__minus__DRAG-NoRetDebate|tokens": 0.0029997000299970007,
+    "Relation-D-NoGate__minus__NoRelation|tokens": 0.0029997000299970007,
+    "NoRelation__minus__DRAG-NoRetDebate|em": 0.0030960246353573077,
+    "Relation-D-NoGate__minus__DRAG-NoRetDebate|em": 0.007196259990566886,
+    "NoRelation__minus__DRAG-NoRetDebate|f1": 0.007196259990566886,
+    "Relation-D-NoGate__minus__DRAG-NoRetDebate|f1": 0.10778922107789221,
+    "NoRelation__minus__DRAG-Full|em": 0.15326018417869783,
+    "Relation-D-NoGate__minus__DRAG-Full|em": 0.21627565392914386,
+    "Relation-D-NoGate__minus__NoRelation|f1": 1,
+    "NoRelation__minus__DRAG-Full|f1": 1,
+    "Relation-D-NoGate__minus__DRAG-Full|f1": 1,
+    "Relation-D-NoGate__minus__NoRelation|em": 1
+  },
+  "phase_costs": {
+    "Relation-D-NoGate": {
+      "relation_controller": {
+        "calls": 3473,
+        "prompt_tokens": 5569070,
+        "completion_tokens": 340741,
+        "total_tokens": 5909811
+      },
+      "response": {
+        "calls": 14400,
+        "prompt_tokens": 6504311,
+        "completion_tokens": 1029354,
+        "total_tokens": 7533665
+      }
+    },
+    "NoRelation": {
+      "norelation_controller": {
+        "calls": 3515,
+        "prompt_tokens": 4608349,
+        "completion_tokens": 114862,
+        "total_tokens": 4723211
+      },
+      "response": {
+        "calls": 14400,
+        "prompt_tokens": 6534899,
+        "completion_tokens": 1029106,
+        "total_tokens": 7564005
+      }
+    },
+    "DRAG-NoRetDebate": {
+      "response": {
+        "calls": 14400,
+        "prompt_tokens": 9630364,
+        "completion_tokens": 1083396,
+        "total_tokens": 10713760
+      }
+    },
+    "DRAG-Full": {
+      "retrieval_debate": {
+        "calls": 11019,
+        "prompt_tokens": 11711682,
+        "completion_tokens": 911924,
+        "total_tokens": 12623606
+      },
+      "response": {
+        "calls": 14400,
+        "prompt_tokens": 17620693,
+        "completion_tokens": 1122266,
+        "total_tokens": 18742959
+      }
+    }
+  },
+  "new_physical_ledger": {
+    "counts": {
+      "sent_calls": 64192,
+      "known_usage_calls": 64192,
+      "known_tokens": 62651459
+    },
+    "per_method_counts": {
+      "NoRelation": {
+        "sent_calls": 15036,
+        "known_tokens": 11298129
+      },
+      "DRAG-NoRetDebate": {
+        "sent_calls": 13808,
+        "known_tokens": 10223452
+      },
+      "DRAG-Full": {
+        "sent_calls": 20960,
+        "known_tokens": 28916151
+      },
+      "Relation-D-NoGate": {
+        "sent_calls": 14388,
+        "known_tokens": 12213727
+      }
+    },
+    "known_fee_subtotal_CNY": {
+      "NoRelation": 11.13683087999995,
+      "DRAG-NoRetDebate": 9.498937760000004,
+      "DRAG-Full": 20.70838799999994,
+      "Relation-D-NoGate": 12.147171
+    },
+    "known_fee_total_CNY": 53.491327639999895,
+    "fresh_response_models": {
+      "deepseek-flash": 64192
+    },
+    "fresh_response_fingerprints": {
+      "bc19ba97cbe016479903222bb1578db6": 64192
+    }
+  },
+  "runtime_summary": {
+    "completed": 6400,
+    "target": 6400,
+    "errors": 0,
+    "physical_new_generation_calls": 64192,
+    "physical_new_generation_tokens": 62651459,
+    "physical_unknown_usage_calls": 0,
+    "physical_new_retrieval_queries": 9227,
+    "elapsed_seconds": 8919.410904236836,
+    "status": "completed",
+    "no_automatic_retry": true
+  },
+  "failures": 0,
+  "n_per_method": 1600,
+  "source_freeze_sha256": "3f33206ae9eda20e541b33903e14b4df03820458ea16b37a804a7490eac0529d",
+  "sample_manifest_sha256": "0fb1b95dd2960633be48da9bb918cf67be73e2bd34415a6ce3e57f0f96af3c00",
+  "human_confirmed_count": 0
+}

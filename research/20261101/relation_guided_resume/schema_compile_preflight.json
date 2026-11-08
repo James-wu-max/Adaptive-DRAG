@@ -1,0 +1,10 @@
+{
+  "checked_at_utc": "2026-11-01T10:47:53.222640+00:00",
+  "GPU_hidden": true,
+  "schema_valid": true,
+  "outlines_core_regex_compiled": true,
+  "synthetic_existing_protocol_example_matches": true,
+  "regex_characters": 6070,
+  "schema_sha256": "d38be4a47a489b785a4f52936642e4b3495a566e4882fbb535763f5f87cc3b0b",
+  "no_model_initialized": true
+}

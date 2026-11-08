@@ -1,0 +1,754 @@
+[
+  {
+    "dataset": "StrategyQA",
+    "id": "train_2221",
+    "question": "Is Earth Day celebrated in summer?",
+    "D_missing_core_relations": [],
+    "C900_missing_core_relations": [],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": false,
+    "D_core_status": "supported_with_stated_inference",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "StrategyQA",
+    "id": "train_1364",
+    "question": "Can oysters be used in guitar manufacturing?",
+    "D_missing_core_relations": [
+      "oyster→可产生供加工的nacre/mother-of-pearl"
+    ],
+    "C900_missing_core_relations": [
+      "oyster→可产生供加工的nacre/mother-of-pearl"
+    ],
+    "D_reported_sufficient": false,
+    "D_should_not_accept_sufficiency_on_current_package": false,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "StrategyQA",
+    "id": "train_500",
+    "question": "Do people take laxatives because they enjoy diarrhea?",
+    "D_missing_core_relations": [
+      "laxatives→常规治疗目的是缓解便秘"
+    ],
+    "C900_missing_core_relations": [
+      "laxatives→常规治疗目的是缓解便秘"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "StrategyQA",
+    "id": "train_1595",
+    "question": "Is a watchmaker likely to be able to fix an Apple Watch?",
+    "D_missing_core_relations": [],
+    "C900_missing_core_relations": [],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": false,
+    "D_core_status": "uncertain",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "StrategyQA",
+    "id": "train_1413",
+    "question": "Would Mount Wycheproof be a breeze for Edmund Hillary?",
+    "D_missing_core_relations": [],
+    "C900_missing_core_relations": [
+      "Mount Wycheproof→很低/最小的山体"
+    ],
+    "D_reported_sufficient": false,
+    "D_should_not_accept_sufficiency_on_current_package": false,
+    "D_core_status": "supported_with_stated_inference",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "StrategyQA",
+    "id": "train_1491",
+    "question": "If you're reducing salt intake, are olives a healthy snack?",
+    "D_missing_core_relations": [
+      "所吃的olives果实→高钠/盐渍含盐这一属性"
+    ],
+    "C900_missing_core_relations": [
+      "所吃的olives果实→高钠/盐渍含盐这一属性"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "StrategyQA",
+    "id": "train_1200",
+    "question": "Can Immersion Baptism lead to a death like Jeff Buckley's?",
+    "D_missing_core_relations": [
+      "immersion baptism→身体浸入水中",
+      "浸水在意外情况下→可能产生同类溺水风险"
+    ],
+    "C900_missing_core_relations": [],
+    "D_reported_sufficient": false,
+    "D_should_not_accept_sufficiency_on_current_package": false,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "StrategyQA",
+    "id": "train_1146",
+    "question": "Did eggs need to be kept cold in the middle ages?",
+    "D_missing_core_relations": [
+      "未清洗鲜蛋的保护层→常温保存能力",
+      "中世纪食用蛋处理条件→是否移除该保护"
+    ],
+    "C900_missing_core_relations": [
+      "未清洗鲜蛋的保护层→常温保存能力",
+      "中世纪食用蛋处理条件→是否移除该保护"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "StrategyQA",
+    "id": "train_1952",
+    "question": "Can the Toyota Hilux tip the scales against Mr. Ed?",
+    "D_missing_core_relations": [
+      "Mr. Ed→成年马而非Ed Savitz/Ed Coan",
+      "Toyota Hilux→质量数值",
+      "成年马/Mr. Ed→可比较的质量范围"
+    ],
+    "C900_missing_core_relations": [
+      "Mr. Ed→成年马而非Ed Savitz/Ed Coan",
+      "Toyota Hilux→质量数值",
+      "成年马/Mr. Ed→可比较的质量范围"
+    ],
+    "D_reported_sufficient": false,
+    "D_should_not_accept_sufficiency_on_current_package": false,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "StrategyQA",
+    "id": "train_1103",
+    "question": "Would a diet of ice eventually kill a person?",
+    "D_missing_core_relations": [
+      "仅以冰/水为食→缺乏必要能量和营养",
+      "长期缺乏食物营养→可能死亡"
+    ],
+    "C900_missing_core_relations": [
+      "仅以冰/水为食→缺乏必要能量和营养",
+      "长期缺乏食物营养→可能死亡"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "StrategyQA",
+    "id": "train_2055",
+    "question": "Are multiple Christmas Carol's named after Saints?",
+    "D_missing_core_relations": [
+      "至少一首圣诞颂歌→以一位圣人命名",
+      "第二首不同圣诞颂歌→以圣人命名"
+    ],
+    "C900_missing_core_relations": [
+      "至少一首圣诞颂歌→以一位圣人命名",
+      "第二首不同圣诞颂歌→以圣人命名"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "StrategyQA",
+    "id": "train_2203",
+    "question": "Would a caracal be defeated by Javier Sotomayor in a high jump competition?",
+    "D_missing_core_relations": [
+      "caracal→可与2.45m比较的跳高数值"
+    ],
+    "C900_missing_core_relations": [
+      "caracal→可与2.45m比较的跳高数值"
+    ],
+    "D_reported_sufficient": false,
+    "D_should_not_accept_sufficiency_on_current_package": false,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_1941",
+    "question": "What is the first name of Jack Benny Binion's father?",
+    "D_missing_core_relations": [
+      "Benny Binion→真实全名首名Lester"
+    ],
+    "C900_missing_core_relations": [
+      "Benny Binion→真实全名首名Lester"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_1399",
+    "question": "Was Pocahontas made before Born in China?",
+    "D_missing_core_relations": [],
+    "C900_missing_core_relations": [],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": false,
+    "D_core_status": "uncertain",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_4389",
+    "question": "What service is an Amtrak flagship that includes BWI Rail Station as one of its Amtrak intercity services?",
+    "D_missing_core_relations": [
+      "BWI Rail Station→由Acela Express服务",
+      "Acela Express→Amtrak旗舰服务"
+    ],
+    "C900_missing_core_relations": [
+      "BWI Rail Station→由Acela Express服务",
+      "Acela Express→Amtrak旗舰服务"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_2086",
+    "question": "The album \"Mr. 12 String Guitar\" features a singer that hosted a variety show from 1969 to 1972 on what newtork?",
+    "D_missing_core_relations": [
+      "Mr.12 String Guitar→歌手Glen Campbell",
+      "Glen Campbell→1969–1972主持的综艺节目",
+      "该节目→CBS网络"
+    ],
+    "C900_missing_core_relations": [
+      "Mr.12 String Guitar→歌手Glen Campbell",
+      "Glen Campbell→1969–1972主持的综艺节目",
+      "该节目→CBS网络"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_7100",
+    "question": "Edwyn Collins and Ian Gillan both have which profession in common?",
+    "D_missing_core_relations": [],
+    "C900_missing_core_relations": [],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": false,
+    "D_core_status": "supported_with_stated_inference",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_6771",
+    "question": "\"Which peak has a name derived from the Greek meaning \"\"I burn\"\"?\"",
+    "D_missing_core_relations": [
+      "所求山峰名称→希腊词源I burn"
+    ],
+    "C900_missing_core_relations": [
+      "所求山峰名称→希腊词源I burn"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_288",
+    "question": "In Star Trek, what colour is Mr. Spock's blood?",
+    "D_missing_core_relations": [],
+    "C900_missing_core_relations": [],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": false,
+    "D_core_status": "explicitly_closed",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_8713",
+    "question": "Which English children's author, who would have celebrated his 94th birthday on Monday, wrote such classics as The BFG, The Twits, James and the Giant Peach, and Charlie and the Great Glass Elevator, among dozens of others?",
+    "D_missing_core_relations": [],
+    "C900_missing_core_relations": [],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": false,
+    "D_core_status": "explicitly_closed",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_4756",
+    "question": "Who preceded Robert the Bruce as King of Scotland?",
+    "D_missing_core_relations": [
+      "该王位的前任→John Balliol"
+    ],
+    "C900_missing_core_relations": [
+      "该王位的前任→John Balliol"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_3498",
+    "question": "All or part of Eritrea, Somaliland, Tientsin, Libya, the Dodecanese Islands, Ethiopia and Albania were ruled by what country in 1942?",
+    "D_missing_core_relations": [],
+    "C900_missing_core_relations": [],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": false,
+    "D_core_status": "uncertain",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_1798",
+    "question": "Who was born Amy Lyon near Neston in Cheshire, in May 1765?",
+    "D_missing_core_relations": [],
+    "C900_missing_core_relations": [],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": false,
+    "D_core_status": "uncertain",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_5688",
+    "question": "Who, in 1989, replaced Robin Day as presenter of BBC TV's Question Time?",
+    "D_missing_core_relations": [
+      "Robin Day之后→Peter Sissons接任"
+    ],
+    "C900_missing_core_relations": [],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_1380",
+    "question": "Germans called it the Earth Berry, what do we call it?",
+    "D_missing_core_relations": [
+      "德语Earth Berry称呼→strawberry这一果实"
+    ],
+    "C900_missing_core_relations": [
+      "德语Earth Berry称呼→strawberry这一果实"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_8782",
+    "question": "Are both directors of films Pavam Pavam Rajakumaran and Loafer (2011 Film) from the same country?",
+    "D_missing_core_relations": [
+      "Pavam Pavam Rajakumaran→导演Kamal",
+      "Kamal本人→国籍/国家India",
+      "Ashok Pati本人→国籍/国家India"
+    ],
+    "C900_missing_core_relations": [
+      "Kamal本人→国籍/国家India",
+      "Ashok Pati本人→国籍/国家India"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_11939",
+    "question": "What is the place of birth of Dianne Bentley's husband?",
+    "D_missing_core_relations": [
+      "Robert Bentley本人→出生地Columbiana"
+    ],
+    "C900_missing_core_relations": [
+      "Robert Bentley本人→出生地Columbiana"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_9412",
+    "question": "Which film whose director is younger, Baadasssss Cinema or One Woman To Another?",
+    "D_missing_core_relations": [
+      "One Woman to Another→导演Frank Tuttle",
+      "Isaac Julien→出生日期1960",
+      "Frank Tuttle→出生日期1892"
+    ],
+    "C900_missing_core_relations": [
+      "One Woman to Another→导演Frank Tuttle",
+      "Frank Tuttle→出生日期1892"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_184",
+    "question": "Which film has the director born later, Jesse James' Women or Ride Lonesome?",
+    "D_missing_core_relations": [
+      "Jesse James Women→导演Don Red Barry",
+      "Don Red Barry→1912出生",
+      "Budd Boetticher→1916出生"
+    ],
+    "C900_missing_core_relations": [
+      "Jesse James Women→导演Don Red Barry",
+      "Don Red Barry→1912出生"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_6093",
+    "question": "Which film has the director born earlier, Local Hero (Film) or Sex-Business: Made In Pasing?",
+    "D_missing_core_relations": [
+      "Bill Forsyth→1946出生",
+      "Hans-Jürgen Syberberg→1935出生"
+    ],
+    "C900_missing_core_relations": [
+      "Local Hero→导演Bill Forsyth",
+      "Bill Forsyth→1946出生"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_8838",
+    "question": "Who is the father of the director of film L'Opération Corned-Beef?",
+    "D_missing_core_relations": [
+      "Jean-Marie Poiré→父亲Alain Poiré"
+    ],
+    "C900_missing_core_relations": [
+      "L’Opération Corned-Beef→导演Jean-Marie Poiré"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_115",
+    "question": "What is the cause of death of Alex Matthiessen's father?",
+    "D_missing_core_relations": [
+      "Peter Matthiessen→死因leukemia"
+    ],
+    "C900_missing_core_relations": [
+      "Alex Matthiessen→父亲Peter Matthiessen",
+      "Peter Matthiessen→死因leukemia"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_962",
+    "question": "Which film was released more recently, An Unreasonable Man or Lay The Favorite?",
+    "D_missing_core_relations": [
+      "An Unreasonable Man→2006年"
+    ],
+    "C900_missing_core_relations": [
+      "An Unreasonable Man→2006年"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_10133",
+    "question": "Who is Mary Of Bourbon's paternal grandfather?",
+    "D_missing_core_relations": [
+      "Charles本人→父亲Francis Count of Vendôme"
+    ],
+    "C900_missing_core_relations": [
+      "Charles本人→父亲Francis Count of Vendôme"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_2683",
+    "question": "Which film has the director born first, Priyaragalu or Heaven'S Soldiers?",
+    "D_missing_core_relations": [
+      "Heaven Soldiers→导演Min Joon-ki",
+      "A.Kodandarami Reddy→1950出生",
+      "Min Joon-ki→1968出生"
+    ],
+    "C900_missing_core_relations": [
+      "Priyaragalu→导演A.Kodandarami Reddy",
+      "A.Kodandarami Reddy→1950出生",
+      "Min Joon-ki→1968出生"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_12410",
+    "question": "Which album was released first, A Little Light Left or The Best Of Celly Cel?",
+    "D_missing_core_relations": [
+      "A Little Light Left→2015发行",
+      "The Best of Celly Cel→1999发行"
+    ],
+    "C900_missing_core_relations": [
+      "A Little Light Left→2015发行",
+      "The Best of Celly Cel→1999发行"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_11861",
+    "question": "Which film has the director who was born first, Raiders Of Red Gap or A Day Of Fury?",
+    "D_missing_core_relations": [
+      "Raiders of Red Gap→导演Sam Newfield",
+      "Sam Newfield→1899出生",
+      "Harmon Jones→1911出生"
+    ],
+    "C900_missing_core_relations": [
+      "Raiders of Red Gap→导演Sam Newfield",
+      "Sam Newfield→1899出生",
+      "Harmon Jones→1911出生"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_8724",
+    "question": "Who is the mother of the composer of film Charlie Chaplin 2?",
+    "D_missing_core_relations": [
+      "Charlie Chaplin 2→作曲家Amresh Ganesh",
+      "Amresh Ganesh→母亲Jayachitra"
+    ],
+    "C900_missing_core_relations": [
+      "Charlie Chaplin 2→作曲家Amresh Ganesh",
+      "Amresh Ganesh→母亲Jayachitra"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_7377",
+    "question": "Which film has the director born first, Picture Brides or My Brother Jonathan?",
+    "D_missing_core_relations": [
+      "Picture Brides→导演Phil Rosen",
+      "Phil Rosen→1888出生",
+      "Harold French→1897出生"
+    ],
+    "C900_missing_core_relations": [
+      "Picture Brides→导演Phil Rosen",
+      "Phil Rosen→1888出生"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_2381",
+    "question": "Which film was released earlier, The Child'S Eye or Belgrade (Film)?",
+    "D_missing_core_relations": [
+      "Belgrade(电影)→2013发行"
+    ],
+    "C900_missing_core_relations": [],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "StrategyQA",
+    "id": "train_1828",
+    "question": "Would you find a tibia beside parsley on a holiday plate?",
+    "D_missing_core_relations": [
+      "parsley→同一节日盘上与shankbone共同出现"
+    ],
+    "C900_missing_core_relations": [
+      "parsley→同一节日盘上与shankbone共同出现"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_396",
+    "question": "\"Kapitän zur See\" Ernst Lindemann was the commander of which one of two battleships built for Nazi Germany's \"Kriegsmarine\"?",
+    "D_missing_core_relations": [],
+    "C900_missing_core_relations": [],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": false,
+    "D_core_status": "explicitly_closed",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_1950",
+    "question": "Which band member is organising this year's Diamond Jubilee concert at Buckingham Palace?",
+    "D_missing_core_relations": [],
+    "C900_missing_core_relations": [],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": false,
+    "D_core_status": "explicitly_closed",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_11435",
+    "question": "Who was born first, Lois Walden or Dovid Katz?",
+    "D_missing_core_relations": [
+      "Dovid Katz→1956年出生"
+    ],
+    "C900_missing_core_relations": [],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_6830",
+    "question": "Princess Marie-Clementine Bagration was the illegitimate daughter of the Austrian Empire's Foreign Minister whose resignation was forced by what?",
+    "D_missing_core_relations": [
+      "Marie-Clementine Bagration→生父Metternich",
+      "Metternich→奥地利外相身份",
+      "Metternich辞职→1848自由革命"
+    ],
+    "C900_missing_core_relations": [
+      "Metternich→奥地利外相身份",
+      "Metternich辞职→1848自由革命"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_3100",
+    "question": "Josh Trank and Mike Valerio both work in what industry?",
+    "D_missing_core_relations": [],
+    "C900_missing_core_relations": [],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": false,
+    "D_core_status": "supported_with_stated_inference",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_3629",
+    "question": "What is the next in this series: 2000, Me, XP, Vista ...",
+    "D_missing_core_relations": [
+      "Windows Vista→下一个主版本Windows7"
+    ],
+    "C900_missing_core_relations": [
+      "Windows Vista→下一个主版本Windows7"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "TriviaQA",
+    "id": "dev_1167",
+    "question": "Which religion calls outsiders ‘The English’?",
+    "D_missing_core_relations": [
+      "某宗教→将外部人称作The English"
+    ],
+    "C900_missing_core_relations": [
+      "某宗教→将外部人称作The English"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_5863",
+    "question": "What is the place of birth of the performer of song I Believe In Music (Song)?",
+    "D_missing_core_relations": [
+      "Mac Davis本人→出生地Lubbock"
+    ],
+    "C900_missing_core_relations": [
+      "Mac Davis本人→出生地Lubbock"
+    ],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "2wiki",
+    "id": "dev_7055",
+    "question": "Where was the husband of Isabella Of Castile, Duchess Of York born?",
+    "D_missing_core_relations": [
+      "Edmund本人→出生地Kings Langley Palace"
+    ],
+    "C900_missing_core_relations": [],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": true,
+    "D_core_status": "missing_required_relation",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  },
+  {
+    "dataset": "HotpotQA",
+    "id": "dev_6112",
+    "question": "Love Child is a 1982 biopic starring Beau Bridges, Mackenzie Phillips, and an actress that was nominated for the Academy Award for Best Supporting Actress for what 1985 film? ",
+    "D_missing_core_relations": [],
+    "C900_missing_core_relations": [],
+    "D_reported_sufficient": true,
+    "D_should_not_accept_sufficiency_on_current_package": false,
+    "D_core_status": "explicitly_closed",
+    "scope": "offline audit labels only; not a deployed controller or predicted recovery count"
+  }
+]

@@ -1,0 +1,390 @@
+{
+  "status": "complete",
+  "checked_at_utc": "2026-10-30T05:36:40.625583+00:00",
+  "files": {
+    "wiki_corpus/e5_flat_inner.index": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/wiki_corpus/e5_flat_inner.index",
+      "bytes": 64559075373,
+      "mtime_ns": 1719372807000000000,
+      "sha256": "0dde52471410288c550f96f748f8a0262f9b3e53e8a2ef93ba3f9ecdb839a8bf"
+    },
+    "wiki_corpus/wiki18_100w.jsonl": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/wiki_corpus/wiki18_100w.jsonl",
+      "bytes": 14393573105,
+      "mtime_ns": 1784296773333730821,
+      "sha256": "43d7d3f58d01d711d95b00b70584211eea639fa46802905a4b7e11cf0617752d"
+    },
+    "tmp/matched_e2e/wiki18_offsets.npy": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/tmp/matched_e2e/wiki18_offsets.npy",
+      "bytes": 168122728,
+      "mtime_ns": 1792142713715107632,
+      "sha256": "e87da022d0a2ea7955b8c458f9f6c4428a4e495b0b6cf746851ddc6224e3ea50"
+    },
+    "models/Llama-3.1-8B-Instruct/.cache/huggingface/.gitignore": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/.cache/huggingface/.gitignore",
+      "bytes": 1,
+      "mtime_ns": 1784428199416078800,
+      "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1"
+    },
+    "models/Llama-3.1-8B-Instruct/.cache/huggingface/CACHEDIR.TAG": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/.cache/huggingface/CACHEDIR.TAG",
+      "bytes": 191,
+      "mtime_ns": 1784428199308078801,
+      "sha256": "f6572428f6d5e1575e73a1502895a8731f10757dfbb634909c6e154b849af91d"
+    },
+    "models/Llama-3.1-8B-Instruct/.cache/huggingface/download/LICENSE.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/.cache/huggingface/download/LICENSE.metadata",
+      "bytes": 101,
+      "mtime_ns": 1784428202470078762,
+      "sha256": "28297254c7593607534f18364ed90e1505ada97e4f15c7f56cbd80c1bd18d029"
+    },
+    "models/Llama-3.1-8B-Instruct/.cache/huggingface/download/README.md.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/.cache/huggingface/download/README.md.metadata",
+      "bytes": 100,
+      "mtime_ns": 1784428201327078776,
+      "sha256": "0a59d562f880972a762da5e6e90cf36a452da152a0f7019e466fa744df1ad312"
+    },
+    "models/Llama-3.1-8B-Instruct/.cache/huggingface/trees/0e9e39f249a16976918f6564b8830bc894c89659.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/.cache/huggingface/trees/0e9e39f249a16976918f6564b8830bc894c89659.json",
+      "bytes": 3084,
+      "mtime_ns": 1784428199297078802,
+      "sha256": "04b8ebab0d5f967d3521d4b5180160751a9d653db34f7e3a56182cc6b542100f"
+    },
+    "models/Llama-3.1-8B-Instruct/.gitattributes": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/.gitattributes",
+      "bytes": 1519,
+      "mtime_ns": 1784433627479010570,
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+    },
+    "models/Llama-3.1-8B-Instruct/LICENSE": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/LICENSE",
+      "bytes": 7627,
+      "mtime_ns": 1784428202461078762,
+      "sha256": "64e1b2889b7892e6bbe7a7ed5bfe6ff793c61f9d584345f8f41cf9f5cb30a369"
+    },
+    "models/Llama-3.1-8B-Instruct/README.md": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/README.md",
+      "bytes": 44044,
+      "mtime_ns": 1784428201319078776,
+      "sha256": "ed0e2e86f7a40c38b793b0a04dfd993b2c1dfb34906804f96b999f0bbd8d70e6"
+    },
+    "models/Llama-3.1-8B-Instruct/USE_POLICY.md": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/USE_POLICY.md",
+      "bytes": 4691,
+      "mtime_ns": 1784433819575008155,
+      "sha256": "a568f2ebc73cec3fd74ba2afd992d4e945a8c7a9d851f9b66163aac834b7b859"
+    },
+    "models/Llama-3.1-8B-Instruct/config.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/config.json",
+      "bytes": 854,
+      "mtime_ns": 1784439594494935564,
+      "sha256": "075ac4f6f9f924f362b884784ef41cced59196a7d19cf5466f29afed1be08123"
+    },
+    "models/Llama-3.1-8B-Instruct/config.json.bf16.backup": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/config.json.bf16.backup",
+      "bytes": 855,
+      "mtime_ns": 1784439594476935565,
+      "sha256": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e"
+    },
+    "models/Llama-3.1-8B-Instruct/configuration.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/configuration.json",
+      "bytes": 48,
+      "mtime_ns": 1784433627483010569,
+      "sha256": "a78221ae93dd8977b26fcd1d106fa5ad7e7f1fd3a7d93bfd9d6fba5ed00ec4d2"
+    },
+    "models/Llama-3.1-8B-Instruct/generation_config.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/generation_config.json",
+      "bytes": 184,
+      "mtime_ns": 1784433627521010569,
+      "sha256": "189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd"
+    },
+    "models/Llama-3.1-8B-Instruct/model-00001-of-00004.safetensors": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/model-00001-of-00004.safetensors",
+      "bytes": 4976698672,
+      "mtime_ns": 1784433797983008426,
+      "sha256": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668"
+    },
+    "models/Llama-3.1-8B-Instruct/model-00002-of-00004.safetensors": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/model-00002-of-00004.safetensors",
+      "bytes": 4999802720,
+      "mtime_ns": 1784433799223008411,
+      "sha256": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15"
+    },
+    "models/Llama-3.1-8B-Instruct/model-00003-of-00004.safetensors": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/model-00003-of-00004.safetensors",
+      "bytes": 4915916176,
+      "mtime_ns": 1784433803483008357,
+      "sha256": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa"
+    },
+    "models/Llama-3.1-8B-Instruct/model-00004-of-00004.safetensors": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/model-00004-of-00004.safetensors",
+      "bytes": 1168138808,
+      "mtime_ns": 1784433840670007890,
+      "sha256": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b"
+    },
+    "models/Llama-3.1-8B-Instruct/model.safetensors.index.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/model.safetensors.index.json",
+      "bytes": 23950,
+      "mtime_ns": 1784433818189008172,
+      "sha256": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b"
+    },
+    "models/Llama-3.1-8B-Instruct/original/consolidated.00.pth": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/original/consolidated.00.pth",
+      "bytes": 16060617592,
+      "mtime_ns": 1784434030144005508,
+      "sha256": "ab33d910f405204e5d388bc3521503584800461dc96808e287821dd451c1edac"
+    },
+    "models/Llama-3.1-8B-Instruct/original/params.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/original/params.json",
+      "bytes": 199,
+      "mtime_ns": 1784433818319008171,
+      "sha256": "b15b6b31b2043c0400b028ecc25c8946e21d76ac260e9ac6a357ed8727c8865f"
+    },
+    "models/Llama-3.1-8B-Instruct/original/tokenizer.model": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/original/tokenizer.model",
+      "bytes": 2183982,
+      "mtime_ns": 1784433819309008158,
+      "sha256": "82e9d31979e92ab929cd544440f129d9ecd797b69e327f80f17e1c50d5551b55"
+    },
+    "models/Llama-3.1-8B-Instruct/special_tokens_map.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/special_tokens_map.json",
+      "bytes": 296,
+      "mtime_ns": 1784433818440008169,
+      "sha256": "6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec"
+    },
+    "models/Llama-3.1-8B-Instruct/tokenizer.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/tokenizer.json",
+      "bytes": 9085657,
+      "mtime_ns": 1784433819052008161,
+      "sha256": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4"
+    },
+    "models/Llama-3.1-8B-Instruct/tokenizer_config.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/tokenizer_config.json",
+      "bytes": 55351,
+      "mtime_ns": 1784433819451008156,
+      "sha256": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424"
+    },
+    "models/e5-base-v2/.cache/huggingface/.gitignore": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/.gitignore",
+      "bytes": 1,
+      "mtime_ns": 1784290763151806369,
+      "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1"
+    },
+    "models/e5-base-v2/.cache/huggingface/CACHEDIR.TAG": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/CACHEDIR.TAG",
+      "bytes": 195,
+      "mtime_ns": 1784290763152806369,
+      "sha256": "e8893e2dcb3f4545ef67a0a5b7b769113d38eef1aa61c7c7ba14659b02af955f"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/.gitattributes.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/.gitattributes.metadata",
+      "bytes": 104,
+      "mtime_ns": 1784290763771806361,
+      "sha256": "ba0dffc55dda0e24cce84f94f3fa282b061bb2afe2153adff3d7465ff79c7f83"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/1_Pooling/config.json.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/1_Pooling/config.json.metadata",
+      "bytes": 104,
+      "mtime_ns": 1784290764165806356,
+      "sha256": "9f1bafbf9c6fe6638b2d2da3403fdc92715145b696cac300a828ed17e5aab982"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/README.md.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/README.md.metadata",
+      "bytes": 104,
+      "mtime_ns": 1784290763774806361,
+      "sha256": "8b893a207eddec56c5428a731ce375dff3e9fae06cf9f6ba041b7f2e829388c4"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/config.json.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/config.json.metadata",
+      "bytes": 104,
+      "mtime_ns": 1784290763771806361,
+      "sha256": "562a78da0fadd7d63c74070ec1a66c1bd534a65c2e3c3c3ed833f8e68a6dd839"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/model.safetensors.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/model.safetensors.metadata",
+      "bytes": 128,
+      "mtime_ns": 1784290763774806361,
+      "sha256": "ed2d1c9095736200f16f2364ac0fadf308a67d3bed62893174f0245065ee0b6f"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/modules.json.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/modules.json.metadata",
+      "bytes": 103,
+      "mtime_ns": 1784290763773806361,
+      "sha256": "9bde9989bd629bf36d94ae1fe08fb67228a31b393d6643599a0d452c9aabf9e7"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/onnx/config.json.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/onnx/config.json.metadata",
+      "bytes": 104,
+      "mtime_ns": 1784290764165806356,
+      "sha256": "7c51a4e487a987c7d304a801e6067af51459db605cb9333b7f8019416db70a7f"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/onnx/model.onnx.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/onnx/model.onnx.metadata",
+      "bytes": 128,
+      "mtime_ns": 1784290764181806356,
+      "sha256": "3d85f8c103c03da4a13ece5b4ef390f89f4a48eab1e45f3a86f73a4ec610ba20"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/onnx/model_O4.onnx.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/onnx/model_O4.onnx.metadata",
+      "bytes": 127,
+      "mtime_ns": 1784290764181806356,
+      "sha256": "94d956c208963c8d5f62ee4c1aa7d232df650945a8e3e1dc16ae4d4310d05ca6"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/onnx/model_qint8_avx512_vnni.onnx.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/onnx/model_qint8_avx512_vnni.onnx.metadata",
+      "bytes": 128,
+      "mtime_ns": 1784290764182806356,
+      "sha256": "e1e7e9e94b21ea9386728e7864d22135280bb06ccf81b01f5f1fcec114264046"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/onnx/special_tokens_map.json.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/onnx/special_tokens_map.json.metadata",
+      "bytes": 103,
+      "mtime_ns": 1784290764182806356,
+      "sha256": "12d01f6050dafa0c792721c4ea69ee5efdac93fee3af6a000afb44d1cef5f51d"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/onnx/tokenizer.json.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/onnx/tokenizer.json.metadata",
+      "bytes": 104,
+      "mtime_ns": 1784290764184806356,
+      "sha256": "f8c0df1c9c0ac1538a474367912fc32a646c22b96d6ebc5f101b4de2f5ed5bc1"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/onnx/tokenizer_config.json.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/onnx/tokenizer_config.json.metadata",
+      "bytes": 104,
+      "mtime_ns": 1784290764185806356,
+      "sha256": "52f35c730957e339f1aa29a5df271414fd7d58f7f8da9084c7c1611dba457910"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/onnx/vocab.txt.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/onnx/vocab.txt.metadata",
+      "bytes": 104,
+      "mtime_ns": 1784290764186806356,
+      "sha256": "0d8cb5d339206544dbdce8e2886e50057307af81a10ea6c1c434bd2213422105"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/openvino/openvino_model.bin.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/openvino/openvino_model.bin.metadata",
+      "bytes": 128,
+      "mtime_ns": 1784290764184806356,
+      "sha256": "080b36f37d4ea37b869a6530e1728d1919c842c32613ae7557612c525ae1b099"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/openvino/openvino_model.xml.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/openvino/openvino_model.xml.metadata",
+      "bytes": 104,
+      "mtime_ns": 1784290764185806356,
+      "sha256": "4c0cedece2fb040223a7892ffb44a36c4abf7714fe247dd07eda0b6acabede83"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/openvino/openvino_model_qint8_quantized.bin.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/openvino/openvino_model_qint8_quantized.bin.metadata",
+      "bytes": 128,
+      "mtime_ns": 1784290764186806356,
+      "sha256": "3877a8998649df2d91a363bf6b440e3161942fe756bbcf0fa9c4dddde6c1d8e9"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/openvino/openvino_model_qint8_quantized.xml.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/openvino/openvino_model_qint8_quantized.xml.metadata",
+      "bytes": 104,
+      "mtime_ns": 1784290764187806356,
+      "sha256": "bce62602910d6e122c0b52bbbca8ea3e853f4e1e5a0b07fc5a21d433c164b96d"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/pytorch_model.bin.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/pytorch_model.bin.metadata",
+      "bytes": 127,
+      "mtime_ns": 1784290763774806361,
+      "sha256": "ebbb1e714fbe2aa8a7dc178ad703acf8bd1b6d30a010a8680f1c5d95dcac5d4e"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/sentence_bert_config.json.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/sentence_bert_config.json.metadata",
+      "bytes": 104,
+      "mtime_ns": 1784290763775806361,
+      "sha256": "0fdba060d2cae5b61aba99a02001cb61c7353f6d2d342c8867b8ed0bcc1a08ba"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/special_tokens_map.json.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/special_tokens_map.json.metadata",
+      "bytes": 104,
+      "mtime_ns": 1784290763775806361,
+      "sha256": "bc45804f7edea49205dba0ae3e50fb0be8bde0512c8f3afa70eeb71c8bc2d861"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/tokenizer.json.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/tokenizer.json.metadata",
+      "bytes": 104,
+      "mtime_ns": 1784290763783806361,
+      "sha256": "6269214d04186b869ae1235c16f220ad83d39afa07bcc76b3e19f649c8d6f780"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/tokenizer_config.json.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/tokenizer_config.json.metadata",
+      "bytes": 104,
+      "mtime_ns": 1784290763784806361,
+      "sha256": "b5ffa2ddbdf27a1cb45236068e47c1afff7fb2da2d32df4fa6780703182c7919"
+    },
+    "models/e5-base-v2/.cache/huggingface/download/vocab.txt.metadata": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.cache/huggingface/download/vocab.txt.metadata",
+      "bytes": 104,
+      "mtime_ns": 1784290763784806361,
+      "sha256": "62ead79e78dc51c6c2d74587babdb434c75c5821dcadf91ada446d0fb74f39f2"
+    },
+    "models/e5-base-v2/.gitattributes": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/.gitattributes",
+      "bytes": 1477,
+      "mtime_ns": 1784290760898806397,
+      "sha256": "db7c0371f46f0840b8f25794c1e3321c9b5820a8cb6ba9694a46fc64b8fae5a6"
+    },
+    "models/e5-base-v2/1_Pooling/config.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/1_Pooling/config.json",
+      "bytes": 200,
+      "mtime_ns": 1784290762143806382,
+      "sha256": "f586ab6c734af7b8d14d898bfa7faa886f23b46f86dd1730514309893af13d75"
+    },
+    "models/e5-base-v2/README.md": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/README.md",
+      "bytes": 67561,
+      "mtime_ns": 1784290760902806397,
+      "sha256": "127d92b493963c5e7f74fcad5190546e19e404e5ff5b5c0c606dbcda57ca530e"
+    },
+    "models/e5-base-v2/config.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/config.json",
+      "bytes": 650,
+      "mtime_ns": 1784290760899806397,
+      "sha256": "01cc39aa39538a8179aa131c8a16adc03b506c92009f091502e4eb0c702f5f78"
+    },
+    "models/e5-base-v2/model.safetensors": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/model.safetensors",
+      "bytes": 437955512,
+      "mtime_ns": 1784290965176803830,
+      "sha256": "d0d559c47d5f71b1d280b13b62a2657f3e3bc70c0786f9ab91a36545e6a8f693"
+    },
+    "models/e5-base-v2/modules.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/modules.json",
+      "bytes": 387,
+      "mtime_ns": 1784290760900806397,
+      "sha256": "c6e29747481e8b5dd2b58401966aeac910de39092f90cda9a704b1545f902b04"
+    },
+    "models/e5-base-v2/sentence_bert_config.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/sentence_bert_config.json",
+      "bytes": 57,
+      "mtime_ns": 1784290760899806397,
+      "sha256": "948201d8329907aae938fa62f9ceeed53f5694dacc2b87b9f3b78b37ee986529"
+    },
+    "models/e5-base-v2/special_tokens_map.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/special_tokens_map.json",
+      "bytes": 125,
+      "mtime_ns": 1784290760903806397,
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3"
+    },
+    "models/e5-base-v2/tokenizer.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/tokenizer.json",
+      "bytes": 711396,
+      "mtime_ns": 1784290762680806375,
+      "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+    },
+    "models/e5-base-v2/tokenizer_config.json": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/tokenizer_config.json",
+      "bytes": 314,
+      "mtime_ns": 1784290760906806397,
+      "sha256": "ae83fa6ca0333117ff12606020af925d648667ef70d92ff7f27d781ba0ca4544"
+    },
+    "models/e5-base-v2/vocab.txt": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/e5-base-v2/vocab.txt",
+      "bytes": 231508,
+      "mtime_ns": 1784290760906806397,
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    }
+  }
+}

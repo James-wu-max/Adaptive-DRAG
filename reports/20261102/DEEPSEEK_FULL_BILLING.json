@@ -1,0 +1,60 @@
+{
+  "created_at_utc": "2026-11-02T06:49:27.205253+00:00",
+  "scope": "Physical API-generation fee estimate from provider usage/cache partition and local price window; account invoice authoritative; local compute not priced.",
+  "stages": {
+    "dev400": {
+      "logical_calls": 10988,
+      "logical_tokens": 11380979,
+      "physical_calls": 10512,
+      "physical_tokens": 11215604,
+      "prompt_tokens": 10408099,
+      "completion_tokens": 807505,
+      "provider_cache_hit_tokens": 4790596,
+      "provider_cache_miss_tokens": 5617503,
+      "estimated_CNY": 8.943334919999998,
+      "physical_retrieval_queries": 1103,
+      "shared_batch_seconds": 1641.5828959939536,
+      "base_guard_events": {
+        "sentence_cap_removed_pointers": 6,
+        "empty_retained_evidence": 11
+      }
+    },
+    "test800": {
+      "logical_calls": 21891,
+      "logical_tokens": 22575030,
+      "physical_calls": 20909,
+      "physical_tokens": 22171459,
+      "prompt_tokens": 20559563,
+      "completion_tokens": 1611896,
+      "provider_cache_hit_tokens": 8703360,
+      "provider_cache_miss_tokens": 11856203,
+      "estimated_CNY": 20.43018039999999,
+      "physical_retrieval_queries": 3913,
+      "shared_batch_seconds": 3430.5131859680405,
+      "base_guard_events": {
+        "empty_retained_evidence": 27,
+        "sentence_cap_removed_pointers": 26
+      }
+    }
+  },
+  "totals": {
+    "logical_calls": 32879,
+    "logical_tokens": 33956009,
+    "physical_calls": 31421,
+    "physical_tokens": 33387063,
+    "prompt_tokens": 30967662,
+    "completion_tokens": 2419401,
+    "provider_cache_hit_tokens": 13493956,
+    "provider_cache_miss_tokens": 17473706
+  },
+  "health_physical_calls": 1,
+  "health_physical_tokens": 48,
+  "health_estimated_CNY": 0.000126,
+  "estimated_total_CNY_including_health": 29.37364131999999,
+  "missing_cache_partition_calls": 0,
+  "physical_request_price_bands_excluding_health": {
+    "2026-11-02|off_peak": 29350,
+    "2026-11-02|peak": 2071
+  },
+  "calendar": "2026-11-02 ordinary Monday; peak09-12/14-18 Asia/Shanghai; provider_created used at boundaries. Invoice authoritative."
+}

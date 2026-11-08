@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-11-02T05:30:40.194945+00:00",
+  "DEV_records": 800,
+  "DEV_answer_calls": 7200,
+  "errors": 0,
+  "unknown_usage_calls": 0,
+  "source_snapshots_valid": true,
+  "token_sums_valid": true,
+  "labels_opened_by_monitor": false,
+  "quality_scores_inspected": false,
+  "notification_event": "DEV_complete_TEST_started"
+}

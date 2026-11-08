@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-10-28T03:50:44.919928+00:00",
+  "status": "ANALYZED",
+  "input_records_hash_checked": 800,
+  "input_data_sources_hash_checked": 4,
+  "runtime_source_hash_checked": 9,
+  "previous_attribution_bundle_unchanged": true,
+  "relation_cases": 51,
+  "core_relations": 118,
+  "qualifier_relations": 4,
+  "evidence_references_validated": true,
+  "new_generation_calls": 0,
+  "new_retrieval_calls": 0,
+  "online_controller_modified": false,
+  "local_artifact_copy": false,
+  "limits": "Single-assistant, post-outcome, fault-enriched51; do not generalize counts to population. 349 remain unreviewed semantically. Auxiliary constraints and ordinary inference assumptions explicit."
+}

@@ -1,0 +1,232 @@
+{
+  "type": "object",
+  "properties": {
+    "need": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 4,
+        "maxItems": 5
+      },
+      "minItems": 1,
+      "maxItems": 6
+    },
+    "paths": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6"
+          ]
+        },
+        "minItems": 1,
+        "maxItems": 6
+      },
+      "minItems": 1,
+      "maxItems": 2
+    },
+    "pick": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "maxItems": 8
+    },
+    "cover": {
+      "type": "object",
+      "properties": {
+        "r1": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "maxItems": 8
+        },
+        "r2": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "maxItems": 8
+        },
+        "r3": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "maxItems": 8
+        },
+        "r4": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "maxItems": 8
+        },
+        "r5": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "maxItems": 8
+        },
+        "r6": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "maxItems": 8
+        }
+      },
+      "additionalProperties": false
+    },
+    "bind": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "prefixItems": [
+          {
+            "type": "string"
+          },
+          {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "maxItems": 8
+              },
+              {
+                "const": "q"
+              }
+            ]
+          }
+        ],
+        "items": false,
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "maxProperties": 12
+    },
+    "state": {
+      "type": "object",
+      "properties": {
+        "r1": {
+          "enum": [
+            "S",
+            "M",
+            "U",
+            "C"
+          ]
+        },
+        "r2": {
+          "enum": [
+            "S",
+            "M",
+            "U",
+            "C"
+          ]
+        },
+        "r3": {
+          "enum": [
+            "S",
+            "M",
+            "U",
+            "C"
+          ]
+        },
+        "r4": {
+          "enum": [
+            "S",
+            "M",
+            "U",
+            "C"
+          ]
+        },
+        "r5": {
+          "enum": [
+            "S",
+            "M",
+            "U",
+            "C"
+          ]
+        },
+        "r6": {
+          "enum": [
+            "S",
+            "M",
+            "U",
+            "C"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "enough": {
+      "type": "boolean"
+    },
+    "gap": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "enum": [
+                "r1",
+                "r2",
+                "r3",
+                "r4",
+                "r5",
+                "r6"
+              ]
+            },
+            {
+              "enum": [
+                "pool",
+                "search"
+              ]
+            }
+          ],
+          "items": false,
+          "minItems": 2,
+          "maxItems": 2
+        }
+      ]
+    },
+    "u": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "pick",
+    "cover",
+    "bind",
+    "state",
+    "enough",
+    "gap"
+  ],
+  "additionalProperties": false
+}

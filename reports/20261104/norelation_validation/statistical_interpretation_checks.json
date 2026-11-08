@@ -1,0 +1,17 @@
+{
+  "coverage": "11/11 checked",
+  "Verification Status": "ANALYZED",
+  "items": {
+    "Simpson_paradox": "四数据集各100题、报告分层差异；不把宏提升说成各数据集均提升。",
+    "Ecological_fallacy": "逐题配对，未由宏均值推断每题收益。",
+    "Berkson_selection": "30题为定向样本；56题为预测差异全量，均不估计总体机制比例。",
+    "Collider_bias": "主统计保留全部400题；未按成功或成本筛主比较。",
+    "Base_rate_neglect": "不是敏感性/PPV研究；诊断分类不给总体发生率。",
+    "Regression_to_mean": "同题两方法配对，未把差错子集重跑收益外推；未重跑模型。",
+    "Survivorship_bias": "400条新结果完整、错误0；历史失败未删档，不把未知usage写0。",
+    "Look_elsewhere": "本次三检验全报；此前Holm6和探索性family3均不重组。",
+    "Forking_paths": "固定评分与seed/10000迭代不变，AI分类明确事后探索，不另造语义EM。",
+    "Causal_overclaim": "NoRelation为表示/提示与依赖联合消融；单轨迹和非盲AI解释不孤立证明某字段因果。",
+    "Reverse_causality": "方法控制发生于预测前；仍不将相关的证据变化直接当质量收益机制证明。"
+  }
+}

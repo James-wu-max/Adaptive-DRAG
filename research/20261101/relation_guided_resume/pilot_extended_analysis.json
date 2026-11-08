@@ -1,0 +1,102 @@
+{
+  "created_at_utc": "2026-11-01T11:56:23.674269+00:00",
+  "stages": {
+    "llama_guided_v1_format512": {
+      "logical_calls": 59,
+      "logical_tokens": 96821,
+      "physical_calls": 59,
+      "physical_tokens": 96821,
+      "physical_retrieval_queries": 8,
+      "shared_batch_seconds": 309.6656766899396
+    },
+    "llama_guided_v1_format8": {
+      "logical_calls": 366,
+      "logical_tokens": 289142,
+      "physical_calls": 85,
+      "physical_tokens": 52747,
+      "physical_retrieval_queries": 0,
+      "shared_batch_seconds": 87.82370865507983
+    },
+    "llama_guided_v1_pilot80": {
+      "logical_calls": 3567,
+      "logical_tokens": 2910982,
+      "physical_calls": 918,
+      "physical_tokens": 806620,
+      "physical_retrieval_queries": 94,
+      "shared_batch_seconds": 1166.3220549169928
+    }
+  },
+  "total_logical_calls": 3992,
+  "total_logical_tokens": 3296945,
+  "total_physical_calls": 1062,
+  "total_physical_tokens": 956188,
+  "total_physical_retrieval_queries": 102,
+  "prior_unguided_format_physical_calls": 93,
+  "prior_unguided_format_physical_tokens": 136300,
+  "prior_unguided_format_logical_calls": 94,
+  "prior_unguided_format_logical_tokens": 137760,
+  "known_total_current_plus_prior_physical_tokens": 1092488,
+  "OOM_loading_GPU_cost": "not metered; retained separately, not zero",
+  "response_length_outputs_by_method": {
+    "DRAG-Full": 30,
+    "DRAG-NoRetDebate": 30,
+    "Relation-D": 24,
+    "Relation-D-NoGate": 26
+  },
+  "mechanism_extra": {
+    "Relation-D": {
+      "mean_evidence_tokens": 101.8875,
+      "max_evidence_tokens": 344,
+      "empty_packages": 24,
+      "retrievals": 191,
+      "controls": 209,
+      "planning_errors_by_event": {
+        "requirement_entity_not_question_grounded": 11,
+        "explicit_plan_uncertain": 10,
+        "frozen_plan_changed_or_uncertain": 27,
+        "requirement_count_or_type": 5
+      },
+      "accepted_controls": {
+        "accepted_with_gate_off": 11,
+        "accepted_active_gate": 11
+      },
+      "response_finish_reasons": {
+        "stop": 696,
+        "length": 24
+      }
+    },
+    "Relation-D-NoGate": {
+      "mean_evidence_tokens": 109.55,
+      "max_evidence_tokens": 306,
+      "empty_packages": 18,
+      "retrievals": 169,
+      "controls": 169,
+      "planning_errors_by_event": {
+        "explicit_plan_uncertain": 10,
+        "requirement_entity_not_question_grounded": 11,
+        "frozen_plan_changed_or_uncertain": 12,
+        "requirement_count_or_type": 5
+      },
+      "accepted_controls": {
+        "accepted_with_gate_off": 39
+      },
+      "response_finish_reasons": {
+        "stop": 694,
+        "length": 26
+      }
+    }
+  },
+  "cost_attribution_vs_NoGate": {
+    "delta_controller_calls": 40,
+    "delta_retrieval_calls": 22,
+    "controller_token_increase": 67850,
+    "answer_token_change": -7411,
+    "net_token_increase": 60439
+  },
+  "cost_attribution_vs_NoRet": {
+    "controller_added_tokens": 351421,
+    "answer_token_change": -189476,
+    "net_token_increase": 161945
+  },
+  "quality_scope": "Pilot80 is a subset of the repeatedly used DEV400, not an independent held-out test."
+}

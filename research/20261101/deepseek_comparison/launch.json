@@ -1,0 +1,24 @@
+{
+  "stage": "queued",
+  "backend": "deepseek-flash official non-thinking",
+  "methods": [
+    "DRAG-Full",
+    "Relation-D"
+  ],
+  "split": "pilot80",
+  "questions_per_dataset": 20,
+  "total_method_records": 160,
+  "run_directory": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_comparison_20261101",
+  "prepared_at_utc": "2026-11-01T15:05:35.968372+00:00",
+  "source_snapshot": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261101/deepseek_comparison/source_deepseek_matched_v1",
+  "source_sha256_file": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261101/deepseek_comparison/source_sha256.json",
+  "amendment": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261101/deepseek_comparison/protocol_deepseek_comparison.md",
+  "cache_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261101/deepseek_comparison/requests.sqlite",
+  "old_generation_cache_used": false,
+  "health_probe_calls": 2,
+  "health_probe_tokens": 62,
+  "CPU_checks": "73 passed",
+  "cache_quick_check": "ok",
+  "TEST_started": false,
+  "queue_pid": 3959058
+}

@@ -1,0 +1,35 @@
+{
+  "checked_at_utc": "2026-10-30T16:27:50.462607+00:00",
+  "backend": "Llama-3.1-8B-Instruct via local vLLM; no DeepSeek API calls",
+  "gpu_free_mb": 38536,
+  "required_gpu_free_mb": 36000,
+  "memory_available_gib": 109.8,
+  "required_memory_available_gib": 90,
+  "status": "ready",
+  "queue_pid": 1927168,
+  "launched_at_utc": "2026-10-30T16:27:50.464735+00:00",
+  "command": [
+    "/public/home/25wumingwei/anaconda3/envs/drag/bin/python",
+    "scripts/run_relation_validation.py",
+    "--backend",
+    "llama",
+    "--phase",
+    "format-pilot",
+    "--control-limit",
+    "512",
+    "--fixed-control-limit",
+    "--tag",
+    "llama_v2_schema",
+    "--workers",
+    "32",
+    "--output-dir",
+    "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_llama_validation_20261030"
+  ],
+  "source_sha256": {
+    "scripts/run_relation_validation.py": "61205043dd66c320c2ffbdfc34638e4f66efee3320c2f0ed1d604fdede1cd2d7",
+    "scripts/relation_llama_runtime.py": "8e6539e3dad1cabb2710ce1fb3bd38161082f3f24b366776bd5d9c36dd8ccedc",
+    "model/relation_mapped_drag.py": "5f712be2482f93556ff6a67f02c1ac4ab8005fcd8a0b52c495e5d5ef3d2e8c6a"
+  },
+  "DeepSeekpilot_preserved_separate": true,
+  "TEST800_started": false
+}

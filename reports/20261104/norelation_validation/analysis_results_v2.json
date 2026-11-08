@@ -1,0 +1,274 @@
+{
+  "scope": "Exploratory DEV400 NoGate minus NoRelation; previous Holm6 and prior exploratory tests unchanged.",
+  "paired": {
+    "n_pairs": 400,
+    "datasets": {
+      "StrategyQA": {
+        "n": 100,
+        "gained_correct": 2,
+        "lost_correct": 1,
+        "delta_em": 0.01,
+        "delta_f1": 0.01,
+        "token_ratio": 1.1462722735621351
+      },
+      "HotpotQA": {
+        "n": 100,
+        "gained_correct": 7,
+        "lost_correct": 4,
+        "delta_em": 0.03,
+        "delta_f1": 0.04163333333333334,
+        "token_ratio": 1.0912834158664255
+      },
+      "TriviaQA": {
+        "n": 100,
+        "gained_correct": 1,
+        "lost_correct": 3,
+        "delta_em": -0.02,
+        "delta_f1": -0.0039058914941267897,
+        "token_ratio": 1.0555487588735912
+      },
+      "2wiki": {
+        "n": 100,
+        "gained_correct": 4,
+        "lost_correct": 4,
+        "delta_em": 0.0,
+        "delta_f1": -0.005228052992758878,
+        "token_ratio": 1.1333201649750846
+      }
+    },
+    "delta_macro_em": 0.005,
+    "delta_macro_f1": 0.010624847211611919,
+    "total_token_ratio": 1.1107041338072328,
+    "ci95_unadjusted_stratified_bootstrap": {
+      "em_delta": [
+        -0.02,
+        0.03
+      ],
+      "f1_delta": [
+        -0.010236085899394726,
+        0.03158810032696062
+      ],
+      "token_ratio": [
+        1.0879103775417467,
+        1.1344138980504768
+      ]
+    },
+    "p_one_sided_unadjusted": {
+      "em": 0.42250949144363403,
+      "f1": 0.16828317168283172,
+      "tokens": 1.0
+    },
+    "p_holm_family3": {
+      "f1": 0.5048495150484952,
+      "em": 0.8450189828872681,
+      "tokens": 1
+    },
+    "point_target_em_f1_up_token_ratio_at_most_point80": false,
+    "all_three_direction_tests_holm_below_point05": false,
+    "statistical_seed": 20261030,
+    "iterations": 10000,
+    "scope": "Within each comparison the EM/F1/token tests form one Holm family. Intervals unadjusted; token null tests any decrease, not the population20percent margin. Paired bootstrap stratified by dataset; permutation preserves pairs and dataset weights."
+  },
+  "groups": {
+    "Relation-D-NoGate": {
+      "StrategyQA": {
+        "n": 100,
+        "em": 0.8,
+        "f1": 0.8,
+        "total_tokens": 953616,
+        "prompt_tokens": 873180,
+        "completion_tokens": 80436,
+        "llm_calls": 1183,
+        "retrieval_calls": 272
+      },
+      "HotpotQA": {
+        "n": 100,
+        "em": 0.6,
+        "f1": 0.744722222222222,
+        "total_tokens": 761168,
+        "prompt_tokens": 680062,
+        "completion_tokens": 81106,
+        "llm_calls": 1082,
+        "retrieval_calls": 181
+      },
+      "TriviaQA": {
+        "n": 100,
+        "em": 0.68,
+        "f1": 0.7907254946635753,
+        "total_tokens": 672982,
+        "prompt_tokens": 596189,
+        "completion_tokens": 76793,
+        "llm_calls": 1047,
+        "retrieval_calls": 145
+      },
+      "2wiki": {
+        "n": 100,
+        "em": 0.58,
+        "f1": 0.7144025386378327,
+        "total_tokens": 958178,
+        "prompt_tokens": 861179,
+        "completion_tokens": 96999,
+        "llm_calls": 1162,
+        "retrieval_calls": 256
+      }
+    },
+    "NoRelation": {
+      "StrategyQA": {
+        "n": 100,
+        "em": 0.79,
+        "f1": 0.79,
+        "total_tokens": 831928,
+        "prompt_tokens": 767161,
+        "completion_tokens": 64767,
+        "llm_calls": 1172,
+        "retrieval_calls": 249
+      },
+      "HotpotQA": {
+        "n": 100,
+        "em": 0.57,
+        "f1": 0.7030888888888889,
+        "total_tokens": 697498,
+        "prompt_tokens": 629967,
+        "completion_tokens": 67531,
+        "llm_calls": 1086,
+        "retrieval_calls": 180
+      },
+      "TriviaQA": {
+        "n": 100,
+        "em": 0.7,
+        "f1": 0.794631386157702,
+        "total_tokens": 637566,
+        "prompt_tokens": 570452,
+        "completion_tokens": 67114,
+        "llm_calls": 1055,
+        "retrieval_calls": 147
+      },
+      "2wiki": {
+        "n": 100,
+        "em": 0.58,
+        "f1": 0.7196305916305916,
+        "total_tokens": 845461,
+        "prompt_tokens": 767871,
+        "completion_tokens": 77590,
+        "llm_calls": 1159,
+        "retrieval_calls": 259
+      }
+    }
+  },
+  "phase_costs": {
+    "Relation-D-NoGate": {
+      "control": {
+        "calls": 874,
+        "total_tokens": 1484712,
+        "prompt_tokens": 1398444,
+        "completion_tokens": 86268
+      },
+      "answer": {
+        "calls": 3600,
+        "total_tokens": 1861232,
+        "prompt_tokens": 1612166,
+        "completion_tokens": 249066
+      }
+    },
+    "NoRelation": {
+      "control": {
+        "calls": 872,
+        "total_tokens": 1159216,
+        "prompt_tokens": 1131310,
+        "completion_tokens": 27906
+      },
+      "answer": {
+        "calls": 3600,
+        "total_tokens": 1853237,
+        "prompt_tokens": 1604141,
+        "completion_tokens": 249096
+      }
+    }
+  },
+  "diagnostics": {
+    "Relation-D-NoGate": {
+      "output_length_finished_calls": 21,
+      "controls": 874,
+      "trimmed_controls": 0,
+      "parse_empty_controls": 0,
+      "guarded_controls": 17,
+      "budget_removed_controls": 0,
+      "empty_final_packages": 2,
+      "final_sufficient": 263,
+      "stop:SUFFICIENT": 263,
+      "initial_visible_sentences_total": 6635,
+      "stop:NO_NEW_EVIDENCE": 38,
+      "stop:NO_NEW_QUERY": 60,
+      "stop:MAX_CONTROL_CALLS": 39
+    },
+    "NoRelation": {
+      "output_length_finished_calls": 40,
+      "controls": 872,
+      "trimmed_controls": 0,
+      "parse_empty_controls": 0,
+      "guarded_controls": 5,
+      "budget_removed_controls": 0,
+      "empty_final_packages": 2,
+      "final_sufficient": 221,
+      "stop:NO_NEW_QUERY": 84,
+      "initial_visible_sentences_total": 6635,
+      "initial_visibility_matches_NoGate": 400,
+      "stop:NO_NEW_EVIDENCE": 73,
+      "stop:MAX_CONTROL_CALLS": 22,
+      "stop:SUFFICIENT": 221
+    }
+  },
+  "fingerprints_all_logical_calls": {
+    "Relation-D-NoGate": {
+      "bc19ba97cbe016479903222bb1578db6": 4474
+    },
+    "NoRelation": {
+      "bc19ba97cbe016479903222bb1578db6": 4472
+    }
+  },
+  "provider_created_ranges_utc": {
+    "Relation-D-NoGate": [
+      "2026-11-02T04:41:32+00:00",
+      "2026-11-03T11:17:23+00:00"
+    ],
+    "NoRelation": [
+      "2026-11-02T04:41:36+00:00",
+      "2026-11-04T06:31:39+00:00"
+    ]
+  },
+  "new_NoRelation_physical_ledger": {
+    "counts": {
+      "sent_calls": 3232,
+      "known_usage_calls": 3232,
+      "known_tokens": 2506370
+    },
+    "per_method_counts": {
+      "NoRelation": {
+        "sent_calls": 3232,
+        "known_tokens": 2506370
+      }
+    },
+    "known_fee_subtotal_CNY": {
+      "NoRelation": 4.832247360000012
+    },
+    "known_fee_total_CNY": 4.832247360000012,
+    "fresh_response_models": {
+      "deepseek-flash": 3232
+    },
+    "fresh_response_fingerprints": {
+      "bc19ba97cbe016479903222bb1578db6": 3232
+    }
+  },
+  "freeze_sha256": "a15631dc8e3a1186924eab4bdae18d7f3161efffc8b458f5af394cfb4ef11810",
+  "verified_source_files": 48,
+  "verified_reference_and_data_files": 406,
+  "human_confirmed_count": 0,
+  "human_review_total": 30,
+  "old_Holm6_result_sha256": "c7f2a03468a5f1acfc4c8dd9b5e47977814f101159ecb3034c765d14259c1f2c",
+  "fee_scope": "Only new physical API calls; supplier usage/timestamp, official peak/offpeak rates. Local compute unpriced. November4 is a normal weekday. Not a provider bill.",
+  "generic_evaluator_defaults_not_used": [
+    "dominated_by_NoRetDebate",
+    "joint_goal_point_estimate",
+    "stop_baseline"
+  ]
+}

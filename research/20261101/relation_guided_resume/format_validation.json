@@ -1,0 +1,48 @@
+{
+  "checked_at_utc": "2026-11-01T11:10:42.193789+00:00",
+  "quality_scores_inspected": false,
+  "stages": {
+    "llama_guided_v1_format512": {
+      "records": 20,
+      "exact_grid_valid": true,
+      "frozen_source_hashes_valid": true,
+      "question_identity_valid": true,
+      "nine_answer_calls_valid": false,
+      "guidance_scope_and_cache_metadata_valid": true,
+      "token_sums_valid": true,
+      "role_call_counts": {
+        "guided_controller_calls": 59
+      },
+      "conservative_parse_events": [
+        {
+          "dataset": "2wiki",
+          "id": "dev_2381",
+          "error_type": "conflicting_duplicate_key:?y"
+        }
+      ],
+      "status": "valid_format_stage"
+    },
+    "llama_guided_v1_format8": {
+      "records": 32,
+      "exact_grid_valid": true,
+      "frozen_source_hashes_valid": true,
+      "question_identity_valid": true,
+      "nine_answer_calls_valid": true,
+      "guidance_scope_and_cache_metadata_valid": true,
+      "token_sums_valid": true,
+      "role_call_counts": {
+        "plain_retrieval_debate_calls": 33,
+        "plain_response_calls": 288,
+        "guided_controller_calls": 45
+      },
+      "conservative_parse_events": [
+        {
+          "dataset": "2wiki",
+          "id": "dev_2381",
+          "error_type": "conflicting_duplicate_key:?y"
+        }
+      ],
+      "status": "valid_format_stage"
+    }
+  }
+}

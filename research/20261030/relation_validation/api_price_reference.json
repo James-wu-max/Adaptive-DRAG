@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-10-30T06:25:17.050429+00:00",
+  "model": "deepseek-flash",
+  "documented_version": "DeepSeek-V4.1-Flash-1017",
+  "currency": "CNY",
+  "per_million_tokens": {
+    "peak": {
+      "input_cache_hit": 0.04,
+      "input_cache_miss": 2.0,
+      "output": 8.0
+    },
+    "off_peak": {
+      "input_cache_hit": 0.02,
+      "input_cache_miss": 1.0,
+      "output": 4.0
+    }
+  },
+  "sources": [
+    "https://api-docs.deepseek.com/zh-cn/quick_start/pricing"
+  ],
+  "scope": "Planning estimate; use peak rates for conservative forecasts. Provider may change prices; actual account bill authoritative. No Search/Fetch tool usage."
+}

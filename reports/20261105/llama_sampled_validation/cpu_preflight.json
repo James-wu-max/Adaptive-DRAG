@@ -1,0 +1,10 @@
+{
+  "passed_current_suite": 26,
+  "new_checks": 9,
+  "unchanged_method_guided_checks": 17,
+  "new_checks_rerun_after_latest_edit": 9,
+  "real_tokenizer_JSON_logits_checked_on_CPU": true,
+  "new_sources_compile_under_Python310": true,
+  "GPU_model_initialized": false,
+  "API_calls": 0
+}

@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "properties": {
+    "pick": {"type": "array", "items": {"type": "integer", "minimum": 1}, "maxItems": 8},
+    "enough": {"type": "boolean"},
+    "gap": {"anyOf": [
+      {"type": "null"},
+      {"type": "object", "properties": {
+        "target": {"type": "string"},
+        "slot": {"type": "string", "minLength": 1},
+        "where": {"type": "string", "enum": ["search", "pool"]}
+      }, "required": ["target", "slot", "where"], "additionalProperties": false}
+    ]}
+  },
+  "required": ["pick", "enough", "gap"],
+  "additionalProperties": false
+}

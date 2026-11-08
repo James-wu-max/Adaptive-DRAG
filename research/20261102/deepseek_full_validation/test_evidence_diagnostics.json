@@ -1,0 +1,692 @@
+{
+  "created_at_utc": "2026-11-02T07:11:43.228397+00:00",
+  "scope": "8 outcome-stratified, hash-selected TEST pairs, one gain/loss per dataset. Question criteria recorded before viewing retained evidence. Single-assistant unblinded qualitative diagnostic, no double annotation, not a population error-rate estimate or AUDIT100; no primary scores changed.",
+  "rows": [
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1350",
+      "selection": "gain",
+      "question": "Did Robert Downey Jr. possess same caliber gun as Resident Evil's Barry Burton?",
+      "question_requirements": "Robert Downey Jr.实际持有枪械的口径与Barry Burton所用枪械口径，并按同一量纲比较；不能只凭人物或枪名判同。",
+      "Full_prediction": "No",
+      "D_prediction": "Yes",
+      "Full_scores": {
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "D_scores": {
+        "em": 1.0,
+        "f1": 1.0
+      },
+      "Relation_plan": {
+        "need": [
+          [
+            "r1",
+            "Robert Downey Jr.",
+            "possessed gun caliber",
+            "?c1"
+          ],
+          [
+            "r2",
+            "Barry Burton",
+            "possessed gun caliber",
+            "?c2"
+          ]
+        ],
+        "paths": [
+          [
+            "r1"
+          ],
+          [
+            "r2"
+          ]
+        ]
+      },
+      "Relation_evidence": [
+        {
+          "global_id": 4,
+          "corpus_index": 18691168,
+          "sentence_id": 3,
+          "title": "Derringer",
+          "sentence": "In the 2002 remake of \"\"Resident Evil\"\", a Derringer (or 'self defense gun') can be found in the Residence.",
+          "char_span": [
+            357,
+            464
+          ],
+          "sentence_sha256": "1593db9b281313f43ce3110cd1cb38db67948bbc642429a0ae7b412c8cc78049"
+        },
+        {
+          "global_id": 5,
+          "corpus_index": 18691168,
+          "sentence_id": 4,
+          "title": "Derringer",
+          "sentence": "It only has a single .22 Magnum round left in the chamber, and cannot be reloaded, but is powerful enough to kill almost any enemy",
+          "char_span": [
+            465,
+            595
+          ],
+          "sentence_sha256": "00bed183f4d1d53e755ba1b867c39e0b8b403c5e469cfbedefd088d1101e715b"
+        },
+        {
+          "global_id": 7,
+          "corpus_index": 7712408,
+          "sentence_id": 1,
+          "title": "Robert Downey Jr.",
+          "sentence": "In April 1996, Downey was arrested for possession of heroin, cocaine, and an unloaded .357 Magnum handgun while he was speeding down Sunset Boulevard.",
+          "char_span": [
+            434,
+            584
+          ],
+          "sentence_sha256": "dc6aac08c588ed16eed4ade3f3cbffa36a38bd31e8ce1c890cd8d901eecbc327"
+        }
+      ],
+      "Relation_stop": "SUFFICIENT",
+      "Relation_plan_uncertain": false,
+      "diagnostic_category": "correct_answer_unsupported_chain",
+      "note": "D答Yes命中gold，但仅有Downey的.357和Resident Evil中泛指Derringer的.22，没有Barry Burton武器身份/口径。比较两侧被写成OR路径，不能据答对证明完整比较证据。"
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_127",
+      "selection": "loss",
+      "question": "Is Guitar Hero Beatles inappropriate for a US third grader?",
+      "question_requirements": "题目所指Beatles游戏的版本/名称消歧、其年龄分级或内容适龄要求，以及美国三年级通常年龄；不只凭音乐题材推定适合。",
+      "Full_prediction": "No",
+      "D_prediction": "Yes",
+      "Full_scores": {
+        "em": 1.0,
+        "f1": 1.0
+      },
+      "D_scores": {
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "Relation_plan": {
+        "need": [
+          [
+            "r1",
+            "Guitar Hero Beatles",
+            "content rating",
+            "?r"
+          ],
+          [
+            "r2",
+            "?r",
+            "age appropriateness",
+            "?a"
+          ],
+          [
+            "r3",
+            "?a",
+            "suitability for US third grader",
+            "?s"
+          ]
+        ],
+        "paths": [
+          [
+            "r1",
+            "r2",
+            "r3"
+          ]
+        ]
+      },
+      "Relation_evidence": [
+        {
+          "global_id": 3,
+          "corpus_index": 14386371,
+          "sentence_id": 2,
+          "title": "Cultural impact of the Guitar Hero series",
+          "sentence": "\"\"Guitar Hero\"\" has proven to be a useful tool in the development of children and as recovery for various injuries.",
+          "char_span": [
+            419,
+            534
+          ],
+          "sentence_sha256": "2a3b8da01dcedc69b7568237b244a812f926ba15eafc033f8da4623600b240dd"
+        },
+        {
+          "global_id": 4,
+          "corpus_index": 14386371,
+          "sentence_id": 3,
+          "title": "Cultural impact of the Guitar Hero series",
+          "sentence": "Salon.com states that the games helped an 8-year-old guitarist learn sensitivity to rhythm, as well as develop the dexterity and independent hand",
+          "char_span": [
+            535,
+            680
+          ],
+          "sentence_sha256": "c6475c61c37de572dcf2a3a69a1e62ac6003af404303511f2f6d7e447979946b"
+        },
+        {
+          "global_id": 5,
+          "corpus_index": 14386372,
+          "sentence_id": 0,
+          "title": "Cultural impact of the Guitar Hero series",
+          "sentence": "usage necessary to play the instrument.",
+          "char_span": [
+            44,
+            83
+          ],
+          "sentence_sha256": "43ccceb98884acfadfa1d765f8a7d6ef8ba4bb4ac0e8ca388c4188f33a343f6a"
+        },
+        {
+          "global_id": 7,
+          "corpus_index": 14386372,
+          "sentence_id": 2,
+          "title": "Cultural impact of the Guitar Hero series",
+          "sentence": "Blondie drummer Clem Burke has worked with researchers at the University of Chichester and the University of Gloucestershire to determine how games like \"\"Guitar Hero\"\" can address issues of \"\"child and adult obesity, autism, stroke patients and health and mental well-being in the workplace\"\".",
+          "char_span": [
+            258,
+            552
+          ],
+          "sentence_sha256": "72745ef2c4a1e5c046ecf5817a48cfd37dbc7d86ff83a4436747e01cc3a1310f"
+        },
+        {
+          "global_id": 28,
+          "corpus_index": 20625349,
+          "sentence_id": 0,
+          "title": "Computer Entertainment Rating Organization",
+          "sentence": "from CERO.",
+          "char_span": [
+            45,
+            55
+          ],
+          "sentence_sha256": "ee0db37f50e0b40779033dc562cb97bcdb3ba3e9a891a0d920d76f41ad2d3b36"
+        },
+        {
+          "global_id": 29,
+          "corpus_index": 20625349,
+          "sentence_id": 1,
+          "title": "Computer Entertainment Rating Organization",
+          "sentence": "Normally T for Teen (Ages 13+) games equate to a B (Ages 12+) or C (Ages 15+) from CERO.",
+          "char_span": [
+            56,
+            144
+          ],
+          "sentence_sha256": "b399e456057e7dc91905ec0c0f041b9b6290d2d0a3c03919ed9d740c220b6dd2"
+        },
+        {
+          "global_id": 30,
+          "corpus_index": 20625349,
+          "sentence_id": 2,
+          "title": "Computer Entertainment Rating Organization",
+          "sentence": "The reasons the game didn't get one of those two was because the Japanese felt that the game's content goes too far to get one of those ratings.",
+          "char_span": [
+            145,
+            289
+          ],
+          "sentence_sha256": "4045d616da72801b290ff5f8a9d0c43692db6fd482109059303917a240720e91"
+        },
+        {
+          "global_id": 31,
+          "corpus_index": 20625349,
+          "sentence_id": 3,
+          "title": "Computer Entertainment Rating Organization",
+          "sentence": "Some of the content in the game that got it the D (Ages 17+) rating includes a scene showing a creature's head being cut off with a lot of blood shown, the outfits some of the female characters wear reveal large amounts of cleavage and buttocks, a picture of a female",
+          "char_span": [
+            290,
+            557
+          ],
+          "sentence_sha256": "4c86eac0da4eb411b7961ecaebb41bc0ccf7f405b02d946b7baa959a99562730"
+        }
+      ],
+      "Relation_stop": "NO_NEW_QUERY",
+      "Relation_plan_uncertain": false,
+      "diagnostic_category": "entity_and_age_condition_gap",
+      "note": "D的Yes与gold No不同；保留的是一般Guitar Hero儿童用途、CERO一般分级及其他游戏暴力描述，缺目标Beatles游戏的明确分级与三年级年龄对照。"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_1816",
+      "selection": "gain",
+      "question": "What is the current home arena of the NHL team Chris Summers plays for?",
+      "question_requirements": "Chris Summers在数据语境中的NHL球队身份，以及该队主场场馆；区分历史球队/AHL附属队与current相对时间。",
+      "Full_prediction": "The documents identify Chris Summers's team as the Pittsburgh Penguins organization, but none of the provided content names the Penguins' home arena. Therefore, the home arena cannot be determined from the given documents",
+      "D_prediction": "PPG Paints Arena",
+      "Full_scores": {
+        "em": 0.0,
+        "f1": 0.06666666666666667
+      },
+      "D_scores": {
+        "em": 1.0,
+        "f1": 1.0
+      },
+      "Relation_plan": {
+        "need": [
+          [
+            "r1",
+            "Chris Summers",
+            "plays for",
+            "?team"
+          ],
+          [
+            "r2",
+            "?team",
+            "home arena",
+            "?arena"
+          ]
+        ],
+        "paths": [
+          [
+            "r1",
+            "r2"
+          ]
+        ]
+      },
+      "Relation_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 4824308,
+          "sentence_id": 0,
+          "title": "Chris Summers (ice hockey)",
+          "sentence": "Chris Summers (ice hockey) Christopher C Summers (born February 5, 1988 in Ann Arbor, Michigan) is an American professional ice hockey defenseman currently playing for the Pittsburgh Penguins organization of the National Hockey League.",
+          "char_span": [
+            29,
+            264
+          ],
+          "sentence_sha256": "89e7826952e3eabced43cafbaa8351547dbb3690d0026c134ff7daad6c1148a0"
+        },
+        {
+          "global_id": 7,
+          "corpus_index": 12593671,
+          "sentence_id": 2,
+          "title": "Chris Summers (ice hockey)",
+          "sentence": "On July 1, 2017, Summers left the Rangers as a free agent and signed a two-year, two-way $650,000 contract with the Pittsburgh Penguins.",
+          "char_span": [
+            366,
+            502
+          ],
+          "sentence_sha256": "7ad1c352270e963e4aa7cc1d11233dd32c11fa4e7590a5a83fe0d4ff084ee49f"
+        },
+        {
+          "global_id": 21,
+          "corpus_index": 18725096,
+          "sentence_id": 0,
+          "title": "Pittsburgh Penguins",
+          "sentence": "Consol Energy Center (now named PPG Paints Arena).",
+          "char_span": [
+            22,
+            72
+          ],
+          "sentence_sha256": "9d265a11740b6ac0311211a43049bce5a6069ffd5f85fec0aa7baf402509a484"
+        }
+      ],
+      "Relation_stop": "SUFFICIENT",
+      "Relation_plan_uncertain": false,
+      "diagnostic_category": "stronger_bridge_but_context_needed",
+      "note": "D保留Summers属于Penguins及2017签约、球队文档里的Consol/PPG改名。核心桥接较明确，但选中场馆句为片段，home角色需邻句核查；Full最终明确说给定材料未给主场。"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_3809",
+      "selection": "loss",
+      "question": "Who does the previous Vice President of Production at the animation studio that is owned and operated by Viacom, currently work for?",
+      "question_requirements": "Viacom所属动画工作室、其前任Production VP人物身份、该人物在数据语境中的当前雇主，三段身份/时间一致。",
+      "Full_prediction": "Cartoon Network Studios",
+      "D_prediction": "Warner Bros. Animation",
+      "Full_scores": {
+        "em": 1.0,
+        "f1": 1.0
+      },
+      "D_scores": {
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "Relation_plan": {
+        "need": [
+          [
+            "r1",
+            "?studio",
+            "owned_operated_by",
+            "Viacom"
+          ],
+          [
+            "r2",
+            "?studio",
+            "previous_vice_president_of_production",
+            "?vp"
+          ],
+          [
+            "r3",
+            "?vp",
+            "current_employer",
+            "?emp"
+          ]
+        ],
+        "paths": [
+          [
+            "r1",
+            "r2",
+            "r3"
+          ]
+        ]
+      },
+      "Relation_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 17239506,
+          "sentence_id": 0,
+          "title": "Paramount Animation",
+          "sentence": "Paramount Animation label (with animation produced by Double Negative).",
+          "char_span": [
+            22,
+            93
+          ],
+          "sentence_sha256": "247470dd6c6ffc807e15ca1d267a4213db8bd769f1b04890d10c2f286a8a8de2"
+        },
+        {
+          "global_id": 9,
+          "corpus_index": 18962126,
+          "sentence_id": 3,
+          "title": "Brian A. Miller",
+          "sentence": "He was formerly Vice President of Production at Nickelodeon Animation Studio, Vice President of Production at Hanna-Barbera, and Vice President of Production at DIC Entertainment.",
+          "char_span": [
+            228,
+            407
+          ],
+          "sentence_sha256": "bff1f7a597a051abb759adfaa289fb2311188579413004559a7cbf2e7db87813"
+        },
+        {
+          "global_id": 8,
+          "corpus_index": 18962126,
+          "sentence_id": 2,
+          "title": "Brian A. Miller",
+          "sentence": "Miller is an American television producer and the current Senior Vice President and General Manager of Cartoon Network Studios in Burbank, California, having assumed the title in 2000.",
+          "char_span": [
+            43,
+            227
+          ],
+          "sentence_sha256": "4528231112b4317abab6541f03d50b3cb7444cff2b09a4d2cb677aebb98a1d3e"
+        }
+      ],
+      "Relation_stop": "NO_NEW_EVIDENCE",
+      "Relation_plan_uncertain": false,
+      "diagnostic_category": "generation_not_faithful_to_retained_answer",
+      "note": "D包明确写Brian A.Miller现任Cartoon Network Studios，又保留其前任Nickelodeon职务，最终却答Warner Bros.Animation。至少不是答案线索根本未保留，生成/人物或时间混淆仍存在。"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_8810",
+      "selection": "gain",
+      "question": "Is the sea horse a mammal, fish or mollusk?",
+      "question_requirements": "sea horse对应生物实体，并在mammal/fish/mollusk三个类别中有明确分类支持。",
+      "Full_prediction": "The sea horse is a fish",
+      "D_prediction": "fish",
+      "Full_scores": {
+        "em": 0.0,
+        "f1": 0.4
+      },
+      "D_scores": {
+        "em": 1.0,
+        "f1": 1.0
+      },
+      "Relation_plan": {
+        "need": [
+          [
+            "r1",
+            "sea horse",
+            "taxonomic class",
+            "?c"
+          ]
+        ],
+        "paths": [
+          [
+            "r1"
+          ]
+        ]
+      },
+      "Relation_evidence": [
+        {
+          "global_id": 3,
+          "corpus_index": 10139885,
+          "sentence_id": 2,
+          "title": "Charge (heraldry)",
+          "sentence": "The \"\"sea-lion\"\" and \"\"sea-horse\"\", like the mermaid, combine the foreparts of a mammal with the tail of a fish, and a dorsal fin in place of the mane.",
+          "char_span": [
+            195,
+            346
+          ],
+          "sentence_sha256": "983570839e6e8e0ab5e5b3e4b1a2a5d6b7ffcbd45f5ae8d09ce861e896593039"
+        },
+        {
+          "global_id": 4,
+          "corpus_index": 10139885,
+          "sentence_id": 3,
+          "title": "Charge (heraldry)",
+          "sentence": "(When the natural seahorse is meant, it is blazoned as a \"\"hippocampus\"\".) The \"\"sea-dog\"\" and \"\"sea-wolf\"\" are quadrupeds but with scales, webbed feet, and often a flat tail resembling that of the beaver.",
+          "char_span": [
+            347,
+            552
+          ],
+          "sentence_sha256": "31c36d3251f5e79c3e362a72cf5f55719adf9bd0373ce144064e28924428e518"
+        }
+      ],
+      "Relation_stop": "SUFFICIENT",
+      "Relation_plan_uncertain": false,
+      "diagnostic_category": "surface_form_and_wrong_sense_evidence",
+      "note": "Full的The sea horse is a fish与D的fish核心同义，严格EM/F1受表述影响。D选中纹章学海马（哺乳动物前部/鱼尾）及hippocampus称谓，不是自然海马生物分类的直接支持。"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_745",
+      "selection": "loss",
+      "question": "Traditionally made in Mexico, ‘bolillo’ is a type of what?",
+      "question_requirements": "墨西哥bolillo与其食品类别的直接关系，区分原料与食品种类，允许具体面包卷和上位面包类的解释性讨论。",
+      "Full_prediction": "bread",
+      "D_prediction": "savory bread",
+      "Full_scores": {
+        "em": 1.0,
+        "f1": 1.0
+      },
+      "D_scores": {
+        "em": 0.0,
+        "f1": 0.6666666666666666
+      },
+      "Relation_plan": {
+        "need": [
+          [
+            "r1",
+            "bolillo",
+            "type of",
+            "?t"
+          ]
+        ],
+        "paths": [
+          [
+            "r1"
+          ]
+        ]
+      },
+      "Relation_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 13998975,
+          "sentence_id": 0,
+          "title": "Bolillo",
+          "sentence": "Bolillo A bolillo () or pan francés (meaning \"\"French bread\"\") is a type of savory bread traditionally made in Mexico but also made in Central America.",
+          "char_span": [
+            8,
+            159
+          ],
+          "sentence_sha256": "2df926245f5fcabff55eabec216375e0779b14becc48b5ee18c0ea9699504920"
+        },
+        {
+          "global_id": 10,
+          "corpus_index": 13998978,
+          "sentence_id": 4,
+          "title": "Bolillo",
+          "sentence": "Bolillo A bolillo () or pan francés (meaning \"\"French bread\"\") is a type of savory bread traditionally made in Mexico but also made in Central America.",
+          "char_span": [
+            403,
+            554
+          ],
+          "sentence_sha256": "2df926245f5fcabff55eabec216375e0779b14becc48b5ee18c0ea9699504920"
+        }
+      ],
+      "Relation_stop": "SUFFICIENT",
+      "Relation_plan_uncertain": false,
+      "diagnostic_category": "surface_form",
+      "note": "D的savory bread直接来自原句，与Full的bread有相同上位食品核心，严格别名表未包含额外修饰。两个相同Bolillo句来自不同分块；未改主评分。"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_11043",
+      "selection": "gain",
+      "question": "What is the place of birth of the director of film Our Hearts Were Growing Up?",
+      "question_requirements": "Our Hearts Were Growing Up的导演身份及同一导演出生地；不能用演员、拍摄地或同名导演替代。",
+      "Full_prediction": "Philadelphia, Pennsylvania",
+      "D_prediction": "Indianapolis, Indiana",
+      "Full_scores": {
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "D_scores": {
+        "em": 1.0,
+        "f1": 1.0
+      },
+      "Relation_plan": {
+        "need": [
+          [
+            "r1",
+            "Our Hearts Were Growing Up",
+            "director",
+            "?d"
+          ],
+          [
+            "r2",
+            "?d",
+            "place of birth",
+            "?p"
+          ]
+        ],
+        "paths": [
+          [
+            "r1",
+            "r2"
+          ]
+        ]
+      },
+      "Relation_evidence": [
+        {
+          "global_id": 2,
+          "corpus_index": 20744630,
+          "sentence_id": 1,
+          "title": "Our Hearts Were Young and Gay (film)",
+          "sentence": "Our Hearts Were Young and Gay (film) Our Hearts Were Young and Gay is a 1944 American comedy film directed by Lewis Allen and written by Sheridan Gibney.",
+          "char_span": [
+            142,
+            295
+          ],
+          "sentence_sha256": "11ba22fb20391a001cf0093892d1dc073750859f46833ad72e33593f55a3cc0c"
+        },
+        {
+          "global_id": 14,
+          "corpus_index": 20403334,
+          "sentence_id": 0,
+          "title": "Lewis Allen (director)",
+          "sentence": "Lewis Allen (director) Lewis Allen (25 December 1905 – 3 May 2000) was an English director.",
+          "char_span": [
+            25,
+            116
+          ],
+          "sentence_sha256": "c57165e305c7de872f62ea624bc4aa95933e52de12dfa26fbe6dd2d78aacfdc1"
+        },
+        {
+          "global_id": 17,
+          "corpus_index": 20403334,
+          "sentence_id": 3,
+          "title": "Lewis Allen (director)",
+          "sentence": "Allen was born in the small Shropshire town of Oakengates and attended Tettendan Hall in Staffordshire.",
+          "char_span": [
+            362,
+            465
+          ],
+          "sentence_sha256": "ffbac3db7eeab921204fbbd4f9b576de77e1042785cb26f5bddd282f1a4b8bdc"
+        }
+      ],
+      "Relation_stop": "MAX_CONTROL_CALLS",
+      "Relation_plan_uncertain": false,
+      "diagnostic_category": "correct_answer_wrong_film_chain",
+      "note": "D最终命中Indianapolis,Indiana，但所保留是Our Hearts Were Young and Gay及Lewis Allen/Oakengates，非目标Our Hearts Were Growing Up及其导演链。达到控制上限仍用原始回答辩论，答对不证明所选链正确。"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_9508",
+      "selection": "loss",
+      "question": "Where was the mother of Christiane Of Saxe-Merseburg born?",
+      "question_requirements": "Christiane of Saxe-Merseburg的母亲身份及同一母亲出生地；区分母女相似姓名和孩子出生地。",
+      "Full_prediction": "Copenhagen",
+      "D_prediction": "Copenhagen, Denmark",
+      "Full_scores": {
+        "em": 1.0,
+        "f1": 1.0
+      },
+      "D_scores": {
+        "em": 0.0,
+        "f1": 0.6666666666666666
+      },
+      "Relation_plan": {
+        "need": [
+          [
+            "r1",
+            "Christiane of Saxe-Merseburg",
+            "mother",
+            "?m"
+          ],
+          [
+            "r2",
+            "?m",
+            "birthplace",
+            "?p"
+          ]
+        ],
+        "paths": [
+          [
+            "r1",
+            "r2"
+          ]
+        ]
+      },
+      "Relation_evidence": [
+        {
+          "global_id": 2,
+          "corpus_index": 4759394,
+          "sentence_id": 1,
+          "title": "Christiane of Saxe-Merseburg",
+          "sentence": "Born in Merseburg, she was a child of Christian I, Duke of Saxe-Merseburg and his wife Christiana of Schleswig-Holstein-Sonderburg-Glücksburg.",
+          "char_span": [
+            223,
+            365
+          ],
+          "sentence_sha256": "246351299550cc2780b8fe81af2181ff414cae4dc506447053f7c11d89d8e908"
+        },
+        {
+          "global_id": 19,
+          "corpus_index": 18731949,
+          "sentence_id": 0,
+          "title": "Christiana of Schleswig-Holstein-Sonderburg-Glücksburg",
+          "sentence": "Christiana of Schleswig-Holstein-Sonderburg-Glücksburg Princess Christiana of Schleswig-Holstein-Sonderburg-Glücksburg, often referred to as \"\"Christiane\"\" (22 September 1634 in Copenhagen – 20 May 1701 at Delitzsch Castle) was the consort of Christian I, Duke of Saxe-Merseburg, who was the ruling Duke of Saxe-Merseburg from 1650 until his death.",
+          "char_span": [
+            58,
+            406
+          ],
+          "sentence_sha256": "aca097fb9da8a6a406b5d9d9206fb0a9b9de9c176d5ac9b8abce22dcb3ab97c1"
+        },
+        {
+          "global_id": 21,
+          "corpus_index": 18731949,
+          "sentence_id": 2,
+          "title": "Christiana of Schleswig-Holstein-Sonderburg-Glücksburg",
+          "sentence": "Christiana was born in Copenhagen, Denmark.",
+          "char_span": [
+            580,
+            623
+          ],
+          "sentence_sha256": "f47add6499dd214b879828eb4b9529a959e8dfc08df8c46e3ff7bec4ba541e47"
+        }
+      ],
+      "Relation_stop": "SUFFICIENT",
+      "Relation_plan_uncertain": false,
+      "diagnostic_category": "surface_form_with_supported_chain",
+      "note": "D保留Christiane—母亲Christiana—Copenhagen的原文链，答案附加Denmark；Full只答Copenhagen。严格EM/F1差异主要为地点附加限定，未做单边别名扩展。"
+    }
+  ]
+}

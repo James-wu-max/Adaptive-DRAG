@@ -1,0 +1,19 @@
+{
+  "stage": "complete_statistics_and_AI_review",
+  "queue_exit_code": 0,
+  "prediction_records_complete": 400,
+  "numerical_delivery_complete": true,
+  "AI_engineering_pairs_checked": 400,
+  "AI_prediction_difference_cases_checked": 56,
+  "AI_gate_cases_checked": 30,
+  "human_confirmed_count": 0,
+  "human_review_stage": "deferred_by_user",
+  "pending_required_actions": [],
+  "server_and_local_SHA256_verified": true,
+  "report_directory": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261104/norelation_validation",
+  "delivery_report": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261104/norelation_validation/analysis_report_v2.md",
+  "review_amendment_sha256": "a82e10d6398d226422c121ed14393cd19dfaf037ae18f98ad1e1833b12b9b360",
+  "next_candidate_recommendation": "Relation-D-NoGate; NoRelation as lower-token control, no method modified",
+  "new_API_requests_during_analysis": 0,
+  "completed_at_utc": "2026-11-04T07:26:11.826783+00:00"
+}

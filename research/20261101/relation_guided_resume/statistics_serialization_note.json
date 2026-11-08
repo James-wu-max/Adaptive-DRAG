@@ -1,0 +1,6 @@
+{
+  "created_at_utc": "2026-11-01T11:37:41.499994+00:00",
+  "frozen_analysis_source_unchanged": true,
+  "issue": "CLI json.dumps rejects numpy.bool_ in the point-target field.",
+  "resolution": "Call the same frozen paired_test and use numpy scalar .item() only for JSON serialization; no statistic, seed, iteration count or input changed."
+}

@@ -1,0 +1,35 @@
+{
+  "stage": "queued_full_validation",
+  "prepared_at_utc": "2026-11-02T04:38:26.670842+00:00",
+  "backend": "deepseek-flash official non-thinking",
+  "methods": [
+    "DRAG-Full",
+    "Relation-D"
+  ],
+  "plan": {
+    "dev400": {
+      "questions": 400,
+      "method_records": 800
+    },
+    "test800": {
+      "questions": 800,
+      "method_records": 1600
+    }
+  },
+  "total_method_records": 2400,
+  "run_directory": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_full_validation_20261102",
+  "source_snapshot": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261102/deepseek_full_validation/source_full_validation_v1",
+  "source_manifest": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261102/deepseek_full_validation/source_sha256.json",
+  "method_sources_unchanged_from_pilot": true,
+  "quality_gate_overridden_by_latest_user_request": true,
+  "no_tuning_between_DEV_and_TEST": true,
+  "all_scoring_after_all_outputs_complete": true,
+  "new_cache_namespace": "deepseek_full_v1_20261102",
+  "old_generation_reused": false,
+  "CPU_checks": "26 passed; previous method/API suite73 passed",
+  "health_probe_calls": 1,
+  "health_probe_tokens": 48,
+  "cache_quick_check": "ok",
+  "TEST_labels_opened": false,
+  "queue_pid": 3811946
+}

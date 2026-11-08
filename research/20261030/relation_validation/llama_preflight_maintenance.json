@@ -1,0 +1,14 @@
+{
+  "at_utc": "2026-10-30T09:32:50.555599+00:00",
+  "queue_pid": 108222,
+  "reason": "CPU wiring audit before any model launch: new wrapper called existing NativeRuntime with wrong constructor and omitted cache digest metadata. Simplify to existing tested NativeRuntime.",
+  "model_launch_started": false,
+  "queue_held_with_SIGSTOP": false,
+  "completed_at_utc": "2026-10-30T09:40:17.564480+00:00",
+  "queue_resumed_same_pid": 108222,
+  "targeted_wiring_tests_passed": 5,
+  "prior_core_tests_passed": 35,
+  "request_cache_integrity": "ok",
+  "current_owned_gpu_processes": [],
+  "model_predictions_generated_during_preflight": 0
+}

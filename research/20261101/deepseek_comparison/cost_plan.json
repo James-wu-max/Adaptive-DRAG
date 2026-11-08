@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-11-01T14:44:57.119264+00:00",
+  "currency": "CNY",
+  "model": "deepseek-flash",
+  "peak_per_million": {
+    "input_cache_hit": 0.04,
+    "input_cache_miss": 2.0,
+    "output": 8.0
+  },
+  "off_peak_per_million": {
+    "input_cache_hit": 0.02,
+    "input_cache_miss": 1.0,
+    "output": 4.0
+  },
+  "comparison_questions": 80,
+  "methods": [
+    "DRAG-Full",
+    "Relation-D"
+  ],
+  "theoretical_peak_no_cache_MAX_CAP_cost_CNY_including_FORMAT": 29.382912,
+  "scope": "Planning bound under declared token/call caps and price snapshot, not an account bill. Health probes separate. No paid hosted Search/Fetch tools."
+}

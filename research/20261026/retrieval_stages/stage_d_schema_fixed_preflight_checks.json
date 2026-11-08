@@ -1,0 +1,156 @@
+{
+  "unit_tests_passed": 34,
+  "parent_cache_replays_passed": 28,
+  "parent_cache_replays": [
+    {
+      "dataset": "StrategyQA",
+      "variant": "Original_DRAG",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "StrategyQA",
+      "variant": "S2G_DRAG",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "StrategyQA",
+      "variant": "Gap_DRAG_A",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "StrategyQA",
+      "variant": "Gap_DRAG_B",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "StrategyQA",
+      "variant": "Gap_DRAG_C_Plain900",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "StrategyQA",
+      "variant": "Gap_DRAG_C600",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "StrategyQA",
+      "variant": "Gap_DRAG_C900",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "HotpotQA",
+      "variant": "Original_DRAG",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "HotpotQA",
+      "variant": "S2G_DRAG",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "HotpotQA",
+      "variant": "Gap_DRAG_A",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "HotpotQA",
+      "variant": "Gap_DRAG_B",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "HotpotQA",
+      "variant": "Gap_DRAG_C_Plain900",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "HotpotQA",
+      "variant": "Gap_DRAG_C600",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "HotpotQA",
+      "variant": "Gap_DRAG_C900",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "TriviaQA",
+      "variant": "Original_DRAG",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "TriviaQA",
+      "variant": "S2G_DRAG",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "TriviaQA",
+      "variant": "Gap_DRAG_A",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "TriviaQA",
+      "variant": "Gap_DRAG_B",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "TriviaQA",
+      "variant": "Gap_DRAG_C_Plain900",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "TriviaQA",
+      "variant": "Gap_DRAG_C600",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "TriviaQA",
+      "variant": "Gap_DRAG_C900",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "2wiki",
+      "variant": "Original_DRAG",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "2wiki",
+      "variant": "S2G_DRAG",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "2wiki",
+      "variant": "Gap_DRAG_A",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "2wiki",
+      "variant": "Gap_DRAG_B",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "2wiki",
+      "variant": "Gap_DRAG_C_Plain900",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "2wiki",
+      "variant": "Gap_DRAG_C600",
+      "exact_prediction_metrics_cost": true
+    },
+    {
+      "dataset": "2wiki",
+      "variant": "Gap_DRAG_C900",
+      "exact_prediction_metrics_cost": true
+    }
+  ],
+  "real_raw_output_parser_checks": {
+    "raw_selected_ids_filtered_or_capped": 2,
+    "raw_outputs_checked": 400,
+    "pointers_exact_after_dedup": 398,
+    "gaps_preserved": 82,
+    "duplicate_id_lists": 3
+  },
+  "new_gpu_calls": 0,
+  "seed_cache_integrity": "ok",
+  "scope": "Cache replay verifies parents. Raw-output checks and stub tests verify parser/protocol, not corrected D QA quality."
+}

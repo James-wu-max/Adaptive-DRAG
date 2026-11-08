@@ -1,0 +1,26 @@
+{
+  "created_at_utc": "2026-10-30T16:42:44.397147+00:00",
+  "scope": "Question-only requirements recorded before reviewing v2 retained evidence. Same-session single-model diagnostic; not a blinded independent human audit. No offline labels accessed.",
+  "requirements": {
+    "2wiki/dev_12401": "两部电影各自的导演身份、两位导演死亡日期，并比较死亡先后；上映年份或出生年份不能替代。",
+    "2wiki/dev_2381": "两部指定电影各自的发行日期/年份及片名消歧，比较发行先后。",
+    "2wiki/dev_9292": "两部电影各自的导演身份、两位导演出生日期，比较出生先后。",
+    "2wiki/dev_947": "Rewind (Find A Way)的表演者身份，以及该表演者的出生地；相关艺人出生地不能替代。",
+    "2wiki/dev_9892": "两部指定电影的片名消歧和各自发行日期，比较先后。",
+    "HotpotQA/dev_3171": "确认Theme Park Inc相关作品的前作/续作方向，以及1999年北美发行的作品名称；题干措辞有歧义，不能把关系方向默认为已解决。",
+    "HotpotQA/dev_4965": "The Nun所属/衍生的电影系列，并确认该系列关联Ed和Lorraine Warren真实案件。",
+    "HotpotQA/dev_5143": "识别Le Rêve de Rico涉及的考试，及通过该考试后的升学阶段/去向；题干语法歧义须单列。",
+    "HotpotQA/dev_519": "James Spedding编辑作品的作者身份，以及同一作者担任Attorney General和所问另一官职的证据。",
+    "HotpotQA/dev_5571": "Bangkok Girl与Home的恐怖片类型判断。回答否可由任一明确的非恐怖片反例成立；回答是需要两者均成立，不机械要求否定路径具备全部支路。",
+    "StrategyQA/train_1005": "Taft的存世/阅读时间与DC Comics最早出版时间；若时间不重叠可支持否，若重叠仍需阅读关系证据。",
+    "StrategyQA/train_1237": "Wilson自身党派、紧邻的前任与后任总统身份及两者党派，核对相邻关系及反对党条件。",
+    "StrategyQA/train_2042": "Super Mario主要主角身份和衣着颜色，并区分主角与穿绿衣的其他角色。",
+    "StrategyQA/train_2203": "caracal可比较的垂直跳跃能力与Javier Sotomayor跳高表现，统一量纲并处理动物能力泛化的不确定性。",
+    "StrategyQA/train_515": "明确题目所称worst crash的事件及时间/范围，并核对United Airlines在该事件中的参与和责任；另一事件或当时最严重不能直接替代。",
+    "TriviaQA/dev_373": "同一受害者与Fitzurse、de Tracy、de Morville、Le Breton四名凶手的谋杀关系。",
+    "TriviaQA/dev_5934": "Tokay酒名与所问欧洲国家的产地关系，区分酒、跨国葡萄酒产区及同名混淆。",
+    "TriviaQA/dev_6295": "同一舰船满足Royal Navy、1860下水、首艘铁壳军舰三个限定，并给出舰名。",
+    "TriviaQA/dev_7369": "同一Liverpool FC球员在1984获得Adidas Golden Boot、且为首名英国获奖者；年份、球队和奖项不能跨人拼接。",
+    "TriviaQA/dev_8791": "Robert Ludlum系列作品、其中刺客角色身份与逆行性失忆设定之间的关系。"
+  }
+}

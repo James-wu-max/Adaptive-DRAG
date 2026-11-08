@@ -1,0 +1,167 @@
+{
+  "seed": 20261105,
+  "sampling": "Within each dataset sort selected IDs then shuffle, first10; identical40 questions for all4 methods",
+  "n_questions": 40,
+  "ids": [
+    {
+      "dataset": "StrategyQA",
+      "id": "train_639"
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_62"
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_484"
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1678"
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1621"
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_422"
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1927"
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_2090"
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_941"
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_78"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_2630"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_31"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_1267"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_2897"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_3901"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_4606"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_3137"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_7190"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_2236"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_1440"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_5986"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_6306"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_1778"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_3963"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_6755"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_2261"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_6322"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_3927"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_7890"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_3234"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_6312"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_3174"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_1531"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_11887"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_11041"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_771"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_10834"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_4549"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_8702"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_4604"
+    }
+  ]
+}

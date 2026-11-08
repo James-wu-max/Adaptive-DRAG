@@ -1,0 +1,3145 @@
+{
+  "status": "FROZEN_BEFORE_MODEL_OUTPUTS",
+  "protocol_sha256": "e7757251804f90df35b9efc10d9d0fa8eb7d37cfd391e28cfb9d93316323eb72",
+  "frozen_at_utc": "2026-10-30T05:34:40.318211+00:00",
+  "python_version": "3.10.20 | packaged by conda-forge | (main, Jun 11 2026, 03:31:56) [GCC 14.3.0]",
+  "dataset_iteration_order": [
+    "StrategyQA",
+    "HotpotQA",
+    "TriviaQA",
+    "2wiki"
+  ],
+  "DEV400_source": {
+    "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261026/retrieval_stages/samples100.jsonl",
+    "sha256": "353be5d8f6a70f302169d25c963ec733015b94b8da25489417df1cba001e1119",
+    "unchanged_order": true
+  },
+  "source_pools": {
+    "StrategyQA": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/dataset/StrategyQA/dev.jsonl",
+      "sha256": "4a2ee2ffc1af6336a52f34bc33aaa34dc25121daba3573d02e144ae3c4ccfdaa",
+      "rows": 2290,
+      "id_prefixes": {
+        "train": 2290
+      },
+      "split_description": "Project independent holdout from the supplied converted dev.jsonl source, not official test. StrategyQA IDs use train_; its 2290-row pool is converted training material. Other official upstream split names are not asserted without source provenance."
+    },
+    "HotpotQA": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/dataset/HotpotQA/dev.jsonl",
+      "sha256": "434ec155867019396312f3d466ce3406c71fe8a2917f49f63bb646ec5ad2ff52",
+      "rows": 7405,
+      "id_prefixes": {
+        "dev": 7405
+      },
+      "split_description": "Project independent holdout from the supplied converted dev.jsonl source, not official test. StrategyQA IDs use train_; its 2290-row pool is converted training material. Other official upstream split names are not asserted without source provenance."
+    },
+    "TriviaQA": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/dataset/TriviaQA/dev.jsonl",
+      "sha256": "3d787844fe0faed97ba4f75e0abd1d6f5c2d5231672f3c673d5e3a5d5b55fd15",
+      "rows": 8837,
+      "id_prefixes": {
+        "dev": 8837
+      },
+      "split_description": "Project independent holdout from the supplied converted dev.jsonl source, not official test. StrategyQA IDs use train_; its 2290-row pool is converted training material. Other official upstream split names are not asserted without source provenance."
+    },
+    "2wiki": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/dataset/2wiki/dev.jsonl",
+      "sha256": "b4d74d73d1cb3c0632c665a85e1e5060e3411968b807721618cfd2464fc905e3",
+      "rows": 12576,
+      "id_prefixes": {
+        "dev": 12576
+      },
+      "split_description": "Project independent holdout from the supplied converted dev.jsonl source, not official test. StrategyQA IDs use train_; its 2290-row pool is converted training material. Other official upstream split names are not asserted without source provenance."
+    }
+  },
+  "splits": {
+    "DEV400": {
+      "questions_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261030/relation_validation/data/dev400_questions.jsonl",
+      "questions_sha256": "3e6ea3c37774187572bccf48e05ece27d3d3b9d85c68e98fbfdf02fae5649f65",
+      "offline_labels_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261030/relation_validation/data/offline_labels/dev400_labels.jsonl",
+      "offline_labels_sha256": "e93ebd7c1e50eb8f52061869d1498a126b0bf5b542f2d15cf5d2e2e5e3092a2e",
+      "count": 400,
+      "counts": {
+        "StrategyQA": 100,
+        "HotpotQA": 100,
+        "TriviaQA": 100,
+        "2wiki": 100
+      },
+      "ordered_ids": {
+        "StrategyQA": [
+          "train_341",
+          "train_704",
+          "train_2221",
+          "train_1744",
+          "train_66",
+          "train_2214",
+          "train_1231",
+          "train_729",
+          "train_731",
+          "train_1719",
+          "train_526",
+          "train_1418",
+          "train_106",
+          "train_317",
+          "train_1946",
+          "train_1364",
+          "train_416",
+          "train_500",
+          "train_2174",
+          "train_962",
+          "train_1005",
+          "train_591",
+          "train_2132",
+          "train_1523",
+          "train_1690",
+          "train_1416",
+          "train_1828",
+          "train_1177",
+          "train_2144",
+          "train_1726",
+          "train_1644",
+          "train_2024",
+          "train_249",
+          "train_2083",
+          "train_574",
+          "train_1167",
+          "train_202",
+          "train_10",
+          "train_856",
+          "train_650",
+          "train_1595",
+          "train_1100",
+          "train_2100",
+          "train_92",
+          "train_1581",
+          "train_2077",
+          "train_691",
+          "train_1290",
+          "train_998",
+          "train_1252",
+          "train_1413",
+          "train_1419",
+          "train_1230",
+          "train_1814",
+          "train_653",
+          "train_507",
+          "train_926",
+          "train_1222",
+          "train_308",
+          "train_1795",
+          "train_2169",
+          "train_2147",
+          "train_550",
+          "train_72",
+          "train_2176",
+          "train_1273",
+          "train_292",
+          "train_428",
+          "train_1237",
+          "train_96",
+          "train_1189",
+          "train_2105",
+          "train_1491",
+          "train_1013",
+          "train_1200",
+          "train_1146",
+          "train_648",
+          "train_240",
+          "train_1469",
+          "train_1235",
+          "train_1952",
+          "train_1913",
+          "train_1655",
+          "train_515",
+          "train_840",
+          "train_1103",
+          "train_786",
+          "train_201",
+          "train_2270",
+          "train_991",
+          "train_1188",
+          "train_2248",
+          "train_1018",
+          "train_380",
+          "train_2055",
+          "train_2173",
+          "train_1245",
+          "train_992",
+          "train_2042",
+          "train_2203"
+        ],
+        "HotpotQA": [
+          "dev_4999",
+          "dev_4181",
+          "dev_1101",
+          "dev_1941",
+          "dev_496",
+          "dev_1399",
+          "dev_426",
+          "dev_6112",
+          "dev_1157",
+          "dev_1169",
+          "dev_5402",
+          "dev_2170",
+          "dev_7323",
+          "dev_3887",
+          "dev_2036",
+          "dev_6051",
+          "dev_5056",
+          "dev_1316",
+          "dev_2097",
+          "dev_3845",
+          "dev_1243",
+          "dev_4012",
+          "dev_5416",
+          "dev_1849",
+          "dev_4315",
+          "dev_5571",
+          "dev_7037",
+          "dev_2420",
+          "dev_6973",
+          "dev_3149",
+          "dev_5795",
+          "dev_6196",
+          "dev_2146",
+          "dev_6378",
+          "dev_4664",
+          "dev_3594",
+          "dev_4389",
+          "dev_1627",
+          "dev_3171",
+          "dev_5634",
+          "dev_6314",
+          "dev_2086",
+          "dev_3308",
+          "dev_2360",
+          "dev_3367",
+          "dev_4121",
+          "dev_1975",
+          "dev_2273",
+          "dev_5143",
+          "dev_6189",
+          "dev_6734",
+          "dev_7039",
+          "dev_752",
+          "dev_519",
+          "dev_4372",
+          "dev_6178",
+          "dev_4965",
+          "dev_4625",
+          "dev_5248",
+          "dev_7344",
+          "dev_4400",
+          "dev_4750",
+          "dev_1083",
+          "dev_1920",
+          "dev_322",
+          "dev_556",
+          "dev_1150",
+          "dev_5433",
+          "dev_5063",
+          "dev_263",
+          "dev_7129",
+          "dev_6759",
+          "dev_4358",
+          "dev_4768",
+          "dev_6763",
+          "dev_6624",
+          "dev_4234",
+          "dev_5404",
+          "dev_1947",
+          "dev_4675",
+          "dev_4573",
+          "dev_491",
+          "dev_616",
+          "dev_2283",
+          "dev_3100",
+          "dev_7222",
+          "dev_6532",
+          "dev_6546",
+          "dev_7100",
+          "dev_3659",
+          "dev_7146",
+          "dev_1170",
+          "dev_2132",
+          "dev_945",
+          "dev_396",
+          "dev_6230",
+          "dev_4626",
+          "dev_161",
+          "dev_6830",
+          "dev_5542"
+        ],
+        "TriviaQA": [
+          "dev_5439",
+          "dev_6690",
+          "dev_1167",
+          "dev_7369",
+          "dev_6771",
+          "dev_2879",
+          "dev_288",
+          "dev_6052",
+          "dev_8106",
+          "dev_879",
+          "dev_6159",
+          "dev_8759",
+          "dev_6491",
+          "dev_89",
+          "dev_4122",
+          "dev_61",
+          "dev_6997",
+          "dev_8713",
+          "dev_7037",
+          "dev_4756",
+          "dev_4333",
+          "dev_8821",
+          "dev_3884",
+          "dev_6861",
+          "dev_3498",
+          "dev_2692",
+          "dev_251",
+          "dev_3494",
+          "dev_7449",
+          "dev_6907",
+          "dev_6993",
+          "dev_2817",
+          "dev_8695",
+          "dev_90",
+          "dev_498",
+          "dev_1798",
+          "dev_8300",
+          "dev_5688",
+          "dev_8548",
+          "dev_5934",
+          "dev_6929",
+          "dev_8365",
+          "dev_8685",
+          "dev_402",
+          "dev_5322",
+          "dev_5801",
+          "dev_3026",
+          "dev_5758",
+          "dev_5252",
+          "dev_8274",
+          "dev_8280",
+          "dev_659",
+          "dev_1950",
+          "dev_6411",
+          "dev_121",
+          "dev_4418",
+          "dev_4257",
+          "dev_6532",
+          "dev_2217",
+          "dev_7517",
+          "dev_4830",
+          "dev_5078",
+          "dev_3357",
+          "dev_2657",
+          "dev_241",
+          "dev_495",
+          "dev_4622",
+          "dev_2336",
+          "dev_5696",
+          "dev_5543",
+          "dev_1380",
+          "dev_2674",
+          "dev_2364",
+          "dev_6388",
+          "dev_3629",
+          "dev_7072",
+          "dev_5161",
+          "dev_7882",
+          "dev_8100",
+          "dev_6775",
+          "dev_4031",
+          "dev_513",
+          "dev_4209",
+          "dev_3713",
+          "dev_8570",
+          "dev_3066",
+          "dev_3002",
+          "dev_4365",
+          "dev_373",
+          "dev_640",
+          "dev_3553",
+          "dev_5387",
+          "dev_6237",
+          "dev_8791",
+          "dev_2202",
+          "dev_2456",
+          "dev_1221",
+          "dev_4401",
+          "dev_6295",
+          "dev_4436"
+        ],
+        "2wiki": [
+          "dev_12401",
+          "dev_11110",
+          "dev_10020",
+          "dev_6718",
+          "dev_9851",
+          "dev_9945",
+          "dev_11700",
+          "dev_1647",
+          "dev_484",
+          "dev_1364",
+          "dev_947",
+          "dev_8782",
+          "dev_7178",
+          "dev_958",
+          "dev_8518",
+          "dev_11295",
+          "dev_10024",
+          "dev_5062",
+          "dev_2810",
+          "dev_11939",
+          "dev_11435",
+          "dev_9787",
+          "dev_1986",
+          "dev_9062",
+          "dev_9566",
+          "dev_7246",
+          "dev_9412",
+          "dev_634",
+          "dev_5376",
+          "dev_4971",
+          "dev_184",
+          "dev_7167",
+          "dev_9209",
+          "dev_12095",
+          "dev_11904",
+          "dev_5872",
+          "dev_1523",
+          "dev_7266",
+          "dev_10150",
+          "dev_982",
+          "dev_1590",
+          "dev_6093",
+          "dev_7367",
+          "dev_5746",
+          "dev_8838",
+          "dev_9522",
+          "dev_7055",
+          "dev_3934",
+          "dev_11556",
+          "dev_1084",
+          "dev_115",
+          "dev_4793",
+          "dev_962",
+          "dev_6819",
+          "dev_154",
+          "dev_6931",
+          "dev_10133",
+          "dev_1211",
+          "dev_9471",
+          "dev_3907",
+          "dev_2683",
+          "dev_5603",
+          "dev_12410",
+          "dev_11550",
+          "dev_2302",
+          "dev_11861",
+          "dev_8724",
+          "dev_8320",
+          "dev_3600",
+          "dev_1263",
+          "dev_9292",
+          "dev_8952",
+          "dev_4631",
+          "dev_7417",
+          "dev_6343",
+          "dev_934",
+          "dev_6472",
+          "dev_12432",
+          "dev_21",
+          "dev_7211",
+          "dev_8229",
+          "dev_1794",
+          "dev_3075",
+          "dev_7377",
+          "dev_7935",
+          "dev_10878",
+          "dev_9078",
+          "dev_2842",
+          "dev_8032",
+          "dev_10622",
+          "dev_10257",
+          "dev_6711",
+          "dev_9892",
+          "dev_843",
+          "dev_2706",
+          "dev_330",
+          "dev_2381",
+          "dev_5863",
+          "dev_12533",
+          "dev_8694"
+        ]
+      }
+    },
+    "FORMAT20": {
+      "questions_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261030/relation_validation/data/format20_questions.jsonl",
+      "questions_sha256": "d0273f66554094d1d2f2df35dcf32bc286ac1daf96b0148dcbff3052da3a17dd",
+      "offline_labels_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261030/relation_validation/data/offline_labels/format20_labels.jsonl",
+      "offline_labels_sha256": "ef4df7f1d2d8f95b461fba6c6d7cbc121532d18679a7f654592adef2eb631f14",
+      "count": 20,
+      "counts": {
+        "StrategyQA": 5,
+        "HotpotQA": 5,
+        "TriviaQA": 5,
+        "2wiki": 5
+      },
+      "ordered_ids": {
+        "StrategyQA": [
+          "train_2203",
+          "train_515",
+          "train_2042",
+          "train_1237",
+          "train_1005"
+        ],
+        "HotpotQA": [
+          "dev_3171",
+          "dev_5143",
+          "dev_5571",
+          "dev_519",
+          "dev_4965"
+        ],
+        "TriviaQA": [
+          "dev_8791",
+          "dev_373",
+          "dev_5934",
+          "dev_6295",
+          "dev_7369"
+        ],
+        "2wiki": [
+          "dev_9292",
+          "dev_947",
+          "dev_12401",
+          "dev_9892",
+          "dev_2381"
+        ]
+      }
+    },
+    "FORMAT8": {
+      "questions_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261030/relation_validation/data/format8_questions.jsonl",
+      "questions_sha256": "30595c7acb8e7abc61e07b73120ebed962c086d2d545f3e890ce56f285938879",
+      "offline_labels_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261030/relation_validation/data/offline_labels/format8_labels.jsonl",
+      "offline_labels_sha256": "76ecfef877720664ef49fbd43dc138e87bbb7591a636e32bd385827be9117fea",
+      "count": 8,
+      "counts": {
+        "StrategyQA": 2,
+        "HotpotQA": 2,
+        "TriviaQA": 2,
+        "2wiki": 2
+      },
+      "ordered_ids": {
+        "StrategyQA": [
+          "train_1005",
+          "train_1237"
+        ],
+        "HotpotQA": [
+          "dev_3171",
+          "dev_4965"
+        ],
+        "TriviaQA": [
+          "dev_373",
+          "dev_5934"
+        ],
+        "2wiki": [
+          "dev_12401",
+          "dev_2381"
+        ]
+      }
+    },
+    "PILOT80": {
+      "questions_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261030/relation_validation/data/pilot80_questions.jsonl",
+      "questions_sha256": "1c61dd67aae51371b0013a84b242a3fb45d7a0b2948a3bf30edea0e9a022cfa6",
+      "offline_labels_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261030/relation_validation/data/offline_labels/pilot80_labels.jsonl",
+      "offline_labels_sha256": "3ae8ac0e87d425cc8ad13cacb1e532bb2f17c9eb497f1ffa366505309057e73e",
+      "count": 80,
+      "counts": {
+        "StrategyQA": 20,
+        "HotpotQA": 20,
+        "TriviaQA": 20,
+        "2wiki": 20
+      },
+      "ordered_ids": {
+        "StrategyQA": [
+          "train_1469",
+          "train_2176",
+          "train_66",
+          "train_729",
+          "train_500",
+          "train_526",
+          "train_1230",
+          "train_1644",
+          "train_1744",
+          "train_1252",
+          "train_1419",
+          "train_591",
+          "train_341",
+          "train_2221",
+          "train_992",
+          "train_2144",
+          "train_786",
+          "train_731",
+          "train_1364",
+          "train_2100"
+        ],
+        "HotpotQA": [
+          "dev_4400",
+          "dev_6546",
+          "dev_6624",
+          "dev_5634",
+          "dev_4315",
+          "dev_496",
+          "dev_5056",
+          "dev_1083",
+          "dev_263",
+          "dev_1941",
+          "dev_7222",
+          "dev_556",
+          "dev_4625",
+          "dev_6051",
+          "dev_4664",
+          "dev_6759",
+          "dev_7344",
+          "dev_3845",
+          "dev_4626",
+          "dev_4234"
+        ],
+        "TriviaQA": [
+          "dev_5758",
+          "dev_6388",
+          "dev_6993",
+          "dev_251",
+          "dev_495",
+          "dev_3498",
+          "dev_1798",
+          "dev_5161",
+          "dev_640",
+          "dev_7037",
+          "dev_4365",
+          "dev_8274",
+          "dev_4622",
+          "dev_6771",
+          "dev_4209",
+          "dev_3629",
+          "dev_4333",
+          "dev_3713",
+          "dev_6929",
+          "dev_6690"
+        ],
+        "2wiki": [
+          "dev_958",
+          "dev_11700",
+          "dev_4971",
+          "dev_6093",
+          "dev_8320",
+          "dev_21",
+          "dev_8782",
+          "dev_10878",
+          "dev_9566",
+          "dev_4793",
+          "dev_9522",
+          "dev_12095",
+          "dev_6819",
+          "dev_10622",
+          "dev_962",
+          "dev_982",
+          "dev_8724",
+          "dev_1263",
+          "dev_9209",
+          "dev_7178"
+        ]
+      }
+    },
+    "TEST800": {
+      "questions_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261030/relation_validation/data/test800_questions.jsonl",
+      "questions_sha256": "7fe4c445e625c4f6b70f4e04c8f17ca80bd70eab719e52d53f2652fdf4c1852a",
+      "offline_labels_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261030/relation_validation/data/offline_labels/test800_labels.jsonl",
+      "offline_labels_sha256": "69964aef8fb275f8120e06df6d21c868931ffe521ea868d7c040289a1b9c9fb9",
+      "count": 800,
+      "counts": {
+        "StrategyQA": 200,
+        "HotpotQA": 200,
+        "TriviaQA": 200,
+        "2wiki": 200
+      },
+      "ordered_ids": {
+        "StrategyQA": [
+          "train_562",
+          "train_322",
+          "train_1283",
+          "train_410",
+          "train_362",
+          "train_1006",
+          "train_295",
+          "train_1411",
+          "train_1035",
+          "train_1003",
+          "train_1124",
+          "train_499",
+          "train_1961",
+          "train_1876",
+          "train_5",
+          "train_864",
+          "train_1518",
+          "train_1246",
+          "train_413",
+          "train_943",
+          "train_1947",
+          "train_85",
+          "train_231",
+          "train_42",
+          "train_1391",
+          "train_1141",
+          "train_1324",
+          "train_718",
+          "train_1204",
+          "train_642",
+          "train_1294",
+          "train_2066",
+          "train_2180",
+          "train_1684",
+          "train_154",
+          "train_311",
+          "train_1068",
+          "train_1786",
+          "train_884",
+          "train_1764",
+          "train_888",
+          "train_1964",
+          "train_40",
+          "train_1396",
+          "train_144",
+          "train_832",
+          "train_297",
+          "train_855",
+          "train_1916",
+          "train_1498",
+          "train_1137",
+          "train_2223",
+          "train_1754",
+          "train_1143",
+          "train_514",
+          "train_1641",
+          "train_182",
+          "train_1493",
+          "train_382",
+          "train_1977",
+          "train_1769",
+          "train_2219",
+          "train_1896",
+          "train_2233",
+          "train_236",
+          "train_69",
+          "train_1135",
+          "train_1994",
+          "train_434",
+          "train_887",
+          "train_53",
+          "train_1180",
+          "train_833",
+          "train_400",
+          "train_687",
+          "train_423",
+          "train_2239",
+          "train_2163",
+          "train_1965",
+          "train_348",
+          "train_1993",
+          "train_36",
+          "train_1281",
+          "train_1056",
+          "train_1258",
+          "train_15",
+          "train_1215",
+          "train_1261",
+          "train_216",
+          "train_1428",
+          "train_1221",
+          "train_1592",
+          "train_241",
+          "train_2272",
+          "train_2008",
+          "train_1874",
+          "train_920",
+          "train_662",
+          "train_2265",
+          "train_1583",
+          "train_1479",
+          "train_1229",
+          "train_407",
+          "train_398",
+          "train_203",
+          "train_2011",
+          "train_1481",
+          "train_1008",
+          "train_719",
+          "train_1863",
+          "train_47",
+          "train_2058",
+          "train_349",
+          "train_468",
+          "train_636",
+          "train_1350",
+          "train_1064",
+          "train_1484",
+          "train_848",
+          "train_1094",
+          "train_1443",
+          "train_1247",
+          "train_1009",
+          "train_842",
+          "train_1646",
+          "train_743",
+          "train_634",
+          "train_932",
+          "train_2149",
+          "train_1620",
+          "train_1727",
+          "train_1969",
+          "train_2089",
+          "train_1740",
+          "train_1953",
+          "train_1114",
+          "train_1826",
+          "train_2276",
+          "train_2211",
+          "train_1292",
+          "train_2156",
+          "train_1944",
+          "train_252",
+          "train_2195",
+          "train_1582",
+          "train_2279",
+          "train_2031",
+          "train_1022",
+          "train_1232",
+          "train_1921",
+          "train_612",
+          "train_244",
+          "train_185",
+          "train_834",
+          "train_954",
+          "train_1584",
+          "train_2081",
+          "train_1266",
+          "train_572",
+          "train_73",
+          "train_898",
+          "train_9",
+          "train_1560",
+          "train_2205",
+          "train_512",
+          "train_948",
+          "train_2186",
+          "train_2277",
+          "train_2150",
+          "train_701",
+          "train_226",
+          "train_424",
+          "train_127",
+          "train_2019",
+          "train_299",
+          "train_111",
+          "train_1612",
+          "train_1430",
+          "train_624",
+          "train_320",
+          "train_1866",
+          "train_143",
+          "train_1597",
+          "train_971",
+          "train_98",
+          "train_1705",
+          "train_902",
+          "train_1616",
+          "train_283",
+          "train_1871",
+          "train_471",
+          "train_2158",
+          "train_2192",
+          "train_2178",
+          "train_2166",
+          "train_1207",
+          "train_76",
+          "train_213",
+          "train_1984",
+          "train_385"
+        ],
+        "HotpotQA": [
+          "dev_4043",
+          "dev_7051",
+          "dev_5198",
+          "dev_6559",
+          "dev_3375",
+          "dev_1076",
+          "dev_3603",
+          "dev_4224",
+          "dev_5464",
+          "dev_4178",
+          "dev_4792",
+          "dev_4168",
+          "dev_6960",
+          "dev_3225",
+          "dev_3038",
+          "dev_1605",
+          "dev_7290",
+          "dev_2642",
+          "dev_3955",
+          "dev_6093",
+          "dev_3177",
+          "dev_2409",
+          "dev_7402",
+          "dev_1204",
+          "dev_1758",
+          "dev_6413",
+          "dev_5667",
+          "dev_3582",
+          "dev_7404",
+          "dev_3931",
+          "dev_4233",
+          "dev_5",
+          "dev_517",
+          "dev_4699",
+          "dev_6187",
+          "dev_3675",
+          "dev_761",
+          "dev_269",
+          "dev_2077",
+          "dev_6609",
+          "dev_4959",
+          "dev_2446",
+          "dev_2231",
+          "dev_5133",
+          "dev_2487",
+          "dev_617",
+          "dev_5875",
+          "dev_4412",
+          "dev_7062",
+          "dev_3798",
+          "dev_1152",
+          "dev_3120",
+          "dev_1428",
+          "dev_3545",
+          "dev_1946",
+          "dev_6027",
+          "dev_5568",
+          "dev_7029",
+          "dev_1625",
+          "dev_6754",
+          "dev_6306",
+          "dev_6483",
+          "dev_5778",
+          "dev_2473",
+          "dev_3671",
+          "dev_454",
+          "dev_6641",
+          "dev_6095",
+          "dev_4683",
+          "dev_336",
+          "dev_6626",
+          "dev_3327",
+          "dev_2260",
+          "dev_3257",
+          "dev_3889",
+          "dev_590",
+          "dev_3680",
+          "dev_3026",
+          "dev_1036",
+          "dev_7031",
+          "dev_7119",
+          "dev_2800",
+          "dev_5267",
+          "dev_3352",
+          "dev_3140",
+          "dev_4356",
+          "dev_7392",
+          "dev_3299",
+          "dev_931",
+          "dev_6826",
+          "dev_6740",
+          "dev_2911",
+          "dev_1426",
+          "dev_989",
+          "dev_1296",
+          "dev_2391",
+          "dev_4196",
+          "dev_4903",
+          "dev_410",
+          "dev_765",
+          "dev_3227",
+          "dev_40",
+          "dev_5017",
+          "dev_5950",
+          "dev_6480",
+          "dev_1667",
+          "dev_877",
+          "dev_5109",
+          "dev_3558",
+          "dev_3248",
+          "dev_4326",
+          "dev_3614",
+          "dev_7347",
+          "dev_1110",
+          "dev_4281",
+          "dev_6122",
+          "dev_1636",
+          "dev_2410",
+          "dev_7248",
+          "dev_5682",
+          "dev_4270",
+          "dev_4433",
+          "dev_2753",
+          "dev_6977",
+          "dev_4749",
+          "dev_2286",
+          "dev_2462",
+          "dev_3747",
+          "dev_4514",
+          "dev_7292",
+          "dev_2085",
+          "dev_4985",
+          "dev_6303",
+          "dev_808",
+          "dev_6558",
+          "dev_199",
+          "dev_1777",
+          "dev_3091",
+          "dev_3715",
+          "dev_282",
+          "dev_2648",
+          "dev_3809",
+          "dev_3335",
+          "dev_4345",
+          "dev_5182",
+          "dev_1977",
+          "dev_5190",
+          "dev_7056",
+          "dev_7164",
+          "dev_555",
+          "dev_2205",
+          "dev_317",
+          "dev_2031",
+          "dev_1439",
+          "dev_154",
+          "dev_6038",
+          "dev_3549",
+          "dev_2812",
+          "dev_1762",
+          "dev_527",
+          "dev_5629",
+          "dev_3967",
+          "dev_3336",
+          "dev_1816",
+          "dev_5730",
+          "dev_4471",
+          "dev_1082",
+          "dev_5149",
+          "dev_2500",
+          "dev_6509",
+          "dev_4775",
+          "dev_1318",
+          "dev_3083",
+          "dev_2272",
+          "dev_187",
+          "dev_4009",
+          "dev_4188",
+          "dev_861",
+          "dev_4051",
+          "dev_523",
+          "dev_7263",
+          "dev_5151",
+          "dev_29",
+          "dev_4590",
+          "dev_5992",
+          "dev_1523",
+          "dev_3773",
+          "dev_326",
+          "dev_2397",
+          "dev_6003",
+          "dev_5983",
+          "dev_6411",
+          "dev_6407",
+          "dev_3404",
+          "dev_5349",
+          "dev_4203",
+          "dev_5353",
+          "dev_5901",
+          "dev_6620",
+          "dev_4588"
+        ],
+        "TriviaQA": [
+          "dev_433",
+          "dev_8563",
+          "dev_280",
+          "dev_2092",
+          "dev_5729",
+          "dev_3564",
+          "dev_3638",
+          "dev_4428",
+          "dev_900",
+          "dev_2143",
+          "dev_8107",
+          "dev_4574",
+          "dev_1632",
+          "dev_922",
+          "dev_6422",
+          "dev_8826",
+          "dev_7129",
+          "dev_4947",
+          "dev_3794",
+          "dev_4040",
+          "dev_871",
+          "dev_1184",
+          "dev_1203",
+          "dev_2848",
+          "dev_1425",
+          "dev_6082",
+          "dev_5859",
+          "dev_4142",
+          "dev_5687",
+          "dev_2293",
+          "dev_6648",
+          "dev_6963",
+          "dev_7469",
+          "dev_398",
+          "dev_8353",
+          "dev_4675",
+          "dev_6351",
+          "dev_8217",
+          "dev_1431",
+          "dev_8810",
+          "dev_4505",
+          "dev_7906",
+          "dev_3064",
+          "dev_7179",
+          "dev_6777",
+          "dev_6569",
+          "dev_3697",
+          "dev_148",
+          "dev_2179",
+          "dev_1614",
+          "dev_2214",
+          "dev_611",
+          "dev_6609",
+          "dev_5280",
+          "dev_3986",
+          "dev_5255",
+          "dev_8670",
+          "dev_1464",
+          "dev_5592",
+          "dev_6759",
+          "dev_3766",
+          "dev_7909",
+          "dev_4731",
+          "dev_1143",
+          "dev_7462",
+          "dev_419",
+          "dev_6726",
+          "dev_3176",
+          "dev_952",
+          "dev_31",
+          "dev_6792",
+          "dev_6210",
+          "dev_1387",
+          "dev_177",
+          "dev_7478",
+          "dev_3743",
+          "dev_2753",
+          "dev_3274",
+          "dev_4590",
+          "dev_6378",
+          "dev_2462",
+          "dev_7997",
+          "dev_6311",
+          "dev_2244",
+          "dev_1739",
+          "dev_4741",
+          "dev_856",
+          "dev_2541",
+          "dev_4621",
+          "dev_5100",
+          "dev_1331",
+          "dev_8287",
+          "dev_8423",
+          "dev_5038",
+          "dev_3315",
+          "dev_710",
+          "dev_5656",
+          "dev_4882",
+          "dev_6774",
+          "dev_292",
+          "dev_6899",
+          "dev_7053",
+          "dev_6673",
+          "dev_3568",
+          "dev_8599",
+          "dev_1427",
+          "dev_2966",
+          "dev_2279",
+          "dev_5412",
+          "dev_3129",
+          "dev_7452",
+          "dev_5055",
+          "dev_701",
+          "dev_35",
+          "dev_3864",
+          "dev_6209",
+          "dev_928",
+          "dev_4098",
+          "dev_8620",
+          "dev_7977",
+          "dev_766",
+          "dev_3035",
+          "dev_1372",
+          "dev_3177",
+          "dev_8275",
+          "dev_417",
+          "dev_2243",
+          "dev_5622",
+          "dev_4010",
+          "dev_7840",
+          "dev_4820",
+          "dev_4735",
+          "dev_438",
+          "dev_445",
+          "dev_1487",
+          "dev_4798",
+          "dev_2361",
+          "dev_4054",
+          "dev_745",
+          "dev_6061",
+          "dev_4541",
+          "dev_8001",
+          "dev_5793",
+          "dev_3162",
+          "dev_857",
+          "dev_5585",
+          "dev_3840",
+          "dev_1741",
+          "dev_2878",
+          "dev_7360",
+          "dev_5665",
+          "dev_1595",
+          "dev_5135",
+          "dev_2953",
+          "dev_144",
+          "dev_4892",
+          "dev_4604",
+          "dev_820",
+          "dev_797",
+          "dev_4679",
+          "dev_2518",
+          "dev_6197",
+          "dev_1147",
+          "dev_1485",
+          "dev_3052",
+          "dev_1130",
+          "dev_3660",
+          "dev_170",
+          "dev_6122",
+          "dev_1215",
+          "dev_6182",
+          "dev_5654",
+          "dev_7489",
+          "dev_5552",
+          "dev_3298",
+          "dev_5096",
+          "dev_6851",
+          "dev_4438",
+          "dev_6501",
+          "dev_4161",
+          "dev_487",
+          "dev_7866",
+          "dev_1731",
+          "dev_7543",
+          "dev_1891",
+          "dev_8083",
+          "dev_8536",
+          "dev_7299",
+          "dev_6537",
+          "dev_319",
+          "dev_8301",
+          "dev_2463",
+          "dev_7303",
+          "dev_7219",
+          "dev_272",
+          "dev_6045",
+          "dev_1810",
+          "dev_2127",
+          "dev_2759",
+          "dev_4103"
+        ],
+        "2wiki": [
+          "dev_10922",
+          "dev_2147",
+          "dev_3987",
+          "dev_3293",
+          "dev_7812",
+          "dev_4913",
+          "dev_5458",
+          "dev_1146",
+          "dev_1820",
+          "dev_11373",
+          "dev_2681",
+          "dev_2320",
+          "dev_7967",
+          "dev_2515",
+          "dev_4849",
+          "dev_11348",
+          "dev_8325",
+          "dev_9049",
+          "dev_3557",
+          "dev_671",
+          "dev_12471",
+          "dev_9214",
+          "dev_4760",
+          "dev_11454",
+          "dev_10115",
+          "dev_1710",
+          "dev_6642",
+          "dev_2112",
+          "dev_10348",
+          "dev_7851",
+          "dev_4583",
+          "dev_9544",
+          "dev_10107",
+          "dev_7210",
+          "dev_7391",
+          "dev_8962",
+          "dev_8807",
+          "dev_5137",
+          "dev_5069",
+          "dev_11710",
+          "dev_10908",
+          "dev_10293",
+          "dev_9760",
+          "dev_8577",
+          "dev_7217",
+          "dev_1274",
+          "dev_11793",
+          "dev_925",
+          "dev_12427",
+          "dev_7203",
+          "dev_1273",
+          "dev_9503",
+          "dev_7054",
+          "dev_11655",
+          "dev_711",
+          "dev_3314",
+          "dev_6681",
+          "dev_5762",
+          "dev_3454",
+          "dev_3455",
+          "dev_4190",
+          "dev_10966",
+          "dev_11130",
+          "dev_9080",
+          "dev_11043",
+          "dev_20",
+          "dev_11407",
+          "dev_8593",
+          "dev_3852",
+          "dev_6434",
+          "dev_1448",
+          "dev_10598",
+          "dev_2799",
+          "dev_3550",
+          "dev_12483",
+          "dev_1985",
+          "dev_346",
+          "dev_11399",
+          "dev_7941",
+          "dev_5083",
+          "dev_3316",
+          "dev_7059",
+          "dev_6495",
+          "dev_12079",
+          "dev_3583",
+          "dev_1440",
+          "dev_11836",
+          "dev_2928",
+          "dev_2132",
+          "dev_8253",
+          "dev_12417",
+          "dev_9988",
+          "dev_4046",
+          "dev_10457",
+          "dev_5542",
+          "dev_4283",
+          "dev_149",
+          "dev_4162",
+          "dev_10247",
+          "dev_1908",
+          "dev_8854",
+          "dev_12524",
+          "dev_6140",
+          "dev_3857",
+          "dev_9425",
+          "dev_638",
+          "dev_3100",
+          "dev_1388",
+          "dev_7995",
+          "dev_11464",
+          "dev_8074",
+          "dev_5828",
+          "dev_10778",
+          "dev_9391",
+          "dev_2163",
+          "dev_1066",
+          "dev_10583",
+          "dev_3200",
+          "dev_7290",
+          "dev_168",
+          "dev_6305",
+          "dev_7113",
+          "dev_3625",
+          "dev_5162",
+          "dev_1480",
+          "dev_9440",
+          "dev_9079",
+          "dev_11009",
+          "dev_9363",
+          "dev_2502",
+          "dev_26",
+          "dev_11357",
+          "dev_4158",
+          "dev_1777",
+          "dev_11404",
+          "dev_11324",
+          "dev_2905",
+          "dev_1209",
+          "dev_1512",
+          "dev_8487",
+          "dev_2789",
+          "dev_6299",
+          "dev_9986",
+          "dev_6959",
+          "dev_6352",
+          "dev_5480",
+          "dev_7690",
+          "dev_7981",
+          "dev_12375",
+          "dev_2034",
+          "dev_11674",
+          "dev_2472",
+          "dev_59",
+          "dev_4474",
+          "dev_1248",
+          "dev_10744",
+          "dev_4167",
+          "dev_11577",
+          "dev_10755",
+          "dev_7341",
+          "dev_8382",
+          "dev_2722",
+          "dev_6629",
+          "dev_11540",
+          "dev_11432",
+          "dev_9207",
+          "dev_5244",
+          "dev_10042",
+          "dev_8803",
+          "dev_9459",
+          "dev_4265",
+          "dev_559",
+          "dev_12037",
+          "dev_8392",
+          "dev_8141",
+          "dev_9508",
+          "dev_571",
+          "dev_4209",
+          "dev_588",
+          "dev_5351",
+          "dev_9176",
+          "dev_8056",
+          "dev_7953",
+          "dev_3333",
+          "dev_4738",
+          "dev_9880",
+          "dev_7488",
+          "dev_11305",
+          "dev_9342",
+          "dev_6654",
+          "dev_12245",
+          "dev_6024",
+          "dev_8271",
+          "dev_8517",
+          "dev_2412",
+          "dev_3064",
+          "dev_6941",
+          "dev_9876",
+          "dev_12346",
+          "dev_2496"
+        ]
+      }
+    },
+    "ABL400": {
+      "questions_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261030/relation_validation/data/abl400_questions.jsonl",
+      "questions_sha256": "c781ed8d0d588178648a2cd7d0074ef2e1879cd72fcdec5e6aa035267706c2ba",
+      "offline_labels_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261030/relation_validation/data/offline_labels/abl400_labels.jsonl",
+      "offline_labels_sha256": "7d49281379f941a00f5801dde3133cf5b1b833088c6cbf406f36edd452439bff",
+      "count": 400,
+      "counts": {
+        "StrategyQA": 100,
+        "HotpotQA": 100,
+        "TriviaQA": 100,
+        "2wiki": 100
+      },
+      "ordered_ids": {
+        "StrategyQA": [
+          "train_1141",
+          "train_1866",
+          "train_1266",
+          "train_1094",
+          "train_1826",
+          "train_2219",
+          "train_719",
+          "train_1232",
+          "train_1324",
+          "train_348",
+          "train_424",
+          "train_322",
+          "train_2205",
+          "train_1560",
+          "train_85",
+          "train_1620",
+          "train_2081",
+          "train_244",
+          "train_2279",
+          "train_53",
+          "train_848",
+          "train_2178",
+          "train_1764",
+          "train_562",
+          "train_512",
+          "train_382",
+          "train_701",
+          "train_1479",
+          "train_624",
+          "train_1246",
+          "train_572",
+          "train_1008",
+          "train_1009",
+          "train_1518",
+          "train_2265",
+          "train_1137",
+          "train_1993",
+          "train_311",
+          "train_1944",
+          "train_1035",
+          "train_1896",
+          "train_634",
+          "train_1283",
+          "train_832",
+          "train_1921",
+          "train_1584",
+          "train_2186",
+          "train_98",
+          "train_2223",
+          "train_231",
+          "train_2156",
+          "train_1616",
+          "train_1727",
+          "train_283",
+          "train_2233",
+          "train_1428",
+          "train_2058",
+          "train_1583",
+          "train_216",
+          "train_1135",
+          "train_1740",
+          "train_1180",
+          "train_1258",
+          "train_1294",
+          "train_636",
+          "train_1965",
+          "train_1964",
+          "train_932",
+          "train_499",
+          "train_1350",
+          "train_1786",
+          "train_295",
+          "train_834",
+          "train_1977",
+          "train_1006",
+          "train_1871",
+          "train_2195",
+          "train_2150",
+          "train_2276",
+          "train_743",
+          "train_241",
+          "train_1430",
+          "train_1874",
+          "train_1443",
+          "train_2239",
+          "train_73",
+          "train_398",
+          "train_1411",
+          "train_2031",
+          "train_1396",
+          "train_2192",
+          "train_1961",
+          "train_1481",
+          "train_1754",
+          "train_69",
+          "train_36",
+          "train_42",
+          "train_1247",
+          "train_1391",
+          "train_842"
+        ],
+        "HotpotQA": [
+          "dev_5568",
+          "dev_4749",
+          "dev_4270",
+          "dev_6559",
+          "dev_3798",
+          "dev_1758",
+          "dev_154",
+          "dev_4178",
+          "dev_1428",
+          "dev_2812",
+          "dev_7404",
+          "dev_4168",
+          "dev_2911",
+          "dev_3680",
+          "dev_2260",
+          "dev_6038",
+          "dev_5730",
+          "dev_7347",
+          "dev_861",
+          "dev_2077",
+          "dev_6095",
+          "dev_4356",
+          "dev_5778",
+          "dev_336",
+          "dev_282",
+          "dev_1816",
+          "dev_2800",
+          "dev_4590",
+          "dev_5190",
+          "dev_3809",
+          "dev_5464",
+          "dev_4985",
+          "dev_4326",
+          "dev_6626",
+          "dev_2462",
+          "dev_4471",
+          "dev_4196",
+          "dev_6483",
+          "dev_7402",
+          "dev_5151",
+          "dev_4051",
+          "dev_3120",
+          "dev_2031",
+          "dev_1152",
+          "dev_7031",
+          "dev_7051",
+          "dev_187",
+          "dev_4009",
+          "dev_5629",
+          "dev_6187",
+          "dev_6027",
+          "dev_3671",
+          "dev_1762",
+          "dev_6411",
+          "dev_3083",
+          "dev_2642",
+          "dev_1110",
+          "dev_3327",
+          "dev_765",
+          "dev_6960",
+          "dev_1296",
+          "dev_1439",
+          "dev_1605",
+          "dev_7062",
+          "dev_1946",
+          "dev_3747",
+          "dev_3091",
+          "dev_4433",
+          "dev_5992",
+          "dev_3026",
+          "dev_2231",
+          "dev_2410",
+          "dev_1036",
+          "dev_4188",
+          "dev_5901",
+          "dev_6558",
+          "dev_5349",
+          "dev_317",
+          "dev_2286",
+          "dev_3614",
+          "dev_4792",
+          "dev_2397",
+          "dev_2753",
+          "dev_4699",
+          "dev_1636",
+          "dev_6003",
+          "dev_1777",
+          "dev_5950",
+          "dev_3375",
+          "dev_5198",
+          "dev_3336",
+          "dev_4233",
+          "dev_2500",
+          "dev_4903",
+          "dev_6306",
+          "dev_6977",
+          "dev_527",
+          "dev_326",
+          "dev_4281",
+          "dev_1977"
+        ],
+        "TriviaQA": [
+          "dev_1331",
+          "dev_8810",
+          "dev_5687",
+          "dev_1425",
+          "dev_1739",
+          "dev_5055",
+          "dev_5100",
+          "dev_7866",
+          "dev_8536",
+          "dev_6963",
+          "dev_8826",
+          "dev_7462",
+          "dev_2463",
+          "dev_4574",
+          "dev_5412",
+          "dev_4820",
+          "dev_5859",
+          "dev_6122",
+          "dev_2243",
+          "dev_4679",
+          "dev_2753",
+          "dev_3052",
+          "dev_4590",
+          "dev_1427",
+          "dev_4010",
+          "dev_6082",
+          "dev_7303",
+          "dev_8217",
+          "dev_7906",
+          "dev_8287",
+          "dev_4103",
+          "dev_4505",
+          "dev_2293",
+          "dev_1741",
+          "dev_6673",
+          "dev_8599",
+          "dev_2878",
+          "dev_280",
+          "dev_8670",
+          "dev_5665",
+          "dev_3660",
+          "dev_4161",
+          "dev_3794",
+          "dev_2953",
+          "dev_6210",
+          "dev_417",
+          "dev_170",
+          "dev_292",
+          "dev_710",
+          "dev_2848",
+          "dev_5654",
+          "dev_6422",
+          "dev_6777",
+          "dev_3564",
+          "dev_6792",
+          "dev_7129",
+          "dev_2179",
+          "dev_766",
+          "dev_4040",
+          "dev_1731",
+          "dev_6774",
+          "dev_6609",
+          "dev_5585",
+          "dev_5096",
+          "dev_3743",
+          "dev_6648",
+          "dev_6061",
+          "dev_1143",
+          "dev_4428",
+          "dev_3697",
+          "dev_7977",
+          "dev_6378",
+          "dev_3986",
+          "dev_6899",
+          "dev_4741",
+          "dev_8083",
+          "dev_3064",
+          "dev_487",
+          "dev_6537",
+          "dev_5729",
+          "dev_4142",
+          "dev_1487",
+          "dev_4541",
+          "dev_445",
+          "dev_820",
+          "dev_1203",
+          "dev_856",
+          "dev_6209",
+          "dev_952",
+          "dev_7489",
+          "dev_6311",
+          "dev_2541",
+          "dev_1891",
+          "dev_5255",
+          "dev_4054",
+          "dev_6182",
+          "dev_7478",
+          "dev_7452",
+          "dev_3766",
+          "dev_871"
+        ],
+        "2wiki": [
+          "dev_4913",
+          "dev_11348",
+          "dev_9876",
+          "dev_7690",
+          "dev_4167",
+          "dev_9214",
+          "dev_9459",
+          "dev_7059",
+          "dev_168",
+          "dev_10755",
+          "dev_2496",
+          "dev_4162",
+          "dev_9425",
+          "dev_925",
+          "dev_8487",
+          "dev_8271",
+          "dev_1146",
+          "dev_7054",
+          "dev_2034",
+          "dev_3550",
+          "dev_7203",
+          "dev_8803",
+          "dev_3293",
+          "dev_10293",
+          "dev_11043",
+          "dev_10247",
+          "dev_3064",
+          "dev_149",
+          "dev_59",
+          "dev_11674",
+          "dev_4474",
+          "dev_9079",
+          "dev_1066",
+          "dev_11404",
+          "dev_4583",
+          "dev_7851",
+          "dev_10922",
+          "dev_10107",
+          "dev_12079",
+          "dev_7488",
+          "dev_2789",
+          "dev_3852",
+          "dev_7967",
+          "dev_10042",
+          "dev_11655",
+          "dev_3333",
+          "dev_11305",
+          "dev_1274",
+          "dev_10778",
+          "dev_6654",
+          "dev_2515",
+          "dev_1209",
+          "dev_5083",
+          "dev_6434",
+          "dev_6305",
+          "dev_9503",
+          "dev_2163",
+          "dev_10744",
+          "dev_2722",
+          "dev_5480",
+          "dev_5458",
+          "dev_12346",
+          "dev_8517",
+          "dev_10598",
+          "dev_3454",
+          "dev_10348",
+          "dev_9544",
+          "dev_11009",
+          "dev_3316",
+          "dev_6024",
+          "dev_4046",
+          "dev_1248",
+          "dev_4209",
+          "dev_3987",
+          "dev_12427",
+          "dev_11836",
+          "dev_10583",
+          "dev_8253",
+          "dev_2412",
+          "dev_6681",
+          "dev_671",
+          "dev_9760",
+          "dev_7113",
+          "dev_7812",
+          "dev_4283",
+          "dev_3455",
+          "dev_2112",
+          "dev_3557",
+          "dev_9207",
+          "dev_8325",
+          "dev_571",
+          "dev_1820",
+          "dev_4760",
+          "dev_1908",
+          "dev_11407",
+          "dev_4190",
+          "dev_8382",
+          "dev_6299",
+          "dev_5351",
+          "dev_11432"
+        ]
+      }
+    },
+    "AUDIT100": {
+      "questions_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261030/relation_validation/data/audit100_questions.jsonl",
+      "questions_sha256": "59e8e7d8003b94cae18fe78bf11e465eee2d3dc6549b2015b694be228f5dc573",
+      "offline_labels_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261030/relation_validation/data/offline_labels/audit100_labels.jsonl",
+      "offline_labels_sha256": "8d85bf8b59bd5f5825b1a05a1f546a9921c2efdf0b4a33704acdc6a68908bd39",
+      "count": 100,
+      "counts": {
+        "StrategyQA": 25,
+        "HotpotQA": 25,
+        "TriviaQA": 25,
+        "2wiki": 25
+      },
+      "ordered_ids": {
+        "StrategyQA": [
+          "train_398",
+          "train_1035",
+          "train_1786",
+          "train_834",
+          "train_1396",
+          "train_2081",
+          "train_512",
+          "train_1961",
+          "train_2205",
+          "train_348",
+          "train_1006",
+          "train_73",
+          "train_231",
+          "train_1428",
+          "train_295",
+          "train_1740",
+          "train_42",
+          "train_2058",
+          "train_719",
+          "train_241",
+          "train_1283",
+          "train_1430",
+          "train_1137",
+          "train_69",
+          "train_2031"
+        ],
+        "HotpotQA": [
+          "dev_1977",
+          "dev_5992",
+          "dev_2812",
+          "dev_1758",
+          "dev_5730",
+          "dev_1816",
+          "dev_3809",
+          "dev_2462",
+          "dev_3120",
+          "dev_2397",
+          "dev_4233",
+          "dev_3671",
+          "dev_7062",
+          "dev_4471",
+          "dev_861",
+          "dev_4749",
+          "dev_4985",
+          "dev_4326",
+          "dev_6038",
+          "dev_1036",
+          "dev_1777",
+          "dev_2260",
+          "dev_5629",
+          "dev_2800",
+          "dev_5901"
+        ],
+        "TriviaQA": [
+          "dev_6122",
+          "dev_1425",
+          "dev_2243",
+          "dev_6963",
+          "dev_820",
+          "dev_8287",
+          "dev_2953",
+          "dev_1427",
+          "dev_1739",
+          "dev_4428",
+          "dev_7303",
+          "dev_8536",
+          "dev_5055",
+          "dev_4574",
+          "dev_6899",
+          "dev_6061",
+          "dev_6422",
+          "dev_6311",
+          "dev_2753",
+          "dev_5100",
+          "dev_487",
+          "dev_6792",
+          "dev_4541",
+          "dev_2878",
+          "dev_4103"
+        ],
+        "2wiki": [
+          "dev_2034",
+          "dev_12427",
+          "dev_7059",
+          "dev_8803",
+          "dev_7203",
+          "dev_11407",
+          "dev_10583",
+          "dev_4583",
+          "dev_4209",
+          "dev_11009",
+          "dev_9207",
+          "dev_671",
+          "dev_4167",
+          "dev_10755",
+          "dev_3455",
+          "dev_4760",
+          "dev_3852",
+          "dev_5480",
+          "dev_168",
+          "dev_7488",
+          "dev_10107",
+          "dev_3557",
+          "dev_11655",
+          "dev_925",
+          "dev_5351"
+        ]
+      }
+    }
+  },
+  "sampling": {
+    "development_seed": 20261030,
+    "test_seed": 20261031,
+    "ABL_seed": 20261031,
+    "AUDIT_seed": 20261031,
+    "implementation": "Separate Python3.10 random.Random objects per operation; fixed dataset order StrategyQA,HotpotQA,TriviaQA,2wiki. Within each dataset lexicographically sort string IDs, then RNG.shuffle. DEV selection uses one shared Random(20261030) across datasets: first5 FORMAT, next20 PILOT; FORMAT8 first2 lexicographic IDs from FORMAT. TEST uses one shared Random(20261031) across datasets: shuffle ID/exact-question filtered pool; greedily accept first200 passing historical/within-TEST near-verbatim filters. ABL and AUDIT each use their own Random(20261031), sorted-ID shuffled blocks, selecting100/25. Greedy near-duplicate constraints mean not uniform over all feasible joint subsets."
+  },
+  "historical_exclusion": {
+    "prior_files": [
+      {
+        "path": "research/20261009/sources.json",
+        "sha256": "d1c24206b54ec4005da471f2a923692b7190e094b52c648e99d7541ce087da40",
+        "counts": {}
+      },
+      {
+        "path": "research/20261016/matched_e2e/INFRASTRUCTURE_NOTE.md",
+        "sha256": "6a332f493bb64f15dcc21ecd8baec591f246dad54799b3213f068e7b0bfd389c",
+        "counts": {}
+      },
+      {
+        "path": "research/20261016/matched_e2e/ORIGINAL_SOURCE_AUDIT.json",
+        "sha256": "441c2b9efacbba12441ba9ce58c8510e07d936fd5e3c495a9e39491127849a0f",
+        "counts": {}
+      },
+      {
+        "path": "research/20261016/matched_e2e/PROTOCOL.md",
+        "sha256": "ca907bc064b2d4631828a2ec9996205a4fa3b2191a83a281821bfbdd656c8bbd",
+        "counts": {}
+      },
+      {
+        "path": "research/20261016/matched_e2e/same_sample_audit.json",
+        "sha256": "2e3689bb02a75fd804d9a247cb23751932fa044bd255d796527db53cf7fde38a",
+        "counts": {}
+      },
+      {
+        "path": "research/20261016/matched_e2e/samples500.jsonl",
+        "sha256": "428f6fda56eeb3f31f29e190e7484b1dc496ca79abe1a4fef85e9d94fdfcb812",
+        "counts": {
+          "id_occurrences": 1000,
+          "question_occurrences": 1000
+        }
+      },
+      {
+        "path": "research/20261016/pcrr_source_evidence/EVALUATION_NOTE.md",
+        "sha256": "ea75ef9f4da39c8888b81b6d2636c3a3ea965516ea793c1c39f8333a08d0eefc",
+        "counts": {}
+      },
+      {
+        "path": "research/20261016/pcrr_source_evidence/FORMAT_DIAGNOSTICS.json",
+        "sha256": "4789ae854dcd5c96b96dfcc511a613a0f6153169eb8379a305391c7245cb7b38",
+        "counts": {}
+      },
+      {
+        "path": "research/20261016/pcrr_source_evidence/PROTOCOL.md",
+        "sha256": "0c057dfd60804237a2c00e29efef670a23ca9c9773ddbf19439938ca632ea8f9",
+        "counts": {}
+      },
+      {
+        "path": "research/20261016/pcrr_source_evidence/RESPONSE_PROTOCOL.md",
+        "sha256": "d982adc879e04025f90b35bb38a83ac02dc0d970fa1c6ab4654c7bed3400b03d",
+        "counts": {}
+      },
+      {
+        "path": "research/20261016/pcrr_source_evidence/RESPONSE_PROTOCOL_V2.md",
+        "sha256": "c8b8901d91e26c5959515ec25df1d951fccf96f3107ec28a1f67f8f926f09d0f",
+        "counts": {}
+      },
+      {
+        "path": "research/20261016/pcrr_source_evidence/RESULTS_20261016.md",
+        "sha256": "e1068093a01d53dff3e6352e12dfb507e0257e39afe188b96edc6eddaea27d25",
+        "counts": {}
+      },
+      {
+        "path": "research/20261016/pcrr_source_evidence/RESULTS_SUMMARY.json",
+        "sha256": "05d93054d7ef78efc0885d6d5b5e8944e10f8a676514b6a31aff4eee9859adff",
+        "counts": {}
+      },
+      {
+        "path": "research/20261016/pcrr_source_evidence/REVIEW_PACKET.md",
+        "sha256": "7c178e8aae74867b83e401ae385425c32a396089b1c370d913344a416883564c",
+        "counts": {}
+      },
+      {
+        "path": "research/20261016/pcrr_source_evidence/retrieval_analysis.json",
+        "sha256": "cdaaea4cc09e713ab1eaeb03ef7440f8cc4167630ebf0a414fe13bf28c97c489",
+        "counts": {}
+      },
+      {
+        "path": "research/20261018/s2g_benchmark_addon/manifest.json",
+        "sha256": "18735e9987a698e7f1fd7b82702ccc90d243d4070b6ff61c447e22e122fc6e12",
+        "counts": {}
+      },
+      {
+        "path": "research/20261018/s2g_benchmark_addon/samples100.jsonl",
+        "sha256": "e8914be1dfa338e5fffc801395b4aaf6734c9fec8c3c143c1c856c8d7aa944a8",
+        "counts": {
+          "id_occurrences": 200,
+          "question_occurrences": 200
+        }
+      },
+      {
+        "path": "research/20261026/retrieval_stages/analysis_smoke/analysis.json",
+        "sha256": "3064fb4881fa47382adff834b19a27510f82f47c833217ee5344ff2caf331f81",
+        "counts": {
+          "id_occurrences": 200
+        }
+      },
+      {
+        "path": "research/20261026/retrieval_stages/analysis_smoke/report.md",
+        "sha256": "23471b666f495a98b524a01863c75f46ea783e42dabfe2f607494f3a0fff4838",
+        "counts": {}
+      },
+      {
+        "path": "research/20261026/retrieval_stages/manifest.json",
+        "sha256": "bdd6389b13c116f5099b73fffb5bd5656c927656e6592e0716f667953f0bd7dd",
+        "counts": {}
+      },
+      {
+        "path": "research/20261026/retrieval_stages/rerank_hash_order_diagnosis.json",
+        "sha256": "53aaad61c05afb87aa8ef6fc045f3d48f406ae73cd7fb8f78cdf55a84772425f",
+        "counts": {}
+      },
+      {
+        "path": "research/20261026/retrieval_stages/rerank_tie_case.json",
+        "sha256": "1d5471ebe0a4de48f06ab9baec7ae8d5d743b1523ea375e4c9fdd0774bb0fada",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261026/retrieval_stages/reranker_reproducibility_fix.json",
+        "sha256": "37f45e257c3ec3d78d6d76e476ece5013462896c2d0ae9f04f1d11d7a53f4b4b",
+        "counts": {}
+      },
+      {
+        "path": "research/20261026/retrieval_stages/samples100.jsonl",
+        "sha256": "353be5d8f6a70f302169d25c963ec733015b94b8da25489417df1cba001e1119",
+        "counts": {
+          "id_occurrences": 400,
+          "question_occurrences": 400
+        }
+      },
+      {
+        "path": "research/20261026/retrieval_stages/stage_b_cache_replay_check.json",
+        "sha256": "a9a8d18e5de118d4fd60ea1c5738b741e89447d28bd69849d471a9edd0893672",
+        "counts": {
+          "id_occurrences": 12
+        }
+      },
+      {
+        "path": "research/20261026/retrieval_stages/stage_b_source_sha256.json",
+        "sha256": "9aae6d3c33c7cdff8763710dc7ae761840fbc34beda9050f320cedceff740ace",
+        "counts": {}
+      },
+      {
+        "path": "research/20261026/retrieval_stages/stage_c_preflight_checks.json",
+        "sha256": "727cc72352bb5bbbc8af9272585ed83307e6a9613b47e618eedcdd39ce56ef23",
+        "counts": {
+          "id_occurrences": 24
+        }
+      },
+      {
+        "path": "research/20261026/retrieval_stages/stage_c_reference_audit.json",
+        "sha256": "02b0eb296a40266fc47c8b8d0bfdf262800858028ecda09ed1156d052fe00a9f",
+        "counts": {
+          "id_occurrences": 1,
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261026/retrieval_stages/stage_c_source_sha256.json",
+        "sha256": "c0612278478171f18ba2a450cabc0ab3d21dc50acad7944a874ac2f894db1f8b",
+        "counts": {}
+      },
+      {
+        "path": "research/20261026/retrieval_stages/stage_c_stable_source_sha256.json",
+        "sha256": "b25a4f7d087c9ee2b60acc5a5438dda74e75585a58d5b6c4176db0775830f98f",
+        "counts": {}
+      },
+      {
+        "path": "research/20261026/retrieval_stages/stage_d_preflight_checks.json",
+        "sha256": "101eb42f0953f60ebc826b68bbc98d7b69b07518bdaeaefc0bca8eb9a58ef131",
+        "counts": {}
+      },
+      {
+        "path": "research/20261026/retrieval_stages/stage_d_schema_fixed_launch.json",
+        "sha256": "abc91e7abf1d885d3cd4d955c5ebd2967eaee687eaecbbb0b8bcc0a85e73a55b",
+        "counts": {}
+      },
+      {
+        "path": "research/20261026/retrieval_stages/stage_d_schema_fixed_preflight_checks.json",
+        "sha256": "56b4ddd6581dce484bb926e0e19634ad1d33c9cc573d1b4fa0afba5ab5645c49",
+        "counts": {}
+      },
+      {
+        "path": "research/20261026/retrieval_stages/stage_d_schema_fixed_source_sha256.json",
+        "sha256": "cbbdfda47413510528ea89a3d9414f00a9ebb344b34e283fbede0da381ce30ef",
+        "counts": {}
+      },
+      {
+        "path": "research/20261026/retrieval_stages/stage_d_schema_protocol_diagnosis.json",
+        "sha256": "6dc6967844de34bd844480383e3676cb1a55ebc153c941366d7d7427553ae850",
+        "counts": {
+          "id_occurrences": 2
+        }
+      },
+      {
+        "path": "research/20261026/retrieval_stages/stage_d_source_sha256.json",
+        "sha256": "e5b0ed91fd7877467dc70ae82c5f3bfc5a772636710eb87cf65cea0348312a54",
+        "counts": {}
+      },
+      {
+        "path": "research/20261028/attribution_audit/ATTRIBUTION_REPORT_ZH.md",
+        "sha256": "792041211f4baa08afdfae0cd1f9abcd798c1d7749962c25bc88f7a467e5394d",
+        "counts": {}
+      },
+      {
+        "path": "research/20261028/attribution_audit/ATTRIBUTION_RESULTS.json",
+        "sha256": "a52f48d40d7c69aff28932914afafe069be2803117d128cb383812a5b3896bf1",
+        "counts": {
+          "id_occurrences": 79,
+          "question_occurrences": 2
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/all400_features.json",
+        "sha256": "f8324c663697c8ce16ac4a6cbd65e0a73ec87cdd0bf30f86c2b9544e67d9e1a3",
+        "counts": {
+          "id_occurrences": 3600,
+          "question_occurrences": 400
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/audit_manifest.json",
+        "sha256": "83d85b248ce5ef9afaa24dfac8b5e8d07bd10a4852465d2d7ffd3aeb29c6f51b",
+        "counts": {}
+      },
+      {
+        "path": "research/20261028/attribution_audit/audit_validation.json",
+        "sha256": "5247a8a82435f9020104071cc96d8f96fb62dc645c00c6655d296b6f3d2850a1",
+        "counts": {}
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/2wiki_dev_10133.md",
+        "sha256": "3f0e9ea521b4f7ddcae6b53855044dcf894866af8742f828e05a5244ac545919",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/2wiki_dev_11435.md",
+        "sha256": "cae5daafc23eee77652d745121272ac077e63aa1cc05db21b827535f567a6f51",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/2wiki_dev_115.md",
+        "sha256": "e0051a3535cf22b21ca1893e78914c7b1777afa0114538d4d407e5f13815dde8",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/2wiki_dev_11861.md",
+        "sha256": "31b1c39fad4cd4382d9c8eba3144e59e23444421b3d402ff6eceebc9d1061298",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/2wiki_dev_11939.md",
+        "sha256": "925574e10391f84352891cbc7dbd95c18dcc765f76c64331e4273c6921c840ab",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/2wiki_dev_12410.md",
+        "sha256": "311ecb89274e577af32973b337a553bfaed40362afa27b60f692fd33cb769559",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/2wiki_dev_184.md",
+        "sha256": "832479df27c1a0cf49b5d1a245bf061554707993146036bc9e7891484fe4f166",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/2wiki_dev_2381.md",
+        "sha256": "9a3a99eb534c9b74a75be305d75c8d85b1cf4b951be2cf39eeafd2859ecd5142",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/2wiki_dev_2683.md",
+        "sha256": "8419a4086e39329b0e76b084e03ddbb44132f27ccc15cd82c0d97691f60bf2f4",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/2wiki_dev_5863.md",
+        "sha256": "b170c94cbdcbe551f53f84420fadb6657622f1500430eb64baa6af232475ceab",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/2wiki_dev_6093.md",
+        "sha256": "b9726d25475580fe7e6cf73789f60d32fe1da97e7aafe6349bf9ee717d02d0b1",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/2wiki_dev_7055.md",
+        "sha256": "b2036519d6188eaf4aa63fef43def6a473b47279459084212c8ba61529090dcc",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/2wiki_dev_7377.md",
+        "sha256": "9afc70277c2741122d9023f7fed78bd7be9ecd1e2645d46cbf46d75f7057eb71",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/2wiki_dev_8724.md",
+        "sha256": "0a2f89c050a026f6fd838d09d57f92da7c40cfbe5e1222fcbb7382acfe69c13c",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/2wiki_dev_8782.md",
+        "sha256": "dcacf63a3cbb397af6a4c7757d248d4279663b00244cac88d5735078bab25a29",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/2wiki_dev_8838.md",
+        "sha256": "d1f39f3e2fa2f19d2fff5c1930a42d8eb104be3ca1fe7b0104666a10eea3e714",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/2wiki_dev_9412.md",
+        "sha256": "cef19239cf954004124d5f42099e45b42abf62f4bb09d5c7ccf65b7a9881bd47",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/2wiki_dev_962.md",
+        "sha256": "8282d4e569da09305467ff85d54d0ce419b43d6f9a7a713fe639de63e85c506a",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/HotpotQA_dev_1399.md",
+        "sha256": "185cbf8a8157e4e39168f53dda2311fd1fafa3f244242e18cca5b13a4cd87566",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/HotpotQA_dev_1941.md",
+        "sha256": "7f0bc3e52eb7ffc57aa7d3c9a1d64f34ab80b4494db08b89f91d3ad96490ce25",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/HotpotQA_dev_2086.md",
+        "sha256": "c39e5f8e8d04780fbe2dbc81f502473f2f5b18d6a57a554275d04a3f94d23872",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/HotpotQA_dev_3100.md",
+        "sha256": "b92f851b62ba9d64317d07c9283adc794d590f37353bffbee603a71cb0165774",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/HotpotQA_dev_396.md",
+        "sha256": "9f4486b5400e9985fb807675c2f01230db13b63f890775d072ac22cb48a1fe50",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/HotpotQA_dev_4389.md",
+        "sha256": "1283b67351d6231dcccbece5f3361a5c0694738cd37f93137e62a195e36ece40",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/HotpotQA_dev_6830.md",
+        "sha256": "82087d7dd6f24e1c69733e3c12812e2bd310cd1a8cfc65930e57c6a998a09778",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/HotpotQA_dev_7100.md",
+        "sha256": "5a93bef63c216fd5a408b42de4d8c671fb8d8ee5984721bddfdf161d648041de",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/StrategyQA_train_1103.md",
+        "sha256": "f183033b290d3cf788bea6d70c80fce1836cb18d7eb0ca3d309840b37c6f05c9",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/StrategyQA_train_1146.md",
+        "sha256": "587d24ba0884258415ede3c772e07ba26966f8a24d6394c3a4b4dad0863b8815",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/StrategyQA_train_1200.md",
+        "sha256": "2437f98eb370aee99632a1a364ee2527d1885e67085abc801da39e76b0fb703e",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/StrategyQA_train_1364.md",
+        "sha256": "772fd05afbc2bf57dbfe1c808022cbe9bc77104e440e04d7b9936909907aeb93",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/StrategyQA_train_1413.md",
+        "sha256": "a5b88183b7bbe421fcda2acc998b279da2b099bc701ca26d8e6eaf028beef2a9",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/StrategyQA_train_1491.md",
+        "sha256": "29fb1c3dd0a0b1efdefc6da778ed1e4dab118ee62b44e6f3cef098d50dc5159e",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/StrategyQA_train_1595.md",
+        "sha256": "1efb9d86ee7604a14027c91441f50abd5cfb653fd790321e95544c2414404d58",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/StrategyQA_train_1828.md",
+        "sha256": "8f1c9fb942e5d09e7e91fc9e13288c9a0d0b77b0d795ba3d4e84acc5672f43e3",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/StrategyQA_train_1952.md",
+        "sha256": "435984faf893e15c52b30c8fadd201765c1d02ee7612ca6270453dd80dcdd41c",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/StrategyQA_train_2055.md",
+        "sha256": "dc34294a80e5d3abee84734a6788f174bdd8f3481390351ae37bd68fefdaab2d",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/StrategyQA_train_2203.md",
+        "sha256": "587d845e96b87eb2ff6f2433ab5a9072569bca7bfcfc6ea6a7a872131f4baf76",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/StrategyQA_train_2221.md",
+        "sha256": "06bd502ffb8adb38911e4d34eb3a3fd3635227e8ddab2babe578badf3d3642c5",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/StrategyQA_train_500.md",
+        "sha256": "4f31d7cc2ad96593b5588df5735b61e7601e172e1f209190d360c76e967c241f",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/TriviaQA_dev_1167.md",
+        "sha256": "1ba0abea4c8cdc3c59e72635869c1415a382358e0db9a96b4207e2aa0df52bb3",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/TriviaQA_dev_1380.md",
+        "sha256": "f2781132dcb889988a7d83b172d168e4f1aee0645ba46d91a84323f0766d6549",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/TriviaQA_dev_1798.md",
+        "sha256": "7b4256ff04ec55cd397aa7d6afbb51c930809e916f4fbe62b3b738a7eaf0e495",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/TriviaQA_dev_1950.md",
+        "sha256": "4782a691b5d8b9c4e1390af73eeef69fcd6fabec0f8b3a352302f9bfb1607c2d",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/TriviaQA_dev_288.md",
+        "sha256": "ca52243e4ff5ebd25be8bf1c07447c472beb8271d37f2053cdcd4ea68062e0ea",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/TriviaQA_dev_3498.md",
+        "sha256": "33b4657971bbef24c22d5823f0acdeacbe246e2f86935184a0b3480d7798cbcd",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/TriviaQA_dev_3629.md",
+        "sha256": "1d728f7c397b06b74399879efb6e6a4613086d3e137f75194efc53adef4ac521",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/TriviaQA_dev_4756.md",
+        "sha256": "aa61ca0100cb6e34bbe83a33f714001410306ed31f5f645aefc7bac7f985f7cb",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/TriviaQA_dev_5688.md",
+        "sha256": "f5e5792a14e76f0c0911ab057b1bcb919a2e073b8275f738e58fc3b77546dd00",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/TriviaQA_dev_6771.md",
+        "sha256": "90f30cfa1268bd7d010fbde79523a9d69d7b2f233f45598a4f0eba6d4d5529b6",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/cases/TriviaQA_dev_8713.md",
+        "sha256": "d1fa915904913cdf221b6c47c68cfa475227d4fa9ccc8d58c56871199a605bce",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/input_record_sha256.json",
+        "sha256": "be4d4aa3741993d8fe3082394963988bcdfecc355aa633a6fc8c925a683859ae",
+        "counts": {}
+      },
+      {
+        "path": "research/20261028/attribution_audit/quantitative_analysis.json",
+        "sha256": "b2a2cd8592998a025afe01c096c6811a37b5b1ab7c0137c97bdd365ed52a8773",
+        "counts": {}
+      },
+      {
+        "path": "research/20261028/attribution_audit/quantitative_extra.json",
+        "sha256": "067cb1b128b6ae717e73226d6939342a67d32c737c429360c2730928fd093ee4",
+        "counts": {
+          "id_occurrences": 28
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/review_dossiers.json",
+        "sha256": "16e5cea69dd877113b1d9a3c8c5387727c6b3bf684008d132b05d63962b23992",
+        "counts": {
+          "id_occurrences": 450,
+          "question_occurrences": 50
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/same_evidence_counterexample.json",
+        "sha256": "6980980d4ee3d0761d4ddcf92f12243f902833f4cb0a5f0b79e964b53e1cf15d",
+        "counts": {
+          "id_occurrences": 1,
+          "question_occurrences": 2
+        }
+      },
+      {
+        "path": "research/20261028/attribution_audit/semantic_review.json",
+        "sha256": "85513fdb6a66c60f5edb67d915d46dc9c01f32c74b9eff99babe36309c8f1879",
+        "counts": {
+          "id_occurrences": 50
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/RELATION_COVERAGE_REPORT_ZH.md",
+        "sha256": "4fb8fe52bd8ba888034b093676c5203daab5c5ba070bc5e739a737cf1ae54b6c",
+        "counts": {}
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/all400_coverage_screen.json",
+        "sha256": "e81dbc3f9d8b347ac98e30a0e89c93f31dede0d26a7810a3a4a0eb5a612ae12e",
+        "counts": {
+          "id_occurrences": 400,
+          "question_occurrences": 400
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/2wiki_dev_10133.md",
+        "sha256": "d08a003acbffeca5b6f534fc6687c0599d7928f22260c9ea1a18d0cd6cfb7608",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/2wiki_dev_11435.md",
+        "sha256": "01bfc3d0b65551cf79ce424115f49d714e59719af1f2d2eb8314aec6f8050763",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/2wiki_dev_115.md",
+        "sha256": "dd79246583f65debebb7900dab05ca954490defceea0119e0999137e890b0248",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/2wiki_dev_11861.md",
+        "sha256": "602d7e077607e6d67a105c5a7adb91b9a50731cd2e8c6ffc8c53179e79978fb1",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/2wiki_dev_11939.md",
+        "sha256": "745d2df8f44c053c2ec50722c7ef5b8bb6be1ab020d58a593dfb7ea354150131",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/2wiki_dev_12410.md",
+        "sha256": "e2a7ad9c1515057b219b515d346377bd5c8e7e067f6f54b37bb095113bc1d079",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/2wiki_dev_184.md",
+        "sha256": "da8339a62320b64ea1495814b98621fe30f07fcbeca8a16cc45d70a0a26091cc",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/2wiki_dev_2381.md",
+        "sha256": "42a90ce00260fb731ccde72ddb747649449e766e852e48e9be8c94a61a8e54c4",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/2wiki_dev_2683.md",
+        "sha256": "1eea7030e1d0cfd41240db072f3b710b24b807c7eff26030d365747d10d789b7",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/2wiki_dev_5863.md",
+        "sha256": "007724b83c78a389fdb045b88815a86abc92b2118034e4be978ae15c60b29e5f",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/2wiki_dev_6093.md",
+        "sha256": "f24757bad6f0ace933fc198ef305faccb13538e41868eb916d407fadb985382d",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/2wiki_dev_7055.md",
+        "sha256": "fc55f8e9838efea3943e8e7cbd0ae7cb8d8d2b34cac17722af695056c0b48d65",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/2wiki_dev_7377.md",
+        "sha256": "31325d8cef5ae52a4c848f10fb21de64f5c3a202b63bc2ca852ffe552b192d5c",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/2wiki_dev_8724.md",
+        "sha256": "970909b9d06b3860048318291fe4205513b4f9db7ebf9b72de0a78b874135456",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/2wiki_dev_8782.md",
+        "sha256": "294853d9071123ec6e81bdd2a225a6f3b38d1d70b2157f024f8a982f5c992fbb",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/2wiki_dev_8838.md",
+        "sha256": "1c973b947281ba1aa72ba3d3ed188c061a573985df664075ce8236f72572ef9a",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/2wiki_dev_9412.md",
+        "sha256": "ab2aea1078e1e4fe8b9d9e0c3b8d6ae4ffbe156033873f2581e2c13ee4098b6f",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/2wiki_dev_962.md",
+        "sha256": "e98621a47b2fd788a5cf43f938c6bd734248e60f6a0a10b77a0a3fb8c5529a00",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/HotpotQA_dev_1399.md",
+        "sha256": "63cac8ae89321bf0e00a52314ee5eb5583eebe2c786ea705b54db0d83664d763",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/HotpotQA_dev_1941.md",
+        "sha256": "cac0d42fd92ea6d3e9acc8b48f3883647f605bab266daa4ee844ba00babf1043",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/HotpotQA_dev_2086.md",
+        "sha256": "9effe73fff9b33da5fedd605b135fe2559719875ae677c698b81dce0085b5db7",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/HotpotQA_dev_3100.md",
+        "sha256": "4f7247a24e1cf7dc9681a052c9f138fcf1eb33d78e8645e6524477def89f9251",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/HotpotQA_dev_396.md",
+        "sha256": "4cbf1e11486d5fe70861439ab76e546ca62e08405e0a19160fa331a0bdf51c35",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/HotpotQA_dev_4389.md",
+        "sha256": "3bac64d1f0d6eb5d51f9d111ec4fd98ce0bb7b8c711a640d701da7e643c94763",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/HotpotQA_dev_6112.md",
+        "sha256": "37b015b817b576c3e8e1b556b575cd0179ecd2f2ec0360dc256e0e015832b6db",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/HotpotQA_dev_6830.md",
+        "sha256": "de149a321a9e7434c1461239c5d5b61f380af367558fe499349596ad55372a99",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/HotpotQA_dev_7100.md",
+        "sha256": "4cdbe7b5d03d640d68778cd5bcb684893812a2419475e78fc5ddf29ad41ef61e",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/StrategyQA_train_1103.md",
+        "sha256": "b6bef8005eb762a9853faa4be60355e6cce7c7a0d91a89a71dfdac9ca53241ec",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/StrategyQA_train_1146.md",
+        "sha256": "5ee8a8595e596edb81e5516b0c47145e59cf184d1334374ce5c6ca0ee8739040",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/StrategyQA_train_1200.md",
+        "sha256": "178de5ccf3895fc3489611a74960478c4d608df2488ac30046687baec1c7f567",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/StrategyQA_train_1364.md",
+        "sha256": "f4e9f3641af654fcdd74ac7412903e39517d0a39bb33f87b835ad3aecdae12de",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/StrategyQA_train_1413.md",
+        "sha256": "d51a8f7845df9e6c9e4b4ce45e1cc6a6417b8778eb748d7f8681f5305f96d52e",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/StrategyQA_train_1491.md",
+        "sha256": "a04aedc142d810f4a90c655f260ce8090df027c32086cd5c6c8182c4fa470dfa",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/StrategyQA_train_1595.md",
+        "sha256": "21730c17814cf397cf5036586990a193ef5ad82300dea5d08ec0813c2cab6ee3",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/StrategyQA_train_1828.md",
+        "sha256": "d095dc6609e3ee4e701b2538d683bd8e642e600a9c9026f18f2e8691877684d4",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/StrategyQA_train_1952.md",
+        "sha256": "d2f806a10aabbddb305f4512a0c08b05d3f2fb9f6f87f68e6a6bd2ddf4956621",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/StrategyQA_train_2055.md",
+        "sha256": "40dfef21c3a0782087dcdab445f0019dc97dd06f41cbd606cda97791406d009d",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/StrategyQA_train_2203.md",
+        "sha256": "ce91702913c363b82721bc4822161f9db6bb72e0f80734669528025c117be00e",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/StrategyQA_train_2221.md",
+        "sha256": "32d7793de77ef03bb2fb33df6141d5634c39040c29fc2ed4fb63216657abf17d",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/StrategyQA_train_500.md",
+        "sha256": "38364d89f31874cf1d8cb6c5749431f4f5014fb0a295d0a341ba7c17bcdf3cff",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/TriviaQA_dev_1167.md",
+        "sha256": "677dd66ad6571770213cc8d92790f0c3df27c94fcdb4f646266a3cd0757f80ee",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/TriviaQA_dev_1380.md",
+        "sha256": "e7765e43a1d98e5cd3a93865e91590a08a9224eaab838ff008033f409bf17936",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/TriviaQA_dev_1798.md",
+        "sha256": "d3f89ab8b8d843a9b5b92b9402d7b39e64ba48f06630bf54fe188a960c8a20f3",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/TriviaQA_dev_1950.md",
+        "sha256": "806694852cc1ebbc7cc0885e2ebda1952f6410677ef0c6a697a93ba5cade5c8d",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/TriviaQA_dev_288.md",
+        "sha256": "0161447552388154057df0612617a0bd002d3a8ea864279c851a4db128b00d0e",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/TriviaQA_dev_3498.md",
+        "sha256": "df20f57ec104d755b2c698504322f654859951d54594c5871a316813a72a8247",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/TriviaQA_dev_3629.md",
+        "sha256": "594efc0396373674ddb43666f21ae8cef0a57573a2a3ebb9169ddd77e5d987ff",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/TriviaQA_dev_4756.md",
+        "sha256": "d93817bd0aef9b78e2ac55d3b001f1a9e5f83a62897756bae17010d5082384f7",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/TriviaQA_dev_5688.md",
+        "sha256": "9a4ca9eb2b721a1b4c387d45ec5cf3677d8702e4154ea21de0d3c1e4228eef8f",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/TriviaQA_dev_6771.md",
+        "sha256": "e44a436486e0c51ea7fd6eaae76cb6131b19436c3338c78f4cc7a1075247c81c",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/cases/TriviaQA_dev_8713.md",
+        "sha256": "f441384b4189e8950bb2960d4df48b215c841f168bf16caef2997809cf0270c5",
+        "counts": {
+          "question_occurrences": 1
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/coverage_manifest.json",
+        "sha256": "3202680ef87715ac44e6b5a2962c4dcb32d751d714e56fc5664c179d8e20449a",
+        "counts": {}
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/coverage_summary.json",
+        "sha256": "47a865c9e5203f14c26ad0795897eab6a912baf642f4c331e2a97770c898da5f",
+        "counts": {}
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/coverage_validation.json",
+        "sha256": "dac88c80c45357d166f944d792738068e9d43e9c052e42aa14eba277536d3bf7",
+        "counts": {}
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/input_record_sha256.json",
+        "sha256": "7c21a6c8f08ad1a2ed9eca10677b745344da35e24a02d40befa39d1ae5276db0",
+        "counts": {}
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/relation_coverage_review.json",
+        "sha256": "f3b4e2d47e9b87c08525c420a0654a1274856d23e68b0d179f5d4042b54b81f0",
+        "counts": {
+          "id_occurrences": 51,
+          "question_occurrences": 51
+        }
+      },
+      {
+        "path": "research/20261028/relation_coverage_audit/required_followups.json",
+        "sha256": "26fddf3b8ab0a5a0e27c29561454e6b5b02eafe894ac2cff89242944d8eab32a",
+        "counts": {
+          "id_occurrences": 51,
+          "question_occurrences": 51
+        }
+      },
+      {
+        "path": "tests/test_coverage_budget_drag.py",
+        "sha256": "d92d8919959b00364409926f718f4850e33d9266097afe9492ed7d61400b4487",
+        "counts": {
+          "question_occurrences": 3
+        },
+        "parse": "AST static question literals only"
+      },
+      {
+        "path": "tests/test_matched_e2e_pipeline.py",
+        "sha256": "2626c25bc9bdbacd40d05a3079d6f30db213a860a2157851e878ec16f6685076",
+        "counts": {
+          "question_occurrences": 6
+        },
+        "parse": "AST static question literals only"
+      },
+      {
+        "path": "tests/test_merged_coverage_drag.py",
+        "sha256": "fef3180de17166075769ca0f1129c71fd59ee4156b45446aab90f1eae6c2e4f5",
+        "counts": {
+          "question_occurrences": 10
+        },
+        "parse": "AST static question literals only"
+      }
+    ],
+    "unique_prior_normalized_questions": 1605,
+    "excluded_ids_by_dataset": {
+      "StrategyQA": 601,
+      "HotpotQA": 600,
+      "TriviaQA": 201,
+      "2wiki": 200
+    },
+    "normalization": "Unicode NFKC, casefold, non-word punctuation replaced with spaces, whitespace collapsed; no answer/difficulty filtering.",
+    "near_verbatim": "Token-set Jaccard>=0.90 AND difflib.SequenceMatcher(autojunk=False) character ratio>=0.92, including previously accepted TEST questions. Prior normalized questions sorted and inverted token candidates sorted for deterministic first matching exclusion.",
+    "rules_and_counts": {
+      "StrategyQA": {
+        "historical_id_excluded": 601,
+        "eligible_after_id_and_exact_filter": 1689,
+        "random_permutation_prefix_examined": 200,
+        "selected": 200
+      },
+      "HotpotQA": {
+        "historical_id_excluded": 600,
+        "eligible_after_id_and_exact_filter": 6805,
+        "random_permutation_prefix_examined": 200,
+        "selected": 200
+      },
+      "TriviaQA": {
+        "historical_id_excluded": 201,
+        "source_exact_duplicate_question_excluded": 3,
+        "eligible_after_id_and_exact_filter": 8633,
+        "random_permutation_prefix_examined": 200,
+        "selected": 200
+      },
+      "2wiki": {
+        "historical_id_excluded": 200,
+        "eligible_after_id_and_exact_filter": 12376,
+        "random_permutation_prefix_examined": 200,
+        "selected": 200
+      }
+    },
+    "excluded_candidate_count": 0,
+    "limitations": [
+      "Near-verbatim filtering is a conservative identifiable-paraphrase screen, not exhaustive semantic equivalence detection. No embedding/LLM is used.",
+      "Only recorded project research JSON/JSONL/question-marked Markdown, explicit script/test question literals and known frozen/audited IDs can be identified; unrecorded outside-chat/manual exposure cannot be exhaustively reconstructed.",
+      "Support annotations/answers are stored separately for offline evaluation/audit; neither is present in online question rows."
+    ]
+  },
+  "assertions": {
+    "exact_counts": true,
+    "FORMAT_PILOT_disjoint": true,
+    "FORMAT8_subset_FORMAT20": true,
+    "TEST_excludes_all_known_prior_ids_and_questions": true,
+    "TEST_excludes_all_known_reviewed51": true,
+    "TEST_unique_normalized_questions": true,
+    "ABL_subset_TEST_and_AUDIT_subset_ABL": true,
+    "online_rows_contain_no_gold_or_support": true,
+    "offline_labels_permissions": "0600; directory0700",
+    "DEV400_membership_and_order_unchanged": true
+  },
+  "script_sha256": "543a00e1b8d0db29e60fe9e75ba0818e95fff3697b916379247e329792f647e5"
+}

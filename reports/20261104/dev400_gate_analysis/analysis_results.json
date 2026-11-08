@@ -1,0 +1,370 @@
+{
+  "report_date_beijing": "2026-11-04",
+  "pair_count": 400,
+  "paired_rows": 400,
+  "divergence_rows": 400,
+  "audit_rows": 30,
+  "new_comparison_scope": "Exploratory separate family3; previous family6 file and values unchanged",
+  "statistics": {
+    "n_pairs": 400,
+    "datasets": {
+      "StrategyQA": {
+        "n": 100,
+        "gained_correct": 1,
+        "lost_correct": 2,
+        "delta_em": -0.01,
+        "delta_f1": -0.01,
+        "token_ratio": 1.5130325512321743
+      },
+      "HotpotQA": {
+        "n": 100,
+        "gained_correct": 13,
+        "lost_correct": 3,
+        "delta_em": 0.1,
+        "delta_f1": 0.08906235986235987,
+        "token_ratio": 1.1413936024088436
+      },
+      "TriviaQA": {
+        "n": 100,
+        "gained_correct": 2,
+        "lost_correct": 2,
+        "delta_em": 0.0,
+        "delta_f1": 0.01464002664002664,
+        "token_ratio": 1.0245378038680761
+      },
+      "2wiki": {
+        "n": 100,
+        "gained_correct": 8,
+        "lost_correct": 3,
+        "delta_em": 0.05,
+        "delta_f1": 0.030828365767557934,
+        "token_ratio": 1.3928564679477209
+      }
+    },
+    "delta_macro_em": 0.035,
+    "delta_macro_f1": 0.031132688067486113,
+    "total_token_ratio": 1.2664766793682347,
+    "ci95_unadjusted_stratified_bootstrap": {
+      "em_delta": [
+        0.0075,
+        0.0625
+      ],
+      "f1_delta": [
+        0.009619011888125617,
+        0.05290776870099919
+      ],
+      "token_ratio": [
+        1.235699093917694,
+        1.2979950306214627
+      ]
+    },
+    "p_one_sided_unadjusted": {
+      "em": 0.012153255054727197,
+      "f1": 0.0020997900209979003,
+      "tokens": 1.0
+    },
+    "p_holm_family3": {
+      "f1": 0.006299370062993701,
+      "em": 0.024306510109454393,
+      "tokens": 1
+    },
+    "point_target_em_f1_up_token_ratio_at_most_point80": false,
+    "all_three_direction_tests_holm_below_point05": false,
+    "statistical_seed": 20261030,
+    "iterations": 10000,
+    "scope": "NEW exploratory NoGate minus NoRet comparison. Separate family3 only; the prior six-test family remains unchanged. Intervals are unadjusted paired stratified bootstrap 95% intervals."
+  },
+  "previous_family6": {
+    "DRAG-NoRetDebate|f1": 0.0161983801619838,
+    "DRAG-NoRetDebate|em": 0.0161983801619838,
+    "Relation-D-NoGate|em": 0.5,
+    "Relation-D-NoGate|f1": 1,
+    "DRAG-NoRetDebate|tokens": 1,
+    "Relation-D-NoGate|tokens": 1
+  },
+  "previous_results_sha256": "c7f2a03468a5f1acfc4c8dd9b5e47977814f101159ecb3034c765d14259c1f2c",
+  "census": {
+    "gate_census_counts": {
+      "gate_branches": 100,
+      "root_veto": 99,
+      "root_regroup": 1,
+      "root_failed_relation_also_in_known_support": 65,
+      "cases_with_later_retrieval": 34,
+      "cases_with_later_pool_reselection": 63,
+      "cases_with_same_final_order": 78,
+      "cases_cost_up_same_final_order": 70,
+      "cases_with_no_new_final_text": 86,
+      "cases_with_any_regroup": 1,
+      "root_known_gap_followed_by_pool_reselection": 60
+    },
+    "first_failure_reason_occurrences_multilabel": {
+      "object_not_in_mapped_source": 49,
+      "subject_not_in_mapped_source": 42,
+      "unbound_variable": 56,
+      "binding_source_not_retained": 4,
+      "relation_not_supported": 2,
+      "birth_attribute_not_in_scoped_source": 6
+    },
+    "failed_known_support_examples": [
+      {
+        "dataset": "StrategyQA",
+        "id": "train_1230",
+        "control": 2,
+        "gap": "r3",
+        "known_entry": {
+          "ids": [
+            15
+          ],
+          "bindings": {
+            "?i": "poor immigrants, including Moroccans and Romanian Romas",
+            "?x": "far right xenophobic movement"
+          }
+        }
+      },
+      {
+        "dataset": "StrategyQA",
+        "id": "train_1364",
+        "control": 1,
+        "gap": "r1",
+        "known_entry": {
+          "ids": [
+            13
+          ],
+          "bindings": {
+            "?m": "mother-of-pearl"
+          }
+        }
+      },
+      {
+        "dataset": "StrategyQA",
+        "id": "train_1416",
+        "control": 2,
+        "gap": "r2",
+        "known_entry": {
+          "ids": [
+            7,
+            22
+          ],
+          "bindings": {
+            "?t": "cable and satellite television network",
+            "?s": "satellite"
+          }
+        }
+      },
+      {
+        "dataset": "StrategyQA",
+        "id": "train_1418",
+        "control": 1,
+        "gap": "r1",
+        "known_entry": {
+          "ids": [
+            4
+          ],
+          "bindings": {
+            "?g": "heavy metal"
+          }
+        }
+      },
+      {
+        "dataset": "StrategyQA",
+        "id": "train_1595",
+        "control": 2,
+        "gap": "r2",
+        "known_entry": {
+          "ids": [
+            14,
+            16,
+            18
+          ],
+          "bindings": {
+            "?w": "Watchmaker",
+            "?d": "Apple Watch"
+          }
+        }
+      },
+      {
+        "dataset": "StrategyQA",
+        "id": "train_1795",
+        "control": 2,
+        "gap": "r1",
+        "known_entry": {
+          "ids": [
+            4
+          ],
+          "bindings": {
+            "?o": "driver and one or more passengers"
+          }
+        }
+      },
+      {
+        "dataset": "StrategyQA",
+        "id": "train_317",
+        "control": 1,
+        "gap": "r1",
+        "known_entry": {
+          "ids": [
+            10
+          ],
+          "bindings": {
+            "?m": "Raw meat",
+            "?p": "Vibrio gastroenteritis"
+          }
+        }
+      },
+      {
+        "dataset": "StrategyQA",
+        "id": "train_691",
+        "control": 1,
+        "gap": "r1",
+        "known_entry": {
+          "ids": [
+            10
+          ],
+          "bindings": {
+            "?team": "Rock Cats"
+          }
+        }
+      }
+    ],
+    "cost_control_delta_sum": 289620,
+    "cost_answer_delta_sum": 2614,
+    "total_delta": 292234,
+    "new_model_requests": 0,
+    "first_failure_reason_case_counts_multilabel": {
+      "object_not_in_mapped_source": 39,
+      "subject_not_in_mapped_source": 37,
+      "unbound_variable": 38,
+      "binding_source_not_retained": 2,
+      "relation_not_supported": 1,
+      "birth_attribute_not_in_scoped_source": 4
+    },
+    "raw_regroup_success_events": 3,
+    "raw_regroup_success_questions": 2,
+    "controller_calls_D": 1049,
+    "controller_calls_NoGate": 874,
+    "retrieval_calls_D": 901,
+    "retrieval_calls_NoGate": 854
+  },
+  "audit_category_counts": {
+    "干预造成损害": 1,
+    "错误否决": 16,
+    "正确否决但未修复": 9,
+    "有效修复": 3,
+    "待定/四分类不适用": 1
+  },
+  "audit_category_counts_by_sampling_method": {
+    "all_EM_or_F1_changed": {
+      "干预造成损害": 1,
+      "正确否决但未修复": 2,
+      "错误否决": 1,
+      "有效修复": 1
+    },
+    "fixed_random_unchanged_EM_F1_cost_increased": {
+      "错误否决": 15,
+      "正确否决但未修复": 7,
+      "有效修复": 2,
+      "待定/四分类不适用": 1
+    }
+  },
+  "human_review_status": "All 30 are AI single-assistant unblinded first reviews; no human confirmation is claimed",
+  "source_config": {
+    "backend": "deepseek-official-chat-completions",
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-flash",
+    "model_revision": "hosted alias; record response.model/system_fingerprint",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "model_seed": null,
+    "answer_output_limit": 256,
+    "controller_output_limits": [
+      256,
+      512
+    ],
+    "common_input_limit": 4096,
+    "controller_input_limit": 3800,
+    "formatter": {
+      "version": "deepseek-messages-head-tail-v1",
+      "official_tokenizer_hashes": {
+        "tokenizer.json": "89085f12ef79460ac5f66d1119325ddfc694b4ab209d80bbd81d35f081dc9614",
+        "tokenizer_config.json": "841f8cf146e3f0ad1082594a31f68ecf7608c20467ef355081333d85bbaeb1cb"
+      },
+      "extra_token_margin": {
+        "fixed": 64,
+        "per_message": 8
+      },
+      "provider_chat_framing": "official offline estimator; not guaranteed identical to serving framing",
+      "truncation": "largest message content head/tail; roles and message order preserved; no controller truncation"
+    },
+    "tokenizer_hashes": {
+      "tokenizer.json": "89085f12ef79460ac5f66d1119325ddfc694b4ab209d80bbd81d35f081dc9614",
+      "tokenizer_config.json": "841f8cf146e3f0ad1082594a31f68ecf7608c20467ef355081333d85bbaeb1cb"
+    },
+    "retrieval": {
+      "kind": "exact-e5-wiki18",
+      "assets": {
+        "wiki_corpus/e5_flat_inner.index": "0dde52471410288c550f96f748f8a0262f9b3e53e8a2ef93ba3f9ecdb839a8bf",
+        "wiki_corpus/wiki18_100w.jsonl": "43d7d3f58d01d711d95b00b70584211eea639fa46802905a4b7e11cf0617752d",
+        "models/e5-base-v2/.gitattributes": "db7c0371f46f0840b8f25794c1e3321c9b5820a8cb6ba9694a46fc64b8fae5a6",
+        "models/e5-base-v2/1_Pooling/config.json": "f586ab6c734af7b8d14d898bfa7faa886f23b46f86dd1730514309893af13d75",
+        "models/e5-base-v2/README.md": "127d92b493963c5e7f74fcad5190546e19e404e5ff5b5c0c606dbcda57ca530e",
+        "models/e5-base-v2/config.json": "01cc39aa39538a8179aa131c8a16adc03b506c92009f091502e4eb0c702f5f78",
+        "models/e5-base-v2/model.safetensors": "d0d559c47d5f71b1d280b13b62a2657f3e3bc70c0786f9ab91a36545e6a8f693",
+        "models/e5-base-v2/modules.json": "c6e29747481e8b5dd2b58401966aeac910de39092f90cda9a704b1545f902b04",
+        "models/e5-base-v2/sentence_bert_config.json": "948201d8329907aae938fa62f9ceeed53f5694dacc2b87b9f3b78b37ee986529",
+        "models/e5-base-v2/special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+        "models/e5-base-v2/tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+        "models/e5-base-v2/tokenizer_config.json": "ae83fa6ca0333117ff12606020af925d648667ef70d92ff7f27d781ba0ca4544",
+        "models/e5-base-v2/vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "encoder_max_sequence": 128,
+      "normalize_embeddings": true,
+      "query_prefix": "query: ",
+      "faiss_threads": 8
+    },
+    "local_generation_cache": "DeepSeek only; no Llama generation reuse",
+    "legacy_retrieval_cache_only": true,
+    "sdk_max_retries": 0,
+    "max_concurrent_http_requests": 8,
+    "openai_sdk_version": "1.59.8",
+    "attempt_policy": "one HTTP attempt; terminal-error latch blocks queued sends; no semantic retry",
+    "unknown_cost": "explicit error/None, known usage subtotal counted separately",
+    "run_namespace": "deepseek_full_v1_20261102"
+  },
+  "method_source_sha256": {
+    "model/relation_mapped_drag.py": "5f712be2482f93556ff6a67f02c1ac4ab8005fcd8a0b52c495e5d5ef3d2e8c6a",
+    "model/merged_coverage_drag.py": "e862e4dbe672027e1ff7406b1e3f95236de96d9708be0cd7afec418081f86694",
+    "model/coverage_budget_drag.py": "e296ee134faac834555b9176b48e3c74a900408aa20757f0635a04c69e702b70",
+    "model/gap_controlled_drag.py": "ca4ddd490508e6015bc427ffe102ae3ca6677879f61158156e579eba83d4ad1e",
+    "model/retrieval_reranking.py": "32e06f1fd2cc7944f44e6c52711afec5c0b5f933ae5778a81c86598bb4cce2bf",
+    "model/s2g_drag.py": "db9b70988beb13a845ef0f98a1af9d11d47e614feb33cb0e4df32e55e5637b44",
+    "model/drag.py": "75cb4a2a5893a8f03faf884560ac3aba787a371025436d05a53badb62011a550",
+    "model/response_control.py": "4e03e58cbc322e9f9766088d546420db86457e3c4695d95821034109ab315aa2",
+    "scripts/relation_validation_runtime.py": "ded2c564dababf4fe65def900210fa4772f6be274e2f0bef7fc052bff150c288",
+    "scripts/relation_llama_runtime.py": "3f229483f95d8287a5acf2fadb5b91e6697519354e76f2ce7b975501974ab948",
+    "scripts/run_relation_validation.py": "37e330116c3c160e164ae6a47af256b65db9bd3f32a36c2b0b08138c57dd5079",
+    "scripts/run_matched_end_to_end.py": "ed393e77b948b212e33a01845aa82ac73a740353d2f5caa0e231e692781ace02",
+    "scripts/matched_e2e_runtime.py": "44cd407361bfded668a56bf25dfa5fa184476f848fd3cdeee6e21ce7d6fabfb8",
+    "scripts/evaluate_relation_validation.py": "aa9a84eeacd8175b6503d21b1a5e11ba07ce9585a76f39781f41a8d36e0e9795",
+    "scripts/analyze_relation_validation.py": "b3f87b03f992b88dd33efebe147240874d5e9614ba4bf2cd5abe8efd5efc01cf",
+    "scripts/run_cached_response_ablation.py": "e20a5452c3ba9e12c0b7fb99a71afe723acced6ac90ec8eb4ef497ee6c97e88b",
+    "research/20261026/retrieval_stages/source_stage_D_schema_fixed/research/20261016/matched_e2e/original_drag.py": "7cb46d008bd440f858c09df9e5fa7cc33817960dc47552295e2aa885f5ef74be",
+    "research/20261101/relation_guided_resume/controller_schema.json": "d38be4a47a489b785a4f52936642e4b3495a566e4882fbb535763f5f87cc3b0b",
+    "research/20261101/relation_guided_resume/protocol_guided_resume_amendment.md": "834522cb35c1bbe6903e05ee78e82f2c495f200e6f9e5840f5b179f30964d6ce",
+    "scripts/deepseek_relation_runtime.py": "85cae4745bfe90f4bfe2af73f16fff92f511c8e42c65916c8e511969779d2736",
+    "scripts/run_deepseek_relation_comparison.py": "53141d1564a1113d4d82ea602de51bcdc7d119d18c5dd51a75672b24ba4dc978",
+    "scripts/run_deepseek_full_validation.py": "4fd9b189120cfcb37c96815eccd6c228d51b95a9b18167b3004c0daa8321200b",
+    "research/20261102/deepseek_full_validation/full_validation_contract.md": "b108c7892f2e503246d15996035eb0e74b6801bddbbbe8afcd97142c1395e855",
+    "research/20261102/deepseek_full_validation/cost_plan.json": "cb3b5406957b6a27d5e212b02e90076768dfde7e4ed7bb5da16a3ae7d5fe1afc",
+    "research/20261102/deepseek_full_validation/complete_paired_statistics.py": "fa9acb450899d4656d181c83622c0445ba9a5ad1524dfc69e12f2749bdcc4e37"
+  },
+  "original_analysis_work_directory": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261103/dev400_gate_analysis",
+  "reference_run_id": "deepseek_full_v1_dev400",
+  "supplemental_canonical_run_id": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400",
+  "audit_selection_sha256": "acf778a0b4111222062901ac2768bd4f47966695647d3c2105269c4941c5393a",
+  "new_model_calls": 0,
+  "new_retrieval_calls": 0,
+  "new_API_fee_CNY": 0,
+  "local_analysis_compute_unpriced": true
+}

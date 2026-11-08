@@ -1,0 +1,11 @@
+{
+  "date_Beijing": "2026-11-05",
+  "supersedes": "unlaunched31108x3 full DeepSeek proposal",
+  "user_steering": [
+    "这个实验还是切换部署的llama模型跑吧",
+    "也不要全量跑，每个数据集抽样500条，先一到两个数据集"
+  ],
+  "actual_scope": "HotpotQA500 and2wiki500,3 frozen methods,9answers",
+  "DeepSeek_budget_question": "obsolete; no API experiment started",
+  "API_calls_before_launch": 0
+}

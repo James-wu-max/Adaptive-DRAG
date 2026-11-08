@@ -1,0 +1,44 @@
+{
+  "scope": "Estimated physical generation fees using provider usage/cache partition and fetched public CNY prices. Account invoice authoritative. No hosted Search/Fetch calls.",
+  "stages": {
+    "deepseek_v1_format512": {
+      "physical_calls": 50,
+      "physical_tokens": 82098,
+      "logical_tokens": 90305,
+      "estimated_CNY": 0.07865024000000001
+    },
+    "deepseek_v1_format8": {
+      "physical_calls": 187,
+      "physical_tokens": 175446,
+      "logical_tokens": 208660,
+      "estimated_CNY": 0.1255260599999999
+    },
+    "deepseek_v1_pilot80": {
+      "physical_calls": 2066,
+      "physical_tokens": 2146868,
+      "logical_tokens": 2187634,
+      "estimated_CNY": 1.6040051
+    }
+  },
+  "health_checks": {
+    "physical_calls": 2,
+    "physical_tokens": 62,
+    "estimated_CNY": 7.999999999999999e-05
+  },
+  "physical_calls_including_health": 2305,
+  "physical_tokens_including_health": 2404474,
+  "logical_method_tokens_all_stages": 2486599,
+  "provider_token_parts": {
+    "prompt_tokens": 2228453,
+    "completion_tokens": 176021,
+    "input_provider_cache_hit": 1147220,
+    "input_provider_cache_miss": 1081233
+  },
+  "estimated_actual_schedule_CNY": 1.8082613999999968,
+  "same_usage_peak_rate_CNY": 3.6165227999999936,
+  "missing_provider_cache_partition_calls": 0,
+  "provider_created_local_dates": {
+    "2026-11-01": 2305
+  },
+  "model_seed": null
+}

@@ -1,0 +1,18 @@
+{
+  "created_at_utc": "2026-11-01T11:44:17.834789+00:00",
+  "selection": "10 distinct gate-trigger questions by preregistered question hash; plus2 explicitly outcome-selected NoGate-correct/gate-wrong cases. Same-session unblinded diagnostic, not AUDIT100.",
+  "requirements": {
+    "HotpotQA/dev_6051": "同一音乐厅在伦敦South Kensington北缘的位置关系，以及相关音乐会歌曲选自该厅多场演出的关系；不凭hall单词或别的场馆替代。",
+    "TriviaQA/dev_251": "两艘探测器名称、1977发射时间及整个计划对木土天海四星的图像任务；允许两探测器合计覆盖四星，不要求每艘都到四星。",
+    "StrategyQA/train_500": "泻药的通常治疗目的、与腹泻/排便症状的关系，区分药物作用与使用者享受腹泻的主观动机；不把全部人的意图当直接可证事实。",
+    "2wiki/dev_962": "An Unreasonable Man和Lay the Favorite各自发行年份及片名消歧，比较谁更晚。",
+    "StrategyQA/train_2100": "Cyndi Lauper自身的饮食/健康限制、米布丁的乳制品成分、是否需替代乳；不能凭一个食品/人物名字作个体饮食判断。",
+    "HotpotQA/dev_4234": "Slim Dunlap于1987加入The Replacements的关系与当时承担的乐队角色，保持人/团/时间一致。",
+    "StrategyQA/train_1469": "纯素饮食排除乳制黄油，以及可用于吐司的纯素/植物性人造黄油替代路径；不能断言所有margarine均纯素。",
+    "2wiki/dev_9566": "I Don't Wanna Get Hurt的演唱者身份，以及同一演唱者的死亡地点；出生地不能替代。",
+    "HotpotQA/dev_6624": "Talking Heads在1980年11月以前已录制专辑的数量或可核对的发行/录制顺序，处理studio/live等计数口径。",
+    "TriviaQA/dev_6993": "同一神话人物同时为Helen的姐妹和Agamemnon的妻子；不能跨人拼接亲属关系。",
+    "2wiki/dev_12095": "Heartbreak Ridge与Un Monde Nouveau各自导演身份及两位导演出生日期，比较出生先后，不能用电影发行年份替代。",
+    "HotpotQA/dev_7222": "Kent Dairy Round Barn与邻近城市、该城市所属Montana县的地理链；允许明确的同址县证据辅助，但需城市消歧。"
+  }
+}

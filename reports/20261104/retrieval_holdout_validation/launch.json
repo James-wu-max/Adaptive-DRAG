@@ -1,0 +1,9 @@
+{
+  "created_at_utc": "2026-11-04T10:20:00.048931+00:00",
+  "queue_pid": 1245702,
+  "run_directory": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104",
+  "target_questions": 1600,
+  "target_records": 6400,
+  "launch_freeze_sha256": "3f33206ae9eda20e541b33903e14b4df03820458ea16b37a804a7490eac0529d",
+  "no_duplicate_launch": true
+}

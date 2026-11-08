@@ -1,0 +1,25 @@
+{
+  "paired_results": {
+    "rows": 400,
+    "columns": 102,
+    "all_cells_roundtrip_match": true
+  },
+  "gate_divergence": {
+    "rows": 400,
+    "columns": 57,
+    "all_cells_roundtrip_match": true
+  },
+  "gate_audit": {
+    "rows": 30,
+    "columns": 39,
+    "all_cells_roundtrip_match": true
+  },
+  "paired_macro_and_total_ratio_reconciled": true,
+  "all_400_gate_rows_including_300_no_divergence": true,
+  "fixed_audit_selection_reproduced": true,
+  "all_quoted_original_sentence_SHA256_valid": true,
+  "human_confirmed_audits": 0,
+  "AI_first_review_rows": 30,
+  "new_experimental_model_calls": 0,
+  "new_retrieval_calls": 0
+}

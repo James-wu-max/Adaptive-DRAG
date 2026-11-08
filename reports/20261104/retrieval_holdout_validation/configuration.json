@@ -1,0 +1,74 @@
+{
+  "sample_n": 1600,
+  "n_per_dataset": 400,
+  "methods": [
+    "DRAG-NoRetDebate",
+    "Relation-D-NoGate",
+    "NoRelation",
+    "DRAG-Full"
+  ],
+  "generation_namespace": "retrieval_holdout_v1_20261104",
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "thinking": {
+    "type": "disabled"
+  },
+  "seed": null,
+  "SDK_retries": 0,
+  "max_HTTP_concurrency": 8,
+  "workers": 32,
+  "all_answer_calls": 9,
+  "answer_output_tokens": 256,
+  "answer_input_tokens": 4096,
+  "relation_control_output_tokens": 512,
+  "relation_control_input_tokens": 3800,
+  "relation_evidence_sentences": 8,
+  "relation_evidence_tokens": 900,
+  "NoGate_gate_enabled": false,
+  "NoRelation_budget_mode": "independent_sentence_units_no_group_protection",
+  "NoRet_retrievals": 1,
+  "NoRet_control_calls": 0,
+  "Full_max_retrieval_debate_calls": 9,
+  "Full_max_retrievals": 4,
+  "new_cache_seeded_generation_keys": 0,
+  "static_retrieval_cache_allowed": true,
+  "resource_requirements": {
+    "GPU_free_MiB": 4096,
+    "RAM_available_GiB": 90
+  },
+  "statistics": {
+    "primary_comparisons": 5,
+    "tests": 15,
+    "sidedness": "two-sided",
+    "adjustment": "Holm family15",
+    "alpha": 0.05,
+    "bootstrap_iterations": 10000,
+    "permutation_iterations": 10000,
+    "statistical_seed": 20261030,
+    "audit_seed": 20261105,
+    "audit_bootstrap_seed": 20261106,
+    "unadjusted_CI": 0.95,
+    "quality_noninferiority_not_tested": true
+  },
+  "power_planning": {
+    "paired_discordance": 0.1,
+    "EM_difference": 0.03,
+    "power": 0.8,
+    "conservative_two_sided_alpha": 0.0033333333333333335,
+    "approx_n": 1584.9305131529388
+  },
+  "fee_forecast": {
+    "DEV_logical_tokens_extrapolation": 66972516,
+    "DEV_logical_calls_extrapolation": 75540,
+    "CNY_70_to_90percent_provider_input_hits_offpeak": [
+      29.225806488,
+      41.275830824
+    ],
+    "CNY_peak": [
+      58.451612976,
+      82.551661648
+    ],
+    "theoretical_peak_all_max_no_cache": 886.9888,
+    "not_a_bill": true
+  }
+}

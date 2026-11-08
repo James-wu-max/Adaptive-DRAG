@@ -1,0 +1,80 @@
+{"dataset": "StrategyQA", "id": "train_1469", "question": "Would toast for a vegan have margarine instead of butter?", "split": "PILOT80"}
+{"dataset": "StrategyQA", "id": "train_2176", "question": "Would a Germaphobia be able to participate in Judo?", "split": "PILOT80"}
+{"dataset": "StrategyQA", "id": "train_66", "question": "Does Ukrainian Greek Catholic Church recognize Alexander Nevsky as a saint?", "split": "PILOT80"}
+{"dataset": "StrategyQA", "id": "train_729", "question": "Did Mozart ever buy anything from Dolce & Gabbana?", "split": "PILOT80"}
+{"dataset": "StrategyQA", "id": "train_500", "question": "Do people take laxatives because they enjoy diarrhea?", "split": "PILOT80"}
+{"dataset": "StrategyQA", "id": "train_526", "question": "Do children's bicycles often have extra wheels?", "split": "PILOT80"}
+{"dataset": "StrategyQA", "id": "train_1230", "question": "Is Bern a poor choice for a xenophobic Swiss citizen to live?", "split": "PILOT80"}
+{"dataset": "StrategyQA", "id": "train_1644", "question": "Does the swastika have positive uses?", "split": "PILOT80"}
+{"dataset": "StrategyQA", "id": "train_1744", "question": "Were there greater landslides than 1980 United States presidential election?", "split": "PILOT80"}
+{"dataset": "StrategyQA", "id": "train_1252", "question": "Could Marco Rubio ride the Candymonium roller coaster at Hershey Park?", "split": "PILOT80"}
+{"dataset": "StrategyQA", "id": "train_1419", "question": "Can your psychologist say hello to you while you are out at the supermarket?", "split": "PILOT80"}
+{"dataset": "StrategyQA", "id": "train_591", "question": "Do most religious people in Quebec refer to the Quran?", "split": "PILOT80"}
+{"dataset": "StrategyQA", "id": "train_341", "question": "Did James Watson's partner in studying the double helix outlive him? ", "split": "PILOT80"}
+{"dataset": "StrategyQA", "id": "train_2221", "question": "Is Earth Day celebrated in summer?", "split": "PILOT80"}
+{"dataset": "StrategyQA", "id": "train_992", "question": "Is MIX a word and a roman numeral?", "split": "PILOT80"}
+{"dataset": "StrategyQA", "id": "train_2144", "question": "Could a student at the University of Houston see a caracal on campus?", "split": "PILOT80"}
+{"dataset": "StrategyQA", "id": "train_786", "question": "Can the Moscow Kremlin fit inside Disney Land?", "split": "PILOT80"}
+{"dataset": "StrategyQA", "id": "train_731", "question": "Would Stephen King fans be likely to own an image of a clown?", "split": "PILOT80"}
+{"dataset": "StrategyQA", "id": "train_1364", "question": "Can oysters be used in guitar manufacturing?", "split": "PILOT80"}
+{"dataset": "StrategyQA", "id": "train_2100", "question": "Would Cyndi Lauper use milk substitute in her rice pudding?", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_4400", "question": "What episode did Mona Penelope Simpson  on the animated show \"The Simpsons\"die?", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_6546", "question": "Were Guillermo Cabrera Infante and Guillaume Apollinaire of the same nationality?", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_6624", "question": "How many albums had been recorded by Talking Heads by November, 1980?", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_5634", "question": "Was the film Splash released before the film Tangled? ", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_4315", "question": "The founder of the Metroplex record label attending high school in what city?", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_496", "question": "Anthony Avent played basketball fo a High School that is located in a city approcimately 8 mi west of where?", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_5056", "question": "IN what year were both Franz Ferdinand and Sunrise Avenue formed?", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_1083", "question": "What is the current position held by the Nathan Sharansky's co-author of the book The Case for Democracy?", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_263", "question": "Which character does this protagonist, who secretly loves and marries a member of the rival house, of William Shakespeare's tragedy that has a fictional character Benvolio slay?", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_1941", "question": "What is the first name of Jack Benny Binion's father?", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_7222", "question": "Kent Dairy Round Barn is near the city in what Montana county?", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_556", "question": "Are the flowering plants Ecballium and Elatostema in the same family?", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_4625", "question": "Garth Richardson is the son of the producer who worked for which group that evolved from The Iveys?", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_6051", "question": "What concert hall is located on the northern edge or South Kensington, London, and had songs chosen from a number of concerts there?", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_4664", "question": "Who won the special election in 2014 to replace Bill Young?", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_6759", "question": "Jacques Coghen is a direct ancestor to the spouse of which Belgian Queen?", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_7344", "question": "Which retired Argentine footballer who played as a forward was a main player for Valencia CF?", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_3845", "question": "Teacher's Pet was both a movie and what?", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_4626", "question": "Who was the director behind the Cirque du Soleil show in Las Vegas that was first performed on December 25, 1993?", "split": "PILOT80"}
+{"dataset": "HotpotQA", "id": "dev_4234", "question": "What role did Slim Dunlap take when he joined the Minnesota band the Replacements in 1987?", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_5758", "question": "In which war were the battles of Blenheim and Ramillies fought?", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_6388", "question": "Within one year either way, in what year were Concorde planes retired from service?", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_6993", "question": "In Greek mythology who was the sister of Helen and wife of Agamemnon?", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_251", "question": "What was the name of two space probes launched in 1977 which sent back remarkable pictures of Jupiter, Saturn, Uranus and Neptune?", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_495", "question": "Who starred in the films: The Gold Rush, City Lights & Modern Times?", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_3498", "question": "All or part of Eritrea, Somaliland, Tientsin, Libya, the Dodecanese Islands, Ethiopia and Albania were ruled by what country in 1942?", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_1798", "question": "Who was born Amy Lyon near Neston in Cheshire, in May 1765?", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_5161", "question": "Who took over from Gordon Burns on BBC TV's North West Tonight?", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_640", "question": "What was the title of the 1967 black comedy war film starring Michael Crawford and John Lennon?", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_7037", "question": "What was the most used first name of the composer Delibes (1836-1891)?", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_4365", "question": "What city marked the easternmost point of Napoleon's conquests?", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_8274", "question": "Premiered in 1965, what is the title of the Beatles second film?", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_4622", "question": "In Australia what is nicknamed the Coathanger?", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_6771", "question": "\"Which peak has a name derived from the Greek meaning \"\"I burn\"\"?\"", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_4209", "question": "What famous guitar player called himself a voodoo child?", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_3629", "question": "What is the next in this series: 2000, Me, XP, Vista ...", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_4333", "question": "What is the biggest retailer in the U.K.?", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_3713", "question": "Prithvi Narayan, Jung Bahadur Rana, King Mahendra, King Birendra, and King Gyanendra were all political leaders of which country?", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_6929", "question": "Politics. Who was the Russian President after Yuri Andropov and before Mikhail Gorbachev?", "split": "PILOT80"}
+{"dataset": "TriviaQA", "id": "dev_6690", "question": "Which motor company owns the truck maker, 'Scania '?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_958", "question": "Where was the director of film Meet Me On Broadway born?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_11700", "question": "Who is the paternal grandfather of Sigismund I, Prince Of Anhalt-Dessau?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_4971", "question": "Who is the child of Mutnofret?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_6093", "question": "Which film has the director born earlier, Local Hero (Film) or Sex-Business: Made In Pasing?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_8320", "question": "Which film has the director died earlier, The Heiress At Coffee Dan'S or The Heart Of The Matter (Film)?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_21", "question": "What nationality is the director of film World And Time Enough?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_8782", "question": "Are both directors of films Pavam Pavam Rajakumaran and Loafer (2011 Film) from the same country?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_10878", "question": "Which film whose director was born first, Sechs Schwedinnen Im Pensionat or The Hawks And The Sparrows?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_9566", "question": "Where did the performer of song I Don'T Wanna Get Hurt die?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_4793", "question": "Who is Hermann Otto I Of Limburg-Styrum's paternal grandfather?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_9522", "question": "Where does Thaddeus P. Mott's father work at?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_12095", "question": "Which film has the director who was born earlier, Heartbreak Ridge or Un Monde Nouveau?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_6819", "question": "Where was the place of death of Murad Bakhsh's mother?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_10622", "question": "Who was born first, Louis Béroud or Gideon Reynolds?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_962", "question": "Which film was released more recently, An Unreasonable Man or Lay The Favorite?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_982", "question": "Who is the mother-in-law of Ada Of Scotland?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_8724", "question": "Who is the mother of the composer of film Charlie Chaplin 2?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_1263", "question": "Are both universities, African Institute For Future Studies and University Of Kisangani, located in the same country?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_9209", "question": "Which film was released more recently, The Amazing Colossal Man or Palkon Ki Chhaon Mein?", "split": "PILOT80"}
+{"dataset": "2wiki", "id": "dev_7178", "question": "Are The Romance Of Max and Venus (1929 Film) from the same country?", "split": "PILOT80"}

@@ -1,0 +1,126 @@
+{
+  "checked_at_utc": "2026-11-01T14:56:40.776710+00:00",
+  "model": "deepseek-flash",
+  "events": [
+    {
+      "key": "0bfbf0e6bc0e56b0fa7977db1f99e800aee1b497d30b196c7f12dc2f073ca4e2",
+      "base_url": "https://api.deepseek.com",
+      "request_parameters": {
+        "model": "deepseek-flash",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Reply only OK."
+          },
+          {
+            "role": "user",
+            "content": "Connection check."
+          }
+        ],
+        "temperature": 0,
+        "max_tokens": 256,
+        "stream": false,
+        "extra_body": {
+          "thinking": {
+            "type": "disabled"
+          }
+        }
+      },
+      "http_request_sent": true,
+      "model_seed": null,
+      "max_new_tokens": 256,
+      "attempt": 1,
+      "status": "completed",
+      "usage_status": "known",
+      "provider_usage": {
+        "completion_tokens": 1,
+        "prompt_tokens": 12,
+        "total_tokens": 13,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 12
+      },
+      "prompt_tokens": 12,
+      "completion_tokens": 1,
+      "total_tokens": 13,
+      "provider_model": "deepseek-flash",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "provider_request_id": "9fcb8cd0-7a41-409e-84d2-7521e4359ae4",
+      "provider_created": 1793545000,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 12,
+      "output": "OK",
+      "finish_reason": "stop",
+      "latency_seconds": 0.6863202600507066,
+      "local_cache_hit": false
+    },
+    {
+      "key": "6bb9af6a157079b8e639f0964346b984c8a5168faba7c2bbc7ff35b87d233805",
+      "base_url": "https://api.deepseek.com",
+      "request_parameters": {
+        "model": "deepseek-flash",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Return a JSON object with key ok and value true. JSON only."
+          },
+          {
+            "role": "user",
+            "content": "Connection check."
+          }
+        ],
+        "temperature": 0,
+        "max_tokens": 256,
+        "stream": false,
+        "extra_body": {
+          "thinking": {
+            "type": "disabled"
+          }
+        },
+        "response_format": {
+          "type": "json_object"
+        }
+      },
+      "http_request_sent": true,
+      "model_seed": null,
+      "max_new_tokens": 256,
+      "attempt": 1,
+      "status": "completed",
+      "usage_status": "known",
+      "provider_usage": {
+        "completion_tokens": 5,
+        "prompt_tokens": 44,
+        "total_tokens": 49,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 44
+      },
+      "prompt_tokens": 44,
+      "completion_tokens": 5,
+      "total_tokens": 49,
+      "provider_model": "deepseek-flash",
+      "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+      "provider_request_id": "f13dfad8-400a-431a-94fc-46d2f6330da3",
+      "provider_created": 1793545001,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 44,
+      "output": "{\"ok\": true}",
+      "finish_reason": "stop",
+      "latency_seconds": 0.9767451989464462,
+      "local_cache_hit": false
+    }
+  ],
+  "credential_value_logged": false,
+  "status": "passed",
+  "physical_calls": 2,
+  "physical_tokens": 62,
+  "physical_unknown_usage_calls": 0
+}

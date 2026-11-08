@@ -1,0 +1,355 @@
+{
+  "C900_sentence_duplicates": {
+    "questions": 400,
+    "sentences": 1856,
+    "duplicate_slots": 55,
+    "questions_with_duplicate_slots": 51,
+    "eight_sentence_questions": 81,
+    "eight_sentence_and_duplicate": 11,
+    "regression_questions_with_duplicates": 8
+  },
+  "D_sentence_duplicates": {
+    "questions": 400,
+    "sentences": 2075,
+    "duplicate_slots": 70,
+    "questions_with_duplicate_slots": 58,
+    "eight_sentence_questions": 97,
+    "eight_sentence_and_duplicate": 18,
+    "regression_questions_with_duplicates": 9
+  },
+  "C_D_same_initial_selected_top3": 400,
+  "C_D_same_first_retained_sentence_set": 51,
+  "same_evidence_opposed_sufficiency": [
+    {
+      "dataset": "StrategyQA",
+      "id": "train_317",
+      "Original_em": 1.0,
+      "C900_em": 1.0,
+      "D_em": 1.0
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_515",
+      "Original_em": 0.0,
+      "C900_em": 0.0,
+      "D_em": 0.0
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_992",
+      "Original_em": 1.0,
+      "C900_em": 1.0,
+      "D_em": 1.0
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_6112",
+      "Original_em": 0.0,
+      "C900_em": 1.0,
+      "D_em": 0.0
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_6973",
+      "Original_em": 0.0,
+      "C900_em": 0.0,
+      "D_em": 0.0
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_1975",
+      "Original_em": 1.0,
+      "C900_em": 1.0,
+      "D_em": 1.0
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_5404",
+      "Original_em": 1.0,
+      "C900_em": 1.0,
+      "D_em": 1.0
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_7100",
+      "Original_em": 1.0,
+      "C900_em": 0.0,
+      "D_em": 0.0
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_288",
+      "Original_em": 1.0,
+      "C900_em": 1.0,
+      "D_em": 0.0
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_61",
+      "Original_em": 0.0,
+      "C900_em": 0.0,
+      "D_em": 0.0
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_4756",
+      "Original_em": 1.0,
+      "C900_em": 1.0,
+      "D_em": 0.0
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_3884",
+      "Original_em": 0.0,
+      "C900_em": 0.0,
+      "D_em": 0.0
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_8300",
+      "Original_em": 1.0,
+      "C900_em": 1.0,
+      "D_em": 1.0
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_4418",
+      "Original_em": 1.0,
+      "C900_em": 1.0,
+      "D_em": 1.0
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_2657",
+      "Original_em": 0.0,
+      "C900_em": 0.0,
+      "D_em": 0.0
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_2674",
+      "Original_em": 0.0,
+      "C900_em": 0.0,
+      "D_em": 0.0
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_7882",
+      "Original_em": 0.0,
+      "C900_em": 0.0,
+      "D_em": 0.0
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_9851",
+      "Original_em": 0.0,
+      "C900_em": 0.0,
+      "D_em": 0.0
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_947",
+      "Original_em": 0.0,
+      "C900_em": 0.0,
+      "D_em": 0.0
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_8518",
+      "Original_em": 0.0,
+      "C900_em": 0.0,
+      "D_em": 0.0
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_11435",
+      "Original_em": 0.0,
+      "C900_em": 1.0,
+      "D_em": 1.0
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_7167",
+      "Original_em": 0.0,
+      "C900_em": 0.0,
+      "D_em": 0.0
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_1523",
+      "Original_em": 0.0,
+      "C900_em": 0.0,
+      "D_em": 0.0
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_8838",
+      "Original_em": 1.0,
+      "C900_em": 1.0,
+      "D_em": 0.0
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_115",
+      "Original_em": 1.0,
+      "C900_em": 0.0,
+      "D_em": 0.0
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_3907",
+      "Original_em": 1.0,
+      "C900_em": 0.0,
+      "D_em": 1.0
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_3600",
+      "Original_em": 0.0,
+      "C900_em": 0.0,
+      "D_em": 0.0
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_6472",
+      "Original_em": 0.0,
+      "C900_em": 0.0,
+      "D_em": 0.0
+    }
+  ],
+  "D_one_retrieval_C_more": {
+    "n": 217,
+    "C_correct_D_wrong": 29,
+    "D_correct_C_wrong": 15
+  },
+  "round_diagnostics": {
+    "Original": {
+      "0": {
+        "em": 0.515,
+        "f1": 0.5813718656343656
+      },
+      "1": {
+        "em": 0.54,
+        "f1": 0.6126933939878566
+      },
+      "2": {
+        "em": 0.5475,
+        "f1": 0.6280921845612248
+      }
+    },
+    "A": {
+      "0": {
+        "em": 0.525,
+        "f1": 0.5855348624973238
+      },
+      "1": {
+        "em": 0.5175,
+        "f1": 0.5864285590785204
+      },
+      "2": {
+        "em": 0.51,
+        "f1": 0.586486697136115
+      }
+    },
+    "B": {
+      "0": {
+        "em": 0.5425,
+        "f1": 0.6025459216709217
+      },
+      "1": {
+        "em": 0.535,
+        "f1": 0.6004685053863442
+      },
+      "2": {
+        "em": 0.5375,
+        "f1": 0.6063678619174943
+      }
+    },
+    "C900": {
+      "0": {
+        "em": 0.5675,
+        "f1": 0.628923391680622
+      },
+      "1": {
+        "em": 0.5425,
+        "f1": 0.5990927236286551
+      },
+      "2": {
+        "em": 0.555,
+        "f1": 0.6157658705389343
+      }
+    },
+    "D": {
+      "0": {
+        "em": 0.5225,
+        "f1": 0.5887177905427905
+      },
+      "1": {
+        "em": 0.535,
+        "f1": 0.6036544700849621
+      },
+      "2": {
+        "em": 0.54,
+        "f1": 0.6011942816236127
+      }
+    }
+  },
+  "type_breakdown": {
+    "StrategyQA/untyped": {
+      "n": 100,
+      "Original_correct": 75.0,
+      "C900_correct": 69.0,
+      "D_correct": 73.0,
+      "D_sufficient": 67
+    },
+    "HotpotQA/bridge": {
+      "n": 71,
+      "Original_correct": 23.0,
+      "C900_correct": 32.0,
+      "D_correct": 26.0,
+      "D_sufficient": 70
+    },
+    "HotpotQA/comparison": {
+      "n": 29,
+      "Original_correct": 18.0,
+      "C900_correct": 21.0,
+      "D_correct": 22.0,
+      "D_sufficient": 27
+    },
+    "TriviaQA/untyped": {
+      "n": 100,
+      "Original_correct": 62.0,
+      "C900_correct": 62.0,
+      "D_correct": 61.0,
+      "D_sufficient": 99
+    },
+    "2wiki/bridge_comparison": {
+      "n": 27,
+      "Original_correct": 16.0,
+      "C900_correct": 15.0,
+      "D_correct": 12.0,
+      "D_sufficient": 26
+    },
+    "2wiki/compositional": {
+      "n": 37,
+      "Original_correct": 9.0,
+      "C900_correct": 6.0,
+      "D_correct": 6.0,
+      "D_sufficient": 37
+    },
+    "2wiki/inference": {
+      "n": 15,
+      "Original_correct": 4.0,
+      "C900_correct": 4.0,
+      "D_correct": 4.0,
+      "D_sufficient": 15
+    },
+    "2wiki/comparison": {
+      "n": 21,
+      "Original_correct": 12.0,
+      "C900_correct": 13.0,
+      "D_correct": 12.0,
+      "D_sufficient": 19
+    }
+  }
+}

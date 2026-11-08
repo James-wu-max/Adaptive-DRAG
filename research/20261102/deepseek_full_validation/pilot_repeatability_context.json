@@ -1,0 +1,25 @@
+{
+  "scope": "Developmental rerun subset, not new test; fresh namespace/no generation reuse. Temperature0 hosted service not guaranteed deterministic. MainDEV/TEST outputs unchanged.",
+  "methods": {
+    "DRAG-Full": {
+      "questions": 80,
+      "old_EM": 0.6375,
+      "old_F1": 0.7175624098124098,
+      "fresh_DEV_same80_EM": 0.6,
+      "fresh_DEV_same80_F1": 0.7010334559231618,
+      "same_first_request_parameters": 80,
+      "same_first_output": 8,
+      "same_final_prediction": 67
+    },
+    "Relation-D": {
+      "questions": 80,
+      "old_EM": 0.625,
+      "old_F1": 0.7224587912087912,
+      "fresh_DEV_same80_EM": 0.6125,
+      "fresh_DEV_same80_F1": 0.7135052202699261,
+      "same_first_request_parameters": 80,
+      "same_first_output": 27,
+      "same_final_prediction": 69
+    }
+  }
+}

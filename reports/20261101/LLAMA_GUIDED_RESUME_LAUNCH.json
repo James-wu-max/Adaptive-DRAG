@@ -1,0 +1,20 @@
+{
+  "stage": "queued_guided_format",
+  "prepared_at_utc": "2026-11-01T10:54:34.574824+00:00",
+  "backend": "llama",
+  "tag": "llama_guided_v1",
+  "run_directory": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_llama_guided_validation_20261101",
+  "frozen_source": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261101/relation_guided_resume/source_llama_guided_v1",
+  "source_manifest": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261101/relation_guided_resume/source_sha256.json",
+  "amendment": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261101/relation_guided_resume/protocol_guided_resume_amendment.md",
+  "controller_output_limit": 512,
+  "guided_decoder": "vllm/outlines JSON schema, relation_controller only",
+  "CPU_checks": "51 passed; real tokenizer logits-mask preflight passed",
+  "cache_quick_check": "ok",
+  "FORMAT8_started": false,
+  "PILOT80_started": false,
+  "DEV400_started": false,
+  "TEST800_started": false,
+  "old_runs_preserved": true,
+  "queue_pid": 2710078
+}

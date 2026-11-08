@@ -1,0 +1,41 @@
+{
+  "scope": "AI-only offline review; human review explicitly deferred by user. No new model/API requests, score changes or Holm regrouping.",
+  "400_pair_engineering": {
+    "pairs": 400,
+    "engineering_fail_pairs": 0,
+    "score_changed_pairs": 40,
+    "same_request_different_output": 0,
+    "shared_request_keys": 1222,
+    "same_final_sentence_text_set_pairs": 124,
+    "prediction_changed_pairs": 56
+  },
+  "prediction_different_semantic_reviews": 56,
+  "unchanged_prediction_engineering_only": 344,
+  "classification_counts": {
+    "score_changed|内容/范围变化": 17,
+    "score_changed|表述/别名主导": 22,
+    "score_unchanged|表述/别名主导": 10,
+    "score_unchanged|内容/范围变化": 6,
+    "score_changed|问题/标签粒度歧义": 1
+  },
+  "EM_change_diagnostic_counts": {
+    "内容/范围变化|NoRelation_EM_gain": 5,
+    "内容/范围变化|NoGate_EM_gain": 9,
+    "表述/别名主导|NoGate_EM_gain": 5,
+    "表述/别名主导|NoRelation_EM_gain": 7
+  },
+  "gate_AI_recheck_count": 30,
+  "gate_AI_recheck_classifications": {
+    "干预造成损害": 1,
+    "错误否决": 16,
+    "正确否决但未修复": 9,
+    "有效修复": 3,
+    "非否决重组/四分类不适用": 1
+  },
+  "human_confirmed_count": 0,
+  "human_stage": "deferred_by_user_not_a_delivery_blocker",
+  "reviewer_type": "single AI assistant, non-blind, not independent replication",
+  "source_dossier_sha256": "f2b9d25a4c23c912460fde6cfa02e4c85344a3006f50086cfbe88143f7170752",
+  "source_previous_annotations_sha256": "d9be6e38629ffa6b873415874fbb7c926b1a1b2cf26de8a584015eb2ef19015b",
+  "reviewed_at_utc": "2026-11-04T07:21:21.774876+00:00"
+}

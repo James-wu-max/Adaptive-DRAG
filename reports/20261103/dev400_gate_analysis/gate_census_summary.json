@@ -1,0 +1,148 @@
+{
+  "gate_census_counts": {
+    "gate_branches": 100,
+    "root_veto": 99,
+    "root_regroup": 1,
+    "root_failed_relation_also_in_known_support": 65,
+    "cases_with_later_retrieval": 34,
+    "cases_with_later_pool_reselection": 63,
+    "cases_with_same_final_order": 78,
+    "cases_cost_up_same_final_order": 70,
+    "cases_with_no_new_final_text": 86,
+    "cases_with_any_regroup": 1,
+    "root_known_gap_followed_by_pool_reselection": 60
+  },
+  "first_failure_reason_occurrences_multilabel": {
+    "object_not_in_mapped_source": 49,
+    "subject_not_in_mapped_source": 42,
+    "unbound_variable": 56,
+    "binding_source_not_retained": 4,
+    "relation_not_supported": 2,
+    "birth_attribute_not_in_scoped_source": 6
+  },
+  "failed_known_support_examples": [
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1230",
+      "control": 2,
+      "gap": "r3",
+      "known_entry": {
+        "ids": [
+          15
+        ],
+        "bindings": {
+          "?i": "poor immigrants, including Moroccans and Romanian Romas",
+          "?x": "far right xenophobic movement"
+        }
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1364",
+      "control": 1,
+      "gap": "r1",
+      "known_entry": {
+        "ids": [
+          13
+        ],
+        "bindings": {
+          "?m": "mother-of-pearl"
+        }
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1416",
+      "control": 2,
+      "gap": "r2",
+      "known_entry": {
+        "ids": [
+          7,
+          22
+        ],
+        "bindings": {
+          "?t": "cable and satellite television network",
+          "?s": "satellite"
+        }
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1418",
+      "control": 1,
+      "gap": "r1",
+      "known_entry": {
+        "ids": [
+          4
+        ],
+        "bindings": {
+          "?g": "heavy metal"
+        }
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1595",
+      "control": 2,
+      "gap": "r2",
+      "known_entry": {
+        "ids": [
+          14,
+          16,
+          18
+        ],
+        "bindings": {
+          "?w": "Watchmaker",
+          "?d": "Apple Watch"
+        }
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1795",
+      "control": 2,
+      "gap": "r1",
+      "known_entry": {
+        "ids": [
+          4
+        ],
+        "bindings": {
+          "?o": "driver and one or more passengers"
+        }
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_317",
+      "control": 1,
+      "gap": "r1",
+      "known_entry": {
+        "ids": [
+          10
+        ],
+        "bindings": {
+          "?m": "Raw meat",
+          "?p": "Vibrio gastroenteritis"
+        }
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_691",
+      "control": 1,
+      "gap": "r1",
+      "known_entry": {
+        "ids": [
+          10
+        ],
+        "bindings": {
+          "?team": "Rock Cats"
+        }
+      }
+    }
+  ],
+  "cost_control_delta_sum": 289620,
+  "cost_answer_delta_sum": 2614,
+  "total_delta": 292234,
+  "new_model_requests": 0
+}

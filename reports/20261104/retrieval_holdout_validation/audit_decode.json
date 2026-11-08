@@ -1,0 +1,802 @@
+{
+  "pkg_1990cc9a109d58": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/StrategyQA_train_639.json",
+    "log_sha256": "a6932b6b6cc8bb47658eb7cd56a510b0e06e0f5535b7c283d64e1a6c1d9af066"
+  },
+  "pkg_d651f808c11d5a": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/StrategyQA_train_639.json",
+    "log_sha256": "cd6b31758df3ef3cc8438a962422f6c811d00aee5df325a7e7936da8abf76259"
+  },
+  "pkg_ea72d34556897f": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/StrategyQA_train_639.json",
+    "log_sha256": "acddaed31383d6e8b8713791f7c772008c728187ead7f1bdfd403bdb337b5633"
+  },
+  "pkg_dbc90e2d104854": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/StrategyQA_train_639.json",
+    "log_sha256": "a1fe94f8629dbd9f0ac80bcdc08ce9d18c845261ed4e6f0380a8d2b8a49be8ec"
+  },
+  "pkg_79e668f537ccaa": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/StrategyQA_train_62.json",
+    "log_sha256": "918012fe509a164274aea3872ddcd4472ebc5fcfa1f81fc760d99d4114e0462b"
+  },
+  "pkg_1d06d2ceaed14c": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/StrategyQA_train_62.json",
+    "log_sha256": "1a0766bf6792660d81b91ba4b224956cdf49c1159c81868596ae973487e2ea44"
+  },
+  "pkg_4479f21313d68e": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/StrategyQA_train_62.json",
+    "log_sha256": "21630d25dea158b52db99a4b31f13aad739cf53dbce9fbd2a18d32c2c95619dc"
+  },
+  "pkg_de70db133a9f88": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/StrategyQA_train_62.json",
+    "log_sha256": "ce60744bd12fe564cecc56d31ff69ba09a9a7cc7dc765538749e24fc0896f026"
+  },
+  "pkg_ecfb19d587f2fb": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/StrategyQA_train_484.json",
+    "log_sha256": "f8add44d4934a5479e8c9932ced8d01095b6b8de796c98a75482a71f4c009d66"
+  },
+  "pkg_6aaf6f9556fff1": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/StrategyQA_train_484.json",
+    "log_sha256": "775febf32920faea4e4c2d44b44350d5cf25ffc2a9d975434f2f7f421ec1890d"
+  },
+  "pkg_f86c4a9a9d7d8c": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/StrategyQA_train_484.json",
+    "log_sha256": "a76c3fcb000acbe32aa6d0cc2651a175741e019db95a860c38883b1986418228"
+  },
+  "pkg_c8746aaee500a1": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/StrategyQA_train_484.json",
+    "log_sha256": "64e1e79f090b02927d060e41a0783a5a0b34162b58de37580688f7a6f506310e"
+  },
+  "pkg_866c10b5ffa70f": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/StrategyQA_train_1678.json",
+    "log_sha256": "79febba9ec90962e2154aef91155a96b37560d1bf407ba093be91cad3e431b70"
+  },
+  "pkg_a8b5660fa09473": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/StrategyQA_train_1678.json",
+    "log_sha256": "347e3c1485397062207ec506facf63a8a98783d68e1e864f35cb755c168afca6"
+  },
+  "pkg_e079cddd0f85b9": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/StrategyQA_train_1678.json",
+    "log_sha256": "bacd2281e0cfa5b8ca92ae654fcbfe719d89250d1707dd5f0bd680f20bcf8f9e"
+  },
+  "pkg_9f103beb5b57e7": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/StrategyQA_train_1678.json",
+    "log_sha256": "48b569f1846b2e9c47e253b444d5a07b84f4312fea5a755a84e1c178ed2f11d3"
+  },
+  "pkg_2e62021c9c709e": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/StrategyQA_train_1621.json",
+    "log_sha256": "dae905b80bc3d75ee10aaea9950226a16048191c64d1d0e9a62583dc4c35e63c"
+  },
+  "pkg_385ffebe54bd7c": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/StrategyQA_train_1621.json",
+    "log_sha256": "1ad7fca76dcdbc4ec251d8636f39f74c21a0c52283a40a6f945e89f6eb24c3d2"
+  },
+  "pkg_bcf11aeebf8a34": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/StrategyQA_train_1621.json",
+    "log_sha256": "b6d4f220cd1cc43a2ab49d646e220dacffdc55d4fb7bae5dc9b61f3ddec2cac3"
+  },
+  "pkg_175f5cc372b477": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/StrategyQA_train_1621.json",
+    "log_sha256": "3b2776fd414c459d46036b2068f6ce2f6d5e652c7d423ad14860bd33e79898db"
+  },
+  "pkg_3b19989db6d702": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/StrategyQA_train_422.json",
+    "log_sha256": "1766b28dfc06156fb01478a8026deb6e84bd64bf03687b7e2f5f225df8f63872"
+  },
+  "pkg_e0c1543411d479": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/StrategyQA_train_422.json",
+    "log_sha256": "d56f0cf981f2956bfed99179d21f5fc179224a6df5ce147a309d66e1009eb58a"
+  },
+  "pkg_e8a8c46e6bda4c": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/StrategyQA_train_422.json",
+    "log_sha256": "6389267d22e5da5904e8e828161741f3d5f314e6a9c45c10b1c65ebc0e8528df"
+  },
+  "pkg_fed1d276ca21b2": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/StrategyQA_train_422.json",
+    "log_sha256": "347f8fe676ed9f03e3adf1049161063404adc9df9bf3bab681714c0b4590b22d"
+  },
+  "pkg_5f9c668f44f8f9": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/StrategyQA_train_1927.json",
+    "log_sha256": "2e768bca44f4f9536dbb5c153f0e7a7fe1430904e16af79b0934dbf619422eb1"
+  },
+  "pkg_20f8d2cb9d1309": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/StrategyQA_train_1927.json",
+    "log_sha256": "3e0df877b701156c08212c5d5278c29dff181dd999d582bdf40d11c42fd282b2"
+  },
+  "pkg_a5f774e9bba209": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/StrategyQA_train_1927.json",
+    "log_sha256": "8b7ae5569e7c2923df5414693f5ba1939c300a3270870173c3a9ba4a32d2b42f"
+  },
+  "pkg_78888c4d13a346": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/StrategyQA_train_1927.json",
+    "log_sha256": "c549a2e7b9075573e69e38fa027e3d4bc5e5768362f8ab417cb66ff560d2fdc2"
+  },
+  "pkg_8fbae4988e6514": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/StrategyQA_train_2090.json",
+    "log_sha256": "2c9e23df989bf74a1c0dba621f9294d36bd3a983cbb81fb8ea403b202254a0f7"
+  },
+  "pkg_edeaa4effdce5c": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/StrategyQA_train_2090.json",
+    "log_sha256": "5f83eed8a982f4e0b8f49dfe595a38c18b03d8b6796516a9a3be6fbf057e9e11"
+  },
+  "pkg_090c0242907320": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/StrategyQA_train_2090.json",
+    "log_sha256": "1815c954f4866a99e6df04f7b6b5e4251c742681093e6bc4d273b9af5d3833be"
+  },
+  "pkg_e65d6e2cb50a67": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/StrategyQA_train_2090.json",
+    "log_sha256": "29830e8259529daa87422ec72ddfdb065df38689fa64a09a18342632eb8e4189"
+  },
+  "pkg_d1b8ad0db87f7d": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/StrategyQA_train_941.json",
+    "log_sha256": "71ecc89d96c6a73d029121cb67fed48c5b4ab010b9ad9545384156528f9894cc"
+  },
+  "pkg_d65aee9c95aad6": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/StrategyQA_train_941.json",
+    "log_sha256": "10025bc1a9d03e0e90138834ca019cea96afde709be62b323316c27ad7dfa538"
+  },
+  "pkg_99dd914cd8d1ca": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/StrategyQA_train_941.json",
+    "log_sha256": "326f69c2bf9294a8f06408bd8ba08741a9640554ee49b492939cbe40853468ff"
+  },
+  "pkg_98fb9ad1731c90": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/StrategyQA_train_941.json",
+    "log_sha256": "47211fc8275e05c75836a6780543e0ac8eedec2124ad78d7af917c54d0271f24"
+  },
+  "pkg_44e55d94a6f0be": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/StrategyQA_train_78.json",
+    "log_sha256": "4b540c15aef2f1a8d009db4f7441f4bc8548c4c0b12d2558513cb07c2c47e990"
+  },
+  "pkg_8370498cf707f5": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/StrategyQA_train_78.json",
+    "log_sha256": "a0b113a522a4e7847263705d7b528c232e5de9f791c6e7bf352dd4f475f8a750"
+  },
+  "pkg_9568ffdd5cc1c5": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/StrategyQA_train_78.json",
+    "log_sha256": "24f694838ea4542a04effa398b0d81e60752f77a1eed0d553dad3c15efef7b29"
+  },
+  "pkg_04502bb3c99464": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/StrategyQA_train_78.json",
+    "log_sha256": "bab4a3fae7811e56ba215bcba44a9a97d0a7ed3a759ca83ae16f2e528948ea5f"
+  },
+  "pkg_29d81001d5ff3c": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/HotpotQA_dev_2630.json",
+    "log_sha256": "059320798a188b4806804fbb6dedcd3bf22a4764404055d50de25f78b313cd3b"
+  },
+  "pkg_fae5c358d4ecb5": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/HotpotQA_dev_2630.json",
+    "log_sha256": "a42cc6ef1c5653fa008ffe7e8379eebd6406c38581121711e41b93e07957729f"
+  },
+  "pkg_c9b8ed8f7e8a0d": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/HotpotQA_dev_2630.json",
+    "log_sha256": "14833611c131953d45e7bcd722a6bfbce59ec71ca5119c5a4f429a9f134fe8a1"
+  },
+  "pkg_5c647e7655d76a": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/HotpotQA_dev_2630.json",
+    "log_sha256": "6067d6a4be4835e6de37966187650e9c268eb85c4bd5ac6208b76208071f5d1d"
+  },
+  "pkg_fa10f57d0713df": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/HotpotQA_dev_31.json",
+    "log_sha256": "085a9a24e0e65f7c546111e596a6e57c0822a3421ca624b2f1c6f2986f66d003"
+  },
+  "pkg_dae79953f6fe63": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/HotpotQA_dev_31.json",
+    "log_sha256": "3a2bdacca8e59dec10784b6967b3a93d6039686d46c1627414b9b2a0cb5d0b81"
+  },
+  "pkg_e8e68bd9bb0be6": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/HotpotQA_dev_31.json",
+    "log_sha256": "23fde9e564161a2275fcc02efbfe0e7176e18bbe72bc4c5b75770b26bbb3e822"
+  },
+  "pkg_66ae460f623fc9": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/HotpotQA_dev_31.json",
+    "log_sha256": "d4e5131ab91695400e0b472beb72d864b237d3ddd68cd2cc904f3bf3ca4147f3"
+  },
+  "pkg_c32e77a6065414": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/HotpotQA_dev_1267.json",
+    "log_sha256": "825aef3439a2bd042f266d39d763085d2f6ac68839f6ad6d2ee0a6f3b79b85a1"
+  },
+  "pkg_58b7edc7a948d5": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/HotpotQA_dev_1267.json",
+    "log_sha256": "1184b0a33c81ad3010e9e62d952e110fd10e874ef8a2ff43862e082ee65024c8"
+  },
+  "pkg_775424acfed4c3": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/HotpotQA_dev_1267.json",
+    "log_sha256": "bd2e8df59e2718e9775ea1c735c33791226361a8fdea771f2b9f0614a2d361fd"
+  },
+  "pkg_7c70379bedabca": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/HotpotQA_dev_1267.json",
+    "log_sha256": "95d5180c0c605aa164fe83e6e2b0238f5ec873758073cf58e43aa4e0eb985405"
+  },
+  "pkg_865cdce3b5e1d9": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/HotpotQA_dev_2897.json",
+    "log_sha256": "4a45cdc79cdb160a584491fccd84131c226e89a9d64cda3190ed2fb7b99bfff6"
+  },
+  "pkg_2669994c5e0090": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/HotpotQA_dev_2897.json",
+    "log_sha256": "a29293ca130be663734f0c5f9f6d8ae752137bd8665d6415eac72dff7bcd5693"
+  },
+  "pkg_79f64520aea55e": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/HotpotQA_dev_2897.json",
+    "log_sha256": "4eb469ff4690e2e35744088dfec2240d4c2a39c7b30a4b129df8d41b16f0ab11"
+  },
+  "pkg_32785ef57db3ee": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/HotpotQA_dev_2897.json",
+    "log_sha256": "482ce3a3b16373ee4e85e435e081e78098777c34ef005b0b90f34a970914a1dc"
+  },
+  "pkg_124c20eeaf17a0": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/HotpotQA_dev_3901.json",
+    "log_sha256": "6cb9555ab802494e06ac26aac3209b171925c9852831a080c6a49b7a03dbf287"
+  },
+  "pkg_50af953b9e9740": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/HotpotQA_dev_3901.json",
+    "log_sha256": "6ab6453854a7782652e9303891d7f5a01447ff06509269c36d34652ef8e88be4"
+  },
+  "pkg_4791097e71a147": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/HotpotQA_dev_3901.json",
+    "log_sha256": "bdbba799c271cf852d1624751294cd1b197966ee711e282a323eab2e662acceb"
+  },
+  "pkg_3a67ecc0628e12": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/HotpotQA_dev_3901.json",
+    "log_sha256": "eea2a10e8f3a6a5511a202658a09d284af963f98b6043638128531d8a6200c18"
+  },
+  "pkg_7f6ad6a9bece24": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/HotpotQA_dev_4606.json",
+    "log_sha256": "779c9c1c1712ad300124c890c96686cdca7244aab356ecc3bbd8eea7b661ea2c"
+  },
+  "pkg_c7fbee1cc34ba1": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/HotpotQA_dev_4606.json",
+    "log_sha256": "bfdf0c63b1f86bb269070919f6e129c493cf8798b86e004385da52922459c420"
+  },
+  "pkg_ca649ab7290e78": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/HotpotQA_dev_4606.json",
+    "log_sha256": "9e3d0615b6bbbde6d95e21db77850c5259f627fc152c929ede03d7a4fce50bd5"
+  },
+  "pkg_6e6a40011b269e": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/HotpotQA_dev_4606.json",
+    "log_sha256": "d73c71f769a73ab51c5ce7a3dcd629f890047426ed08dca0ad800ddef7391d9c"
+  },
+  "pkg_323ac3290aa7f5": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/HotpotQA_dev_3137.json",
+    "log_sha256": "35954245e692da53c00ffd05867d3ad72522ffe1dd770bb7d2eb2c27c30e2068"
+  },
+  "pkg_abf0b1ac60e232": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/HotpotQA_dev_3137.json",
+    "log_sha256": "6617863f26a31e6c0e62f44ce0fc110599511533943afc4394fb839f26445900"
+  },
+  "pkg_8cdbce5173845c": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/HotpotQA_dev_3137.json",
+    "log_sha256": "110e822571ef6b8d0e657ccc4e4e2e0901e79fa6b5438a7d588cb20147112dee"
+  },
+  "pkg_eab9e1468f0353": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/HotpotQA_dev_3137.json",
+    "log_sha256": "e4ecdfd68cee953ffafb57e98d2973422b6e78e8c8858ae55d0e958c3c1fb547"
+  },
+  "pkg_817902fe47a2b1": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/HotpotQA_dev_7190.json",
+    "log_sha256": "a44caa6a533bf35301bc2114c30743193c0d13ec947ea9001bb8270fa32cdaef"
+  },
+  "pkg_9882cd8a7601af": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/HotpotQA_dev_7190.json",
+    "log_sha256": "863964bdfa747416b1927bd74fceb8efcd31ae1b9f84639f20c7a7a56e9fc40b"
+  },
+  "pkg_e5c4d2cc4947fa": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/HotpotQA_dev_7190.json",
+    "log_sha256": "961a26d07c8c7da4e205a9082a2dd0e68cf18dec5fce6a101b87614ddb7dd09b"
+  },
+  "pkg_aba0d976c1f9ae": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/HotpotQA_dev_7190.json",
+    "log_sha256": "5181b256136ec48d568e084dc71287b929fbd8d0a0d654e44cdf58175dcaf456"
+  },
+  "pkg_a93a019344ecc2": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/HotpotQA_dev_2236.json",
+    "log_sha256": "c1e50e7a3682148fbc3ba52e6d55aef558ae9b803c437c0c194d68d0602aecc7"
+  },
+  "pkg_6aeeec63503713": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/HotpotQA_dev_2236.json",
+    "log_sha256": "5c2c60652658faa9e2e68d8aed55fb3e84a432d1dbc84440081559f4768f7c2d"
+  },
+  "pkg_38f4377439f244": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/HotpotQA_dev_2236.json",
+    "log_sha256": "8c537fda9151d5846926c0a1d305cf2f477d322e940719303cfa2acff9e25ab9"
+  },
+  "pkg_cc63a3993edc01": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/HotpotQA_dev_2236.json",
+    "log_sha256": "08feb4671f9aa27fc96991dfb7ffc97c6df2404c963bcb779e16861a4ea56a74"
+  },
+  "pkg_fc62f28421ac24": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/HotpotQA_dev_1440.json",
+    "log_sha256": "533f6df269ecce926ea51b22d5a77aa0ff6e07a930cb28c01b6734c9386a6f37"
+  },
+  "pkg_c9a80d8b569e50": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/HotpotQA_dev_1440.json",
+    "log_sha256": "2bb24fa37370404240cdd8b7a3e8079b0fa34757e1708bf9f136b2e4f9d2982d"
+  },
+  "pkg_604031e7f06e50": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/HotpotQA_dev_1440.json",
+    "log_sha256": "dad87ef2ff3275c34043bb04d002d06e45c4b37b0dfa804486a55dc4056edbaa"
+  },
+  "pkg_b4d082101804fe": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/HotpotQA_dev_1440.json",
+    "log_sha256": "1dc4bd9636ca535b6aa6682885a9555bd60a5a6ae65675f42d332be37b953556"
+  },
+  "pkg_c760143dfaf0b6": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/TriviaQA_dev_5986.json",
+    "log_sha256": "4649906efdadababd6261e15d010ab1254018eaa12e0948d3f1708f39d80da36"
+  },
+  "pkg_ab0648e2e74ad9": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/TriviaQA_dev_5986.json",
+    "log_sha256": "78cf32734141970e8aefec21243ff69dff4c90e5755d9c3cafb652fa99248544"
+  },
+  "pkg_239f61c712a2ae": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/TriviaQA_dev_5986.json",
+    "log_sha256": "3feac9f40871656cfac0665cf78386c8fff7ba9a35d8b7b6998224a5ac4c1b89"
+  },
+  "pkg_bd487f4f104a89": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/TriviaQA_dev_5986.json",
+    "log_sha256": "1e34b627697abb2caf3d051956c1285ebcc17010835dd1afb9bd0911d8625692"
+  },
+  "pkg_ebdb8c2d2bc457": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/TriviaQA_dev_6306.json",
+    "log_sha256": "a010b09099047ec0ec7d57d7cd3c2f691bca843304e2827e5485663d881e4b57"
+  },
+  "pkg_25804453e371e9": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/TriviaQA_dev_6306.json",
+    "log_sha256": "0c0a67f9f31fd038916b20639601fddfbebc711493546c6a574c8fe51d18535d"
+  },
+  "pkg_25d3ac47736944": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/TriviaQA_dev_6306.json",
+    "log_sha256": "3aa51848bd5218cdcaeaab4631f6bd3fae02ce6760527ab5122bdbe852abacba"
+  },
+  "pkg_8fca985880e9d3": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/TriviaQA_dev_6306.json",
+    "log_sha256": "e48e9e0f8f09e29eee52b5e5c871062ea0f820c6e45088737003f03fc57dc4b2"
+  },
+  "pkg_5e491dd1af17aa": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/TriviaQA_dev_1778.json",
+    "log_sha256": "07ca2fe50ba3cd3a9d55922587a8f26ab21681f39d2f1662aad4c23a1ace8815"
+  },
+  "pkg_eae9de6f58f5e1": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/TriviaQA_dev_1778.json",
+    "log_sha256": "8cc6d3f8f7bfc7ccc568047883c6fd5daaa4b1c2b3ee0f472468e8a836752652"
+  },
+  "pkg_6bd706f44da50e": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/TriviaQA_dev_1778.json",
+    "log_sha256": "4a9f8e2127d33d04e309a57de83c6f531dd5004d75087d4781b869b5821f748e"
+  },
+  "pkg_5708a5369ec8d0": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/TriviaQA_dev_1778.json",
+    "log_sha256": "52b14e2304539057ef7a8969362669824747404147a6dc2443aed8c06bcf9f90"
+  },
+  "pkg_30cedf5ae606a5": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/TriviaQA_dev_3963.json",
+    "log_sha256": "e9205f9a8fe9a02f9222e54dcc1fd13e9d2755d6a4469e96585770bee5d0573f"
+  },
+  "pkg_ca59a6d97c5e2a": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/TriviaQA_dev_3963.json",
+    "log_sha256": "242d32f093705adddf9d410fbb2b27881a749646fe3912e6cc27fac3ee84c74e"
+  },
+  "pkg_91c7b5260718c1": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/TriviaQA_dev_3963.json",
+    "log_sha256": "7237de6dce66c863a9e49b5789302dd6c8ff50004ae3a0fcc0ada7201893a06f"
+  },
+  "pkg_a7994995509480": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/TriviaQA_dev_3963.json",
+    "log_sha256": "a8fa26817661cb71a43d9ecfeabe3b1f2a1f1aa557c15cece62f37d8b71af44d"
+  },
+  "pkg_30262976f72255": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/TriviaQA_dev_6755.json",
+    "log_sha256": "7a819c0e94cb2c51f8a178fb0a369cb2b68ff85e8100fc342bc8855df573e020"
+  },
+  "pkg_f3b82b231b1294": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/TriviaQA_dev_6755.json",
+    "log_sha256": "0c3e6633602d3b07ba2a039cedc043cacc60ec7363617ce8884e23fc163026f2"
+  },
+  "pkg_c159b4cad42bcb": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/TriviaQA_dev_6755.json",
+    "log_sha256": "cbc9740fb735eec4987ab542511e1d87e47030b55f065544d6f96443223790cf"
+  },
+  "pkg_019806ca4e4081": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/TriviaQA_dev_6755.json",
+    "log_sha256": "cb3a4e5eb2d2bf65cbadfba8531e24ae9ff82ba37f53074e823925b0fddfd4f3"
+  },
+  "pkg_b8cd39b1423e75": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/TriviaQA_dev_2261.json",
+    "log_sha256": "4a015ef522feb321de387d31da79fbb1908918d62ef1e40cb1013cae6c322fcd"
+  },
+  "pkg_cbf2a7e57953ed": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/TriviaQA_dev_2261.json",
+    "log_sha256": "871403fa002ab6c3bf2b1e7dd7de689c32d96b9f28aa2d62a4aa9e213c758078"
+  },
+  "pkg_99d4e5a7800194": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/TriviaQA_dev_2261.json",
+    "log_sha256": "0e4e0b0c52ef727c74b089583cd1529bc240a75498fe7f5735993d3e07f49dad"
+  },
+  "pkg_843c7de340ca3c": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/TriviaQA_dev_2261.json",
+    "log_sha256": "6464788f2e4c92e3e5f1f4cbdda96a85462841f48ca64d04c550c68de3e1b2c7"
+  },
+  "pkg_c9e0efc44ae038": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/TriviaQA_dev_6322.json",
+    "log_sha256": "3106dda67e8cf89ef8de73f2b08c40b89584eaa5a116e786474c821683b3cc8d"
+  },
+  "pkg_1ca8ba7a9b1c1b": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/TriviaQA_dev_6322.json",
+    "log_sha256": "0b1023c7db327a9c47c5ce4cc03ba4cf078ed0ca9776d5e44d6c2bf66e033edf"
+  },
+  "pkg_f21d267fb318e2": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/TriviaQA_dev_6322.json",
+    "log_sha256": "c256fa449b1e0d5ee067340950bf2d498ab98a29728c1c0f3f5a0376a8a9ad6a"
+  },
+  "pkg_0606517b29149c": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/TriviaQA_dev_6322.json",
+    "log_sha256": "55716abcdf7c838fa0d54d76b89a25b4965525a5af79a63f0c403131186dabe7"
+  },
+  "pkg_40f50e7241e338": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/TriviaQA_dev_3927.json",
+    "log_sha256": "ea84905dbfc8d93197a958dbb702335a5f08b3e24a188cf4dfde99b0da0af68e"
+  },
+  "pkg_9e584e797eae7a": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/TriviaQA_dev_3927.json",
+    "log_sha256": "45a868fccc9d020f02d66bfa9069c45fe0ccd6d3b28d1373176f3dec82529553"
+  },
+  "pkg_c83aae4fc473b3": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/TriviaQA_dev_3927.json",
+    "log_sha256": "d434975dde2a6862e7b0b10181eb73c1e92861e9bceba66963372722da56717b"
+  },
+  "pkg_0f6814e0f27489": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/TriviaQA_dev_3927.json",
+    "log_sha256": "ac49a8ae2ac4562caf2d615c32454c6012ec082ebc5998ae4eceaa4230a63f15"
+  },
+  "pkg_01d7f583e91dba": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/TriviaQA_dev_7890.json",
+    "log_sha256": "4f0b4169024732025c973a31660bc15e641da5769c5d7903f88914c300d56acd"
+  },
+  "pkg_29fce90556de6c": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/TriviaQA_dev_7890.json",
+    "log_sha256": "3b1fb114680eaa4425d4165c1e303d589bc9c0de9f9dec7b68a7c9c8eeda40e3"
+  },
+  "pkg_f9eb3a48ca90fc": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/TriviaQA_dev_7890.json",
+    "log_sha256": "d6e4e417e25123e825b248aa18aaddfe66dbafe3c9b6fc9986b2d8ef6b526011"
+  },
+  "pkg_150fbd7233cf21": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/TriviaQA_dev_7890.json",
+    "log_sha256": "3f5c9e65e3968a6846f7294008383dce6038f8e8ccaa6a5dd1420fb048116a3f"
+  },
+  "pkg_23d0e7c3a0cbdb": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/TriviaQA_dev_3234.json",
+    "log_sha256": "8357554916eddfdf1413ecd0f9ed41f932cf363eec9b0bdbac47ae4ab31744fc"
+  },
+  "pkg_605923391a1ad3": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/TriviaQA_dev_3234.json",
+    "log_sha256": "7475036e3486a76d020a186c548910a285c80b8062c423fa6036e98f50fdf1b9"
+  },
+  "pkg_477b5187da0521": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/TriviaQA_dev_3234.json",
+    "log_sha256": "b7b021cb0990d6061053e83913a3830d4d72f2f83f75a7084ecbc6269b2486af"
+  },
+  "pkg_92a0d1d49a288d": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/TriviaQA_dev_3234.json",
+    "log_sha256": "01b81d3c97af3607a8aceb34f7371437c54690904038ec91b7c796600caaabb0"
+  },
+  "pkg_f7ce27d93fa19b": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/2wiki_dev_6312.json",
+    "log_sha256": "a5ea8590cb1cd31de8e481d1d1452d268a6604bd36c9d866d2e9de9db25703f4"
+  },
+  "pkg_78d15bbbdebcbc": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/2wiki_dev_6312.json",
+    "log_sha256": "8457b78103e964282ba6428f88db34c634ee374549f2adaba3d2b696b8c5b87b"
+  },
+  "pkg_27c658b051da76": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/2wiki_dev_6312.json",
+    "log_sha256": "fc04acbfb31e7e3d2e7922742aa4d04d063195a183aaf30c97b25e5c41e2cb6d"
+  },
+  "pkg_87668406f0c084": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/2wiki_dev_6312.json",
+    "log_sha256": "a585fa5f1d97729aba57f752c9a94e8135ed88109e061ecff98bf43b6c0bf15b"
+  },
+  "pkg_083576f0d467f6": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/2wiki_dev_3174.json",
+    "log_sha256": "12a794c66891252221dc6a9d9d62bbb212020f7950b9f81baa261b9b6e6a683a"
+  },
+  "pkg_4e82a97bc4356b": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/2wiki_dev_3174.json",
+    "log_sha256": "e0409264e670b3c4fb4013a692bf3b724b5a362f4a1062766510be637af4efe8"
+  },
+  "pkg_4618b18807c00f": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/2wiki_dev_3174.json",
+    "log_sha256": "c93ffc4db1434f0a6c34ba477972d26b8dce7cb15fd485795202a9e2c5c532b0"
+  },
+  "pkg_9f599bfd848817": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/2wiki_dev_3174.json",
+    "log_sha256": "a83850fe756a866f80ee580824818402eea64322b871ae99e70f9b7a0a73e956"
+  },
+  "pkg_9f53bdd8438877": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/2wiki_dev_1531.json",
+    "log_sha256": "9b724f5b71a7a5dd825b23e8ee6b359fefe674d0b75f2d77e868d90b3506b00d"
+  },
+  "pkg_6b320dfce0858c": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/2wiki_dev_1531.json",
+    "log_sha256": "177235dfa6f3787315044c93a51ff479a1e792293b4dbbb5f8de7ec3b6b73374"
+  },
+  "pkg_7b941755816050": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/2wiki_dev_1531.json",
+    "log_sha256": "659a25a923a7a33665f65518334ec45b781c5b232ab02bf5c5bf47874adc7d92"
+  },
+  "pkg_57659bb7c94ca7": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/2wiki_dev_1531.json",
+    "log_sha256": "77efcf7074c9c2f065f0aaf6e91f29f09a2710f7481259b5b08cd022d889f4bd"
+  },
+  "pkg_66d4856f65b4d4": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/2wiki_dev_11887.json",
+    "log_sha256": "7ce02e00cd8d5f6d47805b005d90b9c70783b123912c8a9414bc829213025515"
+  },
+  "pkg_0933951d4d795b": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/2wiki_dev_11887.json",
+    "log_sha256": "a9ee3a5321e38bcf86a8f5fcd951b104529b3edc2f34da8982367f9919e4ac2f"
+  },
+  "pkg_2efb3ffd8f5742": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/2wiki_dev_11887.json",
+    "log_sha256": "999bf81021f76a3dd8fd204b22c631c9a79a5e7428042cc855d7cd84701c8fc3"
+  },
+  "pkg_6ecc93e497d4a2": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/2wiki_dev_11887.json",
+    "log_sha256": "53a44bc096c1c5faa86f4b23ad7017cdc38d626f1ed3286de59e3fe7439e5f22"
+  },
+  "pkg_02134985b5efa3": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/2wiki_dev_11041.json",
+    "log_sha256": "b791e7d51662e05bdf424ee2af8e9d0157177fefb397b8fbe769f0ec643029e9"
+  },
+  "pkg_683a0b3294365d": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/2wiki_dev_11041.json",
+    "log_sha256": "0d1632b33d9c1a709f2b7d72d15d22a03c899be750b13514007a0fc4ee5d3104"
+  },
+  "pkg_f82c04fa34644d": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/2wiki_dev_11041.json",
+    "log_sha256": "f0a5150c7cfb2a5b9ed9a1fc30811e177a57561371fe404765d9ebe1a3b18005"
+  },
+  "pkg_ff0007d1016627": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/2wiki_dev_11041.json",
+    "log_sha256": "3ae69ce085ed27a725a84d02581b4b56e61e31e24581cc26ca3d091525e76958"
+  },
+  "pkg_1a3ef6ca21b088": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/2wiki_dev_771.json",
+    "log_sha256": "e292d6f2420889649a172260c9311cb679b84fd897c74896e9dfd16f9663477c"
+  },
+  "pkg_fa96d347177bf1": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/2wiki_dev_771.json",
+    "log_sha256": "e239d29afa1bcc987c4583b68010dcc1031e90ec4c9325f868811b850ba5266a"
+  },
+  "pkg_0b9deb4dcb9740": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/2wiki_dev_771.json",
+    "log_sha256": "28b899956d0e9cf0e78a17a25f476c2d811f2a8f2b7567efd36d23a55af97dd0"
+  },
+  "pkg_e5eb6e804a504d": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/2wiki_dev_771.json",
+    "log_sha256": "76365423a1bec09df5ff37be73b4d26a7577afe0ec9c55febf2eb9af663910dc"
+  },
+  "pkg_4afe1e9cd5546f": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/2wiki_dev_10834.json",
+    "log_sha256": "9178b565759d1a666e9dcd40d8bb4f417455b31918e61d83cfa234c3b31569b6"
+  },
+  "pkg_01d94b9c1f05e8": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/2wiki_dev_10834.json",
+    "log_sha256": "b7d4e75580b72b3bafc5699b6089f89b99f937a5e17c4b9cc585982dc5b69162"
+  },
+  "pkg_b40272e200ca74": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/2wiki_dev_10834.json",
+    "log_sha256": "fdc1576c2f9d1df6162c30baf0adfa1097566b911ca4636a1df7cbbc4b0a1369"
+  },
+  "pkg_b59483ccfd15dd": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/2wiki_dev_10834.json",
+    "log_sha256": "a71ce973c3c91114e3d8c938132c887b72af6484a5f557f751cb200ddfb3deb0"
+  },
+  "pkg_b2751b543bcfbe": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/2wiki_dev_4549.json",
+    "log_sha256": "2e47de9fa0b11e8d07cd3af2e6e80eba43d9696e7d2a9c308c5edb36e9a3e497"
+  },
+  "pkg_c15c56a792f780": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/2wiki_dev_4549.json",
+    "log_sha256": "d4354b3986ec83c00b6c20ed3ba8b674d925a15b2cdf94730b8cb91567271ef2"
+  },
+  "pkg_e3bf859d32497f": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/2wiki_dev_4549.json",
+    "log_sha256": "37e344b2f339bda79f283efcd82b9b0f5935fbe3dd73eec3f8de6e00b86fd4e1"
+  },
+  "pkg_9ae0fe6dda9c50": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/2wiki_dev_4549.json",
+    "log_sha256": "47baec8189792efb370ecd62fc1403a7c7234d01b1427908cbdd48df609930d0"
+  },
+  "pkg_056e81cda551eb": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/2wiki_dev_8702.json",
+    "log_sha256": "ae0e9103abe8b23258876b69f63266dbb7a250e0b4c68eb998c7dbaa6dafa342"
+  },
+  "pkg_e5cf685ddc6e79": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/2wiki_dev_8702.json",
+    "log_sha256": "b86068902b2289a9a006797980b2bec414518728fb62cb0034176af9f61bbaf7"
+  },
+  "pkg_add286919603d5": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/2wiki_dev_8702.json",
+    "log_sha256": "26091e58aa081f1830b4635565066e9bd711b45cc8a2f2329552518104c691fb"
+  },
+  "pkg_bcac47fedc15c3": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/2wiki_dev_8702.json",
+    "log_sha256": "6d9ffccf9165a9e2122b399f5e04db57f7170fbb980fdeef392fdf3d7bb1237c"
+  },
+  "pkg_4022d689292859": {
+    "method": "Relation-D-NoGate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/Relation-D-NoGate/2wiki_dev_4604.json",
+    "log_sha256": "dbcd735957d4f188f32783f4d376b557bf1b136243d116a011be775317d8a010"
+  },
+  "pkg_3197c99839a1d1": {
+    "method": "NoRelation",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/NoRelation/2wiki_dev_4604.json",
+    "log_sha256": "dd1f6ce034f10a9e2804d8c83382363b14076a3d98a612630cd77e87e2d6215d"
+  },
+  "pkg_62e94e17dcf6ce": {
+    "method": "DRAG-NoRetDebate",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-NoRetDebate/2wiki_dev_4604.json",
+    "log_sha256": "e9851782a63f60b6156bd68cb75980519c1e8e81bb0f63e49e9ca30fb94481c2"
+  },
+  "pkg_eb5cb4f7ead6fc": {
+    "method": "DRAG-Full",
+    "log_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_holdout_validation_20261104/predictions_and_calls/records/DRAG-Full/2wiki_dev_4604.json",
+    "log_sha256": "6bb630c91648613922c5fb0d8b4204e97c2dcabfce0bbea98eb31d7d1448842e"
+  }
+}

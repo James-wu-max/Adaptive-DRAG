@@ -1,0 +1,12 @@
+{
+  "created_at_utc": "2026-11-02T07:11:43.232618+00:00",
+  "stage": "all_requested_experiments_complete",
+  "DEV_point_joint_target": true,
+  "DEV_family3_all_directions": true,
+  "TEST_point_joint_target": true,
+  "TEST_family3_all_directions": false,
+  "conclusion": "TEST point estimates show EM/F1 increase and52.40percent token reduction; evidence for stable joint quality improvement remains insufficient after Holm. Cost benefit strong; StrategyQA decreases.",
+  "no_additional_versions_or_requests_queued": true,
+  "method_and_evaluation_frozen_unchanged": true,
+  "NoRet_NoGate_ABL_AUDIT_not_run": true
+}

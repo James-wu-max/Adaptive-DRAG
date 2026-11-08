@@ -1,0 +1,53 @@
+{
+  "scope": "Post-completion one hash-selected gain and loss per dataset;8 pairs, outcome-stratified diagnostic, not prevalence audit or AUDIT100.",
+  "questions": [
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1350",
+      "selection": "gain",
+      "question": "Did Robert Downey Jr. possess same caliber gun as Resident Evil's Barry Burton?"
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_127",
+      "selection": "loss",
+      "question": "Is Guitar Hero Beatles inappropriate for a US third grader?"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_1816",
+      "selection": "gain",
+      "question": "What is the current home arena of the NHL team Chris Summers plays for?"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_3809",
+      "selection": "loss",
+      "question": "Who does the previous Vice President of Production at the animation studio that is owned and operated by Viacom, currently work for?"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_8810",
+      "selection": "gain",
+      "question": "Is the sea horse a mammal, fish or mollusk?"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_745",
+      "selection": "loss",
+      "question": "Traditionally made in Mexico, ‘bolillo’ is a type of what?"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_11043",
+      "selection": "gain",
+      "question": "What is the place of birth of the director of film Our Hearts Were Growing Up?"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_9508",
+      "selection": "loss",
+      "question": "Where was the mother of Christiane Of Saxe-Merseburg born?"
+    }
+  ]
+}

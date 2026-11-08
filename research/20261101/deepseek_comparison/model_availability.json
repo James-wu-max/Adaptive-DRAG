@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-11-01T14:37:18.828290+00:00",
+  "base_url": "https://api.deepseek.com",
+  "configured_model": "deepseek-flash",
+  "available_model_ids": [
+    "deepseek-flash",
+    "deepseek-v4-pro"
+  ],
+  "configured_model_available": true,
+  "credential_value_logged": false,
+  "generation_calls": 0
+}

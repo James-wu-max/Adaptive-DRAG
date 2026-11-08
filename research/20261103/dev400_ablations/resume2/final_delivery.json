@@ -1,0 +1,16 @@
+{
+  "stage": "complete_delivered",
+  "retained_complete_records": 526,
+  "resumed_complete_records": 274,
+  "each_added_method_questions": 400,
+  "canonical_four_method_records": 1600,
+  "method_sources_unchanged": true,
+  "local_server_SHA256_verified": {
+    "DEEPSEEK_DEV400_ABLATIONS_RESULTS_ZH.md": "576632091ff095aaf8d7f6e1d4eeebd9ff05698ffa64619d8aea0d61b670ca64",
+    "DEEPSEEK_DEV400_ABLATIONS_RESULTS.json": "c7f2a03468a5f1acfc4c8dd9b5e47977814f101159ecb3034c765d14259c1f2c",
+    "DEEPSEEK_DEV400_ABLATIONS_RESULT_BUNDLE.zip": "076e6a81613780e3aab8e880319b2357d8a12219f39ca4219a55fd500b15e8a8",
+    "DEV400_ABLATIONS_FINAL_CHECKS.json": "f1e8ea6e33966d7f1f30e84a8efd3568a6cd03c4de89a5a339adffef322e8346"
+  },
+  "local_directory": "D:/Codex/server-10.10.100.99/reports/20261103",
+  "delivered_at_utc": "2026-11-03T11:28:25.963699+00:00"
+}

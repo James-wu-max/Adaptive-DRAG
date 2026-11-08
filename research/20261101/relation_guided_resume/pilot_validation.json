@@ -1,0 +1,53 @@
+{
+  "checked_at_utc": "2026-11-01T11:34:34.007852+00:00",
+  "exact_grid_320_valid": true,
+  "frozen_sources_and_current_hashes_valid": true,
+  "online_ID_question_hashes_valid": true,
+  "all_2880_answer_calls_valid": true,
+  "guided_controller_scope_and_fingerprint_valid": true,
+  "full_and_noret_and_answers_plain": true,
+  "all_token_sums_valid": true,
+  "budget_guard_acceptance_valid": true,
+  "counts": {
+    "DRAG-Full": {
+      "questions": 80,
+      "retrieval_debate_calls": 309,
+      "logical_tokens": 892795,
+      "cache_hits": 1029,
+      "response_calls": 720
+    },
+    "DRAG-NoRetDebate": {
+      "questions": 80,
+      "response_calls": 720,
+      "logical_tokens": 584912,
+      "cache_hits": 613
+    },
+    "Relation-D": {
+      "questions": 80,
+      "relation_controller_calls": 209,
+      "logical_tokens": 746857,
+      "cache_hits": 491,
+      "response_calls": 720
+    },
+    "Relation-D-NoGate": {
+      "questions": 80,
+      "relation_controller_calls": 169,
+      "logical_tokens": 686418,
+      "cache_hits": 516,
+      "response_calls": 720
+    }
+  },
+  "finish_reasons": {
+    "retrieval_debate|stop": 305,
+    "response|stop": 2770,
+    "retrieval_debate|length": 4,
+    "response|length": 110,
+    "relation_controller|stop": 378
+  },
+  "guard_events": {
+    "empty_retained_evidence": 119,
+    "invalid_selected_pointers": 11,
+    "parse_failure": 11
+  },
+  "paired_quality_not_yet_inspected": true
+}

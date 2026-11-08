@@ -1,0 +1,118 @@
+{
+  "mismatch_counts": {
+    "Gap_DRAG_B": 1
+  },
+  "details": [
+    {
+      "variant": "Gap_DRAG_B",
+      "dataset": "HotpotQA",
+      "id": "dev_7222",
+      "question": "Kent Dairy Round Barn is near the city in what Montana county?",
+      "changes": {
+        "prediction": [
+          "Carbon County",
+          "Musselshell County"
+        ],
+        "f1": [
+          0.6666666666666666,
+          0.0
+        ],
+        "total_tokens": [
+          12702,
+          5249
+        ],
+        "llm_calls": [
+          17,
+          11
+        ],
+        "retriever_calls": [
+          4,
+          1
+        ]
+      },
+      "first_search_difference": {
+        "turn": 1,
+        "C": {
+          "query": "Kent Dairy Round Barn is near the city in what Montana county?",
+          "key": "400bc76ed484f35e36602621098bfefec6a1e978bfc6fc646be3c8844a181634",
+          "reused_physical_request": true,
+          "candidate_topk": 20,
+          "candidate_indices": [
+            5094561,
+            5094562,
+            1165284,
+            20781187,
+            8444820,
+            8439969,
+            14762489,
+            11813821,
+            15611672,
+            16637961,
+            17505669,
+            8441867,
+            14769188,
+            14762483,
+            15603896,
+            11202474,
+            2912719,
+            16726690,
+            18196591,
+            13802466
+          ],
+          "selected_indices": [
+            5094561,
+            5094562,
+            8444820
+          ],
+          "local_reranking": true
+        },
+        "B": {
+          "query": "Kent Dairy Round Barn is near the city in what Montana county?",
+          "key": "400bc76ed484f35e36602621098bfefec6a1e978bfc6fc646be3c8844a181634",
+          "reused_physical_request": true,
+          "candidate_topk": 20,
+          "candidate_indices": [
+            5094561,
+            5094562,
+            1165284,
+            20781187,
+            8444820,
+            8439969,
+            14762489,
+            11813821,
+            15611672,
+            16637961,
+            17505669,
+            8441867,
+            14769188,
+            14762483,
+            15603896,
+            11202474,
+            2912719,
+            16726690,
+            18196591,
+            13802466
+          ],
+          "selected_indices": [
+            5094561,
+            5094562,
+            20781187
+          ],
+          "local_reranking": true
+        }
+      },
+      "first_generation_difference": {
+        "call": 1,
+        "C": {
+          "key": "267e4fe5f22b172a4f3d1966ecb62b4d9f758491d6ad05db3bc7e9742126670e",
+          "phase": "gap_evidence_extractor",
+          "reused_physical_request": false
+        },
+        "B": {
+          "key": "c78ec866531ca863d57d9322b23bba184310fc6ce39b32394619d8fcc5290f3e",
+          "phase": "gap_evidence_extractor"
+        }
+      }
+    }
+  ]
+}

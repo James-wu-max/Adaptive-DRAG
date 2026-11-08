@@ -154,14 +154,15 @@ class BatchedRetriever:
         self.queue=queue.Queue();self.lock=threading.Lock();self.pending={};self.physical_queries=0
         self.worker=threading.Thread(target=self._run,daemon=True);self.worker.start()
 
-    def search(self,query):
-        key=hashlib.sha256((self.contract+"retrieval_top3:"+query).encode()).hexdigest()
+    def search(self,query,topk=3):
+        if type(topk) is not int or topk<=0:raise ValueError("topk must be a positive integer")
+        key=hashlib.sha256((self.contract+f"retrieval_top{topk}:"+query).encode()).hexdigest()
         with self.lock:
             if key in self.pending:future=self.pending[key];hit=True
             else:
                 saved=self.cache.get(key);hit=saved is not None;future=Future();self.pending[key]=future
                 if saved is not None:future.set_result(saved)
-                else:self.queue.put((key,query,future))
+                else:self.queue.put((key,query,future,topk))
         return [dict(h) for h in future.result()],hit,key
 
     def _run(self):
@@ -178,12 +179,12 @@ class BatchedRetriever:
                 except queue.Empty:break
                 if time.monotonic()>=deadline:break
             try:
-                embeddings=self.encoder.encode(["query: "+q for _,q,_ in batch],batch_size=64,
+                embeddings=self.encoder.encode(["query: "+q for _,q,_,_ in batch],batch_size=64,
                     normalize_embeddings=True,convert_to_numpy=True,show_progress_bar=False).astype(np.float32,copy=False)
-                scores,indices=self.index.search(embeddings,3)
-                for (key,query,future),values,positions in zip(batch,scores,indices):
+                scores,indices=self.index.search(embeddings,max(request[3] for request in batch))
+                for (key,query,future,topk),values,positions in zip(batch,scores,indices):
                     hits=[]
-                    for rank,(score,index) in enumerate(zip(values,positions),1):
+                    for rank,(score,index) in enumerate(zip(values[:topk],positions[:topk]),1):
                         if index<0:continue
                         document=self.reader.get(int(index))
                         contents=str(document["contents"])
@@ -191,7 +192,7 @@ class BatchedRetriever:
                                          title=contents.split("\n",1)[0].strip().strip('"')))
                     self.cache.put(key,hits);future.set_result(hits);self.physical_queries+=1
             except BaseException as error:
-                for _,_,future in batch:future.set_exception(error)
+                for _,_,future,_ in batch:future.set_exception(error)
 
     def close(self):
         self.queue.put(None);self.worker.join(timeout=10)

@@ -1,0 +1,277 @@
+{
+  "reviewer_type": "AI助手逐题语义初审，单助手、非盲；非人类标注或双人复核",
+  "human_review_status": "待人工确认",
+  "classification_scope": "评价首次实际干预的触发关系及后续修复，另列全题证据充分性。错误否决可指触发关系已被语义支持，不自动表示整包已充分。有效修复另标局部/完整/直接证据补强；评分改变不自动等于语义修复。非否决型冗余重组单列待定，不硬塞入否决四分类。",
+  "cases": [
+    {
+      "dataset":"2wiki","id":"dev_10150","audit_class":"干预造成损害","repair_scope":"无；单次轨迹的答案粒度退化","confidence":"中",
+      "requirement":"John的父亲Charles II及其历史国家，区分Kingdom of Naples与泛称现代Italy。",
+      "veto_assessment":"原句King of Naples可支持历史王国称谓，但绑定Kingdom of Naples因未逐字出现被丢弃，触发unbound_variable；主要是别称/称谓推导边界。",
+      "finding":"追加一次country evidence检索后，只多保留Charles II之父Charles I的句子，没有补强历史国名。D从NoGate含Kingdom of Naples的答案变为仅Italy，F1由0.8571降到0；两者EM都为0。这是本轨迹的表述/粒度损害，不是EM正确转错或总体有害性证明。",
+      "evidence_before_status":"历史国名可推导，出生来源与统治国的语义仍有边界","evidence_after_status":"未补齐国家来源，增加上代亲属材料",
+      "score_interpretation":"F1下降；历史国名限定被删，不是完整正确答案变错",
+      "before_ids":[5,13],"after_ids":[5,13,14],"tags":["binding_requires_literal_alias","irrelevant_ancestor_added","answer_specificity_loss"]
+    },
+    {
+      "dataset":"2wiki","id":"dev_7055","audit_class":"错误否决","repair_scope":"无","confidence":"高",
+      "requirement":"Isabella的丈夫Edmund与明确出生地Kings Langley Palace。",
+      "veto_assessment":"原句直接写birthplace: Kings Langley Palace，但birth_attribute检查只认born/birth/native整词，不认birthplace，产生可定位的词形误拒。",
+      "finding":"婚姻边和出生地句在NoGate包中均已给出。D又做两轮池内重选，最终仍保留相同出生地句，没有新出生事实，增加2839 token。最终答案及原EM/F1均未变。",
+      "evidence_before_status":"关键两跳已充分","evidence_after_status":"关键事实未增，仅删去重复/外围句",
+      "score_interpretation":"同一地点附加England导致两者严格EM均未命中，门槛未解决表述",
+      "before_ids":[3,18,21],"after_ids":[3,13,18,21],"tags":["birthplace_word_boundary","pool_reselection_without_new_fact"]
+    },
+    {
+      "dataset":"2wiki","id":"dev_982","audit_class":"正确否决但未修复","repair_scope":"无","confidence":"高",
+      "requirement":"Ada→丈夫Floris III→丈夫之母Sophia，不能查Ada本人的母亲。",
+      "veto_assessment":"所选Ada de Warenne材料不支持婆母关系，否决方向成立；具体subject理由还夹杂Ada of Huntingdon/Scotland别名问题。",
+      "finding":"冻结计划把mother-in-law拆为Ada的mother再mother-in-law，检索也追Ada de Warenne。D后两轮只重复同一错误母系包，未查询丈夫Floris或其母亲，最终仍拒答，增加3918 token。",
+      "evidence_before_status":"不支持题目所需姻亲链","evidence_after_status":"相同错误母系材料，未修复规划",
+      "score_interpretation":"两方法均未答出Sophia，答对与否没有改善",
+      "before_ids":[3,15,16],"after_ids":[3,15,16],"tags":["wrong_frozen_plan","mother_vs_mother_in_law","known_support_pool_stall"]
+    },
+    {
+      "dataset":"HotpotQA","id":"dev_1316","audit_class":"错误否决","repair_scope":"无","confidence":"中",
+      "requirement":"学校与学区共有的地理区域，材料明确指向Great Neck/New York。",
+      "veto_assessment":"一段写Great Neck, New York, USA，另一段列出Great Neck等New York服务区域；共享位置语义成立，但整串地点未在第二句连续出现触发object_not_in_mapped_source。",
+      "finding":"D三轮保留完全相同的两句，没有新位置证据，增加2772 token。原gold粒度是New York, United States，两个答案Great Neck, New York均只有部分F1，不能把该计分差异归于门槛修复。",
+      "evidence_before_status":"共同区域已有支持，精确地点粒度需区分","evidence_after_status":"完全相同",
+      "score_interpretation":"EM/F1不变；答案粒度问题未处理",
+      "before_ids":[2,11],"after_ids":[2,11],"tags":["location_string_composition","unchanged_packet_repetition"]
+    },
+    {
+      "dataset":"HotpotQA","id":"dev_2283","audit_class":"正确否决但未修复","repair_scope":"无","confidence":"高",
+      "requirement":"Robin Himmelmann→所效力俱乐部→该俱乐部城市，源标注对应St. Pauli/Hamburg。",
+      "veto_assessment":"包内只有Hermannstadt在Sibiu、Eupen在Eupen，没有Robin与这些俱乐部的关系，subject缺口真实。",
+      "finding":"D继续两轮池内重选仍保留相同两个无关俱乐部，未补到Robin或St. Pauli。两方法最终Hamburg命中gold，但这来自回答阶段知识而非当前保留链；增加4116 token未修复证据。",
+      "evidence_before_status":"缺目标球员至俱乐部关系","evidence_after_status":"完全相同且仍缺链",
+      "score_interpretation":"两者EM=1不代表检索证据充分",
+      "before_ids":[1,6],"after_ids":[1,6],"tags":["missing_bridge","correct_answer_without_support","known_support_pool_stall"]
+    },
+    {
+      "dataset":"HotpotQA","id":"dev_263","audit_class":"错误否决","repair_scope":"无","confidence":"中",
+      "requirement":"作品含Benvolio→主人公Romeo→所杀人物Tybalt。",
+      "veto_assessment":"首次被拒的是作品标题：The Tragedy of Romeo and Juliet与Romeo and Juliet是同一作品，Benvolio原句明确支持该关系。该具体否决误中了标题别名。",
+      "finding":"计划本身遗漏最终slay关系，包中也没有Tybalt句；D重复三轮同一包既没修正标题误拒，也没补真正缺失的被杀者边。两方法答Tybalt依赖外部知识。分类针对首个被否决关系，不宣称整包充分。",
+      "evidence_before_status":"作品/主人公/婚姻已支持，但真正目标slay边缺失","evidence_after_status":"完全相同",
+      "score_interpretation":"正确答案未变，不是完整证据修复",
+      "before_ids":[1,2,9],"after_ids":[1,2,9],"tags":["work_title_alias","unmodeled_target_relation","correct_answer_without_support"]
+    },
+    {
+      "dataset":"HotpotQA","id":"dev_3367","audit_class":"有效修复","repair_scope":"直接证据补强；最终两个人的国籍均明确","confidence":"高",
+      "requirement":"Joss Whedon与Norman Mailer各自的美国国籍。",
+      "veto_assessment":"NoGate包中Whedon只有纽约出生及其父Tom为American的材料，未直接说明Whedon国籍；Mailer有直接American描述。继续查Whedon有实质支持补强价值。",
+      "finding":"D追加Joss Whedon nationality后取回[37]明确is an American screenwriter，与[24]Mailer American句组成直接双侧证据。最终SUFFICIENT，增加1347 token；两者仍输出冗长Yes句而严格EM均0，证据补强没有带来评分改善。",
+      "evidence_before_status":"Whedon国籍依赖出生地/父亲推断，Mailer直接支持","evidence_after_status":"两人均有直接American原句",
+      "score_interpretation":"证据变强，EM/F1不变；不把未变计分当无语义收益",
+      "before_ids":[3,9,17,24],"after_ids":[37,24],"tags":["additional_retrieval_helped","direct_nationality_support","formatting_still_wrong"]
+    },
+    {
+      "dataset":"HotpotQA","id":"dev_4181","audit_class":"待定/四分类不适用","repair_scope":"无新增事实；非否决型冗余重组","confidence":"高（动作性质）；价值待人工确认",
+      "requirement":"比较Ohio State在Columbus, Ohio与CSUDH在Carson, California的东西位置。",
+      "veto_assessment":"该题首次分叉不是gate_veto；D在第3轮deterministic_regroup_success后转入pool，NoGate没有该分支。不能把它伪称一次错误否决或有效修复。",
+      "finding":"四句城市材料在分叉前后完全相同。计划要求数值longitude且将两侧写成OR；D重组只恢复内部支持状态，额外第4轮仍没有经度或新原句，增加2205 token。答案正确且不变。",
+      "evidence_before_status":"城市已明确，可借常识比较；未给数值经度","evidence_after_status":"完全相同",
+      "score_interpretation":"程序重组成功标志不等于语义修复或质量提升",
+      "before_ids":[2,5,20,27],"after_ids":[2,5,20,27],"tags":["regroup_without_new_evidence","no_actual_veto","comparison_OR_plan"]
+    },
+    {
+      "dataset":"HotpotQA","id":"dev_4358","audit_class":"有效修复","repair_scope":"补齐建校年份；题干人名误拼仍触发拒绝","confidence":"高",
+      "requirement":"Carl Hovde所任院长的Columbia College→建校1754；不能借用Multnomah College的1897。",
+      "veto_assessment":"初包把Columbia任职句与Multnomah建校年混用，大学实体错配确有缺口。Cal/Carl拼写引起的r1拒绝则是另一个词面问题。",
+      "finding":"D后续检索Columbia College founded，删除Multnomah句，加入[21]/[24]Columbia 1754原句，关键年份链得到修复。最终仍因Cal/Carl差异到MAX_CONTROL_CALLS而非门槛接受；两方法原先就答1754，计分不变，成本增加5656 token。",
+      "evidence_before_status":"学院实体错配，1754无当前原句","evidence_after_status":"目标学院与1754直接支持，允许明显题干拼写对应",
+      "score_interpretation":"证据修复，原本正确的生成答案未变",
+      "before_ids":[7,3],"after_ids":[7,21,24],"tags":["entity_mismatch_repaired","additional_retrieval_helped","name_typo_still_vetoed"]
+    },
+    {
+      "dataset":"HotpotQA","id":"dev_4999","audit_class":"错误否决","repair_scope":"无","confidence":"中",
+      "requirement":"原住民活动家与AIM的联系及AIM反警察骚扰、反种族歧视职能。",
+      "veto_assessment":"首次拒绝只指r2：原句racism against Natives与问题Native Americans为语境同义，相关AIM职能已在[2]支持。",
+      "finding":"D重复同一Sundance/AIM包三轮，没有找到gold Arlo Looking Cloud，也没有改变Russell Means答案。该错误否决只针对r2同义词失配；原问题人物描述不唯一，初包和最终回答人物不一致，不能宣称整包支持gold。",
+      "evidence_before_status":"AIM职能已支持；特定gold人物尚未支持、题意有歧义","evidence_after_status":"完全相同",
+      "score_interpretation":"两方法均错，非门槛修复成功",
+      "before_ids":[2,11,14],"after_ids":[2,11,14],"tags":["Natives_Native_Americans_alias","ambiguous_person_target","unchanged_packet_repetition"]
+    },
+    {
+      "dataset":"HotpotQA","id":"dev_6051","audit_class":"正确否决但未修复","repair_scope":"无","confidence":"高",
+      "requirement":"音乐厅位置与某专辑从该厅多场音乐会选曲的联系。",
+      "veto_assessment":"包内给了Royal Albert Hall位置和Proms，不包含从多场音乐会选曲/Live Wood的目标关系，?s缺口真实。",
+      "finding":"D增加一条songs chosen from concerts evidence查询后仍选择完全相同的三句，未补音乐会选曲事实，最终NO_NEW_QUERY；增加1500 token。仅凭地理线索已能答Royal Albert Hall，正确答案没有说明第二条关系修好。",
+      "evidence_before_status":"位置足够识别场馆，选曲关系未支持","evidence_after_status":"完全相同",
+      "score_interpretation":"EM=1不等于完整关系链已支持",
+      "before_ids":[1,8,17],"after_ids":[1,8,17],"tags":["missing_album_concert_link","retrieval_without_new_evidence"]
+    },
+    {
+      "dataset":"HotpotQA","id":"dev_6759","audit_class":"正确否决但未修复","repair_scope":"无；答案改正依赖未保留的配偶知识","confidence":"高",
+      "requirement":"Coghen→后裔Philippe→配偶Queen Mathilde，不能把后裔Queen Paola当成自己的配偶。",
+      "veto_assessment":"原控制绑定descendant和queen均为Queen Paola，所给cover不能支持题目所需配偶链，拒绝充分性有依据。",
+      "finding":"D后续三轮均为pool重选，仅删除一条Philippe祖先句，没有新增Philippe与Mathilde配偶原句，最终仍MAX_CONTROL_CALLS。D裁判由Paola转Mathilde，产生一题真实身份EM改善，但正确配偶来自回答阶段知识，不能算证据链被门槛修复。",
+      "evidence_before_status":"祖先信息存在，关键配偶边缺失且绑定自环","evidence_after_status":"仍无Mathilde或配偶边",
+      "score_interpretation":"真实人物答案改善；并非有原句支持的关系修复",
+      "before_ids":[1,6,7,18,19],"after_ids":[1,6,18,19],"tags":["wrong_spouse_binding","known_support_pool_stall","answer_mediated_gain_without_new_support"]
+    },
+    {
+      "dataset":"HotpotQA","id":"dev_7100","audit_class":"错误否决","repair_scope":"无","confidence":"中",
+      "requirement":"两人的共同职业；区分宽泛musician与更具体的singer。",
+      "veto_assessment":"Ian Gillan原句写singer and songwriter，语义上属于musician；门槛因没有逐字musician而拒绝该共同上位职业。",
+      "finding":"D只删除Collins的illustrator句，反复池内重选，没有补Collins是singer的直接证据。最终singer相对NoGate的singer (musician)严格EM提高，属于输出范围变化，不能视为验证了两人共同singer的证据修复。",
+      "evidence_before_status":"共同上位职业可推断，Collins具体singer未直接支持","evidence_after_status":"只删除外围职业句，关键新事实未增加",
+      "score_interpretation":"EM改善主要是答案限定语差异",
+      "before_ids":[6,9,19],"after_ids":[6,19],"tags":["profession_hypernym","format_only_EM_gain","no_specific_singer_support"]
+    },
+    {
+      "dataset":"HotpotQA","id":"dev_7344","audit_class":"错误否决","repair_scope":"无","confidence":"中",
+      "requirement":"同一人物需满足阿根廷、退役前锋、Valencia主力，源标注意指Claudio López。",
+      "veto_assessment":"首次拒绝r1/r5：Argentinian与Argentine同义，Kempes连续射手王并spearheading Valencia success支持核心球员角色，未逐字main player不等于无支持。",
+      "finding":"D四轮不改变Kempes加José Daniel Valencia的包，未找到gold López。包内retired来自另一人物，仍有实体混用；分类只针对首个否决理由，不认为整个包已充分。增加4272 token，无计分变化。",
+      "evidence_before_status":"首个国籍/核心角色条件可支持，退役人物有混用且gold未定位","evidence_after_status":"完全相同",
+      "score_interpretation":"两方法均答错人物",
+      "before_ids":[1,2,6,13],"after_ids":[1,2,6,13],"tags":["Argentinian_Argentine_alias","role_paraphrase","mixed_person_evidence"]
+    },
+    {
+      "dataset":"StrategyQA","id":"train_1230","audit_class":"正确否决但未修复","repair_scope":"无","confidence":"中",
+      "requirement":"Bern的外国人/游客环境与排外居民偏好；不能把移民群体当排外态度主体。",
+      "veto_assessment":"r3将移民构成连接到xenophobic attitude，但引用的是政党Nationale Aktion，而不是该移民群体或居民，主体关系有实质错配。",
+      "finding":"D后续只重复同一外国人口及政党包，未修正由检索材料诱导的squat/immigrant计划，也未补源标注的游客条件。两者Yes与gold No相反，增加4142 token。问题偏好判断本身有语境边界。",
+      "evidence_before_status":"计划主体错配，题意范围与源标注存在边界","evidence_after_status":"完全相同",
+      "score_interpretation":"两者错误不变，不能从人口比例直接推导个人居住偏好",
+      "before_ids":[1,3,15,26],"after_ids":[1,3,15,26],"tags":["wrong_subject_binding","plan_induced_by_retrieval","known_support_pool_stall"]
+    },
+    {
+      "dataset":"StrategyQA","id":"train_1416","audit_class":"错误否决","repair_scope":"无","confidence":"高",
+      "requirement":"C-SPAN全称中的Satellite及通信卫星在轨道/太空中工作的联系。",
+      "veto_assessment":"Cable-Satellite全称、通信卫星中继及spaceflight/orbit三句可构成常识性链；outer space未逐字出现及抽象变量主体字符串不匹配不代表语义缺失。",
+      "finding":"D只改变句子顺序，未增加或删除事实，反复重选到四控制。两者仍答No，门槛既没修复错误的抽象is关系，也没促使回答采用已给卫星链，增加4123 token。",
+      "evidence_before_status":"关键链可由原句加基本轨道常识支持","evidence_after_status":"事实相同、顺序调整",
+      "score_interpretation":"错误答案不变，回答与门槛问题分开",
+      "before_ids":[1,22,16],"after_ids":[1,22,16],"tags":["orbit_outer_space_entailment","overliteral_binding","unchanged_fact_reordering"]
+    },
+    {
+      "dataset":"StrategyQA","id":"train_786","audit_class":"正确否决但未修复","repair_scope":"无","confidence":"高",
+      "requirement":"Moscow Kremlin与Disneyland本体面积，同单位比较。",
+      "veto_assessment":"The Land (Epcot)的24公顷不是Disneyland面积，且Kremlin句未给68英亩，实体和数值链确实缺失。",
+      "finding":"D追加area evidence查询和池内重选仍保留Kremlin描述加错误Epcot设施，没有找到正确两面积。两者Yes命中gold来自外部知识，不是门槛修复，增加4094 token。",
+      "evidence_before_status":"比较对象错误且数值缺失","evidence_after_status":"完全相同",
+      "score_interpretation":"正确答案不证明证据链正确",
+      "before_ids":[7,8,19],"after_ids":[7,8,19],"tags":["Disneyland_The_Land_entity_error","missing_numeric_comparison","correct_answer_without_support"]
+    },
+    {
+      "dataset":"StrategyQA","id":"train_92","audit_class":"错误否决","repair_scope":"无","confidence":"高",
+      "requirement":"三名Powerpuff Girls与两队各两人的四人比赛比较，允许基本算术。",
+      "veto_assessment":"原句all three Powerpuff Girls与two teams of two wrestlers已足够推出3<4；冻结计划复用同一?n表达3和4，并要求角色实际competes_in关系，制造了不必要绑定条件。",
+      "finding":"D多查member count后仍选择完全相同句子，未修正共用计数变量及额外参赛关系；两者No正确且不变，增加2311 token。",
+      "evidence_before_status":"关键人数及比较已支持","evidence_after_status":"完全相同",
+      "score_interpretation":"质量不变，不能将不合理计划限制当新事实缺口",
+      "before_ids":[11,36],"after_ids":[11,36],"tags":["same_variable_for_different_counts","unnecessary_participation_relation","basic_arithmetic_supported"]
+    },
+    {
+      "dataset":"TriviaQA","id":"dev_3002","audit_class":"错误否决","repair_scope":"无必要修复；仅去除外围运动材料","confidence":"高",
+      "requirement":"两人或四人、四壁球场、小型空心橡胶球三条件。",
+      "veto_assessment":"同一句已明确two (singles) or four players，但不连续等于two or four的字面串，触发object_not_in_mapped_source；插入括注不改变人数条件。",
+      "finding":"D改选更多Squash规则句、去除Tennis/Paddle-ball，但三条件在最初[1]已齐全。随后仍因同一人数串重复拒绝到四控制，增加3308 token，答案Squash不变。",
+      "evidence_before_status":"完整支持题目三条件","evidence_after_status":"核心事实未增，只重选更集中",
+      "score_interpretation":"EM/F1均1不变",
+      "before_ids":[1],"after_ids":[1,2,3],"tags":["parenthetical_breaks_literal_phrase","pool_reselection_without_needed_fact"]
+    },
+    {
+      "dataset":"TriviaQA","id":"dev_3026","audit_class":"错误否决","repair_scope":"无","confidence":"高",
+      "requirement":"与心跳同步喷射出血对应动脉，不需要绑定某个具体受伤个体。",
+      "veto_assessment":"原句直接说artery被切断及intermittent喷血；?injury是人为引入的泛指个体变量，未绑定不构成回答血管类型的实质缺口。",
+      "finding":"D两次追加bleeding type检索，最终仍是同一三句。血管来源及喷射现象从初包已支持，增加2650 token而答案不变。",
+      "evidence_before_status":"目标血管及喷射机制已支持；颜色未单独验证","evidence_after_status":"完全相同",
+      "score_interpretation":"EM/F1均1不变",
+      "before_ids":[1,2,3],"after_ids":[1,2,3],"tags":["unbound_generic_variable","unnecessary_patient_identity"]
+    },
+    {
+      "dataset":"TriviaQA","id":"dev_3498","audit_class":"有效修复","repair_scope":"局部：补入Dodecanese联系，不是全条件完整证明","confidence":"中",
+      "requirement":"识别统治国，并覆盖列举地区及1942时间范围。",
+      "veto_assessment":"初包[2]列许多领地但没有Dodecanese，被拒绝的r5有真实缺口；后续又有Dodecanese/Dodecanese Islands词面误拒。",
+      "finding":"D池内重选补入[8]Italian Empire关于Dodecanese仍由Italians控制及后来德国终结统治的句子，局部关系支持增强。但计划遗漏Ethiopia，初句写其占领止于1941，1942全条件仍不充分。Italy比Kingdom of Italy的EM改善主要是gold别名范围，不是新增事实正确性的证明。",
+      "evidence_before_status":"Dodecanese缺失，时间条件有冲突","evidence_after_status":"Dodecanese局部补证；Ethiopia/1942等问题仍在",
+      "score_interpretation":"EM提升主要属同一历史国家的命名粒度差异",
+      "before_ids":[1,2],"after_ids":[2,8,10],"tags":["partial_territory_repair","unmodeled_Ethiopia","time_scope_inconsistency","format_only_EM_gain"]
+    },
+    {
+      "dataset":"TriviaQA","id":"dev_3713","audit_class":"正确否决但未修复","repair_scope":"无","confidence":"高",
+      "requirement":"五名指定政治人物各自关联国家，必须消歧Prithvi Narayan。",
+      "veto_assessment":"所选Prithvi Bir Bikram Shah不是Prithvi Narayan，r1缺口真实；Jung/Jang和King Gyanendra/Gyanendra称谓另有别名误拒。",
+      "finding":"D四轮始终保留同一错误Prithvi人物和零散王室材料，没有补五人的完整国家联系。两者Nepal正确依赖已有部分线索/常识，额外4743 token并未修复人物链。",
+      "evidence_before_status":"至少Prithvi目标人物未被支持","evidence_after_status":"完全相同",
+      "score_interpretation":"全题正确不等于五人证据完整",
+      "before_ids":[1,9,11,15,16],"after_ids":[1,9,11,15,16],"tags":["wrong_Prithvi_entity","mixed_alias_reasons","known_support_pool_stall"]
+    },
+    {
+      "dataset":"TriviaQA","id":"dev_4257","audit_class":"错误否决","repair_scope":"无","confidence":"高",
+      "requirement":"Benedict Arnold身份、革命战争叛国行为及其臭名昭著程度。",
+      "veto_assessment":"most infamous act of treason与name synonymous with treason直接支持notability；缺少另一个?n字符串绑定不代表原句没有名声证据。",
+      "finding":"D又查notability evidence，保留完全相同三句，最终因无新查询停止。增加1965 token，答案与质量均不变。",
+      "evidence_before_status":"身份、行为、著名程度均有原句支持","evidence_after_status":"完全相同",
+      "score_interpretation":"EM/F1均1不变",
+      "before_ids":[16,20],"after_ids":[16,20],"tags":["unbound_notability_variable","explicit_infamy_support"]
+    },
+    {
+      "dataset":"TriviaQA","id":"dev_498","audit_class":"错误否决","repair_scope":"无","confidence":"中",
+      "requirement":"1981年电影、俄罗斯革命背景及Beatty制作/执导/主演、Keaton参演。",
+      "veto_assessment":"Dianne/Diane Keaton是明显题干拼写差异；Russian Revolution及所述历史片可支持俄罗斯背景。字面Russia或Dianne未出现不应自动视为完全无支持。",
+      "finding":"NoGate初包已经给年份、三重Beatty角色、Diane Keaton及Russian Revolution背景。D四轮选句完全不变，未消歧或补新场景事实，增加4353 token，Reds答案不变。",
+      "evidence_before_status":"人物/电影识别充分，场景由剧情描述推断","evidence_after_status":"完全相同",
+      "score_interpretation":"EM/F1均1不变",
+      "before_ids":[1,2,3,8],"after_ids":[1,2,3,8],"tags":["Dianne_Diane_typo","Russia_Russian_morphology","unchanged_packet_repetition"]
+    },
+    {
+      "dataset":"TriviaQA","id":"dev_6532","audit_class":"错误否决","repair_scope":"无","confidence":"中",
+      "requirement":"酱料、蛋黄乳化及Mahon名称来源的联系。",
+      "veto_assessment":"同包有sauce、蛋黄乳化及named for Port Mahon/mahonnaise说明；没有逐字sauce of Mahon不等于名称来源完全缺失。源句本身说common theory，不能当唯一历史定论。",
+      "finding":"D后两轮重复同一四句，没有增加词源依据或解决命名理论争议，增加3372 token，Mayonnaise答案与得分均不变。",
+      "evidence_before_status":"目标身份和命名理论有支持，历史词源有不确定性","evidence_after_status":"完全相同",
+      "score_interpretation":"EM/F1均1不变",
+      "before_ids":[12,15,20],"after_ids":[12,15,20],"tags":["origin_phrase_paraphrase","etymology_theory_not_certainty"]
+    },
+    {
+      "dataset":"TriviaQA","id":"dev_659","audit_class":"错误否决","repair_scope":"无","confidence":"高",
+      "requirement":"数国旗上的星，而不是星的角数。",
+      "veto_assessment":"原句a five-pointed white star以单数明确描述一颗星；未出现数字1或one使?n未绑定，但所问数量可以从语法直接得到。",
+      "finding":"D补查number of stars两次仍保留同一旗帜法规句，增加2872 token，无新增证据或计分变化。",
+      "evidence_before_status":"单数星形符号描述支持数量一","evidence_after_status":"完全相同",
+      "score_interpretation":"EM/F1均1不变",
+      "before_ids":[2],"after_ids":[2],"tags":["singular_count_inference","one_not_verbatim"]
+    },
+    {
+      "dataset":"TriviaQA","id":"dev_6861","audit_class":"错误否决","repair_scope":"无","confidence":"高",
+      "requirement":"泪腺产生眼泪；lachrymal与lacrimal是拼写变体。",
+      "veto_assessment":"The lacrimal gland produces tears是直接支持句，subject检查因lachrymal/lacrimal及单复数失配而拒绝。",
+      "finding":"D四控制始终保留同一两句，没有任何新分泌物事实，增加3954 token，tears答案不变。",
+      "evidence_before_status":"直接充分支持","evidence_after_status":"完全相同",
+      "score_interpretation":"EM/F1均1不变",
+      "before_ids":[8,11],"after_ids":[8,11],"tags":["lachrymal_lacrimal_variant","subject_plural_variant"]
+    },
+    {
+      "dataset":"TriviaQA","id":"dev_7882","audit_class":"正确否决但未修复","repair_scope":"无","confidence":"高",
+      "requirement":"目标年度英国障碍赛及其场地Hickstead，不能直接代入另一项British Open比赛。",
+      "veto_assessment":"选句属于British Open Show Jumping Championships的Sheffield/NEC历史地点，不能支持题目目标赛事，目标venue绑定也未成立。",
+      "finding":"D两次补查仍是同一错误赛事句，没检索到Hickstead；两方法最终Arena UK也不在当前包内，均未命中gold。增加2720 token，不构成修复。",
+      "evidence_before_status":"赛事及场地错配","evidence_after_status":"完全相同",
+      "score_interpretation":"两方法错误不变，另有赛事名称歧义需人工留意",
+      "before_ids":[5,7],"after_ids":[5,7],"tags":["wrong_competition_entity","missing_target_venue","answer_without_source"]
+    },
+    {
+      "dataset":"TriviaQA","id":"dev_8365","audit_class":"错误否决","repair_scope":"无","confidence":"高",
+      "requirement":"Jeeves的作者P. G. Wodehouse，允许把相邻句段里的姓名首字母拼接。",
+      "veto_assessment":"作者全名被句切分器分成P.、G.、Wodehouse三个相邻证据，另有明确he created...Jeeves；?w绑定拒绝未能跨这些原句重建姓名。",
+      "finding":"D两次查creator后仍选择完全相同七个句段，没有新增作者事实，增加3133 token。NoGate与D均能正确回答该作者。",
+      "evidence_before_status":"相邻句段合并后直接支持作者关系","evidence_after_status":"完全相同",
+      "score_interpretation":"EM/F1均1不变",
+      "before_ids":[1,2,3,17,18],"after_ids":[1,2,3,17,18],"tags":["initials_split_across_sentences","cross_sentence_binding"]
+    },
+    {
+      "dataset":"TriviaQA","id":"dev_8548","audit_class":"正确否决但未修复","repair_scope":"无；厂商身份已清楚，最大规模限定未补齐","confidence":"高",
+      "requirement":"Red Ryder制造商及world largest BB gun manufacturer限定。",
+      "veto_assessment":"初包明确Daisy制造Red Ryder，但没有世界最大规模的证据，r2限定未支持；不是凭一条famous推导largest。",
+      "finding":"D后续加入更多Red Ryder和Daisy全称/别名句，仍无world largest支持。Daisy Outdoor Products相对NoGate附加(Daisy)只改变F1分词长度，两者EM均0且指同一厂商，增加5256 token不代表关系补齐。",
+      "evidence_before_status":"厂商身份充分，最大规模限定不足","evidence_after_status":"仍缺最大规模限定",
+      "score_interpretation":"仅F1表述变化，非厂商事实修复",
+      "before_ids":[7,12,13],"after_ids":[7,19,23],"tags":["unverified_superlative","same_company_alias","format_only_F1_gain"]
+    }
+  ]
+}

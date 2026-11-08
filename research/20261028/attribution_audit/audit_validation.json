@@ -1,0 +1,33 @@
+{
+  "checked_at_utc": "2026-10-28T02:39:56.059112+00:00",
+  "status": "ANALYZED",
+  "paired_questions": 400,
+  "input_records_checked": 3200,
+  "input_source_records_unchanged": true,
+  "recorded_scores_recomputed_and_matched": 3200,
+  "original_regressions_semantically_reviewed": 40,
+  "positive_contrasts_reviewed": 4,
+  "additional_F1_examples_reviewed": 6,
+  "same_evidence_counterexamples_reviewed": 1,
+  "reviewer": "single current assistant, not independent human or blinded review",
+  "new_generation_calls": 0,
+  "new_retrieval_calls": 0,
+  "new_gpu_work": false,
+  "models_or_experiment_source_modified": false,
+  "source_metadata_scope": "offline annotations only",
+  "input_record_tree_sha256": "504aef7962f4ca39569cbc3a56b27102f0967d5f87e9438e456fc1f6a150b7e5",
+  "statistical_fallacy_scan": {
+    "coverage": "11/11 checked",
+    "Simpson": "按四数据集与标注题型分列，避免把宏平均方向当成所有子组方向。",
+    "Ecological": "40题分类仅针对该退步队列，不外推全部错误或未来请求。",
+    "Selection_Berkson": "审阅队列按Original对/D错筛选；额外6题按F1损失大小有意选择，非随机总体样本。",
+    "Collider": "按两个模型输出共同筛选会形成选择关联；重复句/早停与错误共现不用于估计因果风险。",
+    "Base_rate": "判充分后答错不当作充分性判定误判率；二元答案及答案已在问题中的词面覆盖代理剔除。",
+    "Regression_to_mean": "只描述既有固定题目，不以最坏题的后续恢复宣称总体改进。",
+    "Survivorship": "所有400配对题及3200有效方法记录均保留；旧诊断版本与有效版本区分，原结果未覆盖。",
+    "Look_elsewhere": "并列报告全部既有分支，未新增p值；不挑较好案例替代全部40题退步审阅。",
+    "Forking_paths": "分类是在审阅过程中形成的探索性单助手判读，非预注册/盲审；进步对照用确定性规则。",
+    "Causal": "不同控制器同时改变选句和停止，纯合并效应不可从总分唯一识别；类别不是可恢复因果题数。",
+    "Reverse_causality": "未提出观察变量间反向因果结论；下一步仅建议受控验证。"
+  }
+}

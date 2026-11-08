@@ -1,0 +1,36 @@
+{
+  "seed": 20261026,
+  "selection": "uniform shuffled sample without replacement; exclude previously frozen IDs and question duplicates",
+  "prior_sample_files": [
+    "research/20261016/matched_e2e/samples500.jsonl",
+    "research/20261018/s2g_benchmark_addon/samples100.jsonl"
+  ],
+  "datasets": {
+    "StrategyQA": {
+      "total": 2290,
+      "excluded_frozen_ids": 500,
+      "selected": 100,
+      "source_sha256": "4a2ee2ffc1af6336a52f34bc33aaa34dc25121daba3573d02e144ae3c4ccfdaa"
+    },
+    "HotpotQA": {
+      "total": 7405,
+      "excluded_frozen_ids": 500,
+      "selected": 100,
+      "source_sha256": "434ec155867019396312f3d466ce3406c71fe8a2917f49f63bb646ec5ad2ff52"
+    },
+    "TriviaQA": {
+      "total": 8837,
+      "excluded_frozen_ids": 100,
+      "selected": 100,
+      "source_sha256": "3d787844fe0faed97ba4f75e0abd1d6f5c2d5231672f3c673d5e3a5d5b55fd15"
+    },
+    "2wiki": {
+      "total": 12576,
+      "excluded_frozen_ids": 100,
+      "selected": 100,
+      "source_sha256": "b4d74d73d1cb3c0632c665a85e1e5060e3411968b807721618cfd2464fc905e3"
+    }
+  },
+  "sample_sha256": "353be5d8f6a70f302169d25c963ec733015b94b8da25489417df1cba001e1119",
+  "evaluation_scope": "Fresh dev-split paired pilot; no per-question labels enter retrieval or generation"
+}

@@ -1,0 +1,26 @@
+{
+  "created_at_utc": "2026-11-03T10:27:22.290515+00:00",
+  "user_authorization": "继续运行，仅续跑未完成的274条",
+  "original_launch_freeze_sha256": "016ae965f8b2a9b8884a30d9cc7af28974bac49185cb6ed677dbb598e473e315",
+  "unfinished_manifest_sha256": "bc54d2efa7845643b65628a64e43fc3f44f7550dc50dcec8bbfbf7159a2d129a",
+  "source_sha256": {
+    "research/20261103/dev400_ablations/resume1/run_resume.py": "5f032651cf4a17294eba7e9ff72903ad733b06a6fb75a701091c362cf2ebde62",
+    "research/20261103/dev400_ablations/resume1/launch_resume.py": "82bacb62eafb7bf0e2618f105c3cfa1c1cefadb55988b8df0a0c7e117e1c9944",
+    "research/20261103/dev400_ablations/resume1/complete_resume.py": "ed0e32cd5753ef4bf87edb02a97fcaf70ff45afc81706cabcefc726aa1a2227e",
+    "research/20261103/dev400_ablations/resume1/resume_contract.md": "6778f1ca326cc78bccf352f7f524da1156c5053da35fc04e7290059da793eda5",
+    "tests/test_deepseek_dev400_resume1.py": "2d25e41ab3a7689fd6a00a7496b41e1dfb5d6f0c287113c17641266d83c8f5b4"
+  },
+  "retained_complete_records": 526,
+  "resume_target": 274,
+  "resume_counts": {
+    "DRAG-NoRetDebate": 259,
+    "Relation-D-NoGate": 15
+  },
+  "original_800_records_unchanged": true,
+  "cache_path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261103/dev400_ablations/requests.sqlite",
+  "cache_quick_check": "ok",
+  "cache_sha256_before_resume": "1b5f246c0a6ad4f74f779e87d35a1ac178b268b1162242c99570a3618317a8b9",
+  "new_paid_health_checks": 0,
+  "CPU_tests_passed": 70,
+  "no_automatic_resume2": true
+}

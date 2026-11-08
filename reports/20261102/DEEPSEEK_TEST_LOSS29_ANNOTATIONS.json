@@ -1,0 +1,274 @@
+{
+  "scope": "TEST800中Full严格EM=1且Relation-D严格EM=0的全部29题；输出后单助手、非盲、定性故障定位，不是因果消融或AUDIT100。原预测、标准答案、评分及Holm结果保持不变。",
+  "primary_definitions": {
+    "规划/控制": "问题分解、实体/关系范围、比较路径、变量绑定或充分性控制出现可定位问题；不等同于每题的need都写错。",
+    "检索/重排": "所需材料没有进入实际提供给控制器的段落；区分Top20已召回但Top3未选、分块断裂，以及尚未召回。",
+    "证据选择/压缩": "相关句已经对控制器可见，却未进入最终包；另行核对是否由硬预算删句，不能混同Top20到Top3重排。",
+    "回答": "最终生成、裁判采信或题意解释存在问题；证据是否完全充分另述，拒绝把所有错误都归为回答。",
+    "表述": "输出含标准答案所指核心实体/时间，但前缀、别称、限定或书名缩写造成严格EM不匹配；不自动改判语义正确。",
+    "标注疑点": "标准答案及源标注支持句存在可复查的不一致；保留原计分，待用户或独立人员复核。"
+  },
+  "cases": [
+    {
+      "number": 1, "dataset": "2wiki", "id": "dev_2147",
+      "question_zh": "John ʻAimoku Dominis的父亲来自哪个国家？",
+      "required_evidence": "确认父亲为John Owen Dominis，再定位其国家。",
+      "primary": "表述", "secondary": ["末轮扩写"], "confidence": "高",
+      "finding": "保留句已给出父亲是American，前两轮裁判均答The United States并命中EM；末轮追加( America )形式的别称，形成The United States (America)，整串不在别名表。",
+      "boundary": "这里有清楚的表述损失；不能据此估计其他题的语义正确率，也未修改原评分。",
+      "refs": [{"kind":"evidence","id":5},{"kind":"evidence","id":11},{"kind":"answer","round":1,"role":"judge"},{"kind":"answer","round":3,"role":"judge"}]
+    },
+    {
+      "number": 2, "dataset": "2wiki", "id": "dev_2722",
+      "question_zh": "Violant of Castile的丈夫何时去世？",
+      "required_evidence": "确认丈夫Diego López V de Haro及死亡时间。",
+      "primary": "表述", "secondary": ["同名人物争议"], "confidence": "高",
+      "finding": "证据[27]直接写died in winter of 1310；Relation-D三轮均答Winter of 1310，标准答案仅1310。年份一致，时间修饰导致严格EM失分。",
+      "boundary": "反方曾争论另一个同名Violant，但最终答案对应所保留的婚姻链；此题EM损失不宜归为未检索到死亡时间。",
+      "refs": [{"kind":"evidence","id":17},{"kind":"evidence","id":27},{"kind":"answer","round":3,"role":"judge"}]
+    },
+    {
+      "number": 3, "dataset": "2wiki", "id": "dev_3455",
+      "question_zh": "Christopher of Werle的祖父是谁？",
+      "required_evidence": "Christopher→父亲John VI→John VI的父亲Bernard II，必须是连续两代父系。",
+      "primary": "规划/控制", "secondary": ["绑定方向错误","过早充分","回答无依据补全"], "confidence": "高",
+      "finding": "need中的两跳父亲计划本身正确，但控制器把?f与?g都绑定成John VI，并把Nicholas V的‘He was the son of John VI’充当John VI父亲的证据，门槛仍判通过、只检索一次就SUFFICIENT。Full随后针对John VI补检，得到Bernard II；D反方则凭未保留的家谱断言Nicholas III。",
+      "boundary": "主问题是绑定和支持方向未被检验，不能写成模板分解完全错误；Top20出现Bernard II姓名不等于已拿到正确父系边。",
+      "refs": [{"kind":"evidence","id":3},{"kind":"evidence","id":15},{"kind":"control","step":1},{"kind":"retrieval","method":"DRAG-Full","event":2,"corpus_index":14638482,"quote":"He was the son of Bernard II of Werle"},{"kind":"answer","round":3,"role":"opponent"}]
+    },
+    {
+      "number": 4, "dataset": "2wiki", "id": "dev_59",
+      "question_zh": "Douglas Leiterman的妻子出生在哪里？",
+      "required_evidence": "妻子Beryl Fox及其出生地Winnipeg, Manitoba。",
+      "primary": "表述", "secondary": ["后续轮次附加国家"], "confidence": "高",
+      "finding": "妻子关系和出生地句均已保留。第一轮裁判答Winnipeg, Manitoba，命中原EM；后两轮加Canada，形成Winnipeg, Manitoba, Canada，与已有别名不完全匹配。",
+      "boundary": "未发现此题需要把损失归于证据不足；国家修饰没有改变所指城市。",
+      "refs": [{"kind":"evidence","id":5},{"kind":"evidence","id":22},{"kind":"answer","round":1,"role":"judge"},{"kind":"answer","round":3,"role":"judge"}]
+    },
+    {
+      "number": 5, "dataset": "2wiki", "id": "dev_8253",
+      "question_zh": "Joey Breaker与Sex With A Stranger哪部上映更早？",
+      "required_evidence": "两部电影各自的上映年份和同名影片消歧，再比较。",
+      "primary": "表述", "secondary": ["缺另一侧上映证据","同名影片争议"], "confidence": "高",
+      "finding": "最终回答明确选Sex With A Stranger，但输出了‘Sex With A Stranger (1986) was released earlier than Joey Breaker (1993)’整句，因此EM=0。与此同时，最终包只有1986影片的两条重复句，Joey Breaker年份来自回答中的外部知识，不能称证据链充分。",
+      "boundary": "表述是本题严格EM不匹配的直接表现，另有独立的检索支持缺口；包含正确片名并不证明比较过程完全可靠。",
+      "refs": [{"kind":"evidence","id":1},{"kind":"evidence","id":11},{"kind":"answer","round":3,"role":"proponent"},{"kind":"answer","round":3,"role":"judge"}]
+    },
+    {
+      "number": 6, "dataset": "2wiki", "id": "dev_9049",
+      "question_zh": "Ferdinand, Prince of Solms-Braunfels的父亲何日去世？",
+      "required_evidence": "区分同名世代；题目人物的父亲是1696–1761的Frederick William，具体日期24 February 1761。",
+      "primary": "检索/重排", "secondary": ["年份被误当完整日期充分","回答同名世代混淆"], "confidence": "高",
+      "finding": "首次Top20第5名、corpus 3274703已经含24 February 1761，却未进入Top3和句子候选池。控制器仅凭父亲的1696–1761生卒年即SUFFICIENT；回答正方仍说1761，反方换成1770–1814的另一人物，裁判三轮采信13 April 1814。Full第二次检索把正确日期段落作为第1名取回。",
+      "boundary": "不是整个语料库没有答案，也不是最终900 token硬预算删掉日期；主要丢失发生在段落重排，随后有独立的回答实体混淆。",
+      "refs": [{"kind":"retrieval","method":"Relation-D","event":1,"corpus_index":3274703,"quote":"24 February 1761"},{"kind":"evidence","id":7},{"kind":"control","step":1},{"kind":"answer","round":3,"role":"opponent"}]
+    },
+    {
+      "number": 7, "dataset": "2wiki", "id": "dev_9176",
+      "question_zh": "16 Blocks与The Third Page中，哪部影片的导演出生更早？",
+      "required_evidence": "分别定位Richard Donner和Zeki Demirkubuz、两人的出生日期，必须两侧一起比较。",
+      "primary": "规划/控制", "secondary": ["比较被拆成OR路径","影片消歧错误","回答虚构导演"], "confidence": "高",
+      "finding": "比较计划把[r1,r2]与[r3,r4]列为两条替代路径，导致只证明16 Blocks一侧也能通过。另一影片被检索成印度Page 3并绑定Madhur Bhandarkar；门槛已经指出r3主体不在映射句中，但第一条路径通过仍SUFFICIENT。反方又将The Third Page导演说成Lutfi Ö. Akad，裁判据此选错。源标注对应Zeki Demirkubuz。",
+      "boundary": "两种方法的已检索段落均未发现The Third Page/Zeki的直接段落，不能把Full答对等同于其证据完整；D的OR规划和错误影片绑定有直接日志依据。",
+      "refs": [{"kind":"evidence","id":6},{"kind":"evidence","id":13},{"kind":"control","step":3},{"kind":"answer","round":3,"role":"opponent"}]
+    },
+    {
+      "number": 8, "dataset": "2wiki", "id": "dev_9363",
+      "question_zh": "Qudsia Begum丈夫的出生地是什么？",
+      "required_evidence": "Qudsia Begum→Muhammad Shah→Muhammad Shah出生地，不能把他人死亡地点当出生地。",
+      "primary": "标注疑点", "secondary": ["基准支持句关系不符"], "confidence": "高（存在不一致）；事实裁决待核",
+      "finding": "D保留Qudsia Begum的丈夫为Muhammad Shah及‘Muhammad Shah was born in 1702 in Ghazna’句，最终答Ghazna。标准答案Fatehpur Sikri对应源标注Muhammad Shah文档第4句，却实际写‘Hussain Ali Khan was murdered at Fatehpur Sikri in 1720’，主体与关系均非问题所问。",
+      "boundary": "这是可核查的标签/支持关系疑点，尚未做外部历史考证；仍保留原EM=0和29题分母，不能宣称已改判D正确或Full错误。",
+      "refs": [{"kind":"evidence","id":1},{"kind":"evidence","id":26},{"kind":"label","title":"Muhammad Shah","sentence_id":4,"quote":"Hussain Ali Khan was murdered at Fatehpur Sikri"}]
+    },
+    {
+      "number": 9, "dataset": "2wiki", "id": "dev_9508",
+      "question_zh": "Christiane of Saxe-Merseburg的母亲出生在哪里？",
+      "required_evidence": "确认母亲Christiana及出生地Copenhagen。",
+      "primary": "表述", "secondary": ["附加国家限定"], "confidence": "高",
+      "finding": "关系链和出生地Copenhagen, Denmark原句都已保留。D输出Copenhagen, Denmark，Full输出Copenhagen；gold别名没有包含带国家的整串。反方提出Glücksburg但裁判未采纳，此题不能写成裁判选错城市。",
+      "boundary": "只定位严格EM的限定语差异，不据此改变别名或确认所有外部历史争议。",
+      "refs": [{"kind":"evidence","id":2},{"kind":"evidence","id":21},{"kind":"answer","round":3,"role":"judge"}]
+    },
+    {
+      "number": 10, "dataset": "HotpotQA", "id": "dev_1605",
+      "question_zh": "Thomas Henry Moray延续了哪位英国物理学家的核电池研究？",
+      "required_evidence": "定位核电池研究者Henry Moseley；注意题干1912与源支持句1913的年份差异。",
+      "primary": "检索/重排", "secondary": ["回答末轮推翻正确姓名","题干年份噪声"], "confidence": "高",
+      "finding": "D第2次Top20第4名Atomic battery、corpus 5896872直接写Henry Moseley在1913示范beta cell，却未进Top3和候选句；最终只留两条Moray身份句。前两轮裁判仍答对Henry Moseley，末轮两辩手转向未经检索支持的Bragg，裁判随之改错。",
+      "boundary": "并非完全没召回Moseley，也不能仅归因于末轮漂移：正确支持先在Top20到Top3阶段被丢弃。题干年份与源句不一致另行记录。",
+      "refs": [{"kind":"retrieval","method":"Relation-D","event":2,"corpus_index":5896872,"quote":"Nuclear battery technology began in 1913, when Henry Moseley"},{"kind":"evidence","id":1},{"kind":"answer","round":2,"role":"judge"},{"kind":"answer","round":3,"role":"judge"}]
+    },
+    {
+      "number": 11, "dataset": "HotpotQA", "id": "dev_1777",
+      "question_zh": "Boulevardier与Earthquake这两种鸡尾酒中，一种酒的法语别称是什么？",
+      "required_evidence": "保持cocktail领域，定位Earthquake cocktail的Tremblement de Terre别称。",
+      "primary": "检索/重排", "secondary": ["查询丢失cocktail范围","回答把昵称问题变成词义解释"], "confidence": "高",
+      "finding": "第一次Top20第3名Henri de Toulouse-Lautrec、corpus 19295166已有‘Earthquake cocktail (Tremblement de Terre)’；Full保留，D重排没有保留。后续查询Earthquake nickname召回球员和喜剧演员，最终包混入这些人物的外号，回答变成Boulevardier词义a man about town。",
+      "boundary": "查询语义漂移与重排损失并存；不是缺少法语字符串，也不是句子包预算强制截掉正确昵称。",
+      "refs": [{"kind":"retrieval","method":"Relation-D","event":1,"corpus_index":19295166,"quote":"Tremblement de Terre"},{"kind":"evidence","id":20},{"kind":"evidence","id":25},{"kind":"answer","round":3,"role":"judge"}]
+    },
+    {
+      "number": 12, "dataset": "HotpotQA", "id": "dev_3809",
+      "question_zh": "Viacom旗下动画工作室的前制作副总裁现在为哪家公司工作？",
+      "required_evidence": "定位Nickelodeon的前制作副总裁Brian A. Miller，再读取文档所述现任单位Cartoon Network Studios。",
+      "primary": "回答", "secondary": ["控制绑定工作室错误","缺Viacom所有权支持","采信无检索支持的反方时序断言"], "confidence": "高",
+      "finding": "最终包[8]明写Miller现任Cartoon Network Studios，[9]写其曾任Nickelodeon职位。第一轮裁判答对，后两轮转为反方所称Warner Bros. Animation，虽然正方一直引用正确保留句。控制器另把工作室绑定为Paramount，门槛已否决其完整链；答案线索本身没有被压缩掉。",
+      "boundary": "不能说证据链所有边都充分，但当前雇主的直接答案线索已在包内且曾被裁判正确使用。",
+      "refs": [{"kind":"evidence","id":8},{"kind":"evidence","id":9},{"kind":"answer","round":1,"role":"judge"},{"kind":"answer","round":3,"role":"opponent"},{"kind":"answer","round":3,"role":"judge"}]
+    },
+    {
+      "number": 13, "dataset": "HotpotQA", "id": "dev_4514",
+      "question_zh": "Sangin所在河谷的河流，主要为哪个流域供水？",
+      "required_evidence": "Sangin→Helmand River→Sistan Basin。",
+      "primary": "表述", "secondary": ["附加别称尚需核实"], "confidence": "中",
+      "finding": "两跳原句均已保留；第一轮裁判答the Sistan Basin命中EM，后两轮加(Helmand Basin)。核心gold字符串仍在，但新别称不在标准答案中，也不是最终保留句提供的信息。",
+      "boundary": "主表现是附加成分导致整串失配；Helmand Basin是否严格等于Sistan Basin需用户或独立资料核对，不直接判无害同义。",
+      "refs": [{"kind":"evidence","id":2},{"kind":"evidence","id":17},{"kind":"answer","round":1,"role":"judge"},{"kind":"answer","round":3,"role":"judge"}]
+    },
+    {
+      "number": 14, "dataset": "HotpotQA", "id": "dev_4683",
+      "question_zh": "Farshid Karimi的弟弟出生于何时？",
+      "required_evidence": "Farshid是Ali Karimi的哥哥，再定位1978年出生的正确Ali Karimi。",
+      "primary": "检索/重排", "secondary": ["重复兄弟关系材料","未保留已召回的出生日期"], "confidence": "高",
+      "finding": "第二次Top20第9、10名Ali Karimi段落含born 8 November 1978；都未进Top3。最终包四句均为Farshid身份及兄弟关系，没有弟弟生日。D回答无法从材料确定，符合其不完整输入；Full第三次检索取到corpus 19541695并答对。",
+      "boundary": "不能把此题简单定为回答拒答错误；缺口在实际提供的检索材料，且正确日期已经存在Top20。",
+      "refs": [{"kind":"retrieval","method":"Relation-D","event":2,"corpus_index":19541695,"quote":"born 8 November 1978"},{"kind":"evidence","id":2},{"kind":"evidence","id":10},{"kind":"answer","round":3,"role":"judge"}]
+    },
+    {
+      "number": 15, "dataset": "HotpotQA", "id": "dev_4903",
+      "question_zh": "2000年12月获诺贝尔物理学奖的电气工程师，其合作伙伴是谁？",
+      "required_evidence": "精确定位Jack Kilby及其集成电路合作/共同发明者Robert Noyce，不能把共同获奖者直接当合作伙伴。",
+      "primary": "检索/重排", "secondary": ["实体绑定到错误获奖者","遗漏可见的替代人物线索","回答关系混淆"], "confidence": "高",
+      "finding": "首次Top20第17名Jack Kilby、corpus 19282718同时有Robert Noyce和December 10, 2000，但未进Top3。流程转查Herbert Kroemer partner；可见候选[19]/[24]虽提Jack Kilby仍未选，最终据Kroemer—Alferov共同获奖关系作答。反方末轮实际提出正确Noyce，裁判未采信。",
+      "boundary": "Top3重排是最早有完整正确链被排除的位置，后续另有选择和语义问题；不能把共同诺奖当作题目合作关系的自动证明。",
+      "refs": [{"kind":"retrieval","method":"Relation-D","event":1,"corpus_index":19282718,"quote":"along with Robert Noyce"},{"kind":"registry","id":19},{"kind":"evidence","id":18},{"kind":"answer","round":3,"role":"opponent"},{"kind":"answer","round":3,"role":"judge"}]
+    },
+    {
+      "number": 16, "dataset": "HotpotQA", "id": "dev_5267",
+      "question_zh": "Alex Haley写了哪部关于一名1750年出生男子的小说？",
+      "required_evidence": "Kunta Kinte出生于1750年、对应Alex Haley的Roots: The Saga of an American Family。",
+      "primary": "表述", "secondary": ["小说标题在源片段中缺失"], "confidence": "高",
+      "finding": "两辩手末轮正文都明确写出完整书名Roots: The Saga of an American Family，但结尾和裁判均缩写为Roots；gold仅列完整书名，故EM=0。最终包的人物与年份可见，但小说名位置在源片段中为空引号，仍有独立证据可读性问题。",
+      "boundary": "正文可识别同一本书，不表示最终证据链已经充分；短书名未获原评分接受，未添加别名。",
+      "refs": [{"kind":"evidence","id":7},{"kind":"evidence","id":14},{"kind":"answer","round":3,"role":"proponent"},{"kind":"answer","round":3,"role":"judge"}]
+    },
+    {
+      "number": 17, "dataset": "StrategyQA", "id": "train_1141",
+      "question_zh": "能否驾驶题中Rowe 550去参加2008年夏季奥运会？",
+      "required_evidence": "按源标注意图识别Roewe 550汽车及2008年前后的推出时间，并与奥运会时间对应。",
+      "primary": "证据选择/压缩", "secondary": ["拼写消歧","规划遗漏上市时间"], "confidence": "高（遗漏可见汽车句）；因果影响待验证",
+      "finding": "第四次控制可见[37]‘Roewe 550 is a compact car...launched at the 2008 Beijing Motor Show’及[40]2007预展句，均未被裁剪，却没有选入最终8句。最终包六句是Rowe Customusic音响，另两句只留汽车动力系统片段，回答将Rowe 550坚持解释成音响而答No。",
+      "boundary": "这是控制器主动pick的证据选择遗漏，不是预算程序删句；题干Rowe与正确车名Roewe有拼写差异，需保留此消歧边界。",
+      "refs": [{"kind":"registry","id":37},{"kind":"registry","id":40},{"kind":"control","step":4},{"kind":"evidence","id":15},{"kind":"answer","round":3,"role":"judge"}]
+    },
+    {
+      "number": 18, "dataset": "StrategyQA", "id": "train_127",
+      "question_zh": "题中Guitar Hero Beatles是否不适合美国三年级学生？",
+      "required_evidence": "消歧具体游戏及其适龄标准，与三年级年龄比较；不要把其他游戏分级当目标分级。",
+      "primary": "检索/重排", "secondary": ["回答转向无检索支持的Teen评级","游戏名称与标注适用范围待核"], "confidence": "中",
+      "finding": "最终包是Guitar Hero一般儿童益处、CERO一般分级及另一款游戏暴力描述，没有目标游戏的明确适龄证据。第一轮裁判答No；后两轮采信反方‘T for Teen (13+)’断言而答Yes，正方一直指出材料不支持这个目标评级。",
+      "boundary": "源facts写一般Guitar Hero推荐7岁以上，题干Guitar Hero Beatles名称本身含混；不能仅凭当前日志确认目标版本的真实ESRB等级。未定位到支持目标分级的已召回段落，因此不声称必然是Top20→Top3丢失。",
+      "refs": [{"kind":"evidence","id":29},{"kind":"evidence","id":31},{"kind":"answer","round":1,"role":"judge"},{"kind":"answer","round":3,"role":"opponent"}]
+    },
+    {
+      "number": 19, "dataset": "StrategyQA", "id": "train_1518",
+      "question_zh": "跳蛛若戴隐形眼镜，是否需要超过半打？",
+      "required_evidence": "八只眼睛、每眼一片、半打为六，进行数量比较；不是分析眼内光学镜片。",
+      "primary": "规划/控制", "secondary": ["隐形镜片误作眼内透镜","八眼资料未进入Top3","规划不确定回退"], "confidence": "高",
+      "finding": "need直接写number of lenses，没有建立眼睛数量与每眼一片的关系，候选选择集中在眼内多层lens。Top20中有Jumping spider、corpus 19562758的‘They have eight eyes’，未进Top3和候选句；后续规划不确定，新增关系门槛确实停用。末轮正方又把问题解释为蜘蛛是否真的有必要戴镜而答No，反方提出八眼应为Yes但未被采信。",
+      "boundary": "此题既有规划词义问题也有检索重排损失；不确定回退停用关系门槛符合实现，不应误称门槛始终激活或程序异常。",
+      "refs": [{"kind":"retrieval","method":"Relation-D","event":1,"corpus_index":19562758,"quote":"They have eight eyes"},{"kind":"evidence","id":14},{"kind":"control","step":4},{"kind":"answer","round":3,"role":"proponent"}]
+    },
+    {
+      "number": 20, "dataset": "StrategyQA", "id": "train_154",
+      "question_zh": "焦虑者会从绿野仙踪巫师给予的勇气中受益吗？",
+      "required_evidence": "区分巫师是否能真的给予勇气，与象征性奖励/安慰剂能否带来心理益处。",
+      "primary": "回答", "secondary": ["题意/反事实解释歧义","源标注假设需人工核对"], "confidence": "中（分歧可定位，事实归责待核）",
+      "finding": "源facts预设Wizard cannot give courage，gold为No；D保留Badge of Courage使狮子相信恢复勇气的安慰剂句，三轮均以‘象征奖励可增信心’推导Yes。这里不是简单缺少文字，而是把‘真的给予勇气’转成‘安慰剂心理获益’的题意解释分歧。",
+      "boundary": "这不是已证实的硬事实幻觉；gold问题措辞与心理获益读法存在边界，建议用户先裁定题意。该案没有据此重标。",
+      "refs": [{"kind":"evidence","id":24},{"kind":"answer","round":3,"role":"proponent"},{"kind":"answer","round":3,"role":"judge"}]
+    },
+    {
+      "number": 21, "dataset": "StrategyQA", "id": "train_1582",
+      "question_zh": "葡萄是酿酒必不可少的原料吗？",
+      "required_evidence": "检验必要性，主动寻找不用葡萄的果酒/酿造反例，而不只确认葡萄常用于酿酒。",
+      "primary": "规划/控制", "secondary": ["必要性与常见用途混淆","Top20反例未进入Top3","回答自行缩窄wine定义"], "confidence": "高",
+      "finding": "计划写winemaking→essential ingredient→role，检索一路追grapes role，未表示反例分支。首次Top20第9名Winemaking、corpus 6165158已有do not use grapes at all片段，未进入Top3。Full明确检索Fruit wine；D最终只留葡萄发酵句，再用‘通常/法律意义wine是葡萄酒’回答Yes。",
+      "boundary": "源标注意图包含樱桃酒等广义果酒；D主动缩窄定义造成与该任务标准不一致，不能由常见原料推出必要原料。",
+      "refs": [{"kind":"retrieval","method":"Relation-D","event":1,"corpus_index":6165158,"quote":"do not use grapes at all"},{"kind":"evidence","id":2},{"kind":"answer","round":3,"role":"opponent"}]
+    },
+    {
+      "number": 22, "dataset": "StrategyQA", "id": "train_2066",
+      "question_zh": "Eddie Murphy的孩子能否凑满篮球场上的两队球员？",
+      "required_evidence": "完整统计十名孩子，比较两队各五人，而不是把不完整分块列出的名字当总数。",
+      "primary": "检索/重排", "secondary": ["跨块句子断裂","回答漏计并错配母亲","比较路径不完整"], "confidence": "高",
+      "finding": "第二次Top20第8名corpus 10809224尾部有‘a son, Eric (born circa 1989)’却未进Top3；保留块19206160恰从‘with then girlfriend Paulette...and a son, Christian’中间开始。正方据残句把Christian误配给Paulette并只数出9人，反方提出含Eric的10人但裁判仍No。",
+      "boundary": "Eric名字在已召回而未保留的另一块，不能归因于最终句子压缩把Eric从可见候选中删掉；900 token硬预算没有删句。",
+      "refs": [{"kind":"retrieval","method":"Relation-D","event":2,"corpus_index":10809224,"quote":"Murphy has a son, Eric"},{"kind":"evidence","id":18},{"kind":"answer","round":3,"role":"proponent"},{"kind":"answer","round":3,"role":"opponent"}]
+    },
+    {
+      "number": 23, "dataset": "StrategyQA", "id": "train_216",
+      "question_zh": "校对《霍比特人》是否比校对美国宪法更赚钱？",
+      "required_evidence": "校对报酬与字数的关系、两文本长度，并作同条件比较。",
+      "primary": "规划/控制", "secondary": ["复合问题未分解为可检索量","比较写成OR","回答将无证据当No"], "confidence": "高",
+      "finding": "need只复述两文本各自profitability for proofreader，paths还把两侧写成替代路径，没有字数或计费单位。候选包最终是书籍收藏价格、销售和宪法批准流程。第一轮裁判Yes，后续转向‘材料未支持Yes所以No’，而反方给出的字数比较没有被裁判采纳。",
+      "boundary": "材料缺失不蕴含问题命题为假；这里未证明语料库有完整可用的计费和字数链，不能单凭关键词搜索把问题定成预算压缩。",
+      "refs": [{"kind":"evidence","id":20},{"kind":"evidence","id":28},{"kind":"control","step":4},{"kind":"answer","round":1,"role":"judge"},{"kind":"answer","round":3,"role":"proponent"}]
+    },
+    {
+      "number": 24, "dataset": "StrategyQA", "id": "train_2180",
+      "question_zh": "Donald Duck假设会给自己买喇叭裤吗？",
+      "required_evidence": "喇叭裤属于裤装，并结合Donald Duck通常的穿衣设定，而不是泛泛判断他会消费。",
+      "primary": "证据选择/压缩", "secondary": ["问题分解不足","回答由一般消费倾向推出特定购买"], "confidence": "中",
+      "finding": "从第二次控制起，[22]/[30]Donald Duck穿sailor shirt and cap的句子已可见却始终未选。最终六句全来自How to Read Donald Duck，描述消费需求；回答据此推导会给自己买bell-bottoms。计划也只复述purchase bell-bottoms而未拆出裤装与穿衣习惯。",
+      "boundary": "被遗漏的服装句是相关线索，但并未明确写‘never wears pants’，所以不能说只恢复该句就必然答对；分类为候选证据选择问题，归因置信度中等。",
+      "refs": [{"kind":"registry","id":22},{"kind":"registry","id":30},{"kind":"control","step":2},{"kind":"evidence","id":11},{"kind":"answer","round":3,"role":"proponent"}]
+    },
+    {
+      "number": 25, "dataset": "StrategyQA", "id": "train_407",
+      "question_zh": "蜘蛛侠是否在MCU中与Falcon交过手？",
+      "required_evidence": "严格限定电影宇宙MCU，区分漫画人物和电影战斗场景。",
+      "primary": "规划/控制", "secondary": ["遗漏MCU限定","召回漫画同名人物","回答无支持地否认交战"], "confidence": "高",
+      "finding": "冻结need仅Spiderman—fought—Falcon，没有MCU范围；下一查询退化为Spiderman fought。最终两句来自Riri Williams和Falcon (comics)，不是目标电影场景；首次Top20里有MCU/Civil War相关段落但未进Top3。三轮回答又声称二人电影里没有直接交战，与gold Yes相反。",
+      "boundary": "漫画中有fight字符串不能证明MCU关系；现有轨迹足以确认领域约束丢失，但不能单凭电影相关段落标题证明已召回完整直接交战事实。",
+      "refs": [{"kind":"evidence","id":12},{"kind":"evidence","id":16},{"kind":"retrieval","method":"Relation-D","event":1,"corpus_index":5872852,"quote":"Captain America: Civil War"},{"kind":"answer","round":3,"role":"judge"}]
+    },
+    {
+      "number": 26, "dataset": "TriviaQA", "id": "dev_1632",
+      "question_zh": "爱尔兰Liffey河发源于哪座山脉？（原题句法不完整）",
+      "required_evidence": "Liffey源头对应Wicklow Mountains，回答山脉名称。",
+      "primary": "表述", "secondary": ["题干Is引出多余Yes前缀"], "confidence": "高",
+      "finding": "保留[11]直接写Liffey rises...in the Wicklow Mountains。D三轮裁判均答Yes, the Wicklow Mountains，比gold多Yes前缀；目标山脉本身正确。",
+      "boundary": "原题以Is开头但实际要求地点，存在表面句法诱导；原EM仍按完整答案比较，未做个别题清洗。",
+      "refs": [{"kind":"evidence","id":11},{"kind":"answer","round":3,"role":"judge"}]
+    },
+    {
+      "number": 27, "dataset": "TriviaQA", "id": "dev_5687",
+      "question_zh": "特洛伊战争中，谁穿着Achilles的盔甲被特洛伊人杀死？",
+      "required_evidence": "Patroclus穿Achilles盔甲参战并被Hector杀死。",
+      "primary": "表述", "secondary": ["别名串接"], "confidence": "高",
+      "finding": "证据同时出现Patroclus和Patroklos两种写法，D把它们合并输出Patroclus (Patroklos)。gold包含Patroclus等单独别名，却不包含合并串，故EM=0。",
+      "boundary": "同一人物的多个别名各自可接受，不意味着任意拼接也能通过既定严格匹配。",
+      "refs": [{"kind":"evidence","id":3},{"kind":"evidence","id":4},{"kind":"evidence","id":12},{"kind":"answer","round":3,"role":"judge"}]
+    },
+    {
+      "number": 28, "dataset": "TriviaQA", "id": "dev_745",
+      "question_zh": "墨西哥传统食品bolillo属于什么？",
+      "required_evidence": "bolillo是一类bread；源句更具体写savory bread。",
+      "primary": "表述", "secondary": ["源句修饰语保留","重复证据"], "confidence": "高",
+      "finding": "两条保留句均原文写a type of savory bread。D答savory bread，Full答bread；gold接受bread等多种别名但没有savory bread，故严格EM丢失。两条证据来自不同分块、sentence_sha256相同。",
+      "boundary": "本案不应说检索找错食品类别；相同句重复不等于两个独立来源，也未因此修改主评分。",
+      "refs": [{"kind":"evidence","id":1},{"kind":"evidence","id":10},{"kind":"answer","round":3,"role":"judge"}]
+    },
+    {
+      "number": 29, "dataset": "TriviaQA", "id": "dev_8423",
+      "question_zh": "Hippocrates被称为希腊的什么？",
+      "required_evidence": "定位其Father of Medicine称号，区分职业说明与所问称号。",
+      "primary": "表述", "secondary": ["末轮拼接职业"], "confidence": "高",
+      "finding": "[2]原句明确Father of Medicine。前两轮裁判输出Father of Medicine并命中EM；第三轮将[1]的职业physician与称号合并为physician and the Father of Medicine，整串不在别名表中。",
+      "boundary": "称号没有消失，损失是答案范围扩张；不据本题直接推导任何早停规则收益。",
+      "refs": [{"kind":"evidence","id":1},{"kind":"evidence","id":2},{"kind":"answer","round":2,"role":"judge"},{"kind":"answer","round":3,"role":"judge"}]
+    }
+  ]
+}

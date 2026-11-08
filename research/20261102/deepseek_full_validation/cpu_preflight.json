@@ -1,0 +1,8 @@
+{
+  "checked_at_utc": "2026-11-02T04:24:28.429321+00:00",
+  "returncode": 0,
+  "stdout": "..........................                                               [100%]\n=============================== warnings summary ===============================\n<frozen importlib._bootstrap>:241\n  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute\n\n<frozen importlib._bootstrap>:241\n  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:241\n  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n26 passed, 3 warnings in 13.54s\n",
+  "stderr": "",
+  "GPU_hidden": true,
+  "live_API_or_credentials_used_by_tests": false
+}

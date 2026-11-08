@@ -1,0 +1,19 @@
+{
+  "static_artifacts_server_local_SHA256_match": 68,
+  "original_raw_and_source_files_server_local_SHA256_match": 6457,
+  "offline_analysis_source_files_verified": 26,
+  "primary_statistics_unchanged": true,
+  "all54_frozen_source_files_unchanged": true,
+  "audit_packages_reviewed": 160,
+  "human_confirmed_count": 0,
+  "decision": "uncertain",
+  "canonical_snapshot_preserved": true,
+  "temporary_workstation_cache_not_in_canonical_archives": true,
+  "Python310_analysis_grammar_checked": true,
+  "all_requested_outputs_complete": true,
+  "verified_at_Beijing": "2026-11-04T23:32:54.789659+08:00",
+  "publication_day_Beijing": "20261104",
+  "report_directory": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261104/retrieval_holdout_validation",
+  "automation_removed": true,
+  "completed_at_Beijing": "2026-11-04T23:45:07.275758+08:00"
+}

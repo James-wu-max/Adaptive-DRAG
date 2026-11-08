@@ -1,0 +1,30 @@
+{
+  "created_at_utc": "2026-11-01T11:56:23.675633+00:00",
+  "decision": "STOP_AFTER_PILOT",
+  "basis": "Predefined point-estimate dominance by DRAG-NoRetDebate, no demonstrated gate quality benefit; no forced DEV or TEST.",
+  "Relation-D": {
+    "em": 0.575,
+    "f1": 0.6121428571428571,
+    "total_tokens": 746857,
+    "n": 80
+  },
+  "NoRet": {
+    "em": 0.6125,
+    "f1": 0.6666911764705882,
+    "total_tokens": 584912,
+    "n": 80
+  },
+  "NoGate": {
+    "em": 0.6,
+    "f1": 0.6371428571428571,
+    "total_tokens": 686418,
+    "n": 80
+  },
+  "dominated_by_NoRetDebate": true,
+  "joint_goal_point_estimate": false,
+  "DEV400_started": false,
+  "TEST800_started": false,
+  "ABL400_started": false,
+  "AUDIT100_started": false,
+  "no_additional_method_versions_queued": true
+}

@@ -1,0 +1,149 @@
+{
+  "source_pools": {
+    "StrategyQA": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/dataset/StrategyQA/dev.jsonl",
+      "sha256": "4a2ee2ffc1af6336a52f34bc33aaa34dc25121daba3573d02e144ae3c4ccfdaa",
+      "n": 2290
+    },
+    "HotpotQA": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/dataset/HotpotQA/dev.jsonl",
+      "sha256": "434ec155867019396312f3d466ce3406c71fe8a2917f49f63bb646ec5ad2ff52",
+      "n": 7405
+    },
+    "TriviaQA": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/dataset/TriviaQA/dev.jsonl",
+      "sha256": "3d787844fe0faed97ba4f75e0abd1d6f5c2d5231672f3c673d5e3a5d5b55fd15",
+      "n": 8837
+    },
+    "2wiki": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/dataset/2wiki/dev.jsonl",
+      "sha256": "b4d74d73d1cb3c0632c665a85e1e5060e3411968b807721618cfd2464fc905e3",
+      "n": 12576
+    }
+  },
+  "prior_ids": {
+    "StrategyQA": 801,
+    "HotpotQA": 827,
+    "TriviaQA": 796,
+    "2wiki": 810
+  },
+  "prior_normalized_questions": 5144,
+  "eligible_counts": {
+    "StrategyQA": {
+      "historical_excluded": 801,
+      "eligible_after_exact_filter": 1489
+    },
+    "HotpotQA": {
+      "historical_excluded": 827,
+      "eligible_after_exact_filter": 6578
+    },
+    "TriviaQA": {
+      "historical_excluded": 796,
+      "within_source_duplicate": 3,
+      "eligible_after_exact_filter": 8038
+    },
+    "2wiki": {
+      "historical_excluded": 810,
+      "eligible_after_exact_filter": 11766
+    }
+  },
+  "structured_files_scanned": 28691,
+  "skipped_files": [],
+  "generation_cache_exposure_scan": [
+    {
+      "path": "experiments/matched_e2e_all14_100x2_20261017_060706Z/requests.sqlite",
+      "entries": 10052,
+      "distinct_entries_parsed": 10052
+    },
+    {
+      "path": "experiments/matched_e2e_all14_500x2_20261016_100341Z/requests.sqlite",
+      "entries": 309,
+      "distinct_entries_parsed": 46
+    },
+    {
+      "path": "experiments/matched_e2e_all14_50x2_20261016_101019Z/requests.sqlite",
+      "entries": 5029,
+      "distinct_entries_parsed": 471
+    },
+    {
+      "path": "experiments/matched_e2e_smoke2_20261016_094830Z/requests.sqlite",
+      "entries": 0,
+      "distinct_entries_parsed": 0
+    },
+    {
+      "path": "experiments/matched_e2e_smoke2_v2_20261016_095121Z/requests.sqlite",
+      "entries": 222,
+      "distinct_entries_parsed": 22
+    },
+    {
+      "path": "experiments/retrieval_stage_A_100x4_20261027/requests.sqlite",
+      "entries": 17705,
+      "distinct_entries_parsed": 17705
+    },
+    {
+      "path": "experiments/retrieval_stage_B_100x4_20261027/requests.sqlite",
+      "entries": 24567,
+      "distinct_entries_parsed": 6862
+    },
+    {
+      "path": "experiments/retrieval_stage_C_100x4_20261027/requests.sqlite",
+      "entries": 32711,
+      "distinct_entries_parsed": 8144
+    },
+    {
+      "path": "experiments/retrieval_stage_C_stable_100x4_20261027/requests.sqlite",
+      "entries": 36964,
+      "distinct_entries_parsed": 4253
+    },
+    {
+      "path": "experiments/retrieval_stage_D_100x4_20261027/requests.sqlite",
+      "entries": 40409,
+      "distinct_entries_parsed": 3445
+    },
+    {
+      "path": "experiments/retrieval_stage_D_schema_fixed_100x4_20261027/requests.sqlite",
+      "entries": 43562,
+      "distinct_entries_parsed": 3153
+    },
+    {
+      "path": "experiments/s2g_drag_all15_100x2_20261017_130925Z/requests.sqlite",
+      "entries": 13011,
+      "distinct_entries_parsed": 2959
+    },
+    {
+      "path": "experiments/s2g_drag_paper_benchmarks_100x2_20261018/requests.sqlite",
+      "entries": 5677,
+      "distinct_entries_parsed": 5677
+    },
+    {
+      "path": "research/20261030/relation_validation/deepseek_requests.sqlite",
+      "entries": 3266,
+      "distinct_entries_parsed": 3266
+    },
+    {
+      "path": "research/20261030/relation_validation/requests.sqlite",
+      "entries": 46333,
+      "distinct_entries_parsed": 2771
+    },
+    {
+      "path": "research/20261101/deepseek_comparison/requests.sqlite",
+      "entries": 2740,
+      "distinct_entries_parsed": 2491
+    },
+    {
+      "path": "research/20261102/deepseek_full_validation/requests.sqlite",
+      "entries": 37328,
+      "distinct_entries_parsed": 37025
+    },
+    {
+      "path": "research/20261103/dev400_ablations/requests.sqlite",
+      "entries": 15024,
+      "distinct_entries_parsed": 2519
+    },
+    {
+      "path": "research/20261104/norelation_validation/requests.sqlite",
+      "entries": 8889,
+      "distinct_entries_parsed": 3548
+    }
+  ]
+}

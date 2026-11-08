@@ -1,0 +1,15 @@
+{
+  "created_at_utc": "2026-11-03T10:27:22.588864+00:00",
+  "queue_pid": 1626350,
+  "script": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261103/dev400_ablations/resume1/launch_resume.py",
+  "resume_run": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103/resume1/dev400_resume1",
+  "resume_target": 274,
+  "per_method": {
+    "DRAG-NoRetDebate": 259,
+    "Relation-D-NoGate": 15
+  },
+  "retained_complete_records": 526,
+  "resume_freeze_sha256": "219c4cd5c84438eab5edb5701a8354da92e975be19a7077624ef8fe082b9662d",
+  "original_failed_run_preserved": true,
+  "new_paid_health_checks": 0
+}

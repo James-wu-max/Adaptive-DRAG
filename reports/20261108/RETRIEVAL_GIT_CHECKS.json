@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-08",
+  "branch": "codex/retrieval-optimization",
+  "base_branch": "feat/adaptive-drag",
+  "base_commit": "bbe12eb5fba57a6096a3993b253434f1ab81aaeb",
+  "scope": "retrieval method sources, frozen protocols/configuration/samples, CPU tests, summaries and paired result tables",
+  "CPU_checks": {
+    "passed": 158,
+    "failed": 0,
+    "elapsed_seconds": 86.63738102186471,
+    "targets": [
+      "tests/test_matched_e2e_pipeline.py",
+      "tests/test_matched_e2e_runtime.py",
+      "tests/test_retrieval_reranking_reproducibility.py",
+      "tests/test_coverage_budget_drag.py",
+      "tests/test_merged_coverage_drag.py",
+      "tests/test_relation_mapped_drag.py",
+      "tests/test_norelation_controller.py",
+      "tests/test_relation_validation_statistics.py",
+      "tests/test_deepseek_relation_runtime.py",
+      "tests/test_deepseek_full_validation.py",
+      "tests/test_deepseek_dev400_ablations.py",
+      "tests/test_deepseek_dev400_resume1.py",
+      "tests/test_deepseek_dev400_resume2.py",
+      "tests/test_llama_relation_wiring.py",
+      "tests/test_llama_resource_waiter.py",
+      "tests/test_relation_guided_runtime.py",
+      "research/20261104/retrieval_holdout_validation/test_holdout.py",
+      "research/20261104/norelation_validation/test_state_contract.py",
+      "research/20261105/llama_sampled_validation/test_sampled.py"
+    ],
+    "GPU_disabled": true,
+    "external_model_API_requests": 0
+  },
+  "preserved_branches": [
+    "main",
+    "feat/adaptive-drag",
+    "codex/new-method-validation"
+  ],
+  "excluded": "model weights, full corpus/index, request caches, expanded raw model records, ZIP bundles, runtime logs/PID and credentials",
+  "secret_scan": "No live credentials found. Three identical synthetic test strings in the provider-error redaction test were reviewed; frozen sources unchanged.",
+  "algorithm_change_for_publication": false
+}

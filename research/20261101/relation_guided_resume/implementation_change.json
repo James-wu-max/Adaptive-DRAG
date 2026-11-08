@@ -1,0 +1,12 @@
+{
+  "created_at_utc": "2026-11-01T10:49:59.298331+00:00",
+  "source_backup": "research/20261101/relation_guided_resume/source_before_guided_resume",
+  "modified_sources": {
+    "scripts/relation_validation_runtime.py": "ded2c564dababf4fe65def900210fa4772f6be274e2f0bef7fc052bff150c288",
+    "scripts/relation_llama_runtime.py": "3f229483f95d8287a5acf2fadb5b91e6697519354e76f2ce7b975501974ab948",
+    "scripts/run_relation_validation.py": "ebe97e16f6667315473d14200284c55583ded46dd13b7204684e95ad8087f26e"
+  },
+  "relation_model_prompt_and_gate_source_sha256": "5f712be2482f93556ff6a67f02c1ac4ab8005fcd8a0b52c495e5d5ef3d2e8c6a",
+  "guidance_scope": "only relation_controller",
+  "answer_generation_changed": false
+}

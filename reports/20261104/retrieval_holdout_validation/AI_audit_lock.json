@@ -1,0 +1,9 @@
+{
+  "annotations_SHA256": "b46d240c2536550e512245597e4c7f7468cfed0c922b0f3eac61b3561bc177aa",
+  "packets_SHA256": "b76ec54aa3a6856bacb84cc49da74229b4cdb385e126a33938ae833049955176",
+  "reviewed_packages": 160,
+  "reviewed_questions": 40,
+  "human_confirmed_count": 0,
+  "all_judgments_saved_before_method_decode_or_aggregate_quality_opened": true,
+  "locked_at_utc": "2026-11-04T13:50:48.986040+00:00"
+}

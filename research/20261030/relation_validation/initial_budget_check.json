@@ -1,0 +1,8 @@
+{
+  "status": "sufficient_for_format_and_pilot_upper_bound",
+  "format_plus_pilot_peak_upper_estimate_CNY": 50.91,
+  "with_15percent_reserve_CNY": 58.55,
+  "available_balance_covers_CNY60": true,
+  "account_available": true,
+  "scope": "Conservative bound beforepilot using frozen call/input/output caps; actualcharges dependonprovider cache/pricing. Exact accountbalance not logged."
+}

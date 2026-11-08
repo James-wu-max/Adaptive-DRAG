@@ -1,0 +1,151 @@
+{
+  "diagnostics": {
+    "Relation-D-NoGate": {
+      "records": 1600,
+      "runtime_errors": 0,
+      "unknown_usage_calls": 0,
+      "controller_parse_failure_calls": 0,
+      "candidate_trim_calls": 0,
+      "base_guard_calls": 113,
+      "budget_removed_calls": 0,
+      "stop:NO_NEW_QUERY": 215,
+      "empty_final_packages": 4,
+      "reported_sufficient_final": 1036,
+      "logical_calls": 17873,
+      "input_truncated:relation_controller": 0,
+      "output_length:relation_controller": 0,
+      "attempt_gt1": 0,
+      "input_truncated:response": 0,
+      "output_length:response": 222,
+      "stop:SUFFICIENT": 1036,
+      "stop:NO_NEW_EVIDENCE": 184,
+      "stop:MAX_CONTROL_CALLS": 165
+    },
+    "NoRelation": {
+      "records": 1600,
+      "runtime_errors": 0,
+      "unknown_usage_calls": 0,
+      "controller_parse_failure_calls": 0,
+      "candidate_trim_calls": 0,
+      "base_guard_calls": 12,
+      "budget_removed_calls": 0,
+      "stop:NO_NEW_QUERY": 366,
+      "empty_final_packages": 2,
+      "reported_sufficient_final": 858,
+      "logical_calls": 17915,
+      "input_truncated:norelation_controller": 0,
+      "output_length:norelation_controller": 0,
+      "attempt_gt1": 0,
+      "input_truncated:response": 0,
+      "output_length:response": 221,
+      "stop:SUFFICIENT": 858,
+      "stop:NO_NEW_EVIDENCE": 295,
+      "stop:MAX_CONTROL_CALLS": 81
+    },
+    "DRAG-NoRetDebate": {
+      "records": 1600,
+      "runtime_errors": 0,
+      "unknown_usage_calls": 0,
+      "logical_calls": 14400,
+      "input_truncated:response": 0,
+      "output_length:response": 256,
+      "attempt_gt1": 0
+    },
+    "DRAG-Full": {
+      "records": 1600,
+      "runtime_errors": 0,
+      "unknown_usage_calls": 0,
+      "logical_calls": 25419,
+      "input_truncated:retrieval_debate": 0,
+      "output_length:retrieval_debate": 34,
+      "attempt_gt1": 0,
+      "input_truncated:response": 6,
+      "output_length:response": 339
+    }
+  },
+  "physical_by_method_phase": {
+    "NoRelation|control": {
+      "calls": 3461,
+      "prompt_tokens": 4544401,
+      "completion_tokens": 112809,
+      "total_tokens": 4657210,
+      "prompt_cache_hit_tokens": 948352,
+      "prompt_cache_miss_tokens": 3596049,
+      "fee_CNY": 4.0662520400000055
+    },
+    "NoRelation|answer": {
+      "calls": 11575,
+      "prompt_tokens": 5842735,
+      "completion_tokens": 798184,
+      "total_tokens": 6640919,
+      "prompt_cache_hit_tokens": 2004992,
+      "prompt_cache_miss_tokens": 3837743,
+      "fee_CNY": 7.070578840000035
+    },
+    "DRAG-NoRetDebate|answer": {
+      "calls": 13808,
+      "prompt_tokens": 9176228,
+      "completion_tokens": 1047224,
+      "total_tokens": 10223452,
+      "prompt_cache_hit_tokens": 3945088,
+      "prompt_cache_miss_tokens": 5231140,
+      "fee_CNY": 9.498937760000004
+    },
+    "DRAG-Full|control": {
+      "calls": 10974,
+      "prompt_tokens": 11658618,
+      "completion_tokens": 908529,
+      "total_tokens": 12567147,
+      "prompt_cache_hit_tokens": 3995776,
+      "prompt_cache_miss_tokens": 7662842,
+      "fee_CNY": 11.376873519999995
+    },
+    "DRAG-Full|answer": {
+      "calls": 9986,
+      "prompt_tokens": 15559150,
+      "completion_tokens": 789854,
+      "total_tokens": 16349004,
+      "prompt_cache_hit_tokens": 9578624,
+      "prompt_cache_miss_tokens": 5980526,
+      "fee_CNY": 9.331514480000038
+    },
+    "Relation-D-NoGate|control": {
+      "calls": 3450,
+      "prompt_tokens": 5534543,
+      "completion_tokens": 338997,
+      "total_tokens": 5873540,
+      "prompt_cache_hit_tokens": 1511424,
+      "prompt_cache_miss_tokens": 4023119,
+      "fee_CNY": 5.409335479999995
+    },
+    "Relation-D-NoGate|answer": {
+      "calls": 10938,
+      "prompt_tokens": 5577636,
+      "completion_tokens": 762551,
+      "total_tokens": 6340187,
+      "prompt_cache_hit_tokens": 1928576,
+      "prompt_cache_miss_tokens": 3649060,
+      "fee_CNY": 6.737835520000018
+    }
+  },
+  "physical_total_calls": 64192,
+  "physical_known_fee_CNY": 53.491327640000094,
+  "provider_input_cache_hit_fraction": 0.41304999812499926,
+  "supplier_time_segments": {
+    "offpeak": 64192
+  },
+  "provider_created_range_Beijing": [
+    "2026-11-04T18:21:51+08:00",
+    "2026-11-04T20:50:23+08:00"
+  ],
+  "models": {
+    "deepseek-flash": 64192
+  },
+  "fingerprints": {
+    "bc19ba97cbe016479903222bb1578db6": 64192
+  },
+  "NoGate_NoRelation_same_initial_Top20_and_RRFTop3": 1600,
+  "Full_NoRet_same_initial_DenseTop3": 1600,
+  "new_primary_tests": false,
+  "primary_statistics_SHA256_unchanged": "9e5beb54ebc364d466dcc3cfc1135fe1a84903ee89c70abacc4ab4af8999ed39"
+}

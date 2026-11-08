@@ -1,0 +1,48 @@
+{
+  "control": {
+    "counts": {
+      "sent_calls": 854,
+      "known_usage_calls": 854,
+      "known_tokens": 1136988
+    },
+    "per_method_counts": {
+      "NoRelation": {
+        "sent_calls": 854,
+        "known_tokens": 1136988
+      }
+    },
+    "known_fee_subtotal_CNY": {
+      "NoRelation": 1.9812681600000017
+    },
+    "known_fee_total_CNY": 1.9812681600000017,
+    "fresh_response_models": {
+      "deepseek-flash": 854
+    },
+    "fresh_response_fingerprints": {
+      "bc19ba97cbe016479903222bb1578db6": 854
+    }
+  },
+  "answer": {
+    "counts": {
+      "sent_calls": 2378,
+      "known_usage_calls": 2378,
+      "known_tokens": 1369382
+    },
+    "per_method_counts": {
+      "NoRelation": {
+        "sent_calls": 2378,
+        "known_tokens": 1369382
+      }
+    },
+    "known_fee_subtotal_CNY": {
+      "NoRelation": 2.8509791999999985
+    },
+    "known_fee_total_CNY": 2.8509791999999985,
+    "fresh_response_models": {
+      "deepseek-flash": 2378
+    },
+    "fresh_response_fingerprints": {
+      "bc19ba97cbe016479903222bb1578db6": 2378
+    }
+  }
+}

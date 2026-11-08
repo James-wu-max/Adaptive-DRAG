@@ -1,0 +1,11 @@
+{
+  "time_utc": "2026-10-27T06:43:33.544627+00:00",
+  "cause": "set iteration order and non-associative floating-point sum changed tied lexical ranks across processes",
+  "old_reranker_sha256": "9de356b8e78728e4ed75eefa54be5347116dc2cff65985d9e4a6bae776c52d7e",
+  "new_reranker_sha256": "32e06f1fd2cc7944f44e6c52711afec5c0b5f933ae5778a81c86598bb4cce2bf",
+  "fix": "sort query terms and use math.fsum; record execution environment; launch with PYTHONHASHSEED=0",
+  "known_affected_B_reference": "HotpotQA/dev_7222",
+  "partial_C_cache_integrity_check": "ok",
+  "preserve_original_reports": true,
+  "replacement_run": "experiments/retrieval_stage_C_stable_100x4_20261027"
+}

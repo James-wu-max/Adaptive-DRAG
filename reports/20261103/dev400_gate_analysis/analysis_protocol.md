@@ -1,0 +1,17 @@
+# DEV400第二步离线机制分析契约
+
+分析对象为同一冻结版本、同一DEV400的四组既有结果。原Full/D目录为experiments/relation_deepseek_full_validation_20261102/deepseek_full_v1_dev400，NoRet/NoGate来自experiments/relation_deepseek_dev400_ablations_20261103/resume2/combined_dev400的完整记录引用。模型、提示、检索、预算及三轮9回答均不改变，不调用模型、不修改预测/评分，也不更改既有六项检验或其Holm校正。
+
+新增NoGate对NoRet配对比较采用四数据集等权宏EM/F1差，成本为同批总token之比。按数据集分层、保留题目配对的bootstrap 10000次，seed20261030，报告未校正双侧95%区间。EM精确单侧McNemar、F1与token单侧配对符号翻转仅作为新增探索性检验，另列三项family3，不并入、不替代原六项family。全体400题保留。
+
+门槛分叉以实际执行行为定义，不把gate_enabled标志不同当作分叉。按控制轮次比较实际请求key/参数与原始响应；在共同请求/响应前缀上，若新增门槛否决或重组使接受、证据选择、下一查询/重选、反馈或停止决策不同，记录为可定位的门槛分叉。没有先行门槛干预而发生的同输入不同响应、输入不明变化等单列。分叉后的不同提示与生成差异不能由单次轨迹分解为纯语义门槛效应和模型响应波动。
+
+证据跨方法对照使用corpus_index、sentence_id、sentence_sha256；global_id只作单题局部引用。重复原句跨分块分别标记“新指针”和“新文本”，不能把重排/重复句当作新事实。保留最终包的句子顺序、全部原句、门槛理由、后续动作及控制/回答分阶段成本。未分叉题保留在gate_divergence.csv。
+
+审计样本在读取案例证据前固定：全部EM或F1变化的5题（其中3题EM翻转），再从EM和F1均未变且D总逻辑token大于NoGate的87题中，按(dataset,id)字典序排序，使用Python random.Random(20261103).sample抽25题，共30题。不得按看到的证据更换seed或样本；该定向样本不直接估计总体语义误判比例。
+
+逐题审阅依据问题关系、分叉当轮实际已选原句、后续新增材料、最终包与回答，区分有效修复、正确否决但未修复、错误否决、干预造成损害。无法确认门槛因果或原句支持时标待定，不强行分类。EM/F1改变与语义证据改进分别记录，不能把格式性得分变化当事实修复。
+
+审阅由AI助手逐题执行，明确记为单助手、非盲初审，不冒称人类审阅或双人标注。gate_audit.csv含human_review_status与待人工确认栏。典型案例提供原句及日志定位；最终取舍属于当前DEV的工程建议，不是新TEST结论。本轮不实施任何方法修改。
+
+交付paired_results.csv、gate_divergence.csv、gate_audit.csv、analysis_report.md；另保留统计/抽样/输入哈希及复现脚本。服务器与本地reports/实际日期/dev400_gate_analysis保存一致文件并核验SHA256。

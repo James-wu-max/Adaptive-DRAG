@@ -90,14 +90,14 @@ def main():
               "runtime_conditions": conditions,
               "sample_file": str(samples_path), "sample_counts": {d: len(v) for d, v in ids.items()},
               "sample_manifest": sample_manifest,
-              "sample_scope": "Development split; paired within this run, not an independent held-out test."}
-    lines = ["# Additional S2G-RAG benchmark comparison", "",
+              "sample_scope": sample_manifest.get("evaluation_scope", "Development split; paired within this run, not an independent held-out test.")}
+    lines = ["# Paired DRAG retrieval comparison", "",
              "## Material Passport", "",
-             "- ID: S2G-DRAG-TRIVIAQA-2WIKI-100X2", "- Type: matched end-to-end code experiment",
-             "- Status: ANALYZED", "- Outputs: analysis.json, frozen sample manifest, and 400 method-level records.",
-             "- Run: `python scripts/run_matched_end_to_end.py --samples research/20261018/s2g_benchmark_addon/samples100.jsonl --per-dataset 100 --variants Original_DRAG S2G_DRAG --workers 128 --output-dir experiments/s2g_drag_paper_benchmarks_100x2_20261018`", "",
-             "Frozen dev samples are paired by ID and question for Original_DRAG and S2G_DRAG. "
-             "These new dataset runs do not use historical archived DRAG predictions. "
+             f"- ID: {run.name}", "- Type: matched end-to-end code experiment",
+             "- Status: ANALYZED", f"- Outputs: analysis.json, frozen sample manifest, and {len(records)} method-level records.",
+             f"- Run directory: `{run}`", "",
+             "Frozen dev samples are paired by ID and question for all listed methods. "
+             "All method predictions belong to the frozen run contract. "
              "Metrics use the project's normalized exact-match and token F1 scorer.",
              f"Runtime: {conditions['model']}, {conditions['encoder']}, {conditions['corpus']}, "
              f"Top-{conditions['topk']}, seed={conditions['seed']}, temperature={conditions['temperature']}, "
@@ -112,8 +112,8 @@ def main():
         result["datasets"][dataset] = {}
         lines += [f"## {dataset} (n={len(base)})", "",
                   "| Method | EM | F1 | ΔEM | Original-only / method-only correct | McNemar p raw / Holm | "
-                  "LLM calls | Retrieval calls | Tokens | Errors |",
-                  "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
+                  "LLM calls | Retrieval calls | Mean tokens | Total tokens | Errors |",
+                  "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
         for variant_index, variant in enumerate(variants):
             rows = [records[(dataset, sample_id, variant)] for sample_id in ids[dataset]]
             test = mcnemar([row["em"] for row in base], [row["em"] for row in rows])
@@ -128,6 +128,9 @@ def main():
                 "llm_calls": statistics.mean(row["llm_calls"] for row in rows),
                 "retriever_calls": statistics.mean(row["retriever_calls"] for row in rows),
                 "tokens": statistics.mean(row["total_tokens"] for row in rows),
+                "total_tokens": sum(row["total_tokens"] for row in rows),
+                "prompt_tokens": sum(row["prompt_tokens"] for row in rows),
+                "completion_tokens": sum(row["completion_tokens"] for row in rows),
             }
             result["datasets"][dataset][variant] = metric
         ranked = sorted((result["datasets"][dataset][variant]["mcnemar"]["p_exact_unadjusted"], variant)
@@ -149,7 +152,7 @@ def main():
                 f"{metric['mcnemar']['variant_only_correct']} | "
                 f"{metric['mcnemar']['p_exact_unadjusted']:.4f}/{p_holm_text} | "
                 f"{metric['llm_calls']:.2f} | {metric['retriever_calls']:.2f} | "
-                f"{metric['tokens']:.0f} | {metric['errors']} |"
+                f"{metric['tokens']:.0f} | {metric['total_tokens']} | {metric['errors']} |"
             )
         lines.append("")
         for variant in comparisons:

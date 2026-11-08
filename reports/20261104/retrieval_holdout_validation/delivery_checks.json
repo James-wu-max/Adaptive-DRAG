@@ -1,0 +1,25 @@
+{
+  "all_CSV_cells_verified": {
+    "holdout_paired_results": [
+      1600,
+      83
+    ],
+    "quality_audit": [
+      160,
+      26
+    ]
+  },
+  "raw_validation": {
+    "records": 6400,
+    "logical_calls": 75607,
+    "audit_packets_verified_against_actual_calls": 160,
+    "original_registry_sentences_checked": 92105
+  },
+  "method_and_phase_usage_reconciled": true,
+  "actual_provider_prompt_and_output_limits_verified": true,
+  "actual_sent_messages_verified": true,
+  "accepted_sentence_pointer_and_source_spans_verified": true,
+  "annotations_locked_before_decode": true,
+  "original_primary_statistics_unchanged": true,
+  "human_confirmed_count": 0
+}

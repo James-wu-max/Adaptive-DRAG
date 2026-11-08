@@ -1,0 +1,179 @@
+{
+  "evaluation_counter_revision": "shadow-gate-count-v2; primaryEM/F1/token scoringunchanged",
+  "split": "pilot80",
+  "groups": {
+    "StrategyQA": {
+      "DRAG-Full": {
+        "n": 20,
+        "em": 0.8,
+        "f1": 0.8,
+        "total_tokens": 426653,
+        "mean_tokens": 21332.65,
+        "mean_input_tokens": 20114.95,
+        "mean_output_tokens": 1217.7,
+        "mean_retrieval_calls": 3.4,
+        "mean_llm_calls": 16.8
+      },
+      "Relation-D": {
+        "n": 20,
+        "em": 0.8,
+        "f1": 0.8,
+        "total_tokens": 186676,
+        "mean_tokens": 9333.8,
+        "mean_input_tokens": 8556.15,
+        "mean_output_tokens": 777.65,
+        "mean_retrieval_calls": 2.55,
+        "mean_llm_calls": 11.85
+      }
+    },
+    "HotpotQA": {
+      "DRAG-Full": {
+        "n": 20,
+        "em": 0.45,
+        "f1": 0.5908730158730159,
+        "total_tokens": 348394,
+        "mean_tokens": 17419.7,
+        "mean_input_tokens": 16222.2,
+        "mean_output_tokens": 1197.5,
+        "mean_retrieval_calls": 2.45,
+        "mean_llm_calls": 15
+      },
+      "Relation-D": {
+        "n": 20,
+        "em": 0.5,
+        "f1": 0.7035714285714285,
+        "total_tokens": 164549,
+        "mean_tokens": 8227.45,
+        "mean_input_tokens": 7412.75,
+        "mean_output_tokens": 814.7,
+        "mean_retrieval_calls": 1.95,
+        "mean_llm_calls": 11.3
+      }
+    },
+    "TriviaQA": {
+      "DRAG-Full": {
+        "n": 20,
+        "em": 0.7,
+        "f1": 0.8,
+        "total_tokens": 312952,
+        "mean_tokens": 15647.6,
+        "mean_input_tokens": 14470.1,
+        "mean_output_tokens": 1177.5,
+        "mean_retrieval_calls": 2.1,
+        "mean_llm_calls": 14.7
+      },
+      "Relation-D": {
+        "n": 20,
+        "em": 0.75,
+        "f1": 0.8166666666666667,
+        "total_tokens": 155160,
+        "mean_tokens": 7758,
+        "mean_input_tokens": 6965.4,
+        "mean_output_tokens": 792.6,
+        "mean_retrieval_calls": 1.35,
+        "mean_llm_calls": 11.15
+      }
+    },
+    "2wiki": {
+      "DRAG-Full": {
+        "n": 20,
+        "em": 0.6,
+        "f1": 0.6793766233766234,
+        "total_tokens": 404771,
+        "mean_tokens": 20238.55,
+        "mean_input_tokens": 18903.15,
+        "mean_output_tokens": 1335.4,
+        "mean_retrieval_calls": 2.85,
+        "mean_llm_calls": 16.05
+      },
+      "Relation-D": {
+        "n": 20,
+        "em": 0.45,
+        "f1": 0.5695970695970696,
+        "total_tokens": 188479,
+        "mean_tokens": 9423.95,
+        "mean_input_tokens": 8484.45,
+        "mean_output_tokens": 939.5,
+        "mean_retrieval_calls": 2.3,
+        "mean_llm_calls": 11.6
+      }
+    }
+  },
+  "macro": {
+    "DRAG-Full": {
+      "em": 0.6375,
+      "f1": 0.7175624098124098,
+      "total_tokens": 1492770,
+      "n": 80
+    },
+    "Relation-D": {
+      "em": 0.625,
+      "f1": 0.7224587912087912,
+      "total_tokens": 694864,
+      "n": 80
+    }
+  },
+  "paired": {
+    "DRAG-Full": {
+      "n": 80,
+      "lost_correct": 4,
+      "gained_correct": 3,
+      "delta_em": -0.012499999999999956,
+      "delta_f1": 0.004896381396381397,
+      "token_ratio": 0.46548631068416435
+    }
+  },
+  "phase_costs": {
+    "Relation-D|relation_controller": {
+      "prompt_tokens": 312512,
+      "completion_tokens": 18116,
+      "calls": 198
+    },
+    "Relation-D|response": {
+      "prompt_tokens": 315863,
+      "completion_tokens": 48373,
+      "calls": 720
+    },
+    "DRAG-Full|retrieval_debate": {
+      "prompt_tokens": 552847,
+      "completion_tokens": 43543,
+      "calls": 531
+    },
+    "DRAG-Full|response": {
+      "prompt_tokens": 841361,
+      "completion_tokens": 55019,
+      "calls": 720
+    }
+  },
+  "stability": {
+    "Relation-D|errors": 0,
+    "Relation-D|answer_call_violations": 0,
+    "Relation-D|parse_failures": 0,
+    "Relation-D|plan_uncertain_controls": 21,
+    "Relation-D|input_over_cap": 0,
+    "Relation-D|evidence_over_budget": 0,
+    "Relation-D|length_outputs": 0,
+    "Relation-D|stop_NO_NEW_EVIDENCE": 9,
+    "Relation-D|stop_SUFFICIENT": 42,
+    "Relation-D|stop_NO_NEW_QUERY": 12,
+    "Relation-D|stop_MAX_CONTROL_CALLS": 17,
+    "DRAG-Full|errors": 0,
+    "DRAG-Full|answer_call_violations": 0,
+    "DRAG-Full|stop_baseline": 80
+  },
+  "mechanism_proxies": {
+    "Relation-D|gate_veto_controls": 58,
+    "Relation-D|deterministic_regroup_success": 0,
+    "Relation-D|reported_enough_but_structural_path_open": 58,
+    "Relation-D|controller_calls": 198
+  },
+  "engineering_ok": true,
+  "joint_goal_point_estimate": false,
+  "dominated_by_NoRetDebate": null,
+  "scope": "Paired pilot/development point estimates. Structural gate statistics are not semantic audit proof. Test inference requires preregistered paired intervals and corrected tests.",
+  "not_run_methods": [
+    "DRAG-NoRetDebate",
+    "Relation-D-NoGate"
+  ],
+  "scope_note": "Only Full and Relation-D were run. Generic evaluator default NoRet dominance=False is replaced with null/not evaluated here; primary EM/F1/token scoring unchanged."
+}

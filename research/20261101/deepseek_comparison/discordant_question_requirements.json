@@ -1,0 +1,13 @@
+{
+  "created_at_utc": "2026-11-01T15:38:03.396680+00:00",
+  "selection": "All7 EM-discordant pairs:3 gains and4 losses; outcome-selected diagnostic, not random audit or population error rate. Requirements recorded before retained-evidence review.",
+  "requirements": {
+    "TriviaQA/dev_1798": "Amy Lyon这一出生名与人物身份的同一关系，并核对Neston/Cheshire及1765年5月出生限定。",
+    "2wiki/dev_8782": "两部指定电影各自导演身份、两位导演国籍/来自国家的关系，比较是否同国；影片语言/演员国籍不能替代。",
+    "2wiki/dev_6819": "Murad Bakhsh与母亲身份的关系，以及同一母亲的死亡地点；儿子死亡地或母亲出生地不能替代。",
+    "HotpotQA/dev_5634": "Splash和Tangled各自发行年份及电影版本消歧，按先后比较。",
+    "HotpotQA/dev_556": "Ecballium与Elatostema分别属于的植物科，比较是否同科；不能混用目/属。",
+    "2wiki/dev_982": "Ada of Scotland的配偶身份，以及配偶的母亲身份，形成婆母/岳母关系；不能用Ada自身母亲替代。",
+    "HotpotQA/dev_3845": "确定Teacher's Pet的电影版本及与之关联的另一媒介；同名影视、歌曲或漫画不能自动视为同一作品。"
+  }
+}

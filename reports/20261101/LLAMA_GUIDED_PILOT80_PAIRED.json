@@ -1,0 +1,209 @@
+{
+  "DRAG-Full": {
+    "n_pairs": 80,
+    "datasets": {
+      "TriviaQA": {
+        "n": 20,
+        "gained_correct": 0,
+        "lost_correct": 1,
+        "delta_em": -0.05,
+        "delta_f1": -0.05,
+        "token_ratio": 0.8525993794982745
+      },
+      "StrategyQA": {
+        "n": 20,
+        "gained_correct": 2,
+        "lost_correct": 4,
+        "delta_em": -0.1,
+        "delta_f1": -0.1,
+        "token_ratio": 0.9454609557683633
+      },
+      "2wiki": {
+        "n": 20,
+        "gained_correct": 0,
+        "lost_correct": 2,
+        "delta_em": -0.1,
+        "delta_f1": -0.12843137254901962,
+        "token_ratio": 0.7782366705122039
+      },
+      "HotpotQA": {
+        "n": 20,
+        "gained_correct": 2,
+        "lost_correct": 1,
+        "delta_em": 0.05,
+        "delta_f1": 0.0002380952380952428,
+        "token_ratio": 0.7986909956366521
+      }
+    },
+    "delta_macro_em": -0.05,
+    "delta_macro_f1": -0.06954831932773109,
+    "total_token_ratio": 0.8365380630491882,
+    "ci95_unadjusted_stratified_bootstrap": {
+      "em_delta": [
+        -0.1375,
+        0.0375
+      ],
+      "f1_delta": [
+        -0.1554417892156863,
+        0.014563900560224021
+      ],
+      "token_ratio": [
+        0.7652298977356659,
+        0.911855319462334
+      ]
+    },
+    "p_one_sided_unadjusted": {
+      "em": 0.927001953125,
+      "f1": 0.9425057494250575,
+      "tokens": 0.00029997000299970003
+    },
+    "p_holm_family3": {
+      "tokens": 0.0008999100089991002,
+      "em": 1,
+      "f1": 1
+    },
+    "point_target_em_f1_up_token_ratio_at_most_point80": false,
+    "all_three_direction_tests_holm_below_point05": false,
+    "statistical_seed": 20261030,
+    "iterations": 10000,
+    "scope": "Within each comparison the EM/F1/token tests form one Holm family. Intervals unadjusted; token null tests any decrease, not the population20percent margin. Paired bootstrap stratified by dataset; permutation preserves pairs and dataset weights."
+  },
+  "DRAG-NoRetDebate": {
+    "n_pairs": 80,
+    "datasets": {
+      "TriviaQA": {
+        "n": 20,
+        "gained_correct": 0,
+        "lost_correct": 1,
+        "delta_em": -0.05,
+        "delta_f1": -0.05,
+        "token_ratio": 1.2416157999351538
+      },
+      "StrategyQA": {
+        "n": 20,
+        "gained_correct": 2,
+        "lost_correct": 4,
+        "delta_em": -0.1,
+        "delta_f1": -0.1,
+        "token_ratio": 1.2597720207253886
+      },
+      "2wiki": {
+        "n": 20,
+        "gained_correct": 1,
+        "lost_correct": 1,
+        "delta_em": 0.0,
+        "delta_f1": -0.028431372549019607,
+        "token_ratio": 1.3466860250449018
+      },
+      "HotpotQA": {
+        "n": 20,
+        "gained_correct": 1,
+        "lost_correct": 1,
+        "delta_em": 0.0,
+        "delta_f1": -0.03976190476190476,
+        "token_ratio": 1.2503050651648073
+      }
+    },
+    "delta_macro_em": -0.037500000000000006,
+    "delta_macro_f1": -0.054548319327731104,
+    "total_token_ratio": 1.276870708756189,
+    "ci95_unadjusted_stratified_bootstrap": {
+      "em_delta": [
+        -0.12499999999999999,
+        0.037500000000000006
+      ],
+      "f1_delta": [
+        -0.14046568627450978,
+        0.029227678571428554
+      ],
+      "token_ratio": [
+        1.209456098209293,
+        1.346423469825285
+      ]
+    },
+    "p_one_sided_unadjusted": {
+      "em": 0.88671875,
+      "f1": 0.8991100889911009,
+      "tokens": 1.0
+    },
+    "p_holm_family3": {
+      "em": 1,
+      "f1": 1,
+      "tokens": 1
+    },
+    "point_target_em_f1_up_token_ratio_at_most_point80": false,
+    "all_three_direction_tests_holm_below_point05": false,
+    "statistical_seed": 20261030,
+    "iterations": 10000,
+    "scope": "Within each comparison the EM/F1/token tests form one Holm family. Intervals unadjusted; token null tests any decrease, not the population20percent margin. Paired bootstrap stratified by dataset; permutation preserves pairs and dataset weights."
+  },
+  "Relation-D-NoGate": {
+    "n_pairs": 80,
+    "datasets": {
+      "TriviaQA": {
+        "n": 20,
+        "gained_correct": 0,
+        "lost_correct": 0,
+        "delta_em": 0.0,
+        "delta_f1": 0.0,
+        "token_ratio": 1.102692991461552
+      },
+      "StrategyQA": {
+        "n": 20,
+        "gained_correct": 0,
+        "lost_correct": 0,
+        "delta_em": 0.0,
+        "delta_f1": 0.0,
+        "token_ratio": 1.036179219819871
+      },
+      "2wiki": {
+        "n": 20,
+        "gained_correct": 0,
+        "lost_correct": 1,
+        "delta_em": -0.05,
+        "delta_f1": -0.05,
+        "token_ratio": 1.0847468734089798
+      },
+      "HotpotQA": {
+        "n": 20,
+        "gained_correct": 0,
+        "lost_correct": 1,
+        "delta_em": -0.05,
+        "delta_f1": -0.05,
+        "token_ratio": 1.1369282891022021
+      }
+    },
+    "delta_macro_em": -0.025,
+    "delta_macro_f1": -0.025,
+    "total_token_ratio": 1.0880498471776672,
+    "ci95_unadjusted_stratified_bootstrap": {
+      "em_delta": [
+        -0.0625,
+        0.0
+      ],
+      "f1_delta": [
+        -0.0625,
+        0.0
+      ],
+      "token_ratio": [
+        1.0498601002849057,
+        1.1317925127507733
+      ]
+    },
+    "p_one_sided_unadjusted": {
+      "em": 1.0,
+      "f1": 1.0,
+      "tokens": 1.0
+    },
+    "p_holm_family3": {
+      "em": 1,
+      "f1": 1,
+      "tokens": 1
+    },
+    "point_target_em_f1_up_token_ratio_at_most_point80": false,
+    "all_three_direction_tests_holm_below_point05": false,
+    "statistical_seed": 20261030,
+    "iterations": 10000,
+    "scope": "Within each comparison the EM/F1/token tests form one Holm family. Intervals unadjusted; token null tests any decrease, not the population20percent margin. Paired bootstrap stratified by dataset; permutation preserves pairs and dataset weights."
+  }
+}

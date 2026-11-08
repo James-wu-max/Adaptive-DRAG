@@ -1,0 +1,8 @@
+{"dataset": "StrategyQA", "id": "train_1005", "question": "Did President William Howard Taft read DC Comics?", "split": "FORMAT8"}
+{"dataset": "StrategyQA", "id": "train_1237", "question": "Was Woodrow Wilson sandwiched between two presidents from the opposing party?", "split": "FORMAT8"}
+{"dataset": "HotpotQA", "id": "dev_3171", "question": "Theme Park Inc is a video game that created what sequel in North America in 1999?", "split": "FORMAT8"}
+{"dataset": "HotpotQA", "id": "dev_4965", "question": "The Nun is based on what film series based on the real life cases of Ed and Lorraine Warren?", "split": "FORMAT8"}
+{"dataset": "TriviaQA", "id": "dev_373", "question": "Who was murdered by Fitzurse, de Tracy, de Morville and Le Breton ?", "split": "FORMAT8"}
+{"dataset": "TriviaQA", "id": "dev_5934", "question": "Tokay wine comes from which European country?", "split": "FORMAT8"}
+{"dataset": "2wiki", "id": "dev_12401", "question": "Which film has the director who died earlier, Polly Redhead or A Foreign Affair?", "split": "FORMAT8"}
+{"dataset": "2wiki", "id": "dev_2381", "question": "Which film was released earlier, The Child'S Eye or Belgrade (Film)?", "split": "FORMAT8"}

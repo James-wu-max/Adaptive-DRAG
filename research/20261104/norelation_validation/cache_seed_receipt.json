@@ -1,0 +1,11 @@
+{
+  "source_cache": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261103/dev400_ablations/requests.sqlite",
+  "seeded_generation_keys": 4469,
+  "seeded_retrieval_keys": 854,
+  "source_scope": "Only exact keys referenced by current NoGate400; no method records or TEST keys imported",
+  "run_namespace": "deepseek_full_v1_20261102",
+  "controller_prompt_changed_so_control_keys_differ": true,
+  "logical_hits_count_full_usage": true,
+  "quick_check": "ok",
+  "seeded_cache_sha256": "744534781e15f1586907a2717a3dbf07d5768d48d9f4d5ed17d5d5add207c984"
+}

@@ -1,0 +1,201 @@
+{
+  "checked_at_utc": "2026-10-30T06:15:36.555983+00:00",
+  "client_date": "2026-10-30",
+  "client_timezone": "Asia/Shanghai",
+  "scope": "Public official documentation and public tokenizer only. No .env/credentials read; no authenticated API, model list or generation request.",
+  "status": "blocked_requested_model_retired_per_official_docs",
+  "requested_endpoint": "https://api.deepseek.com",
+  "requested_model": "deepseek-chat",
+  "requested_model_status": {
+    "retirement_utc": "2026-07-24T15:59:00Z",
+    "official_quote": "deepseek-chat & deepseek-reasoner will be fully retired and inaccessible after Jul 24th, 2026, 15:59 (UTC Time).",
+    "source": "https://api-docs.deepseek.com/news/news260424",
+    "historical_note": "The2026-04-24 notice said aliases were temporarily routed to V4Flash non-thinking/thinking until retirement. Do not assume this historical temporary routing still applies after retirement.",
+    "authenticated_availability_test_performed": false,
+    "do_not_silently_substitute": true
+  },
+  "currently_documented_models": {
+    "model_ids": [
+      "deepseek-flash",
+      "deepseek-v4-pro"
+    ],
+    "pricing_page_versions": {
+      "deepseek-flash": "DeepSeek-V4.1-Flash-1017",
+      "deepseek-v4-pro": "DeepSeek-V4-Pro-0813"
+    },
+    "limitations": "Hosted aliases and backend routing can change. Record response.model/system_fingerprint/created/request IDs; exact immutable server revision is not client-pinnable from these docs alone. User must select an available replacement before launching."
+  },
+  "non_thinking_configuration": {
+    "raw_request_field": {
+      "thinking": {
+        "type": "disabled"
+      }
+    },
+    "openai_sdk_extra_body": {
+      "thinking": {
+        "type": "disabled"
+      }
+    },
+    "reasoning_effort_none_alternative": "API docs also say reasoning_effort=none disables thinking; choose one explicit consistent configuration, do not send conflicting options.",
+    "thinking_default": "enabled",
+    "temperature": {
+      "value": 0,
+      "documented_range": [
+        0,
+        2
+      ],
+      "non_thinking_effect": "supported",
+      "thinking_effect": "ignored"
+    },
+    "top_p": {
+      "recommendation": "omit or log1.0 consistently",
+      "deepseek_flash_non_thinking": "fixed1.0, passed value ignored"
+    },
+    "seed": {
+      "documented": false,
+      "recommendation": "do not submit an undocumented seed; model_seed=null/API unsupported-by-documentation. Preserve deterministic seeds for sample selection/statistics. temperature0 does not guarantee reproducibility."
+    },
+    "tools": "none; preserve original role/message asymmetry; do not turn on hosted Search/Fetch tools."
+  },
+  "max_tokens": {
+    "answer_calls": 256,
+    "controller_initial": 256,
+    "controller_possible_format_frozen_adjustment": 512,
+    "scope": "Same controller cap for Relation-D and NoGate; choose at format stage, not by EM/F1.",
+    "current_api_range": [
+      1,
+      393216
+    ],
+    "current_api_default_non_thinking": 8192,
+    "current_api_default_thinking": 65536,
+    "combined_limit": "API context counts input plus generated tokens; current documented context1M easily exceeds working4096+256 and3800+512. Explicitly keep project limits rather than relying on huge provider defaults.",
+    "length_finish_reason": "Can truncate JSON; empty/length output remains a recorded schema failure, not proof of sufficiency."
+  },
+  "tokenizer": {
+    "official_documentation": "https://api-docs.deepseek.com/quick_start/token_usage",
+    "official_download": "https://cdn.deepseek.com/api-docs/deepseek_v4_tokenizer.zip",
+    "download_last_modified": "2026-08-28T05:37:58Z",
+    "files": {
+      "official_deepseek_v4_tokenizer.zip": {
+        "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261030/relation_validation/tokenizer_deepseek/official_deepseek_v4_tokenizer.zip",
+        "bytes": 1911504,
+        "sha256": "e7310d1dafe0a86d8a5629fe78a7c763760f651db9b8682718a1781dcd6fe495"
+      },
+      "tokenizer.json": {
+        "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261030/relation_validation/tokenizer_deepseek/tokenizer.json",
+        "bytes": 6367096,
+        "sha256": "89085f12ef79460ac5f66d1119325ddfc694b4ab209d80bbd81d35f081dc9614"
+      },
+      "tokenizer_config.json": {
+        "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261030/relation_validation/tokenizer_deepseek/tokenizer_config.json",
+        "bytes": 3128,
+        "sha256": "841f8cf146e3f0ad1082594a31f68ecf7608c20467ef355081333d85bbaeb1cb"
+      }
+    },
+    "provenance": "Current official Token&TokenUsage page links this exact CDN artifact. No model weights downloaded.",
+    "class_loaded": "LlamaTokenizerFast",
+    "class_name_caveat": "The official configuration calls the implementation LlamaTokenizerFast; its official DeepSeek tokenizer.json vocabulary, not prior Llama3 weights/tokenizer, determines counts.",
+    "trust_remote_code": false,
+    "local_files_only": true,
+    "vocab_size": 128000,
+    "tokenizer_length": 129280,
+    "has_chat_template": true,
+    "chat_template_sha256": "3b8267e54b67df6500f231ffa969955cc9d26b3444a291ced4eb96ca7d3ca1ea",
+    "config_model_max_length": 16384,
+    "config_limit_caveat": "16384 in this offline tokenizer config is not the current API1M context. Do not use it to claim provider context.",
+    "thinking_argument_changes_offline_template": false,
+    "template_caveat": "Bundled generic chat_template ignores thinking settings. It is the official offline estimator, but exact match to current hosted chat framing/thinking prefixes has not been established; APIusage is authoritative.",
+    "offline_smoke_check": {
+      "text": "Hello!",
+      "text_ids_no_special_tokens": [
+        19923,
+        3
+      ],
+      "rendered_chat": "<｜begin▁of▁sentence｜>You are a helpful assistant.<｜User｜>Hello!<｜Assistant｜>",
+      "chat_tokens_with_generation_prompt": 11
+    },
+    "current_open_model_tokenizer_lookup": {
+      "official_news_model_link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "status": "Public HuggingFace API lookup failed with network-unreachable; no alternate/unverified tokenizer used."
+    }
+  },
+  "project_budget_handling": {
+    "evidence900": "Count actual serialized original evidence with the official local tokenizer (add_special_tokens=False). Record tokenizer artifact hashes and text.",
+    "controller3800_and_common4096": "Use one role-preserving DeepSeek chat-message serialization estimator across all four groups. Preserve system/user/assistant roles; do not send a Llama-formatted flat prompt as a new user message.",
+    "format_calibration": "Once credential entry and an available model are authorized, compare provider prompt_tokens with local estimates on FORMAT20, freeze a common conservative message-overhead/truncation rule before PILOT. No such paid calibration has been performed in this subtask.",
+    "violations": "If APIusage exceeds a claimed input budget, record actual cost and a budget violation; repair/freeze at FORMAT stage rather than silently using an underestimated count.",
+    "no_false_exactness": "Without provider framing calibration,3800/4096 are offline estimator limits, not yet verified exact API input-token limits."
+  },
+  "authoritative_usage": {
+    "fields": [
+      "usage.prompt_tokens",
+      "usage.completion_tokens",
+      "usage.total_tokens",
+      "usage.prompt_cache_hit_tokens",
+      "usage.prompt_cache_miss_tokens",
+      "usage.completion_tokens_details.reasoning_tokens"
+    ],
+    "identity": "prompt_tokens=prompt_cache_hit_tokens+prompt_cache_miss_tokens; total_tokens=prompt_tokens+completion_tokens.",
+    "cached_tokens": "Include provider cache-hit input tokens in logical method cost. Count local request-cache hits logically using the stored providerusage too.",
+    "reasoning": "Non-thinking should have absent/zero reasoning tokens; unexpected reasoning must be logged. Do not double-add reasoning_tokens when already included in completion_tokens.",
+    "missing_usage": "Mark unknown cost/error; never silently record0."
+  },
+  "json_output_option": {
+    "raw_request_field": {
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "requirements": "Prompt includes json and explicit schema; max_tokens sufficient. Empty content and length truncation remain possible.",
+    "ablation_consistency": "If enabled for Relation controllers, enable identically for Relation-D and NoGate and freeze it beforePILOT. Baseline narrative calls remain their original formats."
+  },
+  "required_protocol_amendments": [
+    "Replace Llama local generation with the same user-authorized official DeepSeek model for every LLM role across all4 groups. The requested deepseek-chat model is retired per primary docs; resolve model choice first.",
+    "No reuse of old Llama generation outputs/caches as DeepSeek outputs; retrieval caches may be reused only under matching E5/index/query/TopK identity.",
+    "Model revision becomes hosted mutable alias plus observed model/system_fingerprint; record provider evidence and timing, not an invented immutable weights revision.",
+    "API model seed2024 is undocumented; keep sample/statistical seeds, explicitly disclose model sampling-seed difference.",
+    "Replace Llama tokenizer counts/chat templates with hashed official DeepSeek artifacts plus providerusage; verify common input limits at FORMAT stage.",
+    "Explicitly disable default thinking for all groups; answer cap256 and matched controller256/512 remain declared.",
+    "Cache keys must include provider/base URL/model/mode, role-preserving complete messages, temperature/top_p/output cap/response_format/other actual options and request identity; never key by credential."
+  ],
+  "sources": {
+    "retirement": {
+      "url": "https://api-docs.deepseek.com/news/news260424",
+      "html_sha256": "9fec5d17e3ed62a4624c87027b36254c317bd5a093b7c38b2244c101eec98ce6",
+      "characters": 3867
+    },
+    "api_reference": {
+      "url": "https://api-docs.deepseek.com/api/create-chat-completion",
+      "html_sha256": "5f89e4bafbec8808896d7890ad23ca4caaa8a19ff226d881efae63a61a12d169",
+      "characters": 31144
+    },
+    "pricing": {
+      "url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "html_sha256": "b856a6e93fa4793ecc8f3fd03a01bb7d8f7572f78a4739da8ce6dbdb09328d66",
+      "characters": 3488
+    },
+    "token_usage": {
+      "url": "https://api-docs.deepseek.com/quick_start/token_usage",
+      "html_sha256": "f714e2bc8d423cc25ba123a914c2d837c893571086ff75f48c775928aab97897",
+      "characters": 2187
+    },
+    "thinking": {
+      "url": "https://api-docs.deepseek.com/guides/thinking_mode",
+      "html_sha256": "7d9762238e92a7391173ba1726778e46ec11c7bc599e3e395265488f196618b7",
+      "characters": 12284
+    },
+    "json_output": {
+      "url": "https://api-docs.deepseek.com/guides/json_mode",
+      "html_sha256": "994044aeaa03eed19a93623931e1cce8a9dc22396063d1832ad21a412554385d",
+      "characters": 2538
+    },
+    "current_release": {
+      "url": "https://api-docs.deepseek.com/news/news261017",
+      "html_sha256": "c557ba334297a0a802282431dd15c9ba6942846a71860051c1c7b9e53d5dc037",
+      "characters": 3043
+    }
+  },
+  "authenticated_requests": 0,
+  "model_generation_requests": 0,
+  "credential_files_read": 0
+}

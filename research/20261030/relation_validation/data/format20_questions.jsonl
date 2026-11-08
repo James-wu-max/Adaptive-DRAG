@@ -1,0 +1,20 @@
+{"dataset": "StrategyQA", "id": "train_2203", "question": "Would a caracal be defeated by Javier Sotomayor in a high jump competition?", "split": "FORMAT20"}
+{"dataset": "StrategyQA", "id": "train_515", "question": "Was United Airlines blameless in worst crash in history?", "split": "FORMAT20"}
+{"dataset": "StrategyQA", "id": "train_2042", "question": "Does Super Mario mainly focus on a man in green?", "split": "FORMAT20"}
+{"dataset": "StrategyQA", "id": "train_1237", "question": "Was Woodrow Wilson sandwiched between two presidents from the opposing party?", "split": "FORMAT20"}
+{"dataset": "StrategyQA", "id": "train_1005", "question": "Did President William Howard Taft read DC Comics?", "split": "FORMAT20"}
+{"dataset": "HotpotQA", "id": "dev_3171", "question": "Theme Park Inc is a video game that created what sequel in North America in 1999?", "split": "FORMAT20"}
+{"dataset": "HotpotQA", "id": "dev_5143", "question": "Where will the student which pass the exam  for which Le Rêve de Rico has to pass progress to? ", "split": "FORMAT20"}
+{"dataset": "HotpotQA", "id": "dev_5571", "question": "Are Bangkok Girl and Home both horror movies?", "split": "FORMAT20"}
+{"dataset": "HotpotQA", "id": "dev_519", "question": "James Spedding was chiefly known as the editor of the works of an author who served both as Attorney General and as what?", "split": "FORMAT20"}
+{"dataset": "HotpotQA", "id": "dev_4965", "question": "The Nun is based on what film series based on the real life cases of Ed and Lorraine Warren?", "split": "FORMAT20"}
+{"dataset": "TriviaQA", "id": "dev_8791", "question": "Robert Ludlum authored a series of best selling books featuring what retrograde amnesia stricken assassin?", "split": "FORMAT20"}
+{"dataset": "TriviaQA", "id": "dev_373", "question": "Who was murdered by Fitzurse, de Tracy, de Morville and Le Breton ?", "split": "FORMAT20"}
+{"dataset": "TriviaQA", "id": "dev_5934", "question": "Tokay wine comes from which European country?", "split": "FORMAT20"}
+{"dataset": "TriviaQA", "id": "dev_6295", "question": "Which ship, launched in 1860, was the Royal Navy’s first iron-hulled warship?", "split": "FORMAT20"}
+{"dataset": "TriviaQA", "id": "dev_7369", "question": "In 1984, which Liverpool FC player became the first Briton to be presented with the Adidas Golden Boot award?", "split": "FORMAT20"}
+{"dataset": "2wiki", "id": "dev_9292", "question": "Which film has the director who was born earlier, Legend Of The Inca Bridge or Gangs Of New York?", "split": "FORMAT20"}
+{"dataset": "2wiki", "id": "dev_947", "question": "Where was the performer of song Rewind (Find A Way) born?", "split": "FORMAT20"}
+{"dataset": "2wiki", "id": "dev_12401", "question": "Which film has the director who died earlier, Polly Redhead or A Foreign Affair?", "split": "FORMAT20"}
+{"dataset": "2wiki", "id": "dev_9892", "question": "Which film came out first, A Man Who Liked Funerals or Man Ki Jeet?", "split": "FORMAT20"}
+{"dataset": "2wiki", "id": "dev_2381", "question": "Which film was released earlier, The Child'S Eye or Belgrade (Film)?", "split": "FORMAT20"}

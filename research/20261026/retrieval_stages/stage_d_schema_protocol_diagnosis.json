@@ -1,0 +1,182 @@
+{
+  "checked_at_utc": "2026-10-27T08:15:40.052004+00:00",
+  "status": "completed_diagnostic_invalid_protocol",
+  "run": "experiments/retrieval_stage_D_100x4_20261027",
+  "exit_code": 0,
+  "counts": {
+    "parent_records_checked": 2800,
+    "D_records": 400,
+    "pointer_fallback": 400,
+    "raw_snake_case_selected_ids": 400,
+    "raw_snake_case_gaps": 400,
+    "raw_sufficient_true": 318,
+    "raw_concrete_gaps": 82,
+    "accepted_sufficient": 0,
+    "stalled": 400
+  },
+  "reference_differences": [],
+  "source_checks": {
+    "model/drag.py": {
+      "archived_matches": true,
+      "live_matches": true
+    },
+    "model/s2g_drag.py": {
+      "archived_matches": true,
+      "live_matches": true
+    },
+    "model/gap_controlled_drag.py": {
+      "archived_matches": true,
+      "live_matches": true
+    },
+    "model/retrieval_reranking.py": {
+      "archived_matches": true,
+      "live_matches": true
+    },
+    "model/coverage_budget_drag.py": {
+      "archived_matches": true,
+      "live_matches": true
+    },
+    "model/merged_coverage_drag.py": {
+      "archived_matches": true,
+      "live_matches": true
+    },
+    "research/20261016/matched_e2e/original_drag.py": {
+      "archived_matches": true,
+      "live_matches": true
+    },
+    "scripts/run_matched_end_to_end.py": {
+      "archived_matches": true,
+      "live_matches": true
+    },
+    "scripts/matched_e2e_runtime.py": {
+      "archived_matches": true,
+      "live_matches": true
+    }
+  },
+  "root_cause": "All 400 model outputs use evidence_global_ids, coverage_groups, gap_items. Parsers expect keys with spaces. Pointers fall back and concrete gaps are lost; default gap cannot create a distinct second query. All tasks stall after turn 1. Token savings are not a valid merged-controller result.",
+  "examples": [
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1744",
+      "raw_controller_output": "{\n  \"evidence_global_ids\": [1, 5, 8, 11, 16],\n  \"coverage_groups\": [\n    [1],\n    [5],\n    [8],\n    [11],\n    [16]\n  ],\n  \"sufficient\": true,\n  \"gap_items\": []\n}",
+      "parsed_report": {
+        "candidate_count": 17,
+        "candidates_trimmed": 0,
+        "raw_input_tokens": 1012,
+        "pointer_fallback": true,
+        "coverage_group_fallback": true,
+        "proposed_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "retained_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "dropped_required_groups": []
+      },
+      "merged_guard": {
+        "reported_decision": {
+          "sufficient": true,
+          "gap_items": []
+        },
+        "accepted_decision": {
+          "sufficient": false,
+          "gap_items": [
+            {
+              "category": "other",
+              "target": "",
+              "slot": "",
+              "description": "answer-supporting evidence for the original question"
+            }
+          ]
+        },
+        "guard_reasons": [
+          "untrusted_selected_pointers"
+        ],
+        "standalone_judge_generation_calls": 0
+      },
+      "stop": {
+        "turn": 2,
+        "stop_reason": "no_distinct_gap_query"
+      }
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1726",
+      "raw_controller_output": "{\n  \"evidence_global_ids\": [1, 2, 13, 14, 15, 16, 17, 18],\n  \"coverage_groups\": [\n    [1, 2, 18],\n    [13, 14, 15, 16, 17]\n  ],\n  \"sufficient\": false,\n  \"gap_items\": [\n    {\n      \"category\": \"other\",\n      \"target\": \"stillborn\",\n      \"slot\": \"circumstances\",\n      \"description\": \"consideration for gift wrapping choice\"\n    }\n  ]\n}",
+      "parsed_report": {
+        "candidate_count": 19,
+        "candidates_trimmed": 0,
+        "raw_input_tokens": 956,
+        "pointer_fallback": true,
+        "coverage_group_fallback": true,
+        "proposed_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "retained_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "dropped_required_groups": []
+      },
+      "merged_guard": {
+        "reported_decision": {
+          "sufficient": false,
+          "gap_items": [
+            {
+              "category": "other",
+              "target": "",
+              "slot": "",
+              "description": "answer-supporting evidence for the original question"
+            }
+          ]
+        },
+        "accepted_decision": {
+          "sufficient": false,
+          "gap_items": [
+            {
+              "category": "other",
+              "target": "",
+              "slot": "",
+              "description": "answer-supporting evidence for the original question"
+            }
+          ]
+        },
+        "guard_reasons": [
+          "untrusted_selected_pointers"
+        ],
+        "standalone_judge_generation_calls": 0
+      },
+      "stop": {
+        "turn": 2,
+        "stop_reason": "no_distinct_gap_query"
+      }
+    }
+  ]
+}

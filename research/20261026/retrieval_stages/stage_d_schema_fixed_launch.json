@@ -1,0 +1,174 @@
+{
+  "launched_at_utc": "2026-10-27T08:33:41.033757+00:00",
+  "new_run": "experiments/retrieval_stage_D_schema_fixed_100x4_20261027",
+  "seed_cache": "experiments/retrieval_stage_D_100x4_20261027/requests.sqlite",
+  "diagnostic_run": "experiments/retrieval_stage_D_100x4_20261027",
+  "source_snapshot": "research/20261026/retrieval_stages/source_stage_D_schema_fixed",
+  "unchanged_source_files": [
+    "model/drag.py",
+    "model/s2g_drag.py",
+    "model/gap_controlled_drag.py",
+    "model/retrieval_reranking.py",
+    "research/20261016/matched_e2e/original_drag.py",
+    "scripts/run_matched_end_to_end.py",
+    "scripts/matched_e2e_runtime.py"
+  ],
+  "correction": "D normalizes snake_case keys to the existing spaced-key schema, retains raw output, rejects conflicting aliases or raw selected IDs removed by validation/sentence cap. C adds only an identity output hook; old-method behavior verified by 28 full cache replays.",
+  "tests": {
+    "unit_tests_passed": 34,
+    "parent_cache_replays_passed": 28,
+    "parent_cache_replays": [
+      {
+        "dataset": "StrategyQA",
+        "variant": "Original_DRAG",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "StrategyQA",
+        "variant": "S2G_DRAG",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "StrategyQA",
+        "variant": "Gap_DRAG_A",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "StrategyQA",
+        "variant": "Gap_DRAG_B",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "StrategyQA",
+        "variant": "Gap_DRAG_C_Plain900",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "StrategyQA",
+        "variant": "Gap_DRAG_C600",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "StrategyQA",
+        "variant": "Gap_DRAG_C900",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "HotpotQA",
+        "variant": "Original_DRAG",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "HotpotQA",
+        "variant": "S2G_DRAG",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "HotpotQA",
+        "variant": "Gap_DRAG_A",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "HotpotQA",
+        "variant": "Gap_DRAG_B",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "HotpotQA",
+        "variant": "Gap_DRAG_C_Plain900",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "HotpotQA",
+        "variant": "Gap_DRAG_C600",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "HotpotQA",
+        "variant": "Gap_DRAG_C900",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "TriviaQA",
+        "variant": "Original_DRAG",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "TriviaQA",
+        "variant": "S2G_DRAG",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "TriviaQA",
+        "variant": "Gap_DRAG_A",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "TriviaQA",
+        "variant": "Gap_DRAG_B",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "TriviaQA",
+        "variant": "Gap_DRAG_C_Plain900",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "TriviaQA",
+        "variant": "Gap_DRAG_C600",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "TriviaQA",
+        "variant": "Gap_DRAG_C900",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "2wiki",
+        "variant": "Original_DRAG",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "2wiki",
+        "variant": "S2G_DRAG",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "2wiki",
+        "variant": "Gap_DRAG_A",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "2wiki",
+        "variant": "Gap_DRAG_B",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "2wiki",
+        "variant": "Gap_DRAG_C_Plain900",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "2wiki",
+        "variant": "Gap_DRAG_C600",
+        "exact_prediction_metrics_cost": true
+      },
+      {
+        "dataset": "2wiki",
+        "variant": "Gap_DRAG_C900",
+        "exact_prediction_metrics_cost": true
+      }
+    ],
+    "real_raw_output_parser_checks": {
+      "raw_selected_ids_filtered_or_capped": 2,
+      "raw_outputs_checked": 400,
+      "pointers_exact_after_dedup": 398,
+      "gaps_preserved": 82,
+      "duplicate_id_lists": 3
+    },
+    "new_gpu_calls": 0,
+    "seed_cache_integrity": "ok",
+    "scope": "Cache replay verifies parents. Raw-output checks and stub tests verify parser/protocol, not corrected D QA quality."
+  },
+  "queue_pid": 2062735
+}

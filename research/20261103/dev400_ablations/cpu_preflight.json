@@ -1,0 +1,7 @@
+{
+  "tests": "tests/test_deepseek_dev400_ablations.py tests/test_deepseek_relation_runtime.py tests/test_relation_mapped_drag.py tests/test_relation_validation_statistics.py",
+  "passed": 64,
+  "fake_CPU_only": true,
+  "formal_API_health_calls": 0,
+  "existing_25_frozen_sources_match": true
+}

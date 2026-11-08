@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "Relation-D-NoGate": {
+      "EM_and_F1_gain_vs_NoRet_Holm15": false,
+      "EM_and_F1_gain_vs_Full_Holm15": false,
+      "token_ratio_CI_upper_vs_Full_at_most_0_80": true,
+      "AI_severe_questions_below3": true
+    },
+    "NoRelation": {
+      "EM_and_F1_gain_vs_NoRet_Holm15": true,
+      "EM_and_F1_gain_vs_Full_Holm15": false,
+      "token_ratio_CI_upper_vs_Full_at_most_0_80": true,
+      "AI_severe_questions_below3": true
+    }
+  },
+  "head_to_head_quality_winner": null,
+  "decision": "uncertain",
+  "meaning": "不确定不代表等效；未通过联合准入，不定版，不追加样本或改变方法。"
+}

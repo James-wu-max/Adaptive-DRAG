@@ -1,0 +1,8 @@
+{
+  "frozen_sources_and_contracts_unchanged": true,
+  "raw_records_unchanged_after_offline_repair": 6400,
+  "archive_sha256": "67a69dd123b7508353ab7b9fe8350d04595d133491101f0e99ed1918347eaf48",
+  "statistics_sha256": "9e5beb54ebc364d466dcc3cfc1135fe1a84903ee89c70abacc4ab4af8999ed39",
+  "only_offline_Python310_syntax_repair": true,
+  "new_model_calls_for_repair": 0
+}

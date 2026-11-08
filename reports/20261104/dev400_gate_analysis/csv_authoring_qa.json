@@ -1,0 +1,27 @@
+{
+  "output_format": "CSV only; no workbook delivered",
+  "encoding": "UTF-8 BOM",
+  "dialect": "RFC4180, CRLF, quoted nonempty fields",
+  "csv_export": "Artifact Tool authored/read-back values serialized with RFC4180; no undocumented CSV-export API",
+  "files": {
+    "paired_results.csv": {
+      "rows": 400,
+      "columns": 102,
+      "all_cells_exact_readback": true,
+      "sha256": "5e7a88a0382762aa91fcbe485e8c6b9a6d2973cf1b9db2f2edd971575b9bcfbe"
+    },
+    "gate_divergence.csv": {
+      "rows": 400,
+      "columns": 57,
+      "all_cells_exact_readback": true,
+      "sha256": "e9c4288bf74c3cb87ee0fd7b5675f700fdd277dcdbd47ad7fa15cfaf2e06b0d4"
+    },
+    "gate_audit.csv": {
+      "rows": 30,
+      "columns": 39,
+      "all_cells_exact_readback": true,
+      "sha256": "9164f041bc504dad690a4975224a2ce364e411045e96198c7bf367191118d815"
+    }
+  },
+  "formula_error_scan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+}

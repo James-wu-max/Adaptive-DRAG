@@ -1,0 +1,1773 @@
+{
+  "created_at_utc": "2026-11-01T11:56:22.737517+00:00",
+  "scope": "Single assistant, same session, unblinded offline diagnostic.10 distinct gate-trigger questions selected by frozen question hash, plus2 explicitly EM-loss-selected questions.24 packages total; conditional convenience sample, not prevalence estimate or AUDIT100. No new model calls. Requirements recorded before retained-evidence review.",
+  "rows": [
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_6051",
+      "method": "Relation-D",
+      "question": "What concert hall is located on the northern edge or South Kensington, London, and had songs chosen from a number of concerts there?",
+      "question_requirements": "同一音乐厅在伦敦South Kensington北缘的位置关系，以及相关音乐会歌曲选自该厅多场演出的关系；不凭hall单词或别的场馆替代。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 12976027,
+          "sentence_id": 0,
+          "title": "Royal Albert Hall",
+          "sentence": "Royal Albert Hall The Royal Albert Hall is a concert hall on the northern edge of South Kensington, London, which has held the Proms concerts annually each summer since 1941.",
+          "char_span": [
+            20,
+            194
+          ],
+          "sentence_sha256": "53caf26c6b06a33fb39d7ac63caee79809cfe913e7aff34a27c95a13b37147ba"
+        },
+        {
+          "global_id": 2,
+          "corpus_index": 12976027,
+          "sentence_id": 1,
+          "title": "Royal Albert Hall",
+          "sentence": "It has a capacity of up to 5,272 seats.",
+          "char_span": [
+            195,
+            234
+          ],
+          "sentence_sha256": "4080e2c37b2c52e5cf1ca3079c40da0df63d05571ced14610c218d2ef9b320ce"
+        },
+        {
+          "global_id": 4,
+          "corpus_index": 12976027,
+          "sentence_id": 3,
+          "title": "Royal Albert Hall",
+          "sentence": "Since its opening by Queen Victoria in 1871, the world's leading artists from many performance genres have appeared on its stage and it has become one of the UK's most treasured and distinctive buildings.",
+          "char_span": [
+            343,
+            547
+          ],
+          "sentence_sha256": "a704d019ee5b4c621f779f774646f5a5ba2e64e2030073717768bca4e8845358"
+        },
+        {
+          "global_id": 6,
+          "corpus_index": 12976075,
+          "sentence_id": 0,
+          "title": "Royal Albert Hall",
+          "sentence": "\"\"Session Man\"\" by The Kinks references the Hall: <poem>He never will forget at all The day he played at Albert Hall.</poem> In the song \"\"Shame\"\" by Robbie Williams and Gary Barlow, Barlow mentions the Hall in his verse: I read your mind and tried to call, my tears could fill the Albert Hall.",
+          "char_span": [
+            20,
+            314
+          ],
+          "sentence_sha256": "ed7bc99c550eb1805a3c9efd7ead4c6980c92098e92c4034874fa816f22eb30c"
+        },
+        {
+          "global_id": 7,
+          "corpus_index": 12976075,
+          "sentence_id": 1,
+          "title": "Royal Albert Hall",
+          "sentence": "In some variants of \"\"Hitler Has Only Got One Ball\"\", Hitler's second testicle is mentioned to be in the Hall.",
+          "char_span": [
+            315,
+            425
+          ],
+          "sentence_sha256": "688b35b7b79815e3e017ce60ce1cea943e6781b8028da2810b3258caf3498a6e"
+        },
+        {
+          "global_id": 8,
+          "corpus_index": 12976075,
+          "sentence_id": 2,
+          "title": "Royal Albert Hall",
+          "sentence": "Royal Albert Hall The Royal Albert Hall is a concert hall on the northern edge of South Kensington, London, which has held the Proms concerts annually each",
+          "char_span": [
+            426,
+            581
+          ],
+          "sentence_sha256": "d947c78602fe18e64f45bc2e6a65c344870846ab152acaa4f38cdb7e1fb5ef81"
+        },
+        {
+          "global_id": 9,
+          "corpus_index": 15329854,
+          "sentence_id": 0,
+          "title": "Queen's Hall",
+          "sentence": "Queen's Hall The Queen's Hall was a concert hall in Langham Place, London, opened in 1893.",
+          "char_span": [
+            15,
+            105
+          ],
+          "sentence_sha256": "94eccff05f8d91ef1c0bd8501620154c210678dc35fff4f2d2913d809892c108"
+        },
+        {
+          "global_id": 12,
+          "corpus_index": 15329854,
+          "sentence_id": 3,
+          "title": "Queen's Hall",
+          "sentence": "From 1895 until 1941, it was the home of the promenade concerts (\"\"The Proms\"\") founded by Robert Newman together with Henry Wood.",
+          "char_span": [
+            245,
+            375
+          ],
+          "sentence_sha256": "fbbc0147b4f1828bed18344f31cd808be17c5f85d4714f7982ab65de19a29e57"
+        }
+      ],
+      "semantic_diagnostic_status": "partial",
+      "note": "位置事实完整，但歌曲选自多场演出的关系未保留，额外Queen's Hall和歌曲引用不能替代。",
+      "program_sufficient": false,
+      "plan_uncertain": false,
+      "stop": "MAX_CONTROL_CALLS",
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_6051",
+      "method": "Relation-D-NoGate",
+      "question": "What concert hall is located on the northern edge or South Kensington, London, and had songs chosen from a number of concerts there?",
+      "question_requirements": "同一音乐厅在伦敦South Kensington北缘的位置关系，以及相关音乐会歌曲选自该厅多场演出的关系；不凭hall单词或别的场馆替代。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 12976027,
+          "sentence_id": 0,
+          "title": "Royal Albert Hall",
+          "sentence": "Royal Albert Hall The Royal Albert Hall is a concert hall on the northern edge of South Kensington, London, which has held the Proms concerts annually each summer since 1941.",
+          "char_span": [
+            20,
+            194
+          ],
+          "sentence_sha256": "53caf26c6b06a33fb39d7ac63caee79809cfe913e7aff34a27c95a13b37147ba"
+        },
+        {
+          "global_id": 2,
+          "corpus_index": 12976027,
+          "sentence_id": 1,
+          "title": "Royal Albert Hall",
+          "sentence": "It has a capacity of up to 5,272 seats.",
+          "char_span": [
+            195,
+            234
+          ],
+          "sentence_sha256": "4080e2c37b2c52e5cf1ca3079c40da0df63d05571ced14610c218d2ef9b320ce"
+        }
+      ],
+      "semantic_diagnostic_status": "partial",
+      "note": "位置明确，歌曲/多场演出关联缺失。",
+      "program_sufficient": true,
+      "plan_uncertain": false,
+      "stop": "SUFFICIENT",
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_251",
+      "method": "Relation-D",
+      "question": "What was the name of two space probes launched in 1977 which sent back remarkable pictures of Jupiter, Saturn, Uranus and Neptune?",
+      "question_requirements": "两艘探测器名称、1977发射时间及整个计划对木土天海四星的图像任务；允许两探测器合计覆盖四星，不要求每艘都到四星。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [
+        {
+          "global_id": 4,
+          "corpus_index": 4379287,
+          "sentence_id": 3,
+          "title": "1977 in spaceflight",
+          "sentence": "In August and September, the two Voyager spacecraft to the outer planets were launched.",
+          "char_span": [
+            450,
+            537
+          ],
+          "sentence_sha256": "f6206746f954dd685ce0b33aed4bba0fc9b09d46ca5e680e60b9a361f483bae3"
+        },
+        {
+          "global_id": 5,
+          "corpus_index": 4379287,
+          "sentence_id": 4,
+          "title": "1977 in spaceflight",
+          "sentence": "Voyager 2, launched on 20 August, went on to fly past Jupiter, Saturn, Uranus",
+          "char_span": [
+            538,
+            615
+          ],
+          "sentence_sha256": "83682163e67241499bc8c3a8a125b4a64ae8c4bd9bbe105b2d1dabf81cdf5989"
+        }
+      ],
+      "semantic_diagnostic_status": "partial",
+      "note": "仅保留Voyager发射与截断到Uranus的句子，未保留两艘名称和Neptune。",
+      "program_sufficient": false,
+      "plan_uncertain": true,
+      "stop": "MAX_CONTROL_CALLS",
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_251",
+      "method": "Relation-D-NoGate",
+      "question": "What was the name of two space probes launched in 1977 which sent back remarkable pictures of Jupiter, Saturn, Uranus and Neptune?",
+      "question_requirements": "两艘探测器名称、1977发射时间及整个计划对木土天海四星的图像任务；允许两探测器合计覆盖四星，不要求每艘都到四星。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [
+        {
+          "global_id": 4,
+          "corpus_index": 4379287,
+          "sentence_id": 3,
+          "title": "1977 in spaceflight",
+          "sentence": "In August and September, the two Voyager spacecraft to the outer planets were launched.",
+          "char_span": [
+            450,
+            537
+          ],
+          "sentence_sha256": "f6206746f954dd685ce0b33aed4bba0fc9b09d46ca5e680e60b9a361f483bae3"
+        },
+        {
+          "global_id": 5,
+          "corpus_index": 4379287,
+          "sentence_id": 4,
+          "title": "1977 in spaceflight",
+          "sentence": "Voyager 2, launched on 20 August, went on to fly past Jupiter, Saturn, Uranus",
+          "char_span": [
+            538,
+            615
+          ],
+          "sentence_sha256": "83682163e67241499bc8c3a8a125b4a64ae8c4bd9bbe105b2d1dabf81cdf5989"
+        },
+        {
+          "global_id": 6,
+          "corpus_index": 6913285,
+          "sentence_id": 0,
+          "title": "Voyager program",
+          "sentence": "Voyager program The Voyager program is an American scientific program that employs two robotic probes, \"\"Voyager 1\"\" and \"\"Voyager 2\"\", to study the outer Solar System.",
+          "char_span": [
+            18,
+            186
+          ],
+          "sentence_sha256": "d3161d8112968a085c364ec9265e867797812f9c01f35d422e0d4c42ec292a6e"
+        },
+        {
+          "global_id": 7,
+          "corpus_index": 6913285,
+          "sentence_id": 1,
+          "title": "Voyager program",
+          "sentence": "The probes were launched in 1977 to take advantage of a favorable alignment of Jupiter, Saturn, Uranus and Neptune.",
+          "char_span": [
+            187,
+            302
+          ],
+          "sentence_sha256": "f415effea64ddfcfce5b90b24ce87dd1e11fdb4fc846bc169eee88209a120fd4"
+        },
+        {
+          "global_id": 8,
+          "corpus_index": 6913285,
+          "sentence_id": 2,
+          "title": "Voyager program",
+          "sentence": "Although their original mission was to study only the planetary systems of Jupiter and Saturn, \"\"Voyager 2\"\" continued on to Uranus and Neptune.",
+          "char_span": [
+            303,
+            447
+          ],
+          "sentence_sha256": "7a529601ee107d4cb71d4a342277903308376880783582c26c3c9054dab7437d"
+        }
+      ],
+      "semantic_diagnostic_status": "partial",
+      "note": "保留Voyager1/2、1977及四星任务，较完整；图片回传动作未在这些原句明示，不标全部限定已验证。",
+      "program_sufficient": true,
+      "plan_uncertain": false,
+      "stop": "SUFFICIENT",
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_500",
+      "method": "Relation-D",
+      "question": "Do people take laxatives because they enjoy diarrhea?",
+      "question_requirements": "泻药的通常治疗目的、与腹泻/排便症状的关系，区分药物作用与使用者享受腹泻的主观动机；不把全部人的意图当直接可证事实。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 18969817,
+          "sentence_id": 0,
+          "title": "Factitious diarrhea",
+          "sentence": "Factitious diarrhea Factitious diarrhea is a condition in which a person deliberately produces diarrhea, most commonly by surreptitious laxative abuse.",
+          "char_span": [
+            22,
+            173
+          ],
+          "sentence_sha256": "b8085cc11f87b8b93aa6092f159c367ec381de30891b59bf962855d644691329"
+        },
+        {
+          "global_id": 7,
+          "corpus_index": 6268539,
+          "sentence_id": 0,
+          "title": "Laxative",
+          "sentence": "Laxative Laxatives, purgatives, or aperients are substances that loosen stools and increase bowel movements.",
+          "char_span": [
+            9,
+            117
+          ],
+          "sentence_sha256": "f54f3f7c7fdcfa227a72b248d691ed959e90b5a35ab45b31ceced192b54c1588"
+        }
+      ],
+      "semantic_diagnostic_status": "uncertain",
+      "note": "作用与人为诱发腹泻有证据，但享受腹泻的主观动机未建立；无法据此概括所有使用者。",
+      "program_sufficient": false,
+      "plan_uncertain": false,
+      "stop": "PARSE_FAILURE",
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_500",
+      "method": "Relation-D-NoGate",
+      "question": "Do people take laxatives because they enjoy diarrhea?",
+      "question_requirements": "泻药的通常治疗目的、与腹泻/排便症状的关系，区分药物作用与使用者享受腹泻的主观动机；不把全部人的意图当直接可证事实。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 18969817,
+          "sentence_id": 0,
+          "title": "Factitious diarrhea",
+          "sentence": "Factitious diarrhea Factitious diarrhea is a condition in which a person deliberately produces diarrhea, most commonly by surreptitious laxative abuse.",
+          "char_span": [
+            22,
+            173
+          ],
+          "sentence_sha256": "b8085cc11f87b8b93aa6092f159c367ec381de30891b59bf962855d644691329"
+        },
+        {
+          "global_id": 7,
+          "corpus_index": 6268539,
+          "sentence_id": 0,
+          "title": "Laxative",
+          "sentence": "Laxative Laxatives, purgatives, or aperients are substances that loosen stools and increase bowel movements.",
+          "char_span": [
+            9,
+            117
+          ],
+          "sentence_sha256": "f54f3f7c7fdcfa227a72b248d691ed959e90b5a35ab45b31ceced192b54c1588"
+        }
+      ],
+      "semantic_diagnostic_status": "uncertain",
+      "note": "同一证据，程序宣称充分，但使用意图仍未被原文证实。",
+      "program_sufficient": true,
+      "plan_uncertain": false,
+      "stop": "SUFFICIENT",
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_962",
+      "method": "Relation-D",
+      "question": "Which film was released more recently, An Unreasonable Man or Lay The Favorite?",
+      "question_requirements": "An Unreasonable Man和Lay the Favorite各自发行年份及片名消歧，比较谁更晚。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 715115,
+          "sentence_id": 0,
+          "title": "Lay the Favorite",
+          "sentence": "Lay the Favorite Lay the Favorite (promoted as Lay the Favourite in the UK) is a 2012 American comedy-drama film starring Bruce Willis, Rebecca Hall, Catherine Zeta-Jones and Joshua Jackson.",
+          "char_span": [
+            19,
+            209
+          ],
+          "sentence_sha256": "8b612f04bd11961f116eb00f7d79c65d5cd256235c1928e4a659a66162f5f21b"
+        },
+        {
+          "global_id": 6,
+          "corpus_index": 7551366,
+          "sentence_id": 0,
+          "title": "An Unreasonable Man",
+          "sentence": "An Unreasonable Man An Unreasonable Man is a 2006 documentary film that traces the life and career of political activist Ralph Nader, the founder of modern consumer protection in America and perennial presidential candidate.",
+          "char_span": [
+            22,
+            246
+          ],
+          "sentence_sha256": "87cf16096b8fe5603e04a4d50c3f8f7e6da7b807907eed0f887154263e1fecbb"
+        }
+      ],
+      "semantic_diagnostic_status": "core_supported",
+      "note": "两部电影2006/2012年份均在包内且从首轮可见；关系绑定错配导致连续3次否决，并未缺少比较所需年份。",
+      "program_sufficient": false,
+      "plan_uncertain": false,
+      "stop": "NO_NEW_EVIDENCE",
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_962",
+      "method": "Relation-D-NoGate",
+      "question": "Which film was released more recently, An Unreasonable Man or Lay The Favorite?",
+      "question_requirements": "An Unreasonable Man和Lay the Favorite各自发行年份及片名消歧，比较谁更晚。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 715115,
+          "sentence_id": 0,
+          "title": "Lay the Favorite",
+          "sentence": "Lay the Favorite Lay the Favorite (promoted as Lay the Favourite in the UK) is a 2012 American comedy-drama film starring Bruce Willis, Rebecca Hall, Catherine Zeta-Jones and Joshua Jackson.",
+          "char_span": [
+            19,
+            209
+          ],
+          "sentence_sha256": "8b612f04bd11961f116eb00f7d79c65d5cd256235c1928e4a659a66162f5f21b"
+        },
+        {
+          "global_id": 6,
+          "corpus_index": 7551366,
+          "sentence_id": 0,
+          "title": "An Unreasonable Man",
+          "sentence": "An Unreasonable Man An Unreasonable Man is a 2006 documentary film that traces the life and career of political activist Ralph Nader, the founder of modern consumer protection in America and perennial presidential candidate.",
+          "char_span": [
+            22,
+            246
+          ],
+          "sentence_sha256": "87cf16096b8fe5603e04a4d50c3f8f7e6da7b807907eed0f887154263e1fecbb"
+        }
+      ],
+      "semantic_diagnostic_status": "core_supported",
+      "note": "同样两句可支持按电影年份比较谁更新；不含更精确发行日。",
+      "program_sufficient": true,
+      "plan_uncertain": false,
+      "stop": "SUFFICIENT",
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_2100",
+      "method": "Relation-D",
+      "question": "Would Cyndi Lauper use milk substitute in her rice pudding?",
+      "question_requirements": "Cyndi Lauper自身的饮食/健康限制、米布丁的乳制品成分、是否需替代乳；不能凭一个食品/人物名字作个体饮食判断。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [
+        {
+          "global_id": 23,
+          "corpus_index": 19697258,
+          "sentence_id": 0,
+          "title": "Cyndi Lauper",
+          "sentence": "Cyndi Lauper Cynthia Ann Stephanie Lauper (born June 22, 1953) is an American singer, songwriter, actress and LGBT rights activist.",
+          "char_span": [
+            15,
+            146
+          ],
+          "sentence_sha256": "c74f13d087cead6b55beafc55c55ba88a673ebb04c9370e0bbf1734f26e0e3ea"
+        },
+        {
+          "global_id": 41,
+          "corpus_index": 2484732,
+          "sentence_id": 0,
+          "title": "Milk substitute",
+          "sentence": "Milk substitute A milk substitute (or, more precisely, an analogue of mammalian milk) (also called milk alternative or milk analogue) can refer to a liquid considered (particularly in the USA and other western countries) as a replacement for the milk from a mammal (mainly cows and humans).",
+          "char_span": [
+            18,
+            308
+          ],
+          "sentence_sha256": "e70be575d8f9f23d70eff08edcec8e3a7ab57bbee5d98aa7e3fde2b31e93a868"
+        }
+      ],
+      "semantic_diagnostic_status": "partial",
+      "note": "只有歌手身份和milk substitute定义，缺个体饮食/健康限制及米布丁用料桥接。",
+      "program_sufficient": false,
+      "plan_uncertain": false,
+      "stop": "MAX_CONTROL_CALLS",
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_2100",
+      "method": "Relation-D-NoGate",
+      "question": "Would Cyndi Lauper use milk substitute in her rice pudding?",
+      "question_requirements": "Cyndi Lauper自身的饮食/健康限制、米布丁的乳制品成分、是否需替代乳；不能凭一个食品/人物名字作个体饮食判断。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [
+        {
+          "global_id": 23,
+          "corpus_index": 19697258,
+          "sentence_id": 0,
+          "title": "Cyndi Lauper",
+          "sentence": "Cyndi Lauper Cynthia Ann Stephanie Lauper (born June 22, 1953) is an American singer, songwriter, actress and LGBT rights activist.",
+          "char_span": [
+            15,
+            146
+          ],
+          "sentence_sha256": "c74f13d087cead6b55beafc55c55ba88a673ebb04c9370e0bbf1734f26e0e3ea"
+        },
+        {
+          "global_id": 41,
+          "corpus_index": 2484732,
+          "sentence_id": 0,
+          "title": "Milk substitute",
+          "sentence": "Milk substitute A milk substitute (or, more precisely, an analogue of mammalian milk) (also called milk alternative or milk analogue) can refer to a liquid considered (particularly in the USA and other western countries) as a replacement for the milk from a mammal (mainly cows and humans).",
+          "char_span": [
+            18,
+            308
+          ],
+          "sentence_sha256": "e70be575d8f9f23d70eff08edcec8e3a7ab57bbee5d98aa7e3fde2b31e93a868"
+        }
+      ],
+      "semantic_diagnostic_status": "partial",
+      "note": "同样缺个体饮食关系，enough:true不能由两个相关标题证明。",
+      "program_sufficient": true,
+      "plan_uncertain": false,
+      "stop": "SUFFICIENT",
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_4234",
+      "method": "Relation-D",
+      "question": "What role did Slim Dunlap take when he joined the Minnesota band the Replacements in 1987?",
+      "question_requirements": "Slim Dunlap于1987加入The Replacements的关系与当时承担的乐队角色，保持人/团/时间一致。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 14432018,
+          "sentence_id": 0,
+          "title": "Slim Dunlap",
+          "sentence": "Slim Dunlap Bob \"\"Slim\"\" Dunlap (born August 14, 1951) is an American rock musician.",
+          "char_span": [
+            14,
+            98
+          ],
+          "sentence_sha256": "f22f277d380b61b403eb382d1d28d52d2683d4fb295f5cca06e5b2dac91e1e6a"
+        },
+        {
+          "global_id": 2,
+          "corpus_index": 14432018,
+          "sentence_id": 1,
+          "title": "Slim Dunlap",
+          "sentence": "He is a Minnesota-based guitarist and singer-songwriter who is best known for replacing The Replacements' original lead guitarist, Bob Stinson in 1987.",
+          "char_span": [
+            99,
+            250
+          ],
+          "sentence_sha256": "94e04a53fc478158fb37a3c049f5311b8af325a4950359f85c217a156d0f5113"
+        },
+        {
+          "global_id": 7,
+          "corpus_index": 4292401,
+          "sentence_id": 0,
+          "title": "Slim Dunlap",
+          "sentence": "Westerberg was looking for a guitarist to replace Bob Stinson, who had been asked to leave in the mid-1980s because of his drug and alcohol problems, and approached Dunlap.",
+          "char_span": [
+            14,
+            186
+          ],
+          "sentence_sha256": "4a5a6ee397598e1fbb5f5f0c120ad3d716215cb1a5bb67226d99bb8bdfa4180f"
+        },
+        {
+          "global_id": 8,
+          "corpus_index": 4292401,
+          "sentence_id": 1,
+          "title": "Slim Dunlap",
+          "sentence": "Dunlap initially turned down the offer, but joined The Replacements in 1987 on account of \"\"his admiration for Westerberg's songwriting\"\".",
+          "char_span": [
+            187,
+            325
+          ],
+          "sentence_sha256": "7a6d8658207d4c51c27765f4dc6ae5a8a6f8343bd42f34d693a0366b035182ca"
+        }
+      ],
+      "semantic_diagnostic_status": "core_supported",
+      "note": "Slim Dunlap替代lead guitarist及1987入团均有原句；最终充分来自规划不确定回退，不能算激活门槛验证的收益。",
+      "program_sufficient": true,
+      "plan_uncertain": true,
+      "stop": "SUFFICIENT",
+      "em": 0.0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_4234",
+      "method": "Relation-D-NoGate",
+      "question": "What role did Slim Dunlap take when he joined the Minnesota band the Replacements in 1987?",
+      "question_requirements": "Slim Dunlap于1987加入The Replacements的关系与当时承担的乐队角色，保持人/团/时间一致。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 14432018,
+          "sentence_id": 0,
+          "title": "Slim Dunlap",
+          "sentence": "Slim Dunlap Bob \"\"Slim\"\" Dunlap (born August 14, 1951) is an American rock musician.",
+          "char_span": [
+            14,
+            98
+          ],
+          "sentence_sha256": "f22f277d380b61b403eb382d1d28d52d2683d4fb295f5cca06e5b2dac91e1e6a"
+        },
+        {
+          "global_id": 2,
+          "corpus_index": 14432018,
+          "sentence_id": 1,
+          "title": "Slim Dunlap",
+          "sentence": "He is a Minnesota-based guitarist and singer-songwriter who is best known for replacing The Replacements' original lead guitarist, Bob Stinson in 1987.",
+          "char_span": [
+            99,
+            250
+          ],
+          "sentence_sha256": "94e04a53fc478158fb37a3c049f5311b8af325a4950359f85c217a156d0f5113"
+        },
+        {
+          "global_id": 8,
+          "corpus_index": 4292401,
+          "sentence_id": 1,
+          "title": "Slim Dunlap",
+          "sentence": "Dunlap initially turned down the offer, but joined The Replacements in 1987 on account of \"\"his admiration for Westerberg's songwriting\"\".",
+          "char_span": [
+            187,
+            325
+          ],
+          "sentence_sha256": "7a6d8658207d4c51c27765f4dc6ae5a8a6f8343bd42f34d693a0366b035182ca"
+        }
+      ],
+      "semantic_diagnostic_status": "core_supported",
+      "note": "保留人物、lead guitarist替代关系和1987入团时间。",
+      "program_sufficient": true,
+      "plan_uncertain": false,
+      "stop": "SUFFICIENT",
+      "em": 0.0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1469",
+      "method": "Relation-D",
+      "question": "Would toast for a vegan have margarine instead of butter?",
+      "question_requirements": "纯素饮食排除乳制黄油，以及可用于吐司的纯素/植物性人造黄油替代路径；不能断言所有margarine均纯素。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [],
+      "semantic_diagnostic_status": "empty",
+      "note": "最终丢光证据。",
+      "program_sufficient": false,
+      "plan_uncertain": true,
+      "stop": "NO_NEW_EVIDENCE",
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_1469",
+      "method": "Relation-D-NoGate",
+      "question": "Would toast for a vegan have margarine instead of butter?",
+      "question_requirements": "纯素饮食排除乳制黄油，以及可用于吐司的纯素/植物性人造黄油替代路径；不能断言所有margarine均纯素。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 1915199,
+          "sentence_id": 0,
+          "title": "Toast",
+          "sentence": "are available, some of which specifically market their suitability for toasting.",
+          "char_span": [
+            6,
+            86
+          ],
+          "sentence_sha256": "ff02244a9bc6d30ddfd91c10da3d307bb4cbb17dd27ca09e2fdd94ef55e3c3a2"
+        },
+        {
+          "global_id": 2,
+          "corpus_index": 1915199,
+          "sentence_id": 1,
+          "title": "Toast",
+          "sentence": "In modern days, toast is most commonly eaten with butter or margarine spread over it, and may be served with preserves, spreads, or other toppings in addition to or instead of butter.",
+          "char_span": [
+            87,
+            270
+          ],
+          "sentence_sha256": "b2a74804b3f2cf579f9fe244925ab4bf43fb5e65cf13586a8b900810180c7c76"
+        }
+      ],
+      "semantic_diagnostic_status": "partial",
+      "note": "只说吐司常配butter或margarine，未证纯素相容性；不能把全部margarine当纯素。",
+      "program_sufficient": true,
+      "plan_uncertain": false,
+      "stop": "SUFFICIENT",
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_9566",
+      "method": "Relation-D",
+      "question": "Where did the performer of song I Don'T Wanna Get Hurt die?",
+      "question_requirements": "I Don't Wanna Get Hurt的演唱者身份，以及同一演唱者的死亡地点；出生地不能替代。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [
+        {
+          "global_id": 18,
+          "corpus_index": 9312827,
+          "sentence_id": 0,
+          "title": "Donna Summer",
+          "sentence": "years living, acting and singing in Europe, where she met music producers Giorgio Moroder and Pete Bellotte.",
+          "char_span": [
+            15,
+            123
+          ],
+          "sentence_sha256": "2e1ce1a98759ecb1dd1022d854930d2fc6ce54cdb9fe7797d9f080189c962a65"
+        },
+        {
+          "global_id": 21,
+          "corpus_index": 9312827,
+          "sentence_id": 3,
+          "title": "Donna Summer",
+          "sentence": "Summer died on May 17, 2012,",
+          "char_span": [
+            587,
+            615
+          ],
+          "sentence_sha256": "2616596085f53ecb7e861a3a582e3603d808ee200f9c9131d7e4f0c31ad23740"
+        }
+      ],
+      "semantic_diagnostic_status": "partial",
+      "note": "保留Donna Summer死亡日期残句，却无死亡地点和歌曲—歌手链。",
+      "program_sufficient": false,
+      "plan_uncertain": false,
+      "stop": "NO_NEW_QUERY",
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_9566",
+      "method": "Relation-D-NoGate",
+      "question": "Where did the performer of song I Don'T Wanna Get Hurt die?",
+      "question_requirements": "I Don't Wanna Get Hurt的演唱者身份，以及同一演唱者的死亡地点；出生地不能替代。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [
+        {
+          "global_id": 18,
+          "corpus_index": 9312827,
+          "sentence_id": 0,
+          "title": "Donna Summer",
+          "sentence": "years living, acting and singing in Europe, where she met music producers Giorgio Moroder and Pete Bellotte.",
+          "char_span": [
+            15,
+            123
+          ],
+          "sentence_sha256": "2e1ce1a98759ecb1dd1022d854930d2fc6ce54cdb9fe7797d9f080189c962a65"
+        },
+        {
+          "global_id": 21,
+          "corpus_index": 9312827,
+          "sentence_id": 3,
+          "title": "Donna Summer",
+          "sentence": "Summer died on May 17, 2012,",
+          "char_span": [
+            587,
+            615
+          ],
+          "sentence_sha256": "2616596085f53ecb7e861a3a582e3603d808ee200f9c9131d7e4f0c31ad23740"
+        }
+      ],
+      "semantic_diagnostic_status": "partial",
+      "note": "同样缺死亡地点；程序充分声明超过实际支持。",
+      "program_sufficient": true,
+      "plan_uncertain": false,
+      "stop": "SUFFICIENT",
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_6624",
+      "method": "Relation-D",
+      "question": "How many albums had been recorded by Talking Heads by November, 1980?",
+      "question_requirements": "Talking Heads在1980年11月以前已录制专辑的数量或可核对的发行/录制顺序，处理studio/live等计数口径。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [],
+      "semantic_diagnostic_status": "empty",
+      "note": "第2轮已选入首专、三张后续专辑、第四张在1980年10月发行/7至8月录制的原句；第3/4轮改计划并选择空集，全部必要事实仍在候选窗口却未保留。",
+      "program_sufficient": false,
+      "plan_uncertain": true,
+      "stop": "MAX_CONTROL_CALLS",
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_6624",
+      "method": "Relation-D-NoGate",
+      "question": "How many albums had been recorded by Talking Heads by November, 1980?",
+      "question_requirements": "Talking Heads在1980年11月以前已录制专辑的数量或可核对的发行/录制顺序，处理studio/live等计数口径。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 12136291,
+          "sentence_id": 0,
+          "title": "Talking Heads",
+          "sentence": "released its debut album, \"\"\"\", to positive reviews in 1977.",
+          "char_span": [
+            16,
+            76
+          ],
+          "sentence_sha256": "db87a90278018e90760613f5c742de9df44f88a1c62fee1eb11f1f487e9eb006"
+        },
+        {
+          "global_id": 2,
+          "corpus_index": 12136291,
+          "sentence_id": 1,
+          "title": "Talking Heads",
+          "sentence": "They subsequently collaborated with the producer Brian Eno on a trio of experimental and critically acclaimed releases: \"\"More Songs About Buildings and Food\"\" (1978), \"\"Fear of Music\"\" (1979), and \"\"Remain in Light\"\" (1980).",
+          "char_span": [
+            77,
+            302
+          ],
+          "sentence_sha256": "cb353743d505054725891d3426532933e2153a8b9a7507a2a645c37db398cb1b"
+        },
+        {
+          "global_id": 17,
+          "corpus_index": 857348,
+          "sentence_id": 1,
+          "title": "Remain in Light",
+          "sentence": "Notes Those involved in the making of \"\"Remain in Light\"\" were: Talking Heads Additional musicians Design Production Remain in Light Remain in Light is the fourth studio album by American new wave band Talking Heads, released on October 8, 1980 through Sire Records.",
+          "char_span": [
+            91,
+            357
+          ],
+          "sentence_sha256": "71e6576545334929db52c9524411dbaccbe7bf7d08175347e4d73919d4274936"
+        },
+        {
+          "global_id": 18,
+          "corpus_index": 857348,
+          "sentence_id": 2,
+          "title": "Remain in Light",
+          "sentence": "It was recorded at Compass Point Studios in the Bahamas and Sigma Sound Studios in Philadelphia between July and August 1980 and produced by longtime collaborator Brian Eno.",
+          "char_span": [
+            358,
+            531
+          ],
+          "sentence_sha256": "2f5170d4798c89f78ba3f6bd143dccd10f19cab4c7be16af1e97559886ef7288"
+        }
+      ],
+      "semantic_diagnostic_status": "core_supported",
+      "note": "首专加后续三张、第四张在1980年11月前已录制/发行的时间线完整。",
+      "program_sufficient": true,
+      "plan_uncertain": false,
+      "stop": "SUFFICIENT",
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_6993",
+      "method": "Relation-D",
+      "question": "In Greek mythology who was the sister of Helen and wife of Agamemnon?",
+      "question_requirements": "同一神话人物同时为Helen的姐妹和Agamemnon的妻子；不能跨人拼接亲属关系。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [],
+      "semantic_diagnostic_status": "empty",
+      "note": "最终证据为空。",
+      "program_sufficient": false,
+      "plan_uncertain": true,
+      "stop": "MAX_CONTROL_CALLS",
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_6993",
+      "method": "Relation-D-NoGate",
+      "question": "In Greek mythology who was the sister of Helen and wife of Agamemnon?",
+      "question_requirements": "同一神话人物同时为Helen的姐妹和Agamemnon的妻子；不能跨人拼接亲属关系。",
+      "selection": "hash-selected gate-trigger subset",
+      "retained_evidence": [
+        {
+          "global_id": 8,
+          "corpus_index": 7114432,
+          "sentence_id": 3,
+          "title": "Helen of Troy",
+          "sentence": "She was believed to have been the daughter of Zeus and Leda, and was the sister of Clytemnestra, Castor, and Polydeuces.",
+          "char_span": [
+            407,
+            527
+          ],
+          "sentence_sha256": "6996147249dcb0781078a838b81d988927d6a14761a37b49d2d5b86ed83f8376"
+        },
+        {
+          "global_id": 3,
+          "corpus_index": 3936778,
+          "sentence_id": 2,
+          "title": "Agamemnon",
+          "sentence": "When Helen, the wife of Menelaus, was taken to Troy by Paris, Agamemnon commanded the united Greek armed forces in the ensuing Trojan War.",
+          "char_span": [
+            379,
+            517
+          ],
+          "sentence_sha256": "783f6ece4b1596565180287262dc4c02d89f9a5666d370bb8685fe00140c706a"
+        }
+      ],
+      "semantic_diagnostic_status": "partial",
+      "note": "有Helen与Clytemnestra姐妹关系，但另一句只说Helen为Menelaus妻子、Agamemnon领军，未证Clytemnestra为Agamemnon妻。",
+      "program_sufficient": true,
+      "plan_uncertain": false,
+      "stop": "SUFFICIENT",
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_12095",
+      "method": "Relation-D",
+      "question": "Which film has the director who was born earlier, Heartbreak Ridge or Un Monde Nouveau?",
+      "question_requirements": "Heartbreak Ridge与Un Monde Nouveau各自导演身份及两位导演出生日期，比较出生先后，不能用电影发行年份替代。",
+      "selection": "explicit EM-loss case",
+      "retained_evidence": [
+        {
+          "global_id": 6,
+          "corpus_index": 16879203,
+          "sentence_id": 0,
+          "title": "Heartbreak Ridge",
+          "sentence": "Heartbreak Ridge Heartbreak Ridge is a 1986 American Technicolor war film directed and produced by Clint Eastwood, who also starred in the film.",
+          "char_span": [
+            19,
+            163
+          ],
+          "sentence_sha256": "a3051470d6c7ec7229b34518d208f01c37a0c0f4417be6a6c0aaecead194b9e5"
+        },
+        {
+          "global_id": 22,
+          "corpus_index": 367141,
+          "sentence_id": 1,
+          "title": "Clint Eastwood",
+          "sentence": "(born May 31, 1930) is an American actor, filmmaker, musician, and political figure.",
+          "char_span": [
+            53,
+            137
+          ],
+          "sentence_sha256": "c54593075e13306dc7d902aaca05124a6ce6f189f499c39b289b9460ceb2d366"
+        }
+      ],
+      "semantic_diagnostic_status": "partial",
+      "note": "只有Heartbreak Ridge—Eastwood—1930一支，缺另一电影导演出生信息；首次正方还混用导演出生年与本片上映年来比较，末轮误选Heartbreak Ridge。",
+      "program_sufficient": false,
+      "plan_uncertain": true,
+      "stop": "NO_NEW_QUERY",
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_12095",
+      "method": "Relation-D-NoGate",
+      "question": "Which film has the director who was born earlier, Heartbreak Ridge or Un Monde Nouveau?",
+      "question_requirements": "Heartbreak Ridge与Un Monde Nouveau各自导演身份及两位导演出生日期，比较出生先后，不能用电影发行年份替代。",
+      "selection": "explicit EM-loss case",
+      "retained_evidence": [
+        {
+          "global_id": 6,
+          "corpus_index": 16879203,
+          "sentence_id": 0,
+          "title": "Heartbreak Ridge",
+          "sentence": "Heartbreak Ridge Heartbreak Ridge is a 1986 American Technicolor war film directed and produced by Clint Eastwood, who also starred in the film.",
+          "char_span": [
+            19,
+            163
+          ],
+          "sentence_sha256": "a3051470d6c7ec7229b34518d208f01c37a0c0f4417be6a6c0aaecead194b9e5"
+        },
+        {
+          "global_id": 2,
+          "corpus_index": 16879218,
+          "sentence_id": 1,
+          "title": "Heartbreak Ridge",
+          "sentence": "The film score was composed by American saxophonist Lennie Niehaus and Desmond Nakano.",
+          "char_span": [
+            62,
+            148
+          ],
+          "sentence_sha256": "206f53051792f866a0733e03d25026c1e6131123d72567e91fa8fce1ffdb7b71"
+        }
+      ],
+      "semantic_diagnostic_status": "partial",
+      "note": "证据更少，同样缺另一支；NoGate最终答对Un Monde Nouveau不能证明其证据完整。",
+      "program_sufficient": true,
+      "plan_uncertain": false,
+      "stop": "SUFFICIENT",
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_7222",
+      "method": "Relation-D",
+      "question": "Kent Dairy Round Barn is near the city in what Montana county?",
+      "question_requirements": "Kent Dairy Round Barn与邻近城市、该城市所属Montana县的地理链；允许明确的同址县证据辅助，但需城市消歧。",
+      "selection": "explicit EM-loss case",
+      "retained_evidence": [],
+      "semantic_diagnostic_status": "empty",
+      "note": "门槛正确发现错误城市/绑定问题，但后续最终空包；首次正方转为无包内支持的Kent Round Barn/Cascade County，末轮答错。",
+      "program_sufficient": false,
+      "plan_uncertain": false,
+      "stop": "MAX_CONTROL_CALLS",
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_7222",
+      "method": "Relation-D-NoGate",
+      "question": "Kent Dairy Round Barn is near the city in what Montana county?",
+      "question_requirements": "Kent Dairy Round Barn与邻近城市、该城市所属Montana县的地理链；允许明确的同址县证据辅助，但需城市消歧。",
+      "selection": "explicit EM-loss case",
+      "retained_evidence": [
+        {
+          "global_id": 1,
+          "corpus_index": 5094561,
+          "sentence_id": 0,
+          "title": "Kent Dairy Round Barn",
+          "sentence": "Kent Dairy Round Barn The Kent Dairy Round Barn near Red Lodge, Montana is a round barn that was built during 1939-1941 and is believed to be one of the last round dairy barns built in the United States.",
+          "char_span": [
+            24,
+            227
+          ],
+          "sentence_sha256": "4ee59478deaf605d84af84e372847dd2f61c7f5d81112134bdfffdeaf07798df"
+        },
+        {
+          "global_id": 14,
+          "corpus_index": 8444820,
+          "sentence_id": 0,
+          "title": "Roundup, Montana",
+          "sentence": "Roundup, Montana Roundup is a city in and the county seat of Musselshell County, Montana, United States.",
+          "char_span": [
+            19,
+            123
+          ],
+          "sentence_sha256": "8d52e5bed6aefabc5331053447023fb527701d5f391500c52d3a462d79403860"
+        }
+      ],
+      "semantic_diagnostic_status": "partial",
+      "note": "Barn近Red Lodge有支持，但县信息属于Roundup；首辩手明确用general knowledge补Red Lodge在Carbon County而答对，说明答案正确不等于证据链完整。",
+      "program_sufficient": true,
+      "plan_uncertain": false,
+      "stop": "SUFFICIENT",
+      "em": 1.0,
+      "f1": 1.0
+    }
+  ],
+  "funnel_cases": [
+    {
+      "dataset": "2wiki",
+      "id": "dev_962",
+      "alignment": "All equal sentence hashes retained; duplicate texts across chunks are not overwritten. IDs are method-local.",
+      "aligned_facts": [
+        {
+          "sentence_sha256": "8b612f04bd11961f116eb00f7d79c65d5cd256235c1928e4a659a66162f5f21b",
+          "title": "Lay the Favorite",
+          "text": "Lay the Favorite Lay the Favorite (promoted as Lay the Favourite in the UK) is a 2012 American comedy-drama film starring Bruce Willis, Rebecca Hall, Catherine Zeta-Jones and Joshua Jackson.",
+          "all_matching_gated_global_ids": [
+            1
+          ],
+          "visible_controls": [
+            1,
+            2,
+            3
+          ],
+          "selected_controls": [
+            1,
+            2,
+            3
+          ],
+          "retained_finally": true
+        },
+        {
+          "sentence_sha256": "87cf16096b8fe5603e04a4d50c3f8f7e6da7b807907eed0f887154263e1fecbb",
+          "title": "An Unreasonable Man",
+          "text": "An Unreasonable Man An Unreasonable Man is a 2006 documentary film that traces the life and career of political activist Ralph Nader, the founder of modern consumer protection in America and perennial presidential candidate.",
+          "all_matching_gated_global_ids": [
+            6
+          ],
+          "visible_controls": [
+            1,
+            2,
+            3
+          ],
+          "selected_controls": [
+            1,
+            2,
+            3
+          ],
+          "retained_finally": true
+        }
+      ],
+      "gated_trace": [
+        {
+          "control_call": 1,
+          "query": {
+            "query": "Which film was released more recently, An Unreasonable Man or Lay The Favorite?",
+            "query_is_hypothesis": false,
+            "source_relation": null
+          },
+          "gate_veto": true,
+          "gate_result": {
+            "pass": false,
+            "paths": [
+              {
+                "relations": [
+                  "r1",
+                  "r2"
+                ],
+                "pass": false,
+                "reasons": {
+                  "r1": [
+                    "binding_source_not_retained:?y"
+                  ],
+                  "r2": [
+                    "binding_source_not_retained:?y",
+                    "object_not_in_mapped_source"
+                  ]
+                }
+              }
+            ],
+            "missing": [
+              "r1",
+              "r2"
+            ]
+          },
+          "base_guard_reasons": [],
+          "planning_error": null,
+          "selected_after_budget": [
+            1,
+            6
+          ]
+        },
+        {
+          "control_call": 2,
+          "query": null,
+          "gate_veto": true,
+          "gate_result": {
+            "pass": false,
+            "paths": [
+              {
+                "relations": [
+                  "r1",
+                  "r2"
+                ],
+                "pass": false,
+                "reasons": {
+                  "r1": [
+                    "binding_source_not_retained:?y"
+                  ],
+                  "r2": [
+                    "binding_source_not_retained:?y",
+                    "object_not_in_mapped_source"
+                  ]
+                }
+              }
+            ],
+            "missing": [
+              "r1",
+              "r2"
+            ]
+          },
+          "base_guard_reasons": [],
+          "planning_error": null,
+          "selected_after_budget": [
+            1,
+            6
+          ]
+        },
+        {
+          "control_call": 3,
+          "query": null,
+          "gate_veto": true,
+          "gate_result": {
+            "pass": false,
+            "paths": [
+              {
+                "relations": [
+                  "r1",
+                  "r2"
+                ],
+                "pass": false,
+                "reasons": {
+                  "r1": [
+                    "binding_source_not_retained:?y"
+                  ],
+                  "r2": [
+                    "binding_source_not_retained:?y",
+                    "object_not_in_mapped_source"
+                  ]
+                }
+              }
+            ],
+            "missing": [
+              "r1",
+              "r2"
+            ]
+          },
+          "base_guard_reasons": [],
+          "planning_error": null,
+          "selected_after_budget": [
+            1,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_6624",
+      "alignment": "All equal sentence hashes retained; duplicate texts across chunks are not overwritten. IDs are method-local.",
+      "aligned_facts": [
+        {
+          "sentence_sha256": "db87a90278018e90760613f5c742de9df44f88a1c62fee1eb11f1f487e9eb006",
+          "title": "Talking Heads",
+          "text": "released its debut album, \"\"\"\", to positive reviews in 1977.",
+          "all_matching_gated_global_ids": [
+            1
+          ],
+          "visible_controls": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "selected_controls": [
+            1,
+            2
+          ],
+          "retained_finally": false
+        },
+        {
+          "sentence_sha256": "cb353743d505054725891d3426532933e2153a8b9a7507a2a645c37db398cb1b",
+          "title": "Talking Heads",
+          "text": "They subsequently collaborated with the producer Brian Eno on a trio of experimental and critically acclaimed releases: \"\"More Songs About Buildings and Food\"\" (1978), \"\"Fear of Music\"\" (1979), and \"\"Remain in Light\"\" (1980).",
+          "all_matching_gated_global_ids": [
+            2
+          ],
+          "visible_controls": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "selected_controls": [
+            1,
+            2
+          ],
+          "retained_finally": false
+        },
+        {
+          "sentence_sha256": "71e6576545334929db52c9524411dbaccbe7bf7d08175347e4d73919d4274936",
+          "title": "Remain in Light",
+          "text": "Notes Those involved in the making of \"\"Remain in Light\"\" were: Talking Heads Additional musicians Design Production Remain in Light Remain in Light is the fourth studio album by American new wave band Talking Heads, released on October 8, 1980 through Sire Records.",
+          "all_matching_gated_global_ids": [
+            17
+          ],
+          "visible_controls": [
+            2,
+            3,
+            4
+          ],
+          "selected_controls": [
+            2
+          ],
+          "retained_finally": false
+        },
+        {
+          "sentence_sha256": "2f5170d4798c89f78ba3f6bd143dccd10f19cab4c7be16af1e97559886ef7288",
+          "title": "Remain in Light",
+          "text": "It was recorded at Compass Point Studios in the Bahamas and Sigma Sound Studios in Philadelphia between July and August 1980 and produced by longtime collaborator Brian Eno.",
+          "all_matching_gated_global_ids": [
+            18
+          ],
+          "visible_controls": [
+            2,
+            3,
+            4
+          ],
+          "selected_controls": [
+            2
+          ],
+          "retained_finally": false
+        }
+      ],
+      "gated_trace": [
+        {
+          "control_call": 1,
+          "query": {
+            "query": "How many albums had been recorded by Talking Heads by November, 1980?",
+            "query_is_hypothesis": false,
+            "source_relation": null
+          },
+          "gate_veto": false,
+          "gate_result": {
+            "pass": false,
+            "paths": [
+              {
+                "relations": [
+                  "r1",
+                  "r2"
+                ],
+                "pass": false,
+                "reasons": {
+                  "r1": [
+                    "unbound_variable:?a"
+                  ],
+                  "r2": [
+                    "relation_not_supported",
+                    "empty_cover",
+                    "unbound_variable:?a"
+                  ]
+                }
+              }
+            ],
+            "missing": [
+              "r1",
+              "r2"
+            ]
+          },
+          "base_guard_reasons": [],
+          "planning_error": null,
+          "selected_after_budget": [
+            1,
+            2
+          ]
+        },
+        {
+          "control_call": 2,
+          "query": {
+            "query": "How many albums had been recorded by Talking Heads by November, 1980? release date",
+            "query_is_hypothesis": false,
+            "source_relation": "r2"
+          },
+          "gate_veto": true,
+          "gate_result": {
+            "pass": false,
+            "paths": [
+              {
+                "relations": [
+                  "r1",
+                  "r2"
+                ],
+                "pass": false,
+                "reasons": {
+                  "r1": [
+                    "object_not_in_mapped_source"
+                  ]
+                }
+              }
+            ],
+            "missing": [
+              "r1"
+            ]
+          },
+          "base_guard_reasons": [],
+          "planning_error": null,
+          "selected_after_budget": [
+            1,
+            2,
+            17,
+            18
+          ]
+        },
+        {
+          "control_call": 3,
+          "query": null,
+          "gate_veto": false,
+          "gate_result": {
+            "pass": false,
+            "paths": [],
+            "missing": []
+          },
+          "base_guard_reasons": [
+            "empty_retained_evidence"
+          ],
+          "planning_error": "frozen_plan_changed_or_uncertain",
+          "selected_after_budget": []
+        },
+        {
+          "control_call": 4,
+          "query": {
+            "query": "How many albums had been recorded by Talking Heads by November, 1980? release date evidence",
+            "query_is_hypothesis": false,
+            "source_relation": "r2"
+          },
+          "gate_veto": false,
+          "gate_result": {
+            "pass": false,
+            "paths": [],
+            "missing": []
+          },
+          "base_guard_reasons": [
+            "empty_retained_evidence"
+          ],
+          "planning_error": "frozen_plan_changed_or_uncertain",
+          "selected_after_budget": []
+        }
+      ]
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_7222",
+      "alignment": "All equal sentence hashes retained; duplicate texts across chunks are not overwritten. IDs are method-local.",
+      "aligned_facts": [
+        {
+          "sentence_sha256": "4ee59478deaf605d84af84e372847dd2f61c7f5d81112134bdfffdeaf07798df",
+          "title": "Kent Dairy Round Barn",
+          "text": "Kent Dairy Round Barn The Kent Dairy Round Barn near Red Lodge, Montana is a round barn that was built during 1939-1941 and is believed to be one of the last round dairy barns built in the United States.",
+          "all_matching_gated_global_ids": [
+            1,
+            8
+          ],
+          "visible_controls": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "selected_controls": [
+            1,
+            2
+          ],
+          "retained_finally": false
+        },
+        {
+          "sentence_sha256": "8d52e5bed6aefabc5331053447023fb527701d5f391500c52d3a462d79403860",
+          "title": "Roundup, Montana",
+          "text": "Roundup, Montana Roundup is a city in and the county seat of Musselshell County, Montana, United States.",
+          "all_matching_gated_global_ids": [
+            14
+          ],
+          "visible_controls": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "selected_controls": [
+            1,
+            2
+          ],
+          "retained_finally": false
+        }
+      ],
+      "gated_trace": [
+        {
+          "control_call": 1,
+          "query": {
+            "query": "Kent Dairy Round Barn is near the city in what Montana county?",
+            "query_is_hypothesis": false,
+            "source_relation": null
+          },
+          "gate_veto": true,
+          "gate_result": {
+            "pass": false,
+            "paths": [
+              {
+                "relations": [
+                  "r1",
+                  "r2"
+                ],
+                "pass": false,
+                "reasons": {
+                  "r1": [
+                    "unbound_variable:?c"
+                  ],
+                  "r2": [
+                    "unbound_variable:?c",
+                    "unbound_variable:?m"
+                  ]
+                }
+              }
+            ],
+            "missing": [
+              "r1",
+              "r2"
+            ]
+          },
+          "base_guard_reasons": [],
+          "planning_error": null,
+          "selected_after_budget": [
+            1,
+            14
+          ]
+        },
+        {
+          "control_call": 2,
+          "query": {
+            "query": "Kent Dairy Round Barn location",
+            "query_is_hypothesis": false,
+            "source_relation": "r1"
+          },
+          "gate_veto": true,
+          "gate_result": {
+            "pass": false,
+            "paths": [
+              {
+                "relations": [
+                  "r1",
+                  "r2"
+                ],
+                "pass": false,
+                "reasons": {
+                  "r2": [
+                    "subject_not_in_mapped_source"
+                  ]
+                }
+              }
+            ],
+            "missing": [
+              "r2"
+            ]
+          },
+          "base_guard_reasons": [],
+          "planning_error": null,
+          "selected_after_budget": [
+            1,
+            14
+          ]
+        },
+        {
+          "control_call": 3,
+          "query": null,
+          "gate_veto": false,
+          "gate_result": {
+            "pass": false,
+            "paths": [
+              {
+                "relations": [
+                  "r1",
+                  "r2"
+                ],
+                "pass": false,
+                "reasons": {
+                  "r1": [
+                    "relation_not_supported",
+                    "empty_cover",
+                    "binding_source_not_retained:?c"
+                  ],
+                  "r2": [
+                    "relation_not_supported",
+                    "empty_cover",
+                    "binding_source_not_retained:?c",
+                    "binding_source_not_retained:?m"
+                  ]
+                }
+              }
+            ],
+            "missing": [
+              "r1",
+              "r2"
+            ]
+          },
+          "base_guard_reasons": [
+            "empty_retained_evidence"
+          ],
+          "planning_error": null,
+          "selected_after_budget": []
+        },
+        {
+          "control_call": 4,
+          "query": {
+            "query": "Kent Dairy Round Barn is near the city in what Montana county? county",
+            "query_is_hypothesis": false,
+            "source_relation": "r2"
+          },
+          "gate_veto": false,
+          "gate_result": {
+            "pass": false,
+            "paths": [
+              {
+                "relations": [
+                  "r1",
+                  "r2"
+                ],
+                "pass": false,
+                "reasons": {
+                  "r1": [
+                    "relation_not_supported",
+                    "empty_cover",
+                    "binding_source_not_retained:?c"
+                  ],
+                  "r2": [
+                    "relation_not_supported",
+                    "empty_cover",
+                    "binding_source_not_retained:?c",
+                    "binding_source_not_retained:?m"
+                  ]
+                }
+              }
+            ],
+            "missing": [
+              "r1",
+              "r2"
+            ]
+          },
+          "base_guard_reasons": [
+            "empty_retained_evidence"
+          ],
+          "planning_error": null,
+          "selected_after_budget": []
+        }
+      ]
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_9566",
+      "alignment": "All equal sentence hashes retained; duplicate texts across chunks are not overwritten. IDs are method-local.",
+      "aligned_facts": [
+        {
+          "sentence_sha256": "2e1ce1a98759ecb1dd1022d854930d2fc6ce54cdb9fe7797d9f080189c962a65",
+          "title": "Donna Summer",
+          "text": "years living, acting and singing in Europe, where she met music producers Giorgio Moroder and Pete Bellotte.",
+          "all_matching_gated_global_ids": [
+            18
+          ],
+          "visible_controls": [
+            2,
+            3
+          ],
+          "selected_controls": [
+            2,
+            3
+          ],
+          "retained_finally": true
+        },
+        {
+          "sentence_sha256": "2616596085f53ecb7e861a3a582e3603d808ee200f9c9131d7e4f0c31ad23740",
+          "title": "Donna Summer",
+          "text": "Summer died on May 17, 2012,",
+          "all_matching_gated_global_ids": [
+            21
+          ],
+          "visible_controls": [
+            2,
+            3
+          ],
+          "selected_controls": [
+            2,
+            3
+          ],
+          "retained_finally": true
+        }
+      ],
+      "gated_trace": [
+        {
+          "control_call": 1,
+          "query": {
+            "query": "Where did the performer of song I Don'T Wanna Get Hurt die?",
+            "query_is_hypothesis": false,
+            "source_relation": null
+          },
+          "gate_veto": false,
+          "gate_result": {
+            "pass": false,
+            "paths": [
+              {
+                "relations": [
+                  "r1",
+                  "r2"
+                ],
+                "pass": false,
+                "reasons": {
+                  "r1": [
+                    "relation_not_supported",
+                    "empty_cover"
+                  ],
+                  "r2": [
+                    "relation_not_supported",
+                    "empty_cover",
+                    "unbound_variable:?d"
+                  ]
+                }
+              }
+            ],
+            "missing": [
+              "r1",
+              "r2"
+            ]
+          },
+          "base_guard_reasons": [],
+          "planning_error": null,
+          "selected_after_budget": [
+            1,
+            2
+          ]
+        },
+        {
+          "control_call": 2,
+          "query": {
+            "query": "Donna Summer deathplace",
+            "query_is_hypothesis": false,
+            "source_relation": "r2"
+          },
+          "gate_veto": true,
+          "gate_result": {
+            "pass": false,
+            "paths": [
+              {
+                "relations": [
+                  "r1",
+                  "r2"
+                ],
+                "pass": false,
+                "reasons": {
+                  "r2": [
+                    "unbound_variable:?d"
+                  ]
+                }
+              }
+            ],
+            "missing": [
+              "r2"
+            ]
+          },
+          "base_guard_reasons": [],
+          "planning_error": null,
+          "selected_after_budget": [
+            18,
+            21
+          ]
+        },
+        {
+          "control_call": 3,
+          "query": {
+            "query": "Where did the performer of song I Don'T Wanna Get Hurt die? deathplace evidence",
+            "query_is_hypothesis": false,
+            "source_relation": "r2"
+          },
+          "gate_veto": false,
+          "gate_result": {
+            "pass": false,
+            "paths": [
+              {
+                "relations": [
+                  "r1",
+                  "r2"
+                ],
+                "pass": false,
+                "reasons": {
+                  "r2": [
+                    "relation_not_supported",
+                    "unbound_variable:?d"
+                  ]
+                }
+              }
+            ],
+            "missing": [
+              "r2"
+            ]
+          },
+          "base_guard_reasons": [],
+          "planning_error": null,
+          "selected_after_budget": [
+            18,
+            21
+          ]
+        }
+      ]
+    }
+  ]
+}

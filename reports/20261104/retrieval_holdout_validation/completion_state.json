@@ -1,0 +1,22 @@
+{
+  "stage": "complete",
+  "report_directory": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261104/retrieval_holdout_validation",
+  "records": 6400,
+  "questions": 1600,
+  "AI_audit_packages": 160,
+  "human_confirmed_count": 0,
+  "decision": "uncertain",
+  "model_runtime_errors": 0,
+  "physical_unknown_usage_calls": 0,
+  "physical_API_fee_estimate_CNY": 53.49132764,
+  "original_offline_syntax_error_repaired": true,
+  "original_offline_exit_code": 1,
+  "effective_offline_exit_code": 0,
+  "predictions_and_statistics_unchanged": true,
+  "server_and_local_SHA256_verified": true,
+  "delivery_manifest_SHA256": "83431ac7ce906037ad8daea9ecd64cd94d2b090e3fa840271769935d3b7b8de3",
+  "completed_at_Beijing": "2026-11-04T23:45:07.275758+08:00",
+  "followup_automation_id": "automation",
+  "pending_required_actions": [],
+  "followup_automation_removed": true
+}

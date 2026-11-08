@@ -1,0 +1,13 @@
+{
+  "source_cache": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261102/deepseek_full_validation/requests.sqlite",
+  "source_cache_sha256_at_seed": "7059ee186bff0da191257f6740783ef54fbdad5215ef6169013baf4ee85dc10e",
+  "seeded_generation_keys": 10512,
+  "seeded_retrieval_keys": 1993,
+  "seeded_total_keys": 12505,
+  "seeded_cache_sha256": "a2ff00030d7371e675db670331feb860c59f76f256b8096b66b654c42874ba6b",
+  "quick_check": "ok",
+  "source_scope": "Only keys referenced by the old 800 DEV method records; no TEST cache keys or old method records imported",
+  "run_namespace": "deepseek_full_v1_20261102",
+  "logical_cache_usage_counted": true,
+  "old_cache_opened_read_only": true
+}

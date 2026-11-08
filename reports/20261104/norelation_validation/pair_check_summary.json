@@ -1,0 +1,9 @@
+{
+  "pairs": 400,
+  "engineering_fail_pairs": 0,
+  "score_changed_pairs": 40,
+  "same_request_different_output": 0,
+  "shared_request_keys": 1222,
+  "same_final_sentence_text_set_pairs": 124,
+  "prediction_changed_pairs": 56
+}

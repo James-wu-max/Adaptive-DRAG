@@ -1,0 +1,5 @@
+{
+  "passed": 70,
+  "scope": "CPU fake tests only; includes exact target selection, no completed-record submission, base-guard/API contracts and cumulative unknown/cached fee handling",
+  "new_paid_requests": 0
+}

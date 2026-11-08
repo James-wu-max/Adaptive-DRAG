@@ -1,0 +1,19 @@
+{
+  "created_at_utc": "2026-11-03T08:04:48.824067+00:00",
+  "queue_pid": 889830,
+  "script": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/research/20261103/dev400_ablations/launch_ablations.py",
+  "run_directory": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/relation_deepseek_dev400_ablations_20261103",
+  "new_methods": [
+    "DRAG-NoRetDebate",
+    "Relation-D-NoGate"
+  ],
+  "expected_new_records": 800,
+  "reference_run": "experiments/relation_deepseek_full_validation_20261102/deepseek_full_v1_dev400",
+  "original_methods_modified": false,
+  "launch_freeze_sha256": "016ae965f8b2a9b8884a30d9cc7af28974bac49185cb6ed677dbb598e473e315",
+  "resources_required": {
+    "GPU_free_MiB": 4096,
+    "RAM_available_GiB": 90
+  },
+  "CPU_tests_passed": 64
+}

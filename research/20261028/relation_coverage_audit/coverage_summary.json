@@ -1,0 +1,83 @@
+{
+  "date": "2026-10-28",
+  "scope": "All400 conservative offline annotation-span screen; 51 purposively selected cases reviewed relation by relation for C900 and D, 102 retained packages. This is not an automatic semantic verifier and not population judge accuracy.",
+  "manual_case_count": 51,
+  "manually_reviewed_retained_packages": 102,
+  "core_relation_slots": 118,
+  "auxiliary_qualifier_slots": 4,
+  "coverage_counts": {
+    "C900": {
+      "supported_with_stated_inference": 4,
+      "missing_required_relation": 34,
+      "uncertain": 3,
+      "explicitly_closed": 10
+    },
+    "D": {
+      "supported_with_stated_inference": 4,
+      "missing_required_relation": 38,
+      "uncertain": 4,
+      "explicitly_closed": 5
+    }
+  },
+  "all_descriptive_constraint_counts": {
+    "C900": {
+      "supported_with_stated_inference": 4,
+      "missing_required_relation": 34,
+      "uncertain": 7,
+      "explicitly_closed": 6
+    },
+    "D": {
+      "supported_with_stated_inference": 4,
+      "missing_required_relation": 38,
+      "uncertain": 7,
+      "explicitly_closed": 2
+    }
+  },
+  "definite_gaps_reported_sufficient": {
+    "C900": 5,
+    "D": 34
+  },
+  "screened_questions": 400,
+  "not_semantically_reviewed_questions": 349,
+  "screen_proxy_counts": {
+    "C900": {
+      "questions_with_annotation_text": 286,
+      "all_offline_annotated_spans_retained": 10
+    },
+    "D": {
+      "questions_with_annotation_text": 286,
+      "all_offline_annotated_spans_retained": 4
+    }
+  },
+  "methodology": {
+    "explicitly_closed": "All core relations have original retained-sentence witnesses with correct entity/attribute bindings.",
+    "supported_with_stated_inference": "All core relations supported, but at least one ordinary inference/classification assumption is explicitly recorded.",
+    "missing_required_relation": "At least one required key relation absent from the actual retained package; other facts/word mentions cannot substitute.",
+    "uncertain": "No definite absent core relation identified, but identity, qualifier, or domain assumption prevents a clear closure decision.",
+    "core_vs_auxiliary": "Unique answer-identifying relations are core; some historical news-time/background descriptors are audited separately and cannot automatically invalidate a directly identified answer. This distinction is manually documented, not inferred from prediction correctness.",
+    "manual_review": "Current assistant, same shared context, not blinded/independent human labelling. Requirements formed after prior outcome inspection; exploratory, evidence-backed, not causal estimates.",
+    "screen_limit": "Exact gold-support/fact text is offline auxiliary proxy. Missing a quote can be paraphrase or source version, and retaining all annotated sentences does not guarantee that the annotations capture all required relations. Unreviewed349 remain semantically unclassified."
+  },
+  "new_generation_calls": 0,
+  "new_retrieval_calls": 0,
+  "gpu_work": false,
+  "input_records_unchanged_checked": 800,
+  "data_sources": {
+    "StrategyQA": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/dataset/StrategyQA/dev.jsonl",
+      "sha256": "4a2ee2ffc1af6336a52f34bc33aaa34dc25121daba3573d02e144ae3c4ccfdaa"
+    },
+    "HotpotQA": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/dataset/HotpotQA/dev.jsonl",
+      "sha256": "434ec155867019396312f3d466ce3406c71fe8a2917f49f63bb646ec5ad2ff52"
+    },
+    "TriviaQA": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/dataset/TriviaQA/dev.jsonl",
+      "sha256": "3d787844fe0faed97ba4f75e0abd1d6f5c2d5231672f3c673d5e3a5d5b55fd15"
+    },
+    "2wiki": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/dataset/2wiki/dev.jsonl",
+      "sha256": "b4d74d73d1cb3c0632c665a85e1e5060e3411968b807721618cfd2464fc905e3"
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "checked_at_utc": "2026-11-02T06:40:03.342478+00:00",
+  "all_current_frozen_sources_match": true,
+  "stages": {
+    "dev400": {
+      "method_records": 800,
+      "exact_grid_questions_and_source_hashes_valid": true,
+      "answer_call_contract_valid": true,
+      "answer_calls": 7200,
+      "model_parameters_and_scope_valid": true,
+      "fresh_namespace_crypto_keys_valid": true,
+      "all_budget_and_token_sums_valid": true,
+      "labels_hashes_valid": true,
+      "method_counts": {
+        "DRAG-Full": {
+          "questions": 400,
+          "retrieval_calls": 1108,
+          "retrieval_debate_calls": 2739,
+          "logical_tokens": 7742801,
+          "local_cache_hits": 342,
+          "response_calls": 3600
+        },
+        "Relation-D": {
+          "questions": 400,
+          "retrieval_calls": 901,
+          "relation_controller_calls": 1049,
+          "logical_tokens": 3638178,
+          "local_cache_hits": 134,
+          "response_calls": 3600
+        }
+      },
+      "provider_models": {
+        "deepseek-flash": 10988
+      },
+      "system_fingerprints": {
+        "bc19ba97cbe016479903222bb1578db6": 10988
+      },
+      "API_prompt_minus_estimate_range": [
+        -108,
+        -56
+      ],
+      "truncation_counts": {
+        "DRAG-Full|retrieval_debate|input_truncated": 0,
+        "DRAG-Full|retrieval_debate|output_length": 9,
+        "DRAG-Full|response|input_truncated": 0,
+        "DRAG-Full|response|output_length": 60,
+        "Relation-D|relation_controller|input_truncated": 0,
+        "Relation-D|relation_controller|output_length": 0,
+        "Relation-D|response|input_truncated": 0,
+        "Relation-D|response|output_length": 25
+      },
+      "mechanism_structural": {
+        "questions": 400,
+        "plan_uncertain_questions": 60,
+        "final_sufficient": 175,
+        "empty_final_packages": 2,
+        "controls": 1049,
+        "gate_veto_events": 249,
+        "regroup_success": 3,
+        "accepted_active_gate": 125,
+        "accepted_fallback": 50
+      },
+      "stop_reasons": {
+        "NO_NEW_QUERY": 71,
+        "SUFFICIENT": 175,
+        "NO_NEW_EVIDENCE": 64,
+        "MAX_CONTROL_CALLS": 90
+      },
+      "mean_evidence_tokens": 174.1375,
+      "max_evidence_tokens": 445,
+      "Full_query_judge_top_outputs": [
+        [
+          "Opponent Agent 0",
+          709
+        ],
+        [
+          "Proponent Agent 0",
+          204
+        ]
+      ]
+    },
+    "test800": {
+      "method_records": 1600,
+      "exact_grid_questions_and_source_hashes_valid": true,
+      "answer_call_contract_valid": true,
+      "answer_calls": 14400,
+      "model_parameters_and_scope_valid": true,
+      "fresh_namespace_crypto_keys_valid": true,
+      "all_budget_and_token_sums_valid": true,
+      "labels_hashes_valid": true,
+      "method_counts": {
+        "Relation-D": {
+          "questions": 800,
+          "retrieval_calls": 1767,
+          "relation_controller_calls": 2109,
+          "logical_tokens": 7280291,
+          "local_cache_hits": 388,
+          "response_calls": 7200
+        },
+        "DRAG-Full": {
+          "questions": 800,
+          "retrieval_calls": 2167,
+          "retrieval_debate_calls": 5382,
+          "logical_tokens": 15294739,
+          "local_cache_hits": 594,
+          "response_calls": 7200
+        }
+      },
+      "provider_models": {
+        "deepseek-flash": 21891
+      },
+      "system_fingerprints": {
+        "bc19ba97cbe016479903222bb1578db6": 21891
+      },
+      "API_prompt_minus_estimate_range": [
+        -108,
+        -56
+      ],
+      "truncation_counts": {
+        "Relation-D|relation_controller|input_truncated": 0,
+        "Relation-D|relation_controller|output_length": 0,
+        "Relation-D|response|input_truncated": 0,
+        "Relation-D|response|output_length": 72,
+        "DRAG-Full|retrieval_debate|input_truncated": 0,
+        "DRAG-Full|retrieval_debate|output_length": 13,
+        "DRAG-Full|response|input_truncated": 0,
+        "DRAG-Full|response|output_length": 131
+      },
+      "mechanism_structural": {
+        "questions": 800,
+        "plan_uncertain_questions": 94,
+        "final_sufficient": 335,
+        "empty_final_packages": 0,
+        "controls": 2109,
+        "gate_veto_events": 626,
+        "regroup_success": 0,
+        "accepted_active_gate": 266,
+        "accepted_fallback": 69
+      },
+      "stop_reasons": {
+        "NO_NEW_EVIDENCE": 150,
+        "SUFFICIENT": 335,
+        "NO_NEW_QUERY": 128,
+        "MAX_CONTROL_CALLS": 187
+      },
+      "mean_evidence_tokens": 172.58,
+      "max_evidence_tokens": 687,
+      "Full_query_judge_top_outputs": [
+        [
+          "Opponent Agent 0",
+          1369
+        ],
+        [
+          "Proponent Agent 0",
+          425
+        ]
+      ]
+    }
+  }
+}

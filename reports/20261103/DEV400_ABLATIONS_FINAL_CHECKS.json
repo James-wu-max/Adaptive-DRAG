@@ -1,0 +1,34 @@
+{
+  "reviewed_at_utc": "2026-11-03T11:23:20.219011+00:00",
+  "canonical_method_records": 1600,
+  "per_dataset_method_count": 100,
+  "original_526_and_all_failed_attempt_records_unchanged": true,
+  "frozen_method_and_resume_sources_unchanged": true,
+  "independent_macro_and_token_sums_match": true,
+  "independent_Holm6_matches": true,
+  "archive_canonical_records": 1600,
+  "archive_initial_failed_records": 274,
+  "archive_resume1_failed_records": 274,
+  "archive_crc_ok": true,
+  "comparisons_D_minus_reference": {
+    "DRAG-NoRetDebate": {
+      "delta_EM_pp": 4.249999999999988,
+      "delta_F1_pp": 3.2156497591295685,
+      "delta_logical_tokens": 996247,
+      "D_over_reference_token_ratio": 1.3770904690546422,
+      "D_token_percent_more": 37.70904690546422,
+      "quality_both_Holm6_below_05": true
+    },
+    "Relation-D-NoGate": {
+      "delta_EM_pp": 0.7499999999999951,
+      "delta_F1_pp": 0.1023809523809538,
+      "delta_logical_tokens": 292234,
+      "D_over_reference_token_ratio": 1.087339776158836,
+      "D_token_percent_more": 8.733977615883592,
+      "quality_both_Holm6_below_05": false
+    }
+  },
+  "quality_scope": "Exploratory DEV, no new TEST, no equivalence assertion",
+  "historical_unknown_usage_count": 9,
+  "new_resume2_unknown_usage_count": 0
+}

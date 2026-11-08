@@ -1,0 +1,159 @@
+{
+  "dataset": "HotpotQA",
+  "id": "dev_6112",
+  "review_note_zh": "首轮同样证据已经同时给出Amy参演Love Child和Twice in a Lifetime获提名。C900仍判缺片名并多查一轮，D判充分在事实层面合理，却最终把问题要求的电影答成演员Amy Madigan。该例反对将所有D错误归为充分性过于乐观。",
+  "pair": {
+    "C900": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_C900/HotpotQA_dev_6112.json",
+      "question": "Love Child is a 1982 biopic starring Beau Bridges, Mackenzie Phillips, and an actress that was nominated for the Academy Award for Best Supporting Actress for what 1985 film? ",
+      "gold": [
+        "\"Twice in a Lifetime\""
+      ],
+      "prediction": "Twice in a Lifetime",
+      "em": 1.0,
+      "first_trace": {
+        "turn": 1,
+        "query": "Love Child is a 1982 biopic starring Beau Bridges, Mackenzie Phillips, and an actress that was nominated for the Academy Award for Best Supporting Actress for what 1985 film? ",
+        "decision": {
+          "sufficient": false,
+          "gap_items": [
+            {
+              "category": "relation",
+              "target": "Love Child (1982 film)",
+              "slot": "starring",
+              "description": "missing actress"
+            },
+            {
+              "category": "relation",
+              "target": "Amy Madigan",
+              "slot": "film_nominated_for",
+              "description": "missing film title"
+            }
+          ]
+        },
+        "evidence_tokens": 113,
+        "selected_evidence": [
+          {
+            "evidence_id": 1,
+            "corpus_index": 18903022,
+            "sentence_id": 0,
+            "title": "Love Child (1982 film)",
+            "sentence": "force."
+          },
+          {
+            "evidence_id": 2,
+            "corpus_index": 18903022,
+            "sentence_id": 4,
+            "title": "Love Child (1982 film)",
+            "sentence": "The film stars Amy Madigan, Beau Bridges, and Mackenzie Phillips."
+          },
+          {
+            "evidence_id": 3,
+            "corpus_index": 6540550,
+            "sentence_id": 1,
+            "title": "Amy Madigan",
+            "sentence": "She was nominated for the Academy Award for Best Supporting Actress for the 1985 film \"\"Twice in a Lifetime\"\"."
+          }
+        ],
+        "dropped_required_groups": [],
+        "forced_insufficient_empty_context": false
+      },
+      "final_evidence": [
+        {
+          "evidence_id": 1,
+          "corpus_index": 18903022,
+          "sentence_id": 4,
+          "title": "Love Child (1982 film)",
+          "sentence": "The film stars Amy Madigan, Beau Bridges, and Mackenzie Phillips."
+        },
+        {
+          "evidence_id": 2,
+          "corpus_index": 6540550,
+          "sentence_id": 1,
+          "title": "Amy Madigan",
+          "sentence": "She was nominated for the Academy Award for Best Supporting Actress for the 1985 film \"\"Twice in a Lifetime\"\"."
+        },
+        {
+          "evidence_id": 3,
+          "corpus_index": 702176,
+          "sentence_id": 1,
+          "title": "Love Child (1982 film)",
+          "sentence": "The film stars Amy Madigan, Beau Bridges, and Mackenzie Phillips."
+        },
+        {
+          "evidence_id": 4,
+          "corpus_index": 6540550,
+          "sentence_id": 2,
+          "title": "Amy Madigan",
+          "sentence": "Her other film credits include \"\"Love Child\"\" (1982), \"\"Places in the Heart\"\" (1984), \"\"Field of Dreams\"\" (1989), \"\"Uncle Buck\"\" (1989), \"\"The Dark Half\"\" (1993), \"\"Pollock\"\" (2000), and \"\"Gone Baby Gone\"\" (2007)."
+        }
+      ]
+    },
+    "D": {
+      "path": "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/retrieval_stage_D_schema_fixed_100x4_20261027/records/Gap_DRAG_D900/HotpotQA_dev_6112.json",
+      "question": "Love Child is a 1982 biopic starring Beau Bridges, Mackenzie Phillips, and an actress that was nominated for the Academy Award for Best Supporting Actress for what 1985 film? ",
+      "gold": [
+        "\"Twice in a Lifetime\""
+      ],
+      "prediction": "Amy Madigan",
+      "em": 0.0,
+      "first_trace": {
+        "turn": 1,
+        "query": "Love Child is a 1982 biopic starring Beau Bridges, Mackenzie Phillips, and an actress that was nominated for the Academy Award for Best Supporting Actress for what 1985 film? ",
+        "decision": {
+          "sufficient": true,
+          "gap_items": []
+        },
+        "evidence_tokens": 113,
+        "selected_evidence": [
+          {
+            "evidence_id": 1,
+            "corpus_index": 18903022,
+            "sentence_id": 0,
+            "title": "Love Child (1982 film)",
+            "sentence": "force."
+          },
+          {
+            "evidence_id": 2,
+            "corpus_index": 18903022,
+            "sentence_id": 4,
+            "title": "Love Child (1982 film)",
+            "sentence": "The film stars Amy Madigan, Beau Bridges, and Mackenzie Phillips."
+          },
+          {
+            "evidence_id": 3,
+            "corpus_index": 6540550,
+            "sentence_id": 1,
+            "title": "Amy Madigan",
+            "sentence": "She was nominated for the Academy Award for Best Supporting Actress for the 1985 film \"\"Twice in a Lifetime\"\"."
+          }
+        ],
+        "dropped_required_groups": [],
+        "forced_insufficient_empty_context": false
+      },
+      "final_evidence": [
+        {
+          "evidence_id": 1,
+          "corpus_index": 18903022,
+          "sentence_id": 0,
+          "title": "Love Child (1982 film)",
+          "sentence": "force."
+        },
+        {
+          "evidence_id": 2,
+          "corpus_index": 18903022,
+          "sentence_id": 4,
+          "title": "Love Child (1982 film)",
+          "sentence": "The film stars Amy Madigan, Beau Bridges, and Mackenzie Phillips."
+        },
+        {
+          "evidence_id": 3,
+          "corpus_index": 6540550,
+          "sentence_id": 1,
+          "title": "Amy Madigan",
+          "sentence": "She was nominated for the Academy Award for Best Supporting Actress for the 1985 film \"\"Twice in a Lifetime\"\"."
+        }
+      ]
+    }
+  }
+}

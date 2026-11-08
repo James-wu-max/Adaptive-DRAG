@@ -1,0 +1,7 @@
+{
+  "Python310_compile": true,
+  "actual_paired_two_sided_EM_toy": true,
+  "macro_direction_and_cost_ratio": true,
+  "no_old_family3_output": true,
+  "no_model_request": true
+}

@@ -1,0 +1,7 @@
+{
+  "url": "https://arxiv.org/html/2505.18581v1",
+  "section": "4.1 Datasets",
+  "checked_date_Beijing": "2026-11-05",
+  "quote": "We follow previous work Jiang et al. (2023) and randomly select 500 examples from each dataset for testing.",
+  "scope": "sample size reference only; not exact paper replication"
+}

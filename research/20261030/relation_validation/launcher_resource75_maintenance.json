@@ -1,0 +1,12 @@
+{
+  "created_at_utc": "2026-10-30T15:11:59.575913+00:00",
+  "scope": "Launcher-only handling of exit75 before model initialization; experimental prompts, schema, models, limits and methods unchanged.",
+  "source_before_sha256": "db7539d8aeca5a1261bc4f72af8a88d8ffec44ac4bfcaae888359946632c0e8d",
+  "source_after_sha256": "7fa303b11a699a75da270842fe24fa55c00661d126e3e5a13f259c53b383b9fb",
+  "before_source": "research/20261030/relation_validation/launch_llama_before_resource75_fix.py",
+  "prior_v2_freeze_preserved": true,
+  "policy": "Resume only code75 with explicit model_initialized:false and no records for current tag; any real model or format failure exits without retry.",
+  "cpu_test_returncode": 0,
+  "cpu_test_stdout": "........                                                                 [100%]\n=============================== warnings summary ===============================\n<frozen importlib._bootstrap>:241\n  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute\n\n<frozen importlib._bootstrap>:241\n  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:241\n  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n8 passed, 3 warnings in 7.48s\n",
+  "cpu_test_stderr": ""
+}

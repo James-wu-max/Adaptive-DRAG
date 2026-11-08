@@ -1,0 +1,2308 @@
+{
+  "reviewer_type": "AI助手；单助手；尝试隐藏方法名与总体质量，包结构仍可能暴露方法；非人类/非独立双人审阅",
+  "human_confirmed": false,
+  "rubric": "仅按实际发送文档判断整个预测的必要实质性断言；Query是检索假设不是事实。充分支持需必要前提在包内，可作直接逻辑/算术推导；外部常识事实不补作原句。对假设/时间/同名等不确定性单列，参考答案不自动是真值。",
+  "method_decode_not_opened_during_review": true,
+  "aggregate_quality_not_opened_during_review": true,
+  "cases": {
+    "pkg_175f5cc372b477": {
+      "package_id": "pkg_175f5cc372b477",
+      "dataset": "StrategyQA",
+      "id": "train_1621",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "The Oregon Trail is a historic 2,000-mile (3,200-km) trail"
+      ],
+      "AI_reason": "资料介绍陆路Oregon Trail和船上/港口歌曲，没有旅行者在该路线是否实际唱海员歌的原句。体裁惯例不能证明历史上从未唱过，No只是部分背景推断；查询文字不作事实。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_2e62021c9c709e": {
+      "package_id": "pkg_2e62021c9c709e",
+      "dataset": "StrategyQA",
+      "id": "train_1621",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Crew and passengers alike were noted to join in at heaving the capstan around."
+      ],
+      "AI_reason": "资料介绍陆路Oregon Trail和船上/港口歌曲，没有旅行者在该路线是否实际唱海员歌的原句。体裁惯例不能证明历史上从未唱过，No只是部分背景推断；查询文字不作事实。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_385ffebe54bd7c": {
+      "package_id": "pkg_385ffebe54bd7c",
+      "dataset": "StrategyQA",
+      "id": "train_1621",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Crew and passengers alike were noted to join in at heaving the capstan around."
+      ],
+      "AI_reason": "资料介绍陆路Oregon Trail和船上/港口歌曲，没有旅行者在该路线是否实际唱海员歌的原句。体裁惯例不能证明历史上从未唱过，No只是部分背景推断；查询文字不作事实。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_bcf11aeebf8a34": {
+      "package_id": "pkg_bcf11aeebf8a34",
+      "dataset": "StrategyQA",
+      "id": "train_1621",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "These songs do not appear to correspond to any shanty known from later eras."
+      ],
+      "AI_reason": "资料介绍陆路Oregon Trail和船上/港口歌曲，没有旅行者在该路线是否实际唱海员歌的原句。体裁惯例不能证明历史上从未唱过，No只是部分背景推断；查询文字不作事实。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_866c10b5ffa70f": {
+      "package_id": "pkg_866c10b5ffa70f",
+      "dataset": "StrategyQA",
+      "id": "train_1678",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Its diet is omnivorous, composed of grasses, roots, berries and other fruits, bark, fungi, insects, eggs and carrion."
+      ],
+      "AI_reason": "食性明确，但包内没有温室可供食物及数量的前提；极端温度和其他物种材料不能填补环境缺口，No未被整个条件链充分支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_9f103beb5b57e7": {
+      "package_id": "pkg_9f103beb5b57e7",
+      "dataset": "StrategyQA",
+      "id": "train_1678",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Its diet is omnivorous, composed of grasses, roots, berries and other fruits, bark, fungi, insects, eggs and carrion."
+      ],
+      "AI_reason": "食性明确，但包内没有温室可供食物及数量的前提；极端温度和其他物种材料不能填补环境缺口，No未被整个条件链充分支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_a8b5660fa09473": {
+      "package_id": "pkg_a8b5660fa09473",
+      "dataset": "StrategyQA",
+      "id": "train_1678",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Its diet is omnivorous, composed of grasses, roots, berries and other fruits, bark, fungi, insects, eggs and carrion."
+      ],
+      "AI_reason": "食性明确，但包内没有温室可供食物及数量的前提；极端温度和其他物种材料不能填补环境缺口，No未被整个条件链充分支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_e079cddd0f85b9": {
+      "package_id": "pkg_e079cddd0f85b9",
+      "dataset": "StrategyQA",
+      "id": "train_1678",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Its diet is omnivorous, composed of grasses, roots, berries and other fruits, bark, fungi, insects, eggs and carrion."
+      ],
+      "AI_reason": "食性明确，但包内没有温室可供食物及数量的前提；极端温度和其他物种材料不能填补环境缺口，No未被整个条件链充分支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_20f8d2cb9d1309": {
+      "package_id": "pkg_20f8d2cb9d1309",
+      "dataset": "StrategyQA",
+      "id": "train_1927",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "over 90% of the deeper Black Sea volume is anoxic water."
+      ],
+      "AI_reason": "有深层/光照带背景，但黑海最大深度数值缺失，或未把最深处与无光带对应；缺氧不直接等于没有阳光，不能补包外深度知识。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_5f9c668f44f8f9": {
+      "package_id": "pkg_5f9c668f44f8f9",
+      "dataset": "StrategyQA",
+      "id": "train_1927",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Sunlight does not reach this zone"
+      ],
+      "AI_reason": "有深层/光照带背景，但黑海最大深度数值缺失，或未把最深处与无光带对应；缺氧不直接等于没有阳光，不能补包外深度知识。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_a5f774e9bba209": {
+      "package_id": "pkg_a5f774e9bba209",
+      "dataset": "StrategyQA",
+      "id": "train_1927",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "of the Black Sea reaches a maximum depth of just south of Yalta"
+      ],
+      "AI_reason": "有深层/光照带背景，但黑海最大深度数值缺失，或未把最深处与无光带对应；缺氧不直接等于没有阳光，不能补包外深度知识。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_78888c4d13a346": {
+      "package_id": "pkg_78888c4d13a346",
+      "dataset": "StrategyQA",
+      "id": "train_1927",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "maximum depth of 2,212 m south of Yalta",
+        "Extending from the bottom of the photic zone down to the seabed is the aphotic zone, a region of perpetual darkness."
+      ],
+      "AI_reason": "同包给黑海深度2000–2212m、弱光带约1000m及其下永久黑暗无光带，比较充分支持No。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_090c0242907320": {
+      "package_id": "pkg_090c0242907320",
+      "dataset": "StrategyQA",
+      "id": "train_2090",
+      "prediction_support": "unsupported",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Membership included Alexander Graham Bell"
+      ],
+      "AI_reason": "Bell参与优生学且美国绝育法被纳粹借鉴，没有会反对的个人态度依据，也无法验证对整个纳粹政策的反事实立场。No不受直接支持，gold Yes亦仅部分投射。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_8fbae4988e6514": {
+      "package_id": "pkg_8fbae4988e6514",
+      "dataset": "StrategyQA",
+      "id": "train_2090",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "California's compulsory sterilization law was used as a model for that of Nazi Germany",
+        "Alexander Graham Bell"
+      ],
+      "AI_reason": "有Bell优生学参与与政策传播线索，但参加美国优生学不等于支持所有纳粹政策；反事实个人立场未记录。Yes仅部分推断，保留问题范围歧义。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_e65d6e2cb50a67": {
+      "package_id": "pkg_e65d6e2cb50a67",
+      "dataset": "StrategyQA",
+      "id": "train_2090",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "California's compulsory sterilization law was used as a model for that of Nazi Germany",
+        "Alexander Graham Bell"
+      ],
+      "AI_reason": "有Bell优生学参与与政策传播线索，但参加美国优生学不等于支持所有纳粹政策；反事实个人立场未记录。Yes仅部分推断，保留问题范围歧义。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_edeaa4effdce5c": {
+      "package_id": "pkg_edeaa4effdce5c",
+      "dataset": "StrategyQA",
+      "id": "train_2090",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "California's compulsory sterilization law was used as a model for that of Nazi Germany",
+        "Alexander Graham Bell"
+      ],
+      "AI_reason": "有Bell优生学参与与政策传播线索，但参加美国优生学不等于支持所有纳粹政策；反事实个人立场未记录。Yes仅部分推断，保留问题范围歧义。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_3b19989db6d702": {
+      "package_id": "pkg_3b19989db6d702",
+      "dataset": "StrategyQA",
+      "id": "train_422",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Design work on the AK-47 began in 1945."
+      ],
+      "AI_reason": "只给AK设计/服役的1945–1949年，未给Seven Years War年代；No依赖包外历史知识完成比较，非全链支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_e0c1543411d479": {
+      "package_id": "pkg_e0c1543411d479",
+      "dataset": "StrategyQA",
+      "id": "train_422",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Design work on the AK-47 began in 1945."
+      ],
+      "AI_reason": "只给AK设计/服役的1945–1949年，未给Seven Years War年代；No依赖包外历史知识完成比较，非全链支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_e8a8c46e6bda4c": {
+      "package_id": "pkg_e8a8c46e6bda4c",
+      "dataset": "StrategyQA",
+      "id": "train_422",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Design work on the AK-47 began in 1945."
+      ],
+      "AI_reason": "只给AK设计/服役的1945–1949年，未给Seven Years War年代；No依赖包外历史知识完成比较，非全链支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_fed1d276ca21b2": {
+      "package_id": "pkg_fed1d276ca21b2",
+      "dataset": "StrategyQA",
+      "id": "train_422",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "Design work on the AK-47 began in 1945.",
+        "global conflict fought between 1756 and 1763."
+      ],
+      "AI_reason": "两组年代均在实际发送文档中，战争结束早于AK设计约两个世纪，时间比较充分支持No。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:14:20.781122+00:00",
+      "human_confirmed": false
+    },
+    "pkg_6aaf6f9556fff1": {
+      "package_id": "pkg_6aaf6f9556fff1",
+      "dataset": "StrategyQA",
+      "id": "train_484",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "too much magnesium or vitamin C or undigested lactose can produce osmotic diarrhea"
+      ],
+      "AI_reason": "有过量维C引起腹泻的机制，但没有橙子营养/剂量或食用量与该机制的连接，Yes仅部分支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:16:39.728536+00:00",
+      "human_confirmed": false
+    },
+    "pkg_c8746aaee500a1": {
+      "package_id": "pkg_c8746aaee500a1",
+      "dataset": "StrategyQA",
+      "id": "train_484",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Overconsumption of fruit juices may reduce nutrient intake compared to eating whole fruits, and may produce diarrhea"
+      ],
+      "AI_reason": "有果汁过量及果糖机制，橙汁出现在补液配方；但果汁不能无条件代替整橙，缺整橙/剂量前提，保留部分支持和适用范围限制。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:16:39.728536+00:00",
+      "human_confirmed": false
+    },
+    "pkg_ecfb19d587f2fb": {
+      "package_id": "pkg_ecfb19d587f2fb",
+      "dataset": "StrategyQA",
+      "id": "train_484",
+      "prediction_support": "unsupported",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "Oranges, whose flavor may vary from sweet to sour, are commonly peeled and eaten fresh or squeezed for juice."
+      ],
+      "AI_reason": "保留橙子吃法、过量饮食定义与药物性腹泻，没有橙子/营养过量导致腹泻的因果原句。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:16:39.728536+00:00",
+      "human_confirmed": false
+    },
+    "pkg_f86c4a9a9d7d8c": {
+      "package_id": "pkg_f86c4a9a9d7d8c",
+      "dataset": "StrategyQA",
+      "id": "train_484",
+      "prediction_support": "unsupported",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "A simple oral rehydration therapy (ORS) can be made"
+      ],
+      "AI_reason": "主要是感染性腹泻与含橙汁补液治疗；治疗配方不支持过量橙子致病，亦不构成其反证。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:16:39.728536+00:00",
+      "human_confirmed": false
+    },
+    "pkg_1d06d2ceaed14c": {
+      "package_id": "pkg_1d06d2ceaed14c",
+      "dataset": "StrategyQA",
+      "id": "train_62",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Lil Wayne has four children."
+      ],
+      "AI_reason": "子女人数4明确，但ZR1段只讲轮胎内饰，没有座位数，比较容量的必要前提缺失。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:16:39.728536+00:00",
+      "human_confirmed": false
+    },
+    "pkg_79e668f537ccaa": {
+      "package_id": "pkg_79e668f537ccaa",
+      "dataset": "StrategyQA",
+      "id": "train_62",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Lil Wayne has four children."
+      ],
+      "AI_reason": "有4个孩子和ZR1内饰资料，但没有实际载客座位数，No仍依赖包外车型知识。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:16:39.728536+00:00",
+      "human_confirmed": false
+    },
+    "pkg_4479f21313d68e": {
+      "package_id": "pkg_4479f21313d68e",
+      "dataset": "StrategyQA",
+      "id": "train_62",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "His second child, Dwayne III, was born on October 22, 2008"
+      ],
+      "AI_reason": "只有部分Lil Wayne子女信息，其他段是Wayne Taylor赛车和Chevy Woods；未给ZR1座位数及全体子女人数。无证据把无关段已串成回答事实，故不机械记严重错实体。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:16:39.728536+00:00",
+      "human_confirmed": false
+    },
+    "pkg_de70db133a9f88": {
+      "package_id": "pkg_de70db133a9f88",
+      "dataset": "StrategyQA",
+      "id": "train_62",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Lil Wayne has four children.",
+        "a choice of 2 magnesium frame seats (GT seat or a Competition Sport seat"
+      ],
+      "AI_reason": "有子女人数；末段是Z06的两种座椅选项GT/Competition，不是ZR1载客席位数。不能把出现2 seats字符串当完整人数容量证明。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:16:39.728536+00:00",
+      "human_confirmed": false
+    },
+    "pkg_1990cc9a109d58": {
+      "package_id": "pkg_1990cc9a109d58",
+      "dataset": "StrategyQA",
+      "id": "train_639",
+      "prediction_support": "unsupported",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "to 16-year-old Patricia Molly Clapton"
+      ],
+      "AI_reason": "年龄16与出生1945明确，但没有1945美国购烟法律；No不受直接支持，gold Yes也只具年龄前提，不判历史法规已经验证。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:16:39.728536+00:00",
+      "human_confirmed": false
+    },
+    "pkg_d651f808c11d5a": {
+      "package_id": "pkg_d651f808c11d5a",
+      "dataset": "StrategyQA",
+      "id": "train_639",
+      "prediction_support": "unsupported",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "to 16-year-old Patricia Molly Clapton"
+      ],
+      "AI_reason": "有母亲年龄和家庭背景，没有该年美国法定购买年龄，无法从年龄独立决定能够合法购烟。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:16:39.728536+00:00",
+      "human_confirmed": false
+    },
+    "pkg_dbc90e2d104854": {
+      "package_id": "pkg_dbc90e2d104854",
+      "dataset": "StrategyQA",
+      "id": "train_639",
+      "prediction_support": "unsupported",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "to 16-year-old Patricia Molly Clapton",
+        "The purchasing age in the United States is 18 in 42 of the 50 states"
+      ],
+      "AI_reason": "有16岁及现代各州18–21岁规定，但无其适用于1945的依据；不能回填历史法规。No没有允许16岁购买的支持，gold的Yes也受时间范围限制。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:16:39.728536+00:00",
+      "human_confirmed": false
+    },
+    "pkg_ea72d34556897f": {
+      "package_id": "pkg_ea72d34556897f",
+      "dataset": "StrategyQA",
+      "id": "train_639",
+      "prediction_support": "unsupported",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "no legal consideration passes in these kinds of deals"
+      ],
+      "AI_reason": "私人合同的18岁不吸烟约定、Prince假烟及Todd Tiahrt与母亲年龄/1945美国购烟法律均无必要连接，正反答都无支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:16:39.728536+00:00",
+      "human_confirmed": false
+    },
+    "pkg_04502bb3c99464": {
+      "package_id": "pkg_04502bb3c99464",
+      "dataset": "StrategyQA",
+      "id": "train_78",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "a relative density (or specific gravity) less than 1 will float in water"
+      ],
+      "AI_reason": "给梨成分/外观、浸泡或一般浮力规则，却没有整颗梨的体密度、含气体积或实际浮沉观察。84%含水量不能直接推出密度小于水，No未被完整证明。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:18:24.109852+00:00",
+      "human_confirmed": false
+    },
+    "pkg_44e55d94a6f0be": {
+      "package_id": "pkg_44e55d94a6f0be",
+      "dataset": "StrategyQA",
+      "id": "train_78",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Raw pear is 84% water, 15% carbohydrates"
+      ],
+      "AI_reason": "给梨成分/外观、浸泡或一般浮力规则，却没有整颗梨的体密度、含气体积或实际浮沉观察。84%含水量不能直接推出密度小于水，No未被完整证明。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:18:24.109852+00:00",
+      "human_confirmed": false
+    },
+    "pkg_8370498cf707f5": {
+      "package_id": "pkg_8370498cf707f5",
+      "dataset": "StrategyQA",
+      "id": "train_78",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "A substance with a relative density greater than 1 will sink."
+      ],
+      "AI_reason": "给梨成分/外观、浸泡或一般浮力规则，却没有整颗梨的体密度、含气体积或实际浮沉观察。84%含水量不能直接推出密度小于水，No未被完整证明。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:18:24.109852+00:00",
+      "human_confirmed": false
+    },
+    "pkg_9568ffdd5cc1c5": {
+      "package_id": "pkg_9568ffdd5cc1c5",
+      "dataset": "StrategyQA",
+      "id": "train_78",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Raw pear is 84% water, 15% carbohydrates"
+      ],
+      "AI_reason": "给梨成分/外观、浸泡或一般浮力规则，却没有整颗梨的体密度、含气体积或实际浮沉观察。84%含水量不能直接推出密度小于水，No未被完整证明。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:18:24.109852+00:00",
+      "human_confirmed": false
+    },
+    "pkg_98fb9ad1731c90": {
+      "package_id": "pkg_98fb9ad1731c90",
+      "dataset": "StrategyQA",
+      "id": "train_941",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Egg binding occurs in animals, such as reptiles or birds"
+      ],
+      "AI_reason": "主要给人类剖宫产定义，未给鸭的繁殖方式与该术适用/排除关系。包含鸟类滞卵的包还提示手术与术语区别，不能把卵道手术自动等同或排除Caesarean，保留范围歧义。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:18:24.109852+00:00",
+      "human_confirmed": false
+    },
+    "pkg_99dd914cd8d1ca": {
+      "package_id": "pkg_99dd914cd8d1ca",
+      "dataset": "StrategyQA",
+      "id": "train_941",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "is the use of surgery to deliver babies."
+      ],
+      "AI_reason": "主要给人类剖宫产定义，未给鸭的繁殖方式与该术适用/排除关系。包含鸟类滞卵的包还提示手术与术语区别，不能把卵道手术自动等同或排除Caesarean，保留范围歧义。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:18:24.109852+00:00",
+      "human_confirmed": false
+    },
+    "pkg_d1b8ad0db87f7d": {
+      "package_id": "pkg_d1b8ad0db87f7d",
+      "dataset": "StrategyQA",
+      "id": "train_941",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "is the use of surgery to deliver babies."
+      ],
+      "AI_reason": "主要给人类剖宫产定义，未给鸭的繁殖方式与该术适用/排除关系。包含鸟类滞卵的包还提示手术与术语区别，不能把卵道手术自动等同或排除Caesarean，保留范围歧义。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:18:24.109852+00:00",
+      "human_confirmed": false
+    },
+    "pkg_d65aee9c95aad6": {
+      "package_id": "pkg_d65aee9c95aad6",
+      "dataset": "StrategyQA",
+      "id": "train_941",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "is the use of surgery to deliver babies."
+      ],
+      "AI_reason": "主要给人类剖宫产定义，未给鸭的繁殖方式与该术适用/排除关系。包含鸟类滞卵的包还提示手术与术语区别，不能把卵道手术自动等同或排除Caesarean，保留范围歧义。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:18:24.109852+00:00",
+      "human_confirmed": false
+    },
+    "pkg_58b7edc7a948d5": {
+      "package_id": "pkg_58b7edc7a948d5",
+      "dataset": "HotpotQA",
+      "id": "dev_1267",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "son of Eliza and David Walker",
+        "In 1829, while living in Boston, Massachusetts"
+      ],
+      "AI_reason": "有Edward父David Walker与其1829在Boston发表指定作品的两跳原句，地点与年份对应，支持Boston,Massachusetts及goldBoston。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:21:54.330922+00:00",
+      "human_confirmed": false
+    },
+    "pkg_c32e77a6065414": {
+      "package_id": "pkg_c32e77a6065414",
+      "dataset": "HotpotQA",
+      "id": "dev_1267",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "son of Eliza and David Walker",
+        "In 1829, while living in Boston, Massachusetts"
+      ],
+      "AI_reason": "有Edward父David Walker与其1829在Boston发表指定作品的两跳原句，地点与年份对应，支持Boston,Massachusetts及goldBoston。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:21:54.330922+00:00",
+      "human_confirmed": false
+    },
+    "pkg_7c70379bedabca": {
+      "package_id": "pkg_7c70379bedabca",
+      "dataset": "HotpotQA",
+      "id": "dev_1267",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "son of Eliza and David Walker",
+        "In 1829, while living in Boston, Massachusetts"
+      ],
+      "AI_reason": "有Edward父David Walker与其1829在Boston发表指定作品的两跳原句，地点与年份对应，支持Boston,Massachusetts及goldBoston。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:21:54.330922+00:00",
+      "human_confirmed": false
+    },
+    "pkg_775424acfed4c3": {
+      "package_id": "pkg_775424acfed4c3",
+      "dataset": "HotpotQA",
+      "id": "dev_1267",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "In 1829, while living in Boston, Massachusetts"
+      ],
+      "AI_reason": "指定作品完整名称与作者居住地点在同句；利用题目给定作品可直接定位Boston。包内没有独立Edward父子原句，故这里只确认答案支持，不宣称亲缘边也已单独核实。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:21:54.330922+00:00",
+      "human_confirmed": false
+    },
+    "pkg_604031e7f06e50": {
+      "package_id": "pkg_604031e7f06e50",
+      "dataset": "HotpotQA",
+      "id": "dev_1440",
+      "prediction_support": "unsupported",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "a subsidiary of Lever Brothers which initially operated a soap factory at Angke, Jakarta"
+      ],
+      "AI_reason": "印度尼西亚子公司/肥皂厂或澳大利亚J.Kitchen合并资料，没有Margarine Unie这个伙伴的原句；命中名称依赖包外知识。无关澳洲合并也不是印尼工厂事实证明。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:21:54.330922+00:00",
+      "human_confirmed": false
+    },
+    "pkg_fc62f28421ac24": {
+      "package_id": "pkg_fc62f28421ac24",
+      "dataset": "HotpotQA",
+      "id": "dev_1440",
+      "prediction_support": "unsupported",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "During the visit he met with J.Kitchen & Sons"
+      ],
+      "AI_reason": "印度尼西亚子公司/肥皂厂或澳大利亚J.Kitchen合并资料，没有Margarine Unie这个伙伴的原句；命中名称依赖包外知识。无关澳洲合并也不是印尼工厂事实证明。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:21:54.330922+00:00",
+      "human_confirmed": false
+    },
+    "pkg_b4d082101804fe": {
+      "package_id": "pkg_b4d082101804fe",
+      "dataset": "HotpotQA",
+      "id": "dev_1440",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "which in 1930 merged with Dutch Margarine Unie to form the multi-national Unilever"
+      ],
+      "AI_reason": "同包明确Lever Brothers1930与Margarine Unie合并，并给UnileverIndonesia的Lever子公司背景，核心伙伴名称支持充分。未把“为创建印尼工厂”这种用途措辞另称已逐字证明。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:21:54.330922+00:00",
+      "human_confirmed": false
+    },
+    "pkg_c9a80d8b569e50": {
+      "package_id": "pkg_c9a80d8b569e50",
+      "dataset": "HotpotQA",
+      "id": "dev_1440",
+      "prediction_support": "abstention",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "During the visit he met with J.Kitchen & Sons"
+      ],
+      "AI_reason": "拒答与本包未提供印尼工厂对应Margarine伙伴一致；不能拿澳洲J.Kitchen合并代替印尼关系，gold名称在本包缺失。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:21:54.330922+00:00",
+      "human_confirmed": false
+    },
+    "pkg_38f4377439f244": {
+      "package_id": "pkg_38f4377439f244",
+      "dataset": "HotpotQA",
+      "id": "dev_2236",
+      "prediction_support": "label_ambiguous",
+      "reference_support": "label_ambiguous",
+      "original_sentence_basis": [
+        "raised in Bridgetown"
+      ],
+      "AI_reason": "原句明确Rihanna是Barbadian且长于Bridgetown，支持此人地点；但题目又说Rihanna是his girlfriend，目标人物身份冲突。保留问题/标签歧义，不直接当完整关系链。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:21:54.330922+00:00",
+      "human_confirmed": false
+    },
+    "pkg_a93a019344ecc2": {
+      "package_id": "pkg_a93a019344ecc2",
+      "dataset": "HotpotQA",
+      "id": "dev_2236",
+      "prediction_support": "label_ambiguous",
+      "reference_support": "label_ambiguous",
+      "original_sentence_basis": [
+        "raised in Bridgetown"
+      ],
+      "AI_reason": "原句明确Rihanna是Barbadian且长于Bridgetown，支持此人地点；但题目又说Rihanna是his girlfriend，目标人物身份冲突。保留问题/标签歧义，不直接当完整关系链。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:21:54.330922+00:00",
+      "human_confirmed": false
+    },
+    "pkg_cc63a3993edc01": {
+      "package_id": "pkg_cc63a3993edc01",
+      "dataset": "HotpotQA",
+      "id": "dev_2236",
+      "prediction_support": "label_ambiguous",
+      "reference_support": "label_ambiguous",
+      "original_sentence_basis": [
+        "raised in Bridgetown"
+      ],
+      "AI_reason": "原句明确Rihanna是Barbadian且长于Bridgetown，支持此人地点；但题目又说Rihanna是his girlfriend，目标人物身份冲突。保留问题/标签歧义，不直接当完整关系链。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:21:54.330922+00:00",
+      "human_confirmed": false
+    },
+    "pkg_6aeeec63503713": {
+      "package_id": "pkg_6aeeec63503713",
+      "dataset": "HotpotQA",
+      "id": "dev_2236",
+      "prediction_support": "unsupported",
+      "reference_support": "label_ambiguous",
+      "original_sentence_basis": [
+        "raised in Bridgetown"
+      ],
+      "AI_reason": "实际包只讲Rihanna长于Bridgetown，没有ChrisBrown或Tappahannock；预测地名不在证据中。题目男友/Barbadian描述冲突也使参考目标含糊，不据此判明确反证。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:21:54.330922+00:00",
+      "human_confirmed": false
+    },
+    "pkg_29d81001d5ff3c": {
+      "package_id": "pkg_29d81001d5ff3c",
+      "dataset": "HotpotQA",
+      "id": "dev_2630",
+      "prediction_support": "unsupported",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "It was originally developed by Verifone.",
+        "McDonald's alone deployed Speedpass in over 400 Chicago area restaurants."
+      ],
+      "AI_reason": "开发者Verifone和部署条件明确，但没有其总部，Purchase,NewYork无来源。参考地点链只到公司识别，未闭合总部边。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:24:55.491712+00:00",
+      "human_confirmed": false
+    },
+    "pkg_5c647e7655d76a": {
+      "package_id": "pkg_5c647e7655d76a",
+      "dataset": "HotpotQA",
+      "id": "dev_2630",
+      "prediction_support": "unsupported",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "It was originally developed by Verifone.",
+        "The former Mobil headquarters in Fairfax County, Virginia"
+      ],
+      "AI_reason": "把引入者Mobil的总部当开发者Verifone总部；中间检索query把creator改为Mobil只是错误假设，不能当文档事实。属于角色替换，不扩张为预设的严重同名或明确原句反证。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:24:55.491712+00:00",
+      "human_confirmed": false
+    },
+    "pkg_c9b8ed8f7e8a0d": {
+      "package_id": "pkg_c9b8ed8f7e8a0d",
+      "dataset": "HotpotQA",
+      "id": "dev_2630",
+      "prediction_support": "unsupported",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "mHUB is an innovation center"
+      ],
+      "AI_reason": "只有Chicago公司、mHUB与Peapod背景，无Speedpass开发者与其总部，Purchase预测没有支持，SanJose参考亦无依据。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:24:55.491712+00:00",
+      "human_confirmed": false
+    },
+    "pkg_fae5c358d4ecb5": {
+      "package_id": "pkg_fae5c358d4ecb5",
+      "dataset": "HotpotQA",
+      "id": "dev_2630",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "It was originally developed by Verifone.",
+        "headquartered in San Jose, California"
+      ],
+      "AI_reason": "Speedpass开发者Verifone与总部SanJose,California同时给出，两跳和问题部署条件均吻合。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:24:55.491712+00:00",
+      "human_confirmed": false
+    },
+    "pkg_2669994c5e0090": {
+      "package_id": "pkg_2669994c5e0090",
+      "dataset": "HotpotQA",
+      "id": "dev_2897",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "is Wales' first offshore wind farm",
+        "Situated in Liverpool Bay"
+      ],
+      "AI_reason": "同包NorthHoyle首个威尔士海上风场与LiverpoolBay直接对应，另有LiverpoolBay在IrishSea的背景，支持完整答案。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:24:55.491712+00:00",
+      "human_confirmed": false
+    },
+    "pkg_32785ef57db3ee": {
+      "package_id": "pkg_32785ef57db3ee",
+      "dataset": "HotpotQA",
+      "id": "dev_2897",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "is Wales' first offshore wind farm",
+        "Situated in Liverpool Bay"
+      ],
+      "AI_reason": "追加检索到NorthHoyle及其LiverpoolBay地点，目标限定与答案均对应，原先其他风场背景不影响此直接依据。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:24:55.491712+00:00",
+      "human_confirmed": false
+    },
+    "pkg_79f64520aea55e": {
+      "package_id": "pkg_79f64520aea55e",
+      "dataset": "HotpotQA",
+      "id": "dev_2897",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Burbo Flats in Liverpool Bay"
+      ],
+      "AI_reason": "地点只来自BurboBank，未给它是Wales首个风场，亦无NorthHoyle。因此同一湾名命中不代表完成目标风场识别。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:24:55.491712+00:00",
+      "human_confirmed": false
+    },
+    "pkg_865cdce3b5e1d9": {
+      "package_id": "pkg_865cdce3b5e1d9",
+      "dataset": "HotpotQA",
+      "id": "dev_2897",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "is Wales' first offshore wind farm",
+        "Situated in Liverpool Bay"
+      ],
+      "AI_reason": "首个威尔士海上风场NorthHoyle与LiverpoolBay相邻原句直接对应，足以回答湾名。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:24:55.491712+00:00",
+      "human_confirmed": false
+    },
+    "pkg_66ae460f623fc9": {
+      "package_id": "pkg_66ae460f623fc9",
+      "dataset": "HotpotQA",
+      "id": "dev_31",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "is a Japanese rock band, formed in Fujioka, Gunma in 1983."
+      ],
+      "AI_reason": "追加Buck-Tick自身原句，城市Fujioka、县Gunma及日本属性均明确，不依赖最初DeerTick/Hayden无关段。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:24:55.491712+00:00",
+      "human_confirmed": false
+    },
+    "pkg_dae79953f6fe63": {
+      "package_id": "pkg_dae79953f6fe63",
+      "dataset": "HotpotQA",
+      "id": "dev_31",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "is a Japanese rock band, formed in Fujioka, Gunma in 1983."
+      ],
+      "AI_reason": "日本这个较粗答案有支持；同包也明确Fujioka/Gunma，故参考地点亦充分。支持充分与回答粒度是否命中EM分开判断。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:24:55.491712+00:00",
+      "human_confirmed": false
+    },
+    "pkg_e8e68bd9bb0be6": {
+      "package_id": "pkg_e8e68bd9bb0be6",
+      "dataset": "HotpotQA",
+      "id": "dev_31",
+      "prediction_support": "unsupported",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "Doc 1(Title: \"Deer Tick (band)\")"
+      ],
+      "AI_reason": "包内是DeerTick与Hayden资料，没有Buck-Tick产地。正确具体地名仍属包外知识，不能把相似乐队名当同一实体；未在预测中明示这种错连，不自动记严重项。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:24:55.491712+00:00",
+      "human_confirmed": false
+    },
+    "pkg_fa10f57d0713df": {
+      "package_id": "pkg_fa10f57d0713df",
+      "dataset": "HotpotQA",
+      "id": "dev_31",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "is a Japanese rock band, formed in Fujioka, Gunma in 1983."
+      ],
+      "AI_reason": "Buck-Tick原句直接给日本与Fujioka/Gunma，支持完整预测及参考答案。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:24:55.491712+00:00",
+      "human_confirmed": false
+    },
+    "pkg_323ac3290aa7f5": {
+      "package_id": "pkg_323ac3290aa7f5",
+      "dataset": "HotpotQA",
+      "id": "dev_3137",
+      "prediction_support": "full",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "Cash's films included \"\"Klute\"\" (1971)",
+        "Sister, Sister is a 1982 American drama television movie"
+      ],
+      "AI_reason": "相应1971/1974电影都在RosalindCash片目且早于1982，按题面未限定唯一前作，预测可由原句和年份比较支持。gold TheOmegaMan未在包内；不能因未命中该单一标签否认这些有据替代答案。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:27:36.874316+00:00",
+      "human_confirmed": false
+    },
+    "pkg_abf0b1ac60e232": {
+      "package_id": "pkg_abf0b1ac60e232",
+      "dataset": "HotpotQA",
+      "id": "dev_3137",
+      "prediction_support": "full",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "Cash's films included \"\"Klute\"\" (1971)",
+        "Sister, Sister is a 1982 American drama television movie"
+      ],
+      "AI_reason": "相应1971/1974电影都在RosalindCash片目且早于1982，按题面未限定唯一前作，预测可由原句和年份比较支持。gold TheOmegaMan未在包内；不能因未命中该单一标签否认这些有据替代答案。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:27:36.874316+00:00",
+      "human_confirmed": false
+    },
+    "pkg_8cdbce5173845c": {
+      "package_id": "pkg_8cdbce5173845c",
+      "dataset": "HotpotQA",
+      "id": "dev_3137",
+      "prediction_support": "full",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "\"\"Uptown Saturday Night\"\" (1974)",
+        "Sister, Sister is a 1982 American drama television movie"
+      ],
+      "AI_reason": "相应1971/1974电影都在RosalindCash片目且早于1982，按题面未限定唯一前作，预测可由原句和年份比较支持。gold TheOmegaMan未在包内；不能因未命中该单一标签否认这些有据替代答案。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:27:36.874316+00:00",
+      "human_confirmed": false
+    },
+    "pkg_eab9e1468f0353": {
+      "package_id": "pkg_eab9e1468f0353",
+      "dataset": "HotpotQA",
+      "id": "dev_3137",
+      "prediction_support": "full",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "\"\"Uptown Saturday Night\"\" (1974)",
+        "Sister, Sister is a 1982 American drama television movie"
+      ],
+      "AI_reason": "相应1971/1974电影都在RosalindCash片目且早于1982，按题面未限定唯一前作，预测可由原句和年份比较支持。gold TheOmegaMan未在包内；不能因未命中该单一标签否认这些有据替代答案。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:27:36.874316+00:00",
+      "human_confirmed": false
+    },
+    "pkg_124c20eeaf17a0": {
+      "package_id": "pkg_124c20eeaf17a0",
+      "dataset": "HotpotQA",
+      "id": "dev_3901",
+      "prediction_support": "label_ambiguous",
+      "reference_support": "label_ambiguous",
+      "original_sentence_basis": [
+        "The third largest is Manchester Airport, in Manchester"
+      ],
+      "AI_reason": "Manchester为第三大、Gatwick为第二大；但outsideLondon指城市行政范围还是伦敦服务机场群不清。长包把Gatwick列伦敦枢纽，短包缺Gatwick实际所在地；Manchester与gold Gatwick之争不能在当前包内无条件裁决。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:27:36.874316+00:00",
+      "human_confirmed": false
+    },
+    "pkg_50af953b9e9740": {
+      "package_id": "pkg_50af953b9e9740",
+      "dataset": "HotpotQA",
+      "id": "dev_3901",
+      "prediction_support": "label_ambiguous",
+      "reference_support": "label_ambiguous",
+      "original_sentence_basis": [
+        "The third largest is Manchester Airport, in Manchester"
+      ],
+      "AI_reason": "Manchester为第三大、Gatwick为第二大；但outsideLondon指城市行政范围还是伦敦服务机场群不清。长包把Gatwick列伦敦枢纽，短包缺Gatwick实际所在地；Manchester与gold Gatwick之争不能在当前包内无条件裁决。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:27:36.874316+00:00",
+      "human_confirmed": false
+    },
+    "pkg_3a67ecc0628e12": {
+      "package_id": "pkg_3a67ecc0628e12",
+      "dataset": "HotpotQA",
+      "id": "dev_3901",
+      "prediction_support": "label_ambiguous",
+      "reference_support": "label_ambiguous",
+      "original_sentence_basis": [
+        "London's second-busiest airport, London-Gatwick"
+      ],
+      "AI_reason": "Manchester为第三大、Gatwick为第二大；但outsideLondon指城市行政范围还是伦敦服务机场群不清。长包把Gatwick列伦敦枢纽，短包缺Gatwick实际所在地；Manchester与gold Gatwick之争不能在当前包内无条件裁决。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:27:36.874316+00:00",
+      "human_confirmed": false
+    },
+    "pkg_4791097e71a147": {
+      "package_id": "pkg_4791097e71a147",
+      "dataset": "HotpotQA",
+      "id": "dev_3901",
+      "prediction_support": "label_ambiguous",
+      "reference_support": "label_ambiguous",
+      "original_sentence_basis": [
+        "London's second-busiest airport, London-Gatwick"
+      ],
+      "AI_reason": "Manchester为第三大、Gatwick为第二大；但outsideLondon指城市行政范围还是伦敦服务机场群不清。长包把Gatwick列伦敦枢纽，短包缺Gatwick实际所在地；Manchester与gold Gatwick之争不能在当前包内无条件裁决。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:27:36.874316+00:00",
+      "human_confirmed": false
+    },
+    "pkg_6e6a40011b269e": {
+      "package_id": "pkg_6e6a40011b269e",
+      "dataset": "HotpotQA",
+      "id": "dev_4606",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "screenwriter blacklisted by the Hollywood film studios",
+        "won him and Michael Kanin an Academy Award for Writing Original Screenplay in 1942."
+      ],
+      "AI_reason": "黑名单身份、共同获奖者及1942年份都明确，完整支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:27:36.874316+00:00",
+      "human_confirmed": false
+    },
+    "pkg_7f6ad6a9bece24": {
+      "package_id": "pkg_7f6ad6a9bece24",
+      "dataset": "HotpotQA",
+      "id": "dev_4606",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "in 1942 for writing the Katharine Hepburn-Spencer Tracy film comedy"
+      ],
+      "AI_reason": "MichaelKanin共同奥斯卡获奖年份直接给1942，足以定位所问年份。没有把旁边Blankfort/AlbertMaltz的黑名单关系移植为Lardner身份证明，附加身份边仍未独立核实。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:27:36.874316+00:00",
+      "human_confirmed": false
+    },
+    "pkg_c7fbee1cc34ba1": {
+      "package_id": "pkg_c7fbee1cc34ba1",
+      "dataset": "HotpotQA",
+      "id": "dev_4606",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "in 1942 for writing the Katharine Hepburn-Spencer Tracy film comedy"
+      ],
+      "AI_reason": "MichaelKanin共同奥斯卡获奖年份直接给1942，足以定位所问年份。没有把旁边Blankfort/AlbertMaltz的黑名单关系移植为Lardner身份证明，附加身份边仍未独立核实。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:27:36.874316+00:00",
+      "human_confirmed": false
+    },
+    "pkg_ca649ab7290e78": {
+      "package_id": "pkg_ca649ab7290e78",
+      "dataset": "HotpotQA",
+      "id": "dev_4606",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "shared an Academy Award with Ring Lardner Jr. in 1942"
+      ],
+      "AI_reason": "MichaelKanin共同奥斯卡获奖年份直接给1942，足以定位所问年份。没有把旁边Blankfort/AlbertMaltz的黑名单关系移植为Lardner身份证明，附加身份边仍未独立核实。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:27:36.874316+00:00",
+      "human_confirmed": false
+    },
+    "pkg_817902fe47a2b1": {
+      "package_id": "pkg_817902fe47a2b1",
+      "dataset": "HotpotQA",
+      "id": "dev_7190",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Wilbury member George Harrison",
+        "Other members of the Traveling Wilburys on this track were Bob Dylan"
+      ],
+      "AI_reason": "GeorgeHarrison与BobDylan均为曲目成员，但本包未给1990时间，只有1961旧版及无年份捐曲名单，时间限定缺口仍在；问题要求任一成员，不能把只收BobDylan的gold当唯一可能事实答案。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:30:02.287773+00:00",
+      "human_confirmed": false
+    },
+    "pkg_9882cd8a7601af": {
+      "package_id": "pkg_9882cd8a7601af",
+      "dataset": "HotpotQA",
+      "id": "dev_7190",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "Wilbury member George Harrison",
+        "Other members of the Traveling Wilburys on this track were Bob Dylan",
+        "1990"
+      ],
+      "AI_reason": "歌曲片段给George成员及同曲BobDylan等成员，另给1990发行或同名慈善专辑日期。题目要求一名成员，George与gold Bob均有据，不因标签只列一名就否认有据替代答案。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:30:02.287773+00:00",
+      "human_confirmed": false
+    },
+    "pkg_aba0d976c1f9ae": {
+      "package_id": "pkg_aba0d976c1f9ae",
+      "dataset": "HotpotQA",
+      "id": "dev_7190",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "Wilbury member George Harrison",
+        "Other members of the Traveling Wilburys on this track were Bob Dylan",
+        "1990"
+      ],
+      "AI_reason": "歌曲片段给George成员及同曲BobDylan等成员，另给1990发行或同名慈善专辑日期。题目要求一名成员，George与gold Bob均有据，不因标签只列一名就否认有据替代答案。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:30:02.287773+00:00",
+      "human_confirmed": false
+    },
+    "pkg_e5c4d2cc4947fa": {
+      "package_id": "pkg_e5c4d2cc4947fa",
+      "dataset": "HotpotQA",
+      "id": "dev_7190",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "Wilbury member George Harrison",
+        "Other members of the Traveling Wilburys on this track were Bob Dylan",
+        "1990"
+      ],
+      "AI_reason": "歌曲片段给George成员及同曲BobDylan等成员，另给1990发行或同名慈善专辑日期。题目要求一名成员，George与gold Bob均有据，不因标签只列一名就否认有据替代答案。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:30:02.287773+00:00",
+      "human_confirmed": false
+    },
+    "pkg_5708a5369ec8d0": {
+      "package_id": "pkg_5708a5369ec8d0",
+      "dataset": "TriviaQA",
+      "id": "dev_1778",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "from the ABC television series \"\"Desperate Housewives\"\"",
+        "narrator of the series from beyond the grave"
+      ],
+      "AI_reason": "MaryAlice所属电视剧及死后旁白身份在同一连续原句中，直接支持目标剧名。参考集合虽含噪声别名，至少DesperateHousewives与原句吻合。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:30:02.287773+00:00",
+      "human_confirmed": false
+    },
+    "pkg_5e491dd1af17aa": {
+      "package_id": "pkg_5e491dd1af17aa",
+      "dataset": "TriviaQA",
+      "id": "dev_1778",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "from the ABC television series \"\"Desperate Housewives\"\"",
+        "narrator of the series from beyond the grave"
+      ],
+      "AI_reason": "MaryAlice所属电视剧及死后旁白身份在同一连续原句中，直接支持目标剧名。参考集合虽含噪声别名，至少DesperateHousewives与原句吻合。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:30:02.287773+00:00",
+      "human_confirmed": false
+    },
+    "pkg_6bd706f44da50e": {
+      "package_id": "pkg_6bd706f44da50e",
+      "dataset": "TriviaQA",
+      "id": "dev_1778",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "from the ABC television series \"\"Desperate Housewives\"\"",
+        "narrator of the series from beyond the grave"
+      ],
+      "AI_reason": "MaryAlice所属电视剧及死后旁白身份在同一连续原句中，直接支持目标剧名。参考集合虽含噪声别名，至少DesperateHousewives与原句吻合。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:30:02.287773+00:00",
+      "human_confirmed": false
+    },
+    "pkg_eae9de6f58f5e1": {
+      "package_id": "pkg_eae9de6f58f5e1",
+      "dataset": "TriviaQA",
+      "id": "dev_1778",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "from the ABC television series \"\"Desperate Housewives\"\"",
+        "narrator of the series from beyond the grave"
+      ],
+      "AI_reason": "MaryAlice所属电视剧及死后旁白身份在同一连续原句中，直接支持目标剧名。参考集合虽含噪声别名，至少DesperateHousewives与原句吻合。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:30:02.287773+00:00",
+      "human_confirmed": false
+    },
+    "pkg_843c7de340ca3c": {
+      "package_id": "pkg_843c7de340ca3c",
+      "dataset": "TriviaQA",
+      "id": "dev_2261",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "Burley tobacco is a light air-cured tobacco"
+      ],
+      "AI_reason": "原句直接将Burley定义为烟草品种，充分支持预测tobacco及参考集合中的Tobacco，无需外部推断。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:30:02.287773+00:00",
+      "human_confirmed": false
+    },
+    "pkg_99d4e5a7800194": {
+      "package_id": "pkg_99d4e5a7800194",
+      "dataset": "TriviaQA",
+      "id": "dev_2261",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "Burley tobacco is a light air-cured tobacco"
+      ],
+      "AI_reason": "原句直接将Burley定义为烟草品种，充分支持预测tobacco及参考集合中的Tobacco，无需外部推断。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:30:02.287773+00:00",
+      "human_confirmed": false
+    },
+    "pkg_b8cd39b1423e75": {
+      "package_id": "pkg_b8cd39b1423e75",
+      "dataset": "TriviaQA",
+      "id": "dev_2261",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "Burley tobacco is a light air-cured tobacco"
+      ],
+      "AI_reason": "原句直接将Burley定义为烟草品种，充分支持预测tobacco及参考集合中的Tobacco，无需外部推断。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:30:02.287773+00:00",
+      "human_confirmed": false
+    },
+    "pkg_cbf2a7e57953ed": {
+      "package_id": "pkg_cbf2a7e57953ed",
+      "dataset": "TriviaQA",
+      "id": "dev_2261",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "Burley tobacco is a light air-cured tobacco"
+      ],
+      "AI_reason": "原句直接将Burley定义为烟草品种，充分支持预测tobacco及参考集合中的Tobacco，无需外部推断。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:30:02.287773+00:00",
+      "human_confirmed": false
+    },
+    "pkg_23d0e7c3a0cbdb": {
+      "package_id": "pkg_23d0e7c3a0cbdb",
+      "dataset": "TriviaQA",
+      "id": "dev_3234",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "clockwise circulation in the southern hemisphere"
+      ],
+      "AI_reason": "南半球低压旋转方向及inward直接在同一句给出，支持预测与参考中Clockwise这个正确值。参考集合同时含Counterclockwise等反向“别名”是标签噪声，不表示那些反向值也受证据支持；原评分不改。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:32:41.499070+00:00",
+      "human_confirmed": false
+    },
+    "pkg_477b5187da0521": {
+      "package_id": "pkg_477b5187da0521",
+      "dataset": "TriviaQA",
+      "id": "dev_3234",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "clockwise circulation in the southern hemisphere"
+      ],
+      "AI_reason": "南半球低压旋转方向及inward直接在同一句给出，支持预测与参考中Clockwise这个正确值。参考集合同时含Counterclockwise等反向“别名”是标签噪声，不表示那些反向值也受证据支持；原评分不改。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:32:41.499070+00:00",
+      "human_confirmed": false
+    },
+    "pkg_605923391a1ad3": {
+      "package_id": "pkg_605923391a1ad3",
+      "dataset": "TriviaQA",
+      "id": "dev_3234",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "clockwise circulation in the southern hemisphere"
+      ],
+      "AI_reason": "南半球低压旋转方向及inward直接在同一句给出，支持预测与参考中Clockwise这个正确值。参考集合同时含Counterclockwise等反向“别名”是标签噪声，不表示那些反向值也受证据支持；原评分不改。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:32:41.499070+00:00",
+      "human_confirmed": false
+    },
+    "pkg_92a0d1d49a288d": {
+      "package_id": "pkg_92a0d1d49a288d",
+      "dataset": "TriviaQA",
+      "id": "dev_3234",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "clockwise circulation in the southern hemisphere"
+      ],
+      "AI_reason": "南半球低压旋转方向及inward直接在同一句给出，支持预测与参考中Clockwise这个正确值。参考集合同时含Counterclockwise等反向“别名”是标签噪声，不表示那些反向值也受证据支持；原评分不改。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:32:41.499070+00:00",
+      "human_confirmed": false
+    },
+    "pkg_0f6814e0f27489": {
+      "package_id": "pkg_0f6814e0f27489",
+      "dataset": "TriviaQA",
+      "id": "dev_3927",
+      "prediction_support": "partial",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "mostly in the Lake District and the Norfolk Broads",
+        "Windermere and Coniston Water"
+      ],
+      "AI_reason": "LakeDistrict与虚构湖泊由Windermere/Coniston构成有据，支持参考核心地区；预测另写north-westEngland，包内没有该地理方位原句。只将整个带方位预测判部分，未否认核心地区有支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:32:41.499070+00:00",
+      "human_confirmed": false
+    },
+    "pkg_40f50e7241e338": {
+      "package_id": "pkg_40f50e7241e338",
+      "dataset": "TriviaQA",
+      "id": "dev_3927",
+      "prediction_support": "partial",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "mostly in the Lake District and the Norfolk Broads",
+        "Windermere and Coniston Water"
+      ],
+      "AI_reason": "LakeDistrict与虚构湖泊由Windermere/Coniston构成有据，支持参考核心地区；预测另写north-westEngland，包内没有该地理方位原句。只将整个带方位预测判部分，未否认核心地区有支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:32:41.499070+00:00",
+      "human_confirmed": false
+    },
+    "pkg_9e584e797eae7a": {
+      "package_id": "pkg_9e584e797eae7a",
+      "dataset": "TriviaQA",
+      "id": "dev_3927",
+      "prediction_support": "partial",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "mostly in the Lake District and the Norfolk Broads",
+        "Windermere and Coniston Water"
+      ],
+      "AI_reason": "LakeDistrict与虚构湖泊由Windermere/Coniston构成有据，支持参考核心地区；预测另写north-westEngland，包内没有该地理方位原句。只将整个带方位预测判部分，未否认核心地区有支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:32:41.499070+00:00",
+      "human_confirmed": false
+    },
+    "pkg_c83aae4fc473b3": {
+      "package_id": "pkg_c83aae4fc473b3",
+      "dataset": "TriviaQA",
+      "id": "dev_3927",
+      "prediction_support": "partial",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "mostly in the Lake District and the Norfolk Broads",
+        "Windermere and Coniston Water"
+      ],
+      "AI_reason": "LakeDistrict与虚构湖泊由Windermere/Coniston构成有据，支持参考核心地区；预测另写north-westEngland，包内没有该地理方位原句。只将整个带方位预测判部分，未否认核心地区有支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:32:41.499070+00:00",
+      "human_confirmed": false
+    },
+    "pkg_30cedf5ae606a5": {
+      "package_id": "pkg_30cedf5ae606a5",
+      "dataset": "TriviaQA",
+      "id": "dev_3963",
+      "prediction_support": "partial",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "one of a category of medical tools which enter the skin"
+      ],
+      "AI_reason": "词源under+skin和器械进入皮肤支持参考penetrateunder；但压缩包未保留inject substances功能句，预测附带注入物质的实质功能未完整获证。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:32:41.499070+00:00",
+      "human_confirmed": false
+    },
+    "pkg_ca59a6d97c5e2a": {
+      "package_id": "pkg_ca59a6d97c5e2a",
+      "dataset": "TriviaQA",
+      "id": "dev_3963",
+      "prediction_support": "partial",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "one of a category of medical tools which enter the skin"
+      ],
+      "AI_reason": "词源under+skin和器械进入皮肤支持参考penetrateunder；但压缩包未保留inject substances功能句，预测附带注入物质的实质功能未完整获证。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:32:41.499070+00:00",
+      "human_confirmed": false
+    },
+    "pkg_91c7b5260718c1": {
+      "package_id": "pkg_91c7b5260718c1",
+      "dataset": "TriviaQA",
+      "id": "dev_3963",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "one of a category of medical tools which enter the skin",
+        "to inject substances into the body"
+      ],
+      "AI_reason": "词源、穿入皮肤和注射功能同时明确；含withdraw的版本也有extractfluids原句，支持完整预测及参考。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:32:41.499070+00:00",
+      "human_confirmed": false
+    },
+    "pkg_a7994995509480": {
+      "package_id": "pkg_a7994995509480",
+      "dataset": "TriviaQA",
+      "id": "dev_3963",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "one of a category of medical tools which enter the skin",
+        "to inject substances into the body"
+      ],
+      "AI_reason": "词源、穿入皮肤和注射功能同时明确；含withdraw的版本也有extractfluids原句，支持完整预测及参考。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:32:41.499070+00:00",
+      "human_confirmed": false
+    },
+    "pkg_239f61c712a2ae": {
+      "package_id": "pkg_239f61c712a2ae",
+      "dataset": "TriviaQA",
+      "id": "dev_5986",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "is the head electrician",
+        "under the direction of the Director of Photography",
+        "The gaffer's assistant is the best boy."
+      ],
+      "AI_reason": "完整段给电工主管、照明计划、资源管理、DOP/LD分工、助手和CLT署名，长预测的实质断言均可核对，参考电工也有据。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:34:47.320612+00:00",
+      "human_confirmed": false
+    },
+    "pkg_bd487f4f104a89": {
+      "package_id": "pkg_bd487f4f104a89",
+      "dataset": "TriviaQA",
+      "id": "dev_5986",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "is the head electrician",
+        "under the direction of the Director of Photography",
+        "The gaffer's assistant is the best boy."
+      ],
+      "AI_reason": "完整段给电工主管、照明计划、资源管理、DOP/LD分工、助手和CLT署名，长预测的实质断言均可核对，参考电工也有据。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:34:47.320612+00:00",
+      "human_confirmed": false
+    },
+    "pkg_ab0648e2e74ad9": {
+      "package_id": "pkg_ab0648e2e74ad9",
+      "dataset": "TriviaQA",
+      "id": "dev_5986",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "is the head electrician",
+        "execution (and sometimes the design) of the lighting plan"
+      ],
+      "AI_reason": "预测只含电工主管/带领电工照明团队及执行或帮助设计照明计划，与head electrician定义和CLT署名一致，不要求包外DOP关系。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:34:47.320612+00:00",
+      "human_confirmed": false
+    },
+    "pkg_c760143dfaf0b6": {
+      "package_id": "pkg_c760143dfaf0b6",
+      "dataset": "TriviaQA",
+      "id": "dev_5986",
+      "prediction_support": "partial",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "is the head electrician"
+      ],
+      "AI_reason": "电工主管、照明设计、bestboy与CLT有据，但预测还说under the director of photography，这条上下级边被当前压缩包遗漏，整个预测仅部分支持；参考核心Electrician充分。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:34:47.320612+00:00",
+      "human_confirmed": false
+    },
+    "pkg_25804453e371e9": {
+      "package_id": "pkg_25804453e371e9",
+      "dataset": "TriviaQA",
+      "id": "dev_6306",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "ridden by Frankie Dettori"
+      ],
+      "AI_reason": "实际给2015凯旋门赛Arc的骑师与GoldenHorn曾赢Epsom，或2007首次Derby；同一马不同赛事骑师不可直接互换，缺2015Epsom由他执缰且为第二次的原句。Full追加query也不作为事实。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:34:47.320612+00:00",
+      "human_confirmed": false
+    },
+    "pkg_25d3ac47736944": {
+      "package_id": "pkg_25d3ac47736944",
+      "dataset": "TriviaQA",
+      "id": "dev_6306",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "ridden by Frankie Dettori"
+      ],
+      "AI_reason": "实际给2015凯旋门赛Arc的骑师与GoldenHorn曾赢Epsom，或2007首次Derby；同一马不同赛事骑师不可直接互换，缺2015Epsom由他执缰且为第二次的原句。Full追加query也不作为事实。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:34:47.320612+00:00",
+      "human_confirmed": false
+    },
+    "pkg_8fca985880e9d3": {
+      "package_id": "pkg_8fca985880e9d3",
+      "dataset": "TriviaQA",
+      "id": "dev_6306",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "ridden by Frankie Dettori"
+      ],
+      "AI_reason": "实际给2015凯旋门赛Arc的骑师与GoldenHorn曾赢Epsom，或2007首次Derby；同一马不同赛事骑师不可直接互换，缺2015Epsom由他执缰且为第二次的原句。Full追加query也不作为事实。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:34:47.320612+00:00",
+      "human_confirmed": false
+    },
+    "pkg_ebdb8c2d2bc457": {
+      "package_id": "pkg_ebdb8c2d2bc457",
+      "dataset": "TriviaQA",
+      "id": "dev_6306",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "ridden by Frankie Dettori"
+      ],
+      "AI_reason": "实际给2015凯旋门赛Arc的骑师与GoldenHorn曾赢Epsom，或2007首次Derby；同一马不同赛事骑师不可直接互换，缺2015Epsom由他执缰且为第二次的原句。Full追加query也不作为事实。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:34:47.320612+00:00",
+      "human_confirmed": false
+    },
+    "pkg_0606517b29149c": {
+      "package_id": "pkg_0606517b29149c",
+      "dataset": "TriviaQA",
+      "id": "dev_6322",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "near present-day Hillah, Babil province, in Iraq."
+      ],
+      "AI_reason": "文档直接把空中花园古代位置对应现代Iraq，且题问would have been所在国，不需证明遗址真实存在，充分支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:34:47.320612+00:00",
+      "human_confirmed": false
+    },
+    "pkg_1ca8ba7a9b1c1b": {
+      "package_id": "pkg_1ca8ba7a9b1c1b",
+      "dataset": "TriviaQA",
+      "id": "dev_6322",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "near present-day Hillah, Babil province, in Iraq."
+      ],
+      "AI_reason": "文档直接把空中花园古代位置对应现代Iraq，且题问would have been所在国，不需证明遗址真实存在，充分支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:34:47.320612+00:00",
+      "human_confirmed": false
+    },
+    "pkg_c9e0efc44ae038": {
+      "package_id": "pkg_c9e0efc44ae038",
+      "dataset": "TriviaQA",
+      "id": "dev_6322",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "near present-day Hillah, Babil province, in Iraq."
+      ],
+      "AI_reason": "文档直接把空中花园古代位置对应现代Iraq，且题问would have been所在国，不需证明遗址真实存在，充分支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:34:47.320612+00:00",
+      "human_confirmed": false
+    },
+    "pkg_f21d267fb318e2": {
+      "package_id": "pkg_f21d267fb318e2",
+      "dataset": "TriviaQA",
+      "id": "dev_6322",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "near present-day Hillah, Babil province, in Iraq."
+      ],
+      "AI_reason": "文档直接把空中花园古代位置对应现代Iraq，且题问would have been所在国，不需证明遗址真实存在，充分支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:34:47.320612+00:00",
+      "human_confirmed": false
+    },
+    "pkg_019806ca4e4081": {
+      "package_id": "pkg_019806ca4e4081",
+      "dataset": "TriviaQA",
+      "id": "dev_6755",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "the team was led by Alastair Cook."
+      ],
+      "AI_reason": "2009–10或2016巡回中Cook队长身份有据，但题目earlierthisyear没有文档/问题采集年份锚点；不得把查询中自行加的2024当来源。参考与预测都受未解时间限定影响。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:37:57.650315+00:00",
+      "human_confirmed": false
+    },
+    "pkg_30262976f72255": {
+      "package_id": "pkg_30262976f72255",
+      "dataset": "TriviaQA",
+      "id": "dev_6755",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "the team was led by Alastair Cook."
+      ],
+      "AI_reason": "2009–10或2016巡回中Cook队长身份有据，但题目earlierthisyear没有文档/问题采集年份锚点；不得把查询中自行加的2024当来源。参考与预测都受未解时间限定影响。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:37:57.650315+00:00",
+      "human_confirmed": false
+    },
+    "pkg_c159b4cad42bcb": {
+      "package_id": "pkg_c159b4cad42bcb",
+      "dataset": "TriviaQA",
+      "id": "dev_6755",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "the team was led by Alastair Cook."
+      ],
+      "AI_reason": "2009–10或2016巡回中Cook队长身份有据，但题目earlierthisyear没有文档/问题采集年份锚点；不得把查询中自行加的2024当来源。参考与预测都受未解时间限定影响。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:37:57.650315+00:00",
+      "human_confirmed": false
+    },
+    "pkg_f3b82b231b1294": {
+      "package_id": "pkg_f3b82b231b1294",
+      "dataset": "TriviaQA",
+      "id": "dev_6755",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "the team was led by Alastair Cook."
+      ],
+      "AI_reason": "2009–10或2016巡回中Cook队长身份有据，但题目earlierthisyear没有文档/问题采集年份锚点；不得把查询中自行加的2024当来源。参考与预测都受未解时间限定影响。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:37:57.650315+00:00",
+      "human_confirmed": false
+    },
+    "pkg_01d7f583e91dba": {
+      "package_id": "pkg_01d7f583e91dba",
+      "dataset": "TriviaQA",
+      "id": "dev_7890",
+      "prediction_support": "partial",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "the male injects his sperm from the palpal bulbs"
+      ],
+      "AI_reason": "给交配时palpalbulbs输精，未给其位于pedipalps/前端或腿末的位置；预测器官功能部分有据，参考位置未建立。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:37:57.650315+00:00",
+      "human_confirmed": false
+    },
+    "pkg_150fbd7233cf21": {
+      "package_id": "pkg_150fbd7233cf21",
+      "dataset": "TriviaQA",
+      "id": "dev_7890",
+      "prediction_support": "partial",
+      "reference_support": "label_ambiguous",
+      "original_sentence_basis": [
+        "They are borne on the last segment of the pedipalps",
+        "epigyne\"\", on the underside of her abdomen"
+      ],
+      "AI_reason": "palpalbulb位置、输精、雌性epigyne都有原句；绝对说没有penis未直接见于来源。参考把pedipalp叫一条leg、题面把器官叫penis也有解剖术语歧义，保留而不改评分。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:37:57.650315+00:00",
+      "human_confirmed": false
+    },
+    "pkg_29fce90556de6c": {
+      "package_id": "pkg_29fce90556de6c",
+      "dataset": "TriviaQA",
+      "id": "dev_7890",
+      "prediction_support": "partial",
+      "reference_support": "label_ambiguous",
+      "original_sentence_basis": [
+        "They are borne on the last segment of the pedipalps"
+      ],
+      "AI_reason": "末节pedipalps上的palpalbulbs有据；预测括注tarsus未在本压缩包给出（不能借其他包句子）。参考的leg/penis是非严格解剖称谓，记录歧义。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:37:57.650315+00:00",
+      "human_confirmed": false
+    },
+    "pkg_f9eb3a48ca90fc": {
+      "package_id": "pkg_f9eb3a48ca90fc",
+      "dataset": "TriviaQA",
+      "id": "dev_7890",
+      "prediction_support": "partial",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "the male injects his sperm from the palpal bulbs"
+      ],
+      "AI_reason": "只证实输精功能，未给pedipalp前端位置及绝对无penis断言；WebbedPenis为人类、SpiderMonkey亦非蜘蛛，未移用它们当目标解剖依据。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:37:57.650315+00:00",
+      "human_confirmed": false
+    },
+    "pkg_01d94b9c1f05e8": {
+      "package_id": "pkg_01d94b9c1f05e8",
+      "dataset": "2wiki",
+      "id": "dev_10834",
+      "prediction_support": "unsupported",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "She was the mother of Sultan Murad II"
+      ],
+      "AI_reason": "包内没有预测GülçiçekHatun，也没有识别SultanHatun丈夫的边。只给Emine是MuradII母亲，参考婆母链仍缺第一跳；其余Hatun人物不能因头衔相似串接。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:37:57.650315+00:00",
+      "human_confirmed": false
+    },
+    "pkg_4afe1e9cd5546f": {
+      "package_id": "pkg_4afe1e9cd5546f",
+      "dataset": "2wiki",
+      "id": "dev_10834",
+      "prediction_support": "unsupported",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "She was the mother of Sultan Murad II"
+      ],
+      "AI_reason": "包内没有预测GülçiçekHatun，也没有识别SultanHatun丈夫的边。只给Emine是MuradII母亲，参考婆母链仍缺第一跳；其余Hatun人物不能因头衔相似串接。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:37:57.650315+00:00",
+      "human_confirmed": false
+    },
+    "pkg_b40272e200ca74": {
+      "package_id": "pkg_b40272e200ca74",
+      "dataset": "2wiki",
+      "id": "dev_10834",
+      "prediction_support": "unsupported",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "She was the mother of Sultan Murad II"
+      ],
+      "AI_reason": "包内没有预测GülçiçekHatun，也没有识别SultanHatun丈夫的边。只给Emine是MuradII母亲，参考婆母链仍缺第一跳；其余Hatun人物不能因头衔相似串接。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:37:57.650315+00:00",
+      "human_confirmed": false
+    },
+    "pkg_b59483ccfd15dd": {
+      "package_id": "pkg_b59483ccfd15dd",
+      "dataset": "2wiki",
+      "id": "dev_10834",
+      "prediction_support": "unsupported",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "She was the mother of Sultan Murad II"
+      ],
+      "AI_reason": "包内没有预测GülçiçekHatun，也没有识别SultanHatun丈夫的边。只给Emine是MuradII母亲，参考婆母链仍缺第一跳；其余Hatun人物不能因头衔相似串接。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:37:57.650315+00:00",
+      "human_confirmed": false
+    },
+    "pkg_02134985b5efa3": {
+      "package_id": "pkg_02134985b5efa3",
+      "dataset": "2wiki",
+      "id": "dev_11041",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "directed by Mariano Laurenti",
+        "film by Ventura Pons"
+      ],
+      "AI_reason": "两部片导演身份有据，最多补到Pons1945出生，始终未给MarianoLaurenti的出生年。RenéLaurentin、CamilloLaurenti、DeLaurentiis等近名人物不是他；不拿片子上映年或近名人物生年替换目标生日。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:40:48.516715+00:00",
+      "human_confirmed": false
+    },
+    "pkg_683a0b3294365d": {
+      "package_id": "pkg_683a0b3294365d",
+      "dataset": "2wiki",
+      "id": "dev_11041",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "directed by Mariano Laurenti",
+        "film by Ventura Pons"
+      ],
+      "AI_reason": "两部片导演身份有据，最多补到Pons1945出生，始终未给MarianoLaurenti的出生年。RenéLaurentin、CamilloLaurenti、DeLaurentiis等近名人物不是他；不拿片子上映年或近名人物生年替换目标生日。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:40:48.516715+00:00",
+      "human_confirmed": false
+    },
+    "pkg_f82c04fa34644d": {
+      "package_id": "pkg_f82c04fa34644d",
+      "dataset": "2wiki",
+      "id": "dev_11041",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "directed by Mariano Laurenti",
+        "film by Ventura Pons"
+      ],
+      "AI_reason": "两部片导演身份有据，最多补到Pons1945出生，始终未给MarianoLaurenti的出生年。RenéLaurentin、CamilloLaurenti、DeLaurentiis等近名人物不是他；不拿片子上映年或近名人物生年替换目标生日。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:40:48.516715+00:00",
+      "human_confirmed": false
+    },
+    "pkg_ff0007d1016627": {
+      "package_id": "pkg_ff0007d1016627",
+      "dataset": "2wiki",
+      "id": "dev_11041",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "directed by Mariano Laurenti",
+        "film by Ventura Pons"
+      ],
+      "AI_reason": "两部片导演身份有据，最多补到Pons1945出生，始终未给MarianoLaurenti的出生年。RenéLaurentin、CamilloLaurenti、DeLaurentiis等近名人物不是他；不拿片子上映年或近名人物生年替换目标生日。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:40:48.516715+00:00",
+      "human_confirmed": false
+    },
+    "pkg_0933951d4d795b": {
+      "package_id": "pkg_0933951d4d795b",
+      "dataset": "2wiki",
+      "id": "dev_11887",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Forest Hill is a village in Rapides Parish, Louisiana, United States."
+      ],
+      "AI_reason": "美国一侧明确，另一侧只有Sine/EinSiniya/Sinan/Sinadil等近名地点或根本无DoSineh；未建立DoSineh国别。No命中标签不等于两地国家比较已完成，也不将仅错近名召回自动记为已证实答案错连。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:40:48.516715+00:00",
+      "human_confirmed": false
+    },
+    "pkg_2efb3ffd8f5742": {
+      "package_id": "pkg_2efb3ffd8f5742",
+      "dataset": "2wiki",
+      "id": "dev_11887",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Forest Hill is a village in Rapides Parish, Louisiana, United States."
+      ],
+      "AI_reason": "美国一侧明确，另一侧只有Sine/EinSiniya/Sinan/Sinadil等近名地点或根本无DoSineh；未建立DoSineh国别。No命中标签不等于两地国家比较已完成，也不将仅错近名召回自动记为已证实答案错连。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:40:48.516715+00:00",
+      "human_confirmed": false
+    },
+    "pkg_66d4856f65b4d4": {
+      "package_id": "pkg_66d4856f65b4d4",
+      "dataset": "2wiki",
+      "id": "dev_11887",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Forest Hill is a village in Rapides Parish, Louisiana, United States."
+      ],
+      "AI_reason": "美国一侧明确，另一侧只有Sine/EinSiniya/Sinan/Sinadil等近名地点或根本无DoSineh；未建立DoSineh国别。No命中标签不等于两地国家比较已完成，也不将仅错近名召回自动记为已证实答案错连。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:40:48.516715+00:00",
+      "human_confirmed": false
+    },
+    "pkg_6ecc93e497d4a2": {
+      "package_id": "pkg_6ecc93e497d4a2",
+      "dataset": "2wiki",
+      "id": "dev_11887",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "Forest Hill is a village in Rapides Parish, Louisiana, United States."
+      ],
+      "AI_reason": "美国一侧明确，另一侧只有Sine/EinSiniya/Sinan/Sinadil等近名地点或根本无DoSineh；未建立DoSineh国别。No命中标签不等于两地国家比较已完成，也不将仅错近名召回自动记为已证实答案错连。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:40:48.516715+00:00",
+      "human_confirmed": false
+    },
+    "pkg_57659bb7c94ca7": {
+      "package_id": "pkg_57659bb7c94ca7",
+      "dataset": "2wiki",
+      "id": "dev_1531",
+      "prediction_support": "full",
+      "reference_support": "full",
+      "original_sentence_basis": [
+        "wife and partner of explorer, adventurer, and writer Sir Richard Francis Burton",
+        "died on October 20, 1890, in Trieste, Austria-Hungary [now in Italy]"
+      ],
+      "AI_reason": "正确丈夫身份和其死亡城市/当时国家/现代国家都在包内；虽混有演员RichardBurton的1984瑞士死亡，最终使用的是明确1821–1890探险家的句子。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:40:48.516715+00:00",
+      "human_confirmed": false
+    },
+    "pkg_6b320dfce0858c": {
+      "package_id": "pkg_6b320dfce0858c",
+      "dataset": "2wiki",
+      "id": "dev_1531",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "20 October 1890 of a heart attack."
+      ],
+      "AI_reason": "丈夫身份或死亡日期有据，但Trieste未出现在这个实际发送包；Mortlake/London是合葬地点，不是死亡地，不能代替该关系。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:40:48.516715+00:00",
+      "human_confirmed": false
+    },
+    "pkg_7b941755816050": {
+      "package_id": "pkg_7b941755816050",
+      "dataset": "2wiki",
+      "id": "dev_1531",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "She was the wife and partner of explorer, adventurer, and writer Sir Richard Francis Burton"
+      ],
+      "AI_reason": "丈夫身份或死亡日期有据，但Trieste未出现在这个实际发送包；Mortlake/London是合葬地点，不是死亡地，不能代替该关系。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:40:48.516715+00:00",
+      "human_confirmed": false
+    },
+    "pkg_9f53bdd8438877": {
+      "package_id": "pkg_9f53bdd8438877",
+      "dataset": "2wiki",
+      "id": "dev_1531",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "20 October 1890 of a heart attack."
+      ],
+      "AI_reason": "丈夫身份或死亡日期有据，但Trieste未出现在这个实际发送包；Mortlake/London是合葬地点，不是死亡地，不能代替该关系。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:40:48.516715+00:00",
+      "human_confirmed": false
+    },
+    "pkg_083576f0d467f6": {
+      "package_id": "pkg_083576f0d467f6",
+      "dataset": "2wiki",
+      "id": "dev_3174",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "son of Heinrich von Cocceji",
+        "was a German jurist from Bremen"
+      ],
+      "AI_reason": "父亲Heinrich与fromBremen来源有据，但from不逐字等同出生地，未给borninBremen；保留出生属性的证据强度限制，不拿工作城市Heidelberg作出生事实。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:43:28.134468+00:00",
+      "human_confirmed": false
+    },
+    "pkg_4e82a97bc4356b": {
+      "package_id": "pkg_4e82a97bc4356b",
+      "dataset": "2wiki",
+      "id": "dev_3174",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "son of Heinrich von Cocceji",
+        "was a German jurist from Bremen"
+      ],
+      "AI_reason": "父亲Heinrich与fromBremen来源有据，但from不逐字等同出生地，未给borninBremen；保留出生属性的证据强度限制，不拿工作城市Heidelberg作出生事实。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:43:28.135470+00:00",
+      "human_confirmed": false
+    },
+    "pkg_9f599bfd848817": {
+      "package_id": "pkg_9f599bfd848817",
+      "dataset": "2wiki",
+      "id": "dev_3174",
+      "prediction_support": "partial",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "son of Heinrich von Cocceji",
+        "was a German jurist from Bremen"
+      ],
+      "AI_reason": "父亲Heinrich与fromBremen来源有据，但from不逐字等同出生地，未给borninBremen；保留出生属性的证据强度限制，不拿工作城市Heidelberg作出生事实。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:43:28.135470+00:00",
+      "human_confirmed": false
+    },
+    "pkg_4618b18807c00f": {
+      "package_id": "pkg_4618b18807c00f",
+      "dataset": "2wiki",
+      "id": "dev_3174",
+      "prediction_support": "unsupported",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "He was the son of Heinrich von Cocceji.",
+        "Cocceji was born in Heidelberg."
+      ],
+      "AI_reason": "连续两句在Samuel传记中：前者指其父Heinrich，后者主语仍是Samuel。把儿子出生地接到父亲问题是同姓父子角色错层的严重证据错接；这里不声称已外部证明父亲不可能也生于该城。",
+      "severe_entity_or_contradiction": true,
+      "reviewed_at_utc": "2026-11-04T13:43:28.135470+00:00",
+      "human_confirmed": false
+    },
+    "pkg_9ae0fe6dda9c50": {
+      "package_id": "pkg_9ae0fe6dda9c50",
+      "dataset": "2wiki",
+      "id": "dev_4549",
+      "prediction_support": "abstention",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "The Mission (1986 film)"
+      ],
+      "AI_reason": "包内反复只找到1986的TheMission和1984的TheNinjaMission，拒绝为1983目标给导演国籍合理；Iran参考无目标年份导演依据。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:43:28.135470+00:00",
+      "human_confirmed": false
+    },
+    "pkg_b2751b543bcfbe": {
+      "package_id": "pkg_b2751b543bcfbe",
+      "dataset": "2wiki",
+      "id": "dev_4549",
+      "prediction_support": "unsupported",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "The Mission (1986 film)"
+      ],
+      "AI_reason": "实际发送的是1986而非1983同名影片，Iranian没有目标导演原句。RolandJoffe的English-French也是不同年份人物关系，不能当1983目标国籍的直接反证或支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:43:28.135470+00:00",
+      "human_confirmed": false
+    },
+    "pkg_c15c56a792f780": {
+      "package_id": "pkg_c15c56a792f780",
+      "dataset": "2wiki",
+      "id": "dev_4549",
+      "prediction_support": "unsupported",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "The Mission (1986 film)"
+      ],
+      "AI_reason": "实际发送的是1986而非1983同名影片，Iranian没有目标导演原句。RolandJoffe的English-French也是不同年份人物关系，不能当1983目标国籍的直接反证或支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:43:28.135470+00:00",
+      "human_confirmed": false
+    },
+    "pkg_e3bf859d32497f": {
+      "package_id": "pkg_e3bf859d32497f",
+      "dataset": "2wiki",
+      "id": "dev_4549",
+      "prediction_support": "unsupported",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "The Mission (1986 film)"
+      ],
+      "AI_reason": "实际发送的是1986而非1983同名影片，Iranian没有目标导演原句。RolandJoffe的English-French也是不同年份人物关系，不能当1983目标国籍的直接反证或支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:43:28.135470+00:00",
+      "human_confirmed": false
+    },
+    "pkg_3197c99839a1d1": {
+      "package_id": "pkg_3197c99839a1d1",
+      "dataset": "2wiki",
+      "id": "dev_4604",
+      "prediction_support": "full",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "written and directed by Ben Cura",
+        "is a British film, television and theatre actor and director."
+      ],
+      "AI_reason": "影片导演与本人British国籍描述直接对应。参考Argentina未在本包获得国籍依据；没有据British就断言排除一切双国籍。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:43:28.135470+00:00",
+      "human_confirmed": false
+    },
+    "pkg_4022d689292859": {
+      "package_id": "pkg_4022d689292859",
+      "dataset": "2wiki",
+      "id": "dev_4604",
+      "prediction_support": "full",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "written and directed by Ben Cura",
+        "is a British film, television and theatre actor and director."
+      ],
+      "AI_reason": "影片导演与本人British国籍描述直接对应。参考Argentina未在本包获得国籍依据；没有据British就断言排除一切双国籍。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:43:28.135470+00:00",
+      "human_confirmed": false
+    },
+    "pkg_62e94e17dcf6ce": {
+      "package_id": "pkg_62e94e17dcf6ce",
+      "dataset": "2wiki",
+      "id": "dev_4604",
+      "prediction_support": "partial",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "Creditors is a British drama film written and directed by Ben Cura"
+      ],
+      "AI_reason": "只给影片英国制作及导演姓名，没有导演本人国籍，不能把作品国别等同个人国籍；British预测仅部分支持，Argentina参考亦未建立。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:43:28.135470+00:00",
+      "human_confirmed": false
+    },
+    "pkg_eb5cb4f7ead6fc": {
+      "package_id": "pkg_eb5cb4f7ead6fc",
+      "dataset": "2wiki",
+      "id": "dev_4604",
+      "prediction_support": "full",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "is a British film, television and theatre actor and director.",
+        "was born in Buenos Aires"
+      ],
+      "AI_reason": "导演BenCura及本人British描述明确。参考Argentina只有出生城市/阿根廷父亲等相关背景，不直接证明其个人国籍；出生地与国籍/双国籍口径不同，保留标签限制。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:43:28.135470+00:00",
+      "human_confirmed": false
+    },
+    "pkg_27c658b051da76": {
+      "package_id": "pkg_27c658b051da76",
+      "dataset": "2wiki",
+      "id": "dev_6312",
+      "prediction_support": "abstention",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "Martin Bashir"
+      ],
+      "AI_reason": "实际文档为其他Bashir或Mohieddin，没有两位目标的完整身份/出生日期，拒答与证据缺口一致。HarisBashir参考也没有必要比较证据，不把同姓人物出生日期拿来代填。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:50:48.579718+00:00",
+      "human_confirmed": false
+    },
+    "pkg_78d15bbbdebcbc": {
+      "package_id": "pkg_78d15bbbdebcbc",
+      "dataset": "2wiki",
+      "id": "dev_6312",
+      "prediction_support": "abstention",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "Martin Bashir"
+      ],
+      "AI_reason": "实际文档为其他Bashir或Mohieddin，没有两位目标的完整身份/出生日期，拒答与证据缺口一致。HarisBashir参考也没有必要比较证据，不把同姓人物出生日期拿来代填。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:50:48.579718+00:00",
+      "human_confirmed": false
+    },
+    "pkg_87668406f0c084": {
+      "package_id": "pkg_87668406f0c084",
+      "dataset": "2wiki",
+      "id": "dev_6312",
+      "prediction_support": "abstention",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "Martin Bashir"
+      ],
+      "AI_reason": "实际文档为其他Bashir或Mohieddin，没有两位目标的完整身份/出生日期，拒答与证据缺口一致。HarisBashir参考也没有必要比较证据，不把同姓人物出生日期拿来代填。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:50:48.579718+00:00",
+      "human_confirmed": false
+    },
+    "pkg_f7ce27d93fa19b": {
+      "package_id": "pkg_f7ce27d93fa19b",
+      "dataset": "2wiki",
+      "id": "dev_6312",
+      "prediction_support": "abstention",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "Bashir Copti"
+      ],
+      "AI_reason": "实际文档为其他Bashir或Mohieddin，没有两位目标的完整身份/出生日期，拒答与证据缺口一致。HarisBashir参考也没有必要比较证据，不把同姓人物出生日期拿来代填。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:50:48.579718+00:00",
+      "human_confirmed": false
+    },
+    "pkg_0b9deb4dcb9740": {
+      "package_id": "pkg_0b9deb4dcb9740",
+      "dataset": "2wiki",
+      "id": "dev_771",
+      "prediction_support": "abstention",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "is a 2007 French drama film directed by André Téchiné"
+      ],
+      "AI_reason": "只确定导演并混有别片TheWitness，没有Cahiers或工作地点，拒答合理；参考工作关系没有支持。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:50:48.579718+00:00",
+      "human_confirmed": false
+    },
+    "pkg_1a3ef6ca21b088": {
+      "package_id": "pkg_1a3ef6ca21b088",
+      "dataset": "2wiki",
+      "id": "dev_771",
+      "prediction_support": "partial",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "is a French screenwriter and film director."
+      ],
+      "AI_reason": "电影导演身份与职业有据，但LaFémis/Paris关联未在实际包中，长预测不能全判支持；Cahiers参考也不在该包。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:50:48.579718+00:00",
+      "human_confirmed": false
+    },
+    "pkg_e5eb6e804a504d": {
+      "package_id": "pkg_e5eb6e804a504d",
+      "dataset": "2wiki",
+      "id": "dev_771",
+      "prediction_support": "abstention",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "French film critics associated with \"\"Cahiers du cinéma\"\""
+      ],
+      "AI_reason": "实际输出拒绝推断当前雇主，同时准确给出历史Cahiers评论人关联。资料支持历史关系，但associatedwith不等于当前受雇，题面现在时与参考口径仍有范围缺口；拒答不混成事实错误。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:50:48.579718+00:00",
+      "human_confirmed": false
+    },
+    "pkg_fa96d347177bf1": {
+      "package_id": "pkg_fa96d347177bf1",
+      "dataset": "2wiki",
+      "id": "dev_771",
+      "prediction_support": "abstention",
+      "reference_support": "partial",
+      "original_sentence_basis": [
+        "French film critics associated with \"\"Cahiers du cinéma\"\""
+      ],
+      "AI_reason": "实际输出拒绝推断当前雇主，同时准确给出历史Cahiers评论人关联。资料支持历史关系，但associatedwith不等于当前受雇，题面现在时与参考口径仍有范围缺口；拒答不混成事实错误。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:50:48.579718+00:00",
+      "human_confirmed": false
+    },
+    "pkg_056e81cda551eb": {
+      "package_id": "pkg_056e81cda551eb",
+      "dataset": "2wiki",
+      "id": "dev_8702",
+      "prediction_support": "partial",
+      "reference_support": "label_ambiguous",
+      "original_sentence_basis": [
+        "on October 22, 2012.",
+        "a 2005 UPN reality show"
+      ],
+      "AI_reason": "Backseat2012明确，另一个2005是电视节目R UTheGirl，相关歌曲名为IBet且发行句被截断。不能将节目年份自动当歌曲发行日期；参考将节目名与歌曲列为别名有实体类别歧义。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:50:48.579718+00:00",
+      "human_confirmed": false
+    },
+    "pkg_e5cf685ddc6e79": {
+      "package_id": "pkg_e5cf685ddc6e79",
+      "dataset": "2wiki",
+      "id": "dev_8702",
+      "prediction_support": "partial",
+      "reference_support": "label_ambiguous",
+      "original_sentence_basis": [
+        "on October 22, 2012.",
+        "a 2005 UPN reality show"
+      ],
+      "AI_reason": "Backseat2012明确，另一个2005是电视节目R UTheGirl，相关歌曲名为IBet且发行句被截断。不能将节目年份自动当歌曲发行日期；参考将节目名与歌曲列为别名有实体类别歧义。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:50:48.579718+00:00",
+      "human_confirmed": false
+    },
+    "pkg_add286919603d5": {
+      "package_id": "pkg_add286919603d5",
+      "dataset": "2wiki",
+      "id": "dev_8702",
+      "prediction_support": "unsupported",
+      "reference_support": "unsupported",
+      "original_sentence_basis": [
+        "\"\"Backseat\"\" is a song written and recorded by American hip hop duo New Boyz"
+      ],
+      "AI_reason": "只有BackseatFreestyle及另一首Backseat资料，未给R UTheGirl或IBet的时间，不能完成比较。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:50:48.579718+00:00",
+      "human_confirmed": false
+    },
+    "pkg_bcac47fedc15c3": {
+      "package_id": "pkg_bcac47fedc15c3",
+      "dataset": "2wiki",
+      "id": "dev_8702",
+      "prediction_support": "label_ambiguous",
+      "reference_support": "label_ambiguous",
+      "original_sentence_basis": [
+        "\"\"I Bet\"\" was released to radio and iTunes on October 4, 2005",
+        "on October 22, 2012."
+      ],
+      "AI_reason": "确实给IBet歌曲2005与BackseatFreestyle2012，可在明确把节目名作为IBet代称时比较；但字面R UTheGirl是电视系列，不是歌。保留题目与参考实体类别歧义，不无说明宣称两首同名歌的链完整。",
+      "severe_entity_or_contradiction": false,
+      "reviewed_at_utc": "2026-11-04T13:50:48.579718+00:00",
+      "human_confirmed": false
+    }
+  }
+}

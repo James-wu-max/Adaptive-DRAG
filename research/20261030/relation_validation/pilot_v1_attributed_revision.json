@@ -1,0 +1,71 @@
+{
+  "date": "2026-10-30",
+  "version": "v1",
+  "selection": "10 distinct gate-trigger questions selected by frozen question hash, not prediction correctness",
+  "reviewer": "current assistant, not independent human/blind labelling",
+  "cases": [
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_3713",
+      "diagnosis": "valid_wrong_entity_veto",
+      "note_zh": "Prithvi Narayan被映射到1875年出生的Prithvi Bir Bikram Shah，不能因最后都答Nepal便把该映射当完整支持；King称谓匹配可做有限表面规范化。"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_4333",
+      "diagnosis": "surface_binding_false_veto",
+      "note_zh": "U.K.规范成u k而原文UK为uk，足以定位到缩写表示不一致；不需要增加模型或检索器。"
+    },
+    {
+      "dataset": "StrategyQA",
+      "id": "train_2176",
+      "diagnosis": "plan_and_mapping_problem",
+      "note_zh": "规划加入多个Judo安全/医疗规则，r1能力关系却只映射恐菌定义；既有非必要需求，也有真实缺少跨域关联，不能简单放宽对象检查。"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_4622",
+      "diagnosis": "descriptive_subject_plan_problem",
+      "note_zh": "把地点Australia作为昵称关系主体，实际对象应为未知桥梁变量；Sydney bridge昵称句明确，地理限定需单列而非要求字面同现。"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_982",
+      "diagnosis": "wrong_kinship_plan_and_entity",
+      "note_zh": "mother-in-law被展开成child→spouse→mother，亲属路径本身错误；候选又为Ada of Huntingdon而非已可靠确认的Ada of Scotland。"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_6819",
+      "diagnosis": "omitted_new_binding_false_veto",
+      "note_zh": "保留包已经有母亲Mumtaz及died in Burhanpur，但后续JSON漏新?place绑定，结构门槛拒绝；应要求新supported变量必须输出原文绑定。"
+    },
+    {
+      "dataset": "2wiki",
+      "id": "dev_7178",
+      "diagnosis": "valid_wrong_film_veto",
+      "note_zh": "Venus被Married in Hollywood替换，是真实实体错误；France/French与US/American的表面问题不能用来放过错误电影。"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_3629",
+      "diagnosis": "invalid_requirement_repetition",
+      "note_zh": "把系列中2000/ME/XP/Vista分别都要求指向同一个?next，分解错误；应只针对末项的未知后继关系，不为已知序列重复造需求。"
+    },
+    {
+      "dataset": "TriviaQA",
+      "id": "dev_1798",
+      "diagnosis": "uncertain_do_not_fuzzy_merge",
+      "note_zh": "Amy与Emy/Emma、birth与baptism有未解决差异；不能根据最终答案对了就任意模糊合并姓名或把洗礼当出生。"
+    },
+    {
+      "dataset": "HotpotQA",
+      "id": "dev_7344",
+      "diagnosis": "descriptive_subject_plan_problem",
+      "note_zh": "字面主体retired Argentine footballer不是源中的人名；需求应以?player表示待识别实体，并分列位置/国籍/球队关系，不靠整段描述字面匹配。"
+    }
+  ],
+  "revision_decision": "One allowed pilotv2: representation consistency, minimal faithful question needs, dynamic compact later schema. Keep256 outputcap frozen; no extraagent/reranker/precision or testdata changes.",
+  "capacity_reason": "FORMAT20 had0length; PILOT had7 length controloutputs and5JSONparse-failure questions. Compress repeated need/path first, do not choose512 after seeingPILOTmetrics.",
+  "metrics_scope": "PILOT80 pointestimates only. No test outputs viewed; v1records preserved."
+}

@@ -26,6 +26,17 @@
 
 </div>
 
+## Research branches
+
+- `feat/adaptive-drag`: the previously published adaptive answering / early-stop work.
+- `codex/retrieval-optimization`: subsequent retrieval experiments (A-D, Relation-D,
+  NoGate and NoRelation), with the original three-round, nine-call answering stage.
+
+The retrieval branch starts from the saved adaptive branch to reuse common runtime
+and evaluation utilities; its retrieval experiments do not enable answer early
+stopping. See [retrieval experiments and branch workflow](RETRIEVAL_OPTIMIZATION.md)
+for protocols, results, CPU checks, and independent development.
+
 ## Adaptive DRAG Extension
 
 This repository is an unofficial research extension of the official

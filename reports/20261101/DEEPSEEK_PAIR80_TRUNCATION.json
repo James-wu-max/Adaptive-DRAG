@@ -1,0 +1,14 @@
+{
+  "DRAG-Full": {
+    "retrieval_debate|input_truncated": 0,
+    "retrieval_debate|output_length": 3,
+    "response|input_truncated": 0,
+    "response|output_length": 9
+  },
+  "Relation-D": {
+    "relation_controller|input_truncated": 0,
+    "relation_controller|output_length": 0,
+    "response|input_truncated": 0,
+    "response|output_length": 4
+  }
+}

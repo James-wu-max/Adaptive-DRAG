@@ -1,0 +1,7 @@
+{
+  "new_tests_passed": 10,
+  "unchanged_API_budget_tests_passed": 28,
+  "total_current_coverage": 38,
+  "real_tokenizer_smoke_in_frozen_suite": true,
+  "HTTP_or_E5_initialized": false
+}

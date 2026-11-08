@@ -1,0 +1,5 @@
+{
+  "passed": 7,
+  "scope": "Only changed continuation scope/tag and cumulative-cost tests; prior unchanged 70 checks remain valid",
+  "new_paid_health_checks": 0
+}
