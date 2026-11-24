@@ -1222,10 +1222,21 @@
     }
   },
   "controlled_conflict": {
-    "tp": 1,
-    "fp": 1,
+    "tp": 0,
+    "fp": 0,
     "fn": 10,
-    "f1": 0.15384615384615385
+    "tn": 25,
+    "f1": 0.0
   },
-  "scope": "Coverage-screened, naturally returned clean development packets plus controlled perturbations; no retrieval by gold titles. Not natural-distribution QA accuracy. Gate pass on missing/conflict conditions is a stress proxy. Original_DRAG reports its published judge-stop event."
+  "scope": "Coverage-screened, naturally returned clean development packets plus controlled perturbations; no retrieval by gold titles. Not natural-distribution QA accuracy. Gate pass on missing/conflict conditions is a stress proxy. Original_DRAG reports its published judge-stop event.",
+  "score_audit": {
+    "previous_conflict_rollup": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 10,
+      "f1": 0.15384615384615385
+    },
+    "verified_raw_hashes": 70,
+    "reason": "Conflict confusion counted separately from sufficiency PASS totals. The inference archive and initial wrapper output are preserved; this re-score supplies the checked conflict aggregate."
+  }
 }

@@ -31,6 +31,19 @@ class Packet:
         return [dict(d,rank=i,score=0.) for i,d in enumerate(self.docs,1)],False,self.key
 
 
+def conflict_scores(details):
+    counts=Counter()
+    for r in details:
+        if r["method"]!="ECAD_B4":continue
+        truth=r["condition"] in {"INTER_EVIDENCE_CONTRADICTION","TEMPORAL_CONFLICT"}
+        pred=r["cited_conflict"]
+        key=("tp" if truth else "fp") if pred else ("fn" if truth else "tn")
+        counts[key]+=1
+    tp,fp,fn=(counts[k] for k in ("tp","fp","fn"))
+    return {**{k:counts[k] for k in ("tp","fp","fn","tn")},
+            "f1":2*tp/(2*tp+fp+fn) if 2*tp+fp+fn else None}
+
+
 def infer(n,out):
     online=list(map(json.loads,(HERE/"stress_inputs.jsonl").open()))
     protocol=json.loads((HERE/"stress_protocol.json").read_text())
@@ -89,10 +102,6 @@ def infer(n,out):
     summary={m:{c:{"n":len(rows),**{k:statistics.mean(r[k] for r in rows) for k in ("em","f1","retrieval_pass","calls","tokens","response_rounds")},
                      "conflicts_with_two_sources":sum(r["cited_conflict"] is True for r in rows) if m=="ECAD_B4" else None}
                 for (method,c),rows in groups.items() if method==m} for m in ("Original_DRAG","ECAD_B4")}
-    tagged=[r for r in details if r["method"]=="ECAD_B4"];tp=fp=fn=0
-    for r in tagged:
-        truth=r["condition"] in {"INTER_EVIDENCE_CONTRADICTION","TEMPORAL_CONFLICT"}
-        tp+=bool(r["cited_conflict"] and truth);fp+=bool(r["cited_conflict"] and not truth);fn+=bool(not r["cited_conflict"] and truth)
     sufficiency={}
     for m in ("Original_DRAG","ECAD_B4"):
         clean=groups[m,"NONE"];missing=groups[m,"EVIDENCE_INSUFFICIENCY"]
@@ -103,7 +112,7 @@ def infer(n,out):
                         "false_discovery_among_clean_or_missing_pass":fp/(tp+fp) if tp+fp else None}
     write_json(out/"results.json",{"run":out.name,"n_cases":n,"condition_metrics":summary,"rows":details,
         "controlled_sufficiency":sufficiency,
-        "controlled_conflict":{"tp":tp,"fp":fp,"fn":fn,"f1":2*tp/(2*tp+fp+fn) if 2*tp+fp+fn else None},
+        "controlled_conflict":conflict_scores(details),
         "scope":"Coverage-screened, naturally returned clean development packets plus controlled perturbations; no retrieval by gold titles. Not natural-distribution QA accuracy. Gate pass on missing/conflict conditions is a stress proxy. Original_DRAG reports its published judge-stop event."})
 
 if __name__=="__main__":
