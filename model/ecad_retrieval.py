@@ -18,29 +18,33 @@ def validate_action(action, pool, searches, ledger, gaps, question):
         return "unknown_operation"
     target = action.get("target")
     rationale = action.get("why")
-    if not isinstance(target, str) or not isinstance(rationale,str) or not rationale.strip():
+    if (ledger is not None and not isinstance(target,str)) or not isinstance(rationale,str) or not rationale.strip():
         return "missing_target_or_reason"
-    unresolved = {k for k,c in ledger["claims"].items() if c["status"] != "SUPPORTED"}
-    if target not in unresolved and target not in ledger["open_gaps"]:
-        return "unresolved_target_required"
+    if ledger is not None:
+        unresolved = {k for k,c in ledger["claims"].items() if c["status"] != "SUPPORTED"}
+        if target not in unresolved and target not in ledger["open_gaps"]:
+            return "unresolved_target_required"
     if op in ("REWRITE", "DELETE"):
         old = action.get("old")
         if not isinstance(old,str) or old not in pool:
             return "unknown_old_query"
         if op=="DELETE" and len(pool)==1:
             return "last_query"
-        if not ledger["valid"]:
-            return "invalid_state_for_removal"
-        cited = {e for c in ledger["claims"].values() for e in c["for"] + c["against"]}
-        remaining = {e["evidence_id"] for k,v in pool.items() if k!=old for e in v["evidence"]}
-        if any(e["evidence_id"] in cited - remaining for e in pool[old]["evidence"]):
-            return "would_remove_unique_citation"
+        if ledger is not None:
+            if not ledger["valid"]:
+                return "invalid_state_for_removal"
+            cited = {e for c in ledger["claims"].values() for e in c["for"] + c["against"]}
+            remaining = {e["evidence_id"] for k,v in pool.items() if k!=old for e in v["evidence"]}
+            if any(e["evidence_id"] in cited - remaining for e in pool[old]["evidence"]):
+                return "would_remove_unique_citation"
     if op in ("ADD","REWRITE"):
         query = action.get("query")
         if not isinstance(query,str) or not 2 <= len(query.split()) <= 32:
             return "invalid_query_length"
         if normalized(query) in searches:
             return "duplicate_query"
+        if ledger is None:
+            return None
         target_text = (ledger["claims"][target]["claim"] if target in ledger["claims"] else
                        " ".join(str(v) for v in gaps[target].values()))
         text = " ".join([question,target_text]+[e["title"]+" "+e["sentence"] for v in pool.values() for e in v["evidence"]])
@@ -53,6 +57,7 @@ def validate_action(action, pool, searches, ledger, gaps, question):
 
 class LedgerDebateDRAG(EvidenceProcessedDRAG):
     def debate_query_pool(self, item):
+        variant = getattr(self,"ecad_variant","ECAD_B3")
         pool, gap_book, gap_keys, searched = {}, {}, {}, set()
         observations, rounds, previous = [], [], {}
         def retrieve(query, focus):
@@ -78,6 +83,17 @@ class LedgerDebateDRAG(EvidenceProcessedDRAG):
             queries = {k:v["query"] for k,v in pool.items()}
             payload = {"question":item.question, "queries":queries, "gaps":gap_book,
                        "evidence":{k:e["title"]+": "+e["sentence"] for k,e in evidence.items()}}
+            if variant=="ECAD_A1":
+                index = len(rounds)
+                turn = f"Pool{index}"
+                self.phase = "gap_pool_review"
+                decision,_ = self._s2g_judge(item,list(evidence.values()),turn)
+                raw = item.output[f"S2G_Judge_Turn{turn}_Output"]
+                parsed = parse_json_object(raw)
+                valid = type(parsed.get("sufficient")) is bool and isinstance(parsed.get("gap items"),list)
+                done = bool(evidence and valid and decision["sufficient"])
+                return payload, item.output[f"S2G_Judge_Turn{turn}_InputPrompt"], raw, {
+                    "claims":{}, "valid":valid, "sufficient":done, "open_gaps":[] if done else list(gap_book)}
             prompt, raw = ask("ledger_review",
                 'Assess the required claims using only the listed sources. Return JSON: {"complete":true,'
                 '"claims":[{"id":"C1","claim":"short proposition or subgoal","for":[],"against":[],'
@@ -96,6 +112,8 @@ class LedgerDebateDRAG(EvidenceProcessedDRAG):
             queries = payload["queries"]
             previous = ledger["claims"]
             context = dict(payload, state=ledger, previous_decision_issue=feedback)
+            if variant=="ECAD_A2":
+                context = {"question":item.question,"queries":queries,"evidence":payload["evidence"]}
             _, pro = ask("retrieval_proponent",
                 "As proponent, name the useful queries to keep and cite the evidence for supported claims. "
                 "Address remaining gaps briefly. Do not propose a new query.", context)
@@ -103,20 +121,23 @@ class LedgerDebateDRAG(EvidenceProcessedDRAG):
                 'As challenger, inspect missing facts, conflicts, entity mismatch and redundancy. Offer one '
                 'JSON action: {"op":"ADD|REWRITE|DELETE|KEEP","target":"G1 or C1","old":"Q1",'
                 '"query":"short grounded search","why":"brief reason"}. Use an unresolved gap or claim ID. '
-                'Preserve unique evidence. Use KEEP if no useful change is possible.', context)
+                'Preserve unique evidence. Use KEEP if no useful change is possible.' if variant!="ECAD_A2" else
+                'As challenger, propose KEEP, ADD, REWRITE or DELETE using JSON keys op, old, query, why. '
+                'Consider the question and retrieved content.', context)
             proposal = parse_json_object(challenger)
             _, verdict = ask("retrieval_debate",
                 'Choose one action from the debate using the evidence state. P keeps the pool. C enacts the '
-                'challenger proposal. Return exactly {"winner":"P"} or {"winner":"C"}.',
+                'challenger proposal. Return exactly {"winner":"P"} or {"winner":"C"}.' if variant!="ECAD_A2" else
+                'Judge the arguments. Choose P to keep the pool or C for the challenger. Return only JSON with key winner and value P or C.',
                 dict(context,proponent=pro,challenger=challenger))
             choice = re.fullmatch(r'\s*\{\s*"winner"\s*:\s*"([PC])"\s*\}\s*',verdict)
             winner = choice.group(1) if choice else None
             item.update_output(f"QueryStage_Moderator_Round{turn}_Output",verdict)
             action = {"op":"KEEP"} if winner=="P" else proposal
-            error = (validate_action(action,pool,searched,ledger,gap_book,item.question)
+            error = (validate_action(action,pool,searched,None if variant=="ECAD_A2" else ledger,gap_book,item.question)
                      if winner in ("P","C") else "invalid_verdict")
             override = False
-            if (not error and action.get("op")=="KEEP" and not ledger["sufficient"]
+            if (variant not in ("ECAD_A2","ECAD_A7") and not error and action.get("op")=="KEEP" and not ledger["sufficient"]
                     and proposal.get("op") in ("ADD","REWRITE")
                     and validate_action(proposal,pool,searched,ledger,gap_book,item.question) is None):
                 action, override = proposal, True
@@ -130,6 +151,10 @@ class LedgerDebateDRAG(EvidenceProcessedDRAG):
                 continue
             if action["op"]=="KEEP":
                 log["after"] = dict(queries)
+                if variant=="ECAD_A7":
+                    status = "SUFFICIENT" if ledger["sufficient"] else "UNRESOLVED"
+                    reason = "query_converged_without_gate"
+                    break
                 if ledger["sufficient"]:
                     status,reason = "SUFFICIENT","converged_and_supported"
                     break

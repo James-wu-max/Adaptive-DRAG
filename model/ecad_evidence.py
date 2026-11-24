@@ -5,15 +5,21 @@ from .s2g_drag import _candidate_sentences
 
 class EvidenceProcessedDRAG(GapControlledDRAG):
     def inspect_hits(self, item, query, hits, turn, gaps):
-        candidates = _candidate_sentences(hits, self.max_s2g_candidates,
-                                          self.max_s2g_candidates_per_document)
-        chosen = self._select_gap_evidence(item, candidates, gaps, turn) if candidates else []
+        raw_docs = getattr(self,"ecad_variant","") == "ECAD_A6"
+        if raw_docs:
+            candidates = []
+            chosen = [{"corpus_index":h["corpus_index"],"title":h["title"],"sentence_id":None,
+                       "sentence":h["contents"].partition("\n")[2],"hit":h} for h in hits]
+        else:
+            candidates = _candidate_sentences(hits, self.max_s2g_candidates,
+                                              self.max_s2g_candidates_per_document)
+            chosen = self._select_gap_evidence(item, candidates, gaps, turn) if candidates else []
         evidence = []
         documents = {}
         for row in chosen:
             doc_id = row["corpus_index"]
             sentence_id = row["sentence_id"]
-            evidence.append({"evidence_id": f"{doc_id}:S{sentence_id}", "doc_id": doc_id,
+            evidence.append({"evidence_id": f"D{doc_id}" if raw_docs else f"{doc_id}:S{sentence_id}", "doc_id": doc_id,
                              "sentence_id": sentence_id, "title": row["title"], "sentence": row["sentence"]})
             if doc_id not in documents:
                 documents[doc_id] = dict(row["hit"], contents=row["title"])

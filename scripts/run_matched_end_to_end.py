@@ -43,7 +43,7 @@ VARIANTS=["Original_DRAG","DRAG_ParserFix","Adaptive_DRAG","Notes_Fixed1","Notes
           "PCRR_SourceBound_Fixed1","PCRR_SourceBound_Protected","S2G_DRAG","Gap_DRAG_A","Original_DRAG_Dense20","Gap_DRAG_B_Dense20","Gap_DRAG_B"]+list(C_SETTINGS)+["Gap_DRAG_D900"]
 
 
-RESPONSE_ARMS = {"ECAD_B4","ECAD_A3","ECAD_A4","ECAD_A5"}
+RESPONSE_ARMS = {"ECAD_B4",*(f"ECAD_A{i}" for i in range(1,8))}
 
 
 def write_json(path,value):
@@ -184,6 +184,7 @@ def run_variant(variant,row,runtime,original):
           "Notes_Controller_Verifier":"evidence","Notes_Gated":"gated"}.get(variant,"fixed")
     rounds=1 if variant in {"Notes_Fixed1","Naive_Notes_Fixed1"} or variant.startswith("PCRR_") else 3
     p=make_pipeline(cls,row,runtime,mode,rounds,variant=="Notes_Controller_NoVerifier")
+    p.ecad_variant=variant
     p.retrieval_candidate_topk=20 if variant in {"Original_DRAG_Dense20","Gap_DRAG_B_Dense20","Gap_DRAG_B","Gap_DRAG_D900"} or variant in C_SETTINGS else 3
     p.rerank_retrieval_candidates=variant in {"Gap_DRAG_B","Gap_DRAG_D900"} or variant in C_SETTINGS
     if variant in C_SETTINGS:p.evidence_token_budget,p.protect_coverage=C_SETTINGS[variant]

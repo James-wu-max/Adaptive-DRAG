@@ -7,7 +7,7 @@ case "$stage" in
   B0|B1) variant=Original_DRAG ;;
   B2) variant=ECAD_B2 ;;
   B3) variant=ECAD_B3 ;;
-  B4|A3|A4|A5) variant="ECAD_$stage" ;;
+  B4|A[1-7]) variant="ECAD_$stage" ;;
   *) echo "Unknown ECAD stage" >&2; exit 2 ;;
 esac
 cache_args=()

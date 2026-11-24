@@ -22,7 +22,8 @@ def run(stage, size, seed_report, baseline_report):
     result=audit(folder,LABELS)
     assert [r["id"] for r in result["rows"]]==[r["id"] for r in baseline["rows"][:size]]
     b3=load("b3_dev32")
-    for r in result["rows"]:
+    same_retrieval = stage in {"B4","A3","A4","A5"}
+    for r in result["rows"] if same_retrieval else []:
         name="HotpotQA_"+r["id"]+".json"
         orig=json.loads((Path("experiments")/b3["run"]/"records/ECAD_B3"/name).read_text())
         cand=json.loads((folder/"records"/result["variant"]/name).read_text())
@@ -42,7 +43,7 @@ def run(stage, size, seed_report, baseline_report):
             "linked_claims":sum(r["citation_linked_claims"] for r in rows),
             "judges_with_answer_and_claims":sum(r["judge_format_valid"] for r in rows),
             "agreed_but_wrong":sum(r["agreed_but_wrong"] for r in rows),
-            "retrieval_verified_against":b3["run"],"seed_run":seed.parent.name,
+            "retrieval_verified_against":b3["run"] if same_retrieval else None,"seed_run":seed.parent.name,
             "scope":"Development data; links to a supported ledger claim are a citation proxy. Seeded wall latency excludes reused work."}
     record(key,{"result":result,"paired":comparison,"response":detail})
     if not detail["judges_with_answer_and_claims"] or not any(r["parsed_response_rounds"] for r in rows):
@@ -51,6 +52,6 @@ def run(stage, size, seed_report, baseline_report):
 
 if __name__=="__main__":
     ap=argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("arm",choices=["B4","A3","A4","A5"]);ap.add_argument("size",type=int,choices=[4,32])
+    ap.add_argument("arm",choices=["B4",*(f"A{i}" for i in range(1,8))]);ap.add_argument("size",type=int,choices=[4,32])
     ap.add_argument("seed");ap.add_argument("baseline")
     args=ap.parse_args(); run(args.arm,args.size,args.seed,args.baseline)

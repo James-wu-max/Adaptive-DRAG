@@ -77,3 +77,36 @@ def test_double_stop_rejects_early_keep_exposes_a_gap_then_requires_support_and_
     out=run()
     assert out["ECAD_Final_Ledger"]["claims"]["C1"]["for"]==["2:S0"]
     assert out["ECAD_Retrieval_Stop"]=={"status":"UNRESOLVED","reason":"maximum_rounds"}
+
+
+def test_retrieval_ablations_change_only_the_targeted_path():
+    from scripts.run_matched_end_to_end import Item
+    from model.ecad_retrieval import LedgerDebateDRAG
+    doc={"corpus_index":7,"title":"A","contents":"A\nFirst. Second."}
+    gap={"category":"attribute","target":"Alice","slot":"city","description":"birthplace"}
+    for arm in ("ECAD_A1","ECAD_A2","ECAD_A6","ECAD_A7"):
+        p=LedgerDebateDRAG.__new__(LedgerDebateDRAG);p.ecad_variant=arm;p.max_query_debate_rounds=2
+        p._search=lambda q:[doc]
+        messages=[]
+        def generate(ms):
+            system=ms[0]["content"];payload=ms[1]["content"]; messages.append((system,payload))
+            if system.startswith("You are a sentence-level"): out={"evidence global ids":[1]}
+            elif "sufficiency judge" in system: out={"sufficient":False,"gap items":[gap]}
+            elif system.startswith("Assess the required"):out={"complete":False,"claims":[{"id":"C1","claim":"location","why":"missing","fills":[],"for":[],"against":[],"ambiguous":False}]}
+            elif system.startswith("As challenger"): out={"op":"ADD","query":"Alice birthplace","target":"G1","why":"new location"}
+            elif system.startswith(("Choose one","Judge the arguments")): out={"winner":"P"}
+            else: out={"keep":"Q1"}
+            return str(ms),json.dumps(out)
+        p._generate_messages=generate
+        item=Item({"id":"q","question":"Where was Alice born?"});p.debate_query_pool(item)
+        if arm=="ECAD_A1":
+            assert not any(a.startswith("Assess the required") for a,_ in messages) and not item.output["ECAD_Final_Ledger"]["claims"]
+        if arm=="ECAD_A2":
+            challenger=next(json.loads(b) for a,b in messages if a.startswith("As challenger"))
+            assert "state" not in challenger and "gaps" not in challenger
+        if arm=="ECAD_A6":
+            assert not any(a.startswith("You are a sentence-level") for a,_ in messages)
+            assert item.output["ECAD_Evidence_Trace"][0]["evidence"][0]["sentence"]=="First. Second."
+        if arm=="ECAD_A7":
+            assert item.output["ECAD_Retrieval_Stop"]=={"status":"UNRESOLVED","reason":"query_converged_without_gate"}
+            assert len(item.output["ECAD_Ledger_Rounds"])==1

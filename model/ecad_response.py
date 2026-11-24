@@ -22,7 +22,7 @@ def structured(raw):
     return x
 
 
-def response_state(actors, verdict, ledger, evidence, dataset):
+def response_state(actors, verdict, ledger, evidence, dataset, state_enabled=True):
     allowed = [set(c["for"]) & evidence.keys() for c in ledger["claims"].values() if c["status"]=="SUPPORTED"]
     def norm(text):
         return " ".join(text.casefold().split())
@@ -30,7 +30,7 @@ def response_state(actors, verdict, ledger, evidence, dataset):
     supported = []
     for c in claims:
         refs = set(c["refs"])
-        supported.append(bool(refs) and refs <= evidence.keys() and any(refs <= group for group in allowed))
+        supported.append(bool(refs) and refs <= evidence.keys() and (not state_enabled or any(refs <= group for group in allowed)))
     open_issues = set()
     for opinion in [*actors,verdict]:
         if opinion:
@@ -79,7 +79,7 @@ def adaptive_response(p, item, variant):
             payload["ledger"] = ledger
         raw_judge = ask("Moderator","Adjudicate the factual claims. Cite evidence IDs that directly support your answer.",payload)
         verdict = structured(raw_judge)
-        state = response_state(peers,verdict,ledger,evidence,p.config["dataset_name"])
+        state = response_state(peers,verdict,ledger,evidence,p.config["dataset_name"],state_enabled=variant!="ECAD_A1")
         prior = rows[-1]["state"] if rows else None
         stable = bool(prior and state["valid"] and prior["valid"] and state["signature"]==prior["signature"])
         # A stable unsupported answer can halt as unresolved, never as an evidence-backed pass.

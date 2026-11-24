@@ -56,12 +56,13 @@ def score_extraction(record, facts, first_hits, cache):
             hit = by_id[e["doc_id"]]
             body = hit["contents"].partition("\n")[2]
             sentences = [v.strip() for v in re.split(r"(?<=[.!?])\s+|\n+", body) if v.strip()]
-            if hit["title"] != e["title"] or sentences[e["sentence_id"]] != e["sentence"]:
+            source = body if record["variant"]=="ECAD_A6" and e["sentence_id"] is None else sentences[e["sentence_id"]]
+            if hit["title"] != e["title"] or source != e["sentence"]:
                 raise ValueError(f"Invalid source pointer: {e['evidence_id']}")
             selected.add((e["doc_id"], e["sentence_id"]))
     context = [d for hits in output["ECAD_Response_Context"].values() for d in hits]
     return {"parsed_selectors": parsed_selectors, "parsed_judges": parsed_judges,
-            "selected_unique_sentences": len(selected),
+            "selected_unique_sentences": sum(s is not None for _,s in selected),
             "selected_unique_documents": len({doc for doc, _ in selected}),
             "selector_fallbacks": sum(v["parse_fallback"] for k,v in output.items() if k.startswith("Gap_Selector_Turn")),
             "response_context_support_recall": evidence_metrics(facts, first_hits, context)["final_verbatim_support_recall"],
