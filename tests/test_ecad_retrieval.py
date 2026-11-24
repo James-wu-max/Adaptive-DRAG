@@ -104,6 +104,10 @@ def test_retrieval_ablations_change_only_the_targeted_path():
         if arm=="ECAD_A2":
             challenger=next(json.loads(b) for a,b in messages if a.startswith("As challenger"))
             assert "state" not in challenger and "gaps" not in challenger
+            challenges=[(a,json.loads(b)) for a,b in messages if a.startswith("As challenger")]
+            assert all('{"op":"ADD|REWRITE|DELETE|KEEP"' in a for a,_ in challenges)
+            assert challenges[-1][1]["previous_decision_issue"] and "insufficient" not in challenges[-1][1]["previous_decision_issue"]
+            assert any('{"winner":"P"}' in a for a,_ in messages if a.startswith("Choose one"))
         if arm=="ECAD_A6":
             assert not any(a.startswith("You are a sentence-level") for a,_ in messages)
             assert item.output["ECAD_Evidence_Trace"][0]["evidence"][0]["sentence"]=="First. Second."

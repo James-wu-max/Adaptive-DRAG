@@ -1,0 +1,59 @@
+{
+  "run": "ecad_A2_hotpot_dev32_20261124_112921Z",
+  "archive_commit": "c290842",
+  "manifest_state": "failed",
+  "exit": -15,
+  "reason": "A2 v1 removed the schema example and non-state retry feedback together with state constraints. The original four-question result is a format diagnostic, not an isolated ablation. Intentionally stopped v1 before scaling; partial outcomes are not a 32-question comparison.",
+  "completed": 7,
+  "rows": [
+    {
+      "id": "dev_1488",
+      "status": "completed",
+      "em": 0.0,
+      "f1": 0.0,
+      "sha256": "2217d441e9de12b6905ce0c5c0c11527d058f4c099d6036c4d92d1ad6c1ffe8c"
+    },
+    {
+      "id": "dev_1640",
+      "status": "completed",
+      "em": 0.0,
+      "f1": 0.0,
+      "sha256": "f62530c9f885841a72f7f9b2f0f2f3703b7baa3fd072c9b5271262ea4f922daf"
+    },
+    {
+      "id": "dev_2488",
+      "status": "completed",
+      "em": 1.0,
+      "f1": 1.0,
+      "sha256": "463ad7303301e2ff2660e507f04536537f107ee79fdd462329419e7880b77408"
+    },
+    {
+      "id": "dev_3850",
+      "status": "completed",
+      "em": 0.0,
+      "f1": 0.0,
+      "sha256": "d8162d617771e9eeca7f1c05553e05c5000b5d3e9df7b6f98ad2f2c2499bdb3d"
+    },
+    {
+      "id": "dev_4737",
+      "status": "completed",
+      "em": 0.0,
+      "f1": 0.15384615384615385,
+      "sha256": "665779d01e8cc69c3a34c450950cd4e0daf02c855b0c693c7a914c8bdefcecdc"
+    },
+    {
+      "id": "dev_5965",
+      "status": "completed",
+      "em": 0.0,
+      "f1": 0.0,
+      "sha256": "10ccd7bb00c4117ccd77ab53fccfd620e6577982d76d198226e6bbdbe3f80539"
+    },
+    {
+      "id": "dev_7268",
+      "status": "completed",
+      "em": 0.0,
+      "f1": 0.0,
+      "sha256": "fef78dc56319b2a899e57b4f4b4b7bc2588cf2d08993ba38ab94f45d3081dc8a"
+    }
+  ]
+}

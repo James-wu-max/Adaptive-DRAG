@@ -23,6 +23,16 @@ def run(stage, size, seed_report, baseline_report):
     assert [r["id"] for r in result["rows"]]==[r["id"] for r in baseline["rows"][:size]]
     b3=load("b3_dev32")
     same_retrieval = stage in {"B4","A3","A4","A5"}
+    if stage=="A2":
+        counts=Counter()
+        for row in result["rows"]:
+            path=folder/"records/ECAD_A2"/("HotpotQA_"+row["id"]+".json")
+            trace=json.loads(path.read_text())["output"]["ECAD_Ledger_Rounds"]
+            for t in trace:
+                counts["rounds"]+=1
+                counts["unknown_operation"]+=t["error"]=="unknown_operation"
+                counts["actual_changes"]+=t["before"]!=t["after"]
+        result["proposal_format_audit"]=dict(counts)
     for r in result["rows"] if same_retrieval else []:
         name="HotpotQA_"+r["id"]+".json"
         orig=json.loads((Path("experiments")/b3["run"]/"records/ECAD_B3"/name).read_text())

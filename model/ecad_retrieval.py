@@ -113,7 +113,8 @@ class LedgerDebateDRAG(EvidenceProcessedDRAG):
             previous = ledger["claims"]
             context = dict(payload, state=ledger, previous_decision_issue=feedback)
             if variant=="ECAD_A2":
-                context = {"question":item.question,"queries":queries,"evidence":payload["evidence"]}
+                context = {"question":item.question,"queries":queries,"evidence":payload["evidence"],
+                           "previous_decision_issue":feedback}
             _, pro = ask("retrieval_proponent",
                 "As proponent, name the useful queries to keep and cite the evidence for supported claims. "
                 "Address remaining gaps briefly. Do not propose a new query.", context)
@@ -122,13 +123,15 @@ class LedgerDebateDRAG(EvidenceProcessedDRAG):
                 'JSON action: {"op":"ADD|REWRITE|DELETE|KEEP","target":"G1 or C1","old":"Q1",'
                 '"query":"short grounded search","why":"brief reason"}. Use an unresolved gap or claim ID. '
                 'Preserve unique evidence. Use KEEP if no useful change is possible.' if variant!="ECAD_A2" else
-                'As challenger, propose KEEP, ADD, REWRITE or DELETE using JSON keys op, old, query, why. '
-                'Consider the question and retrieved content.', context)
+                'As challenger, inspect the question and retrieved material. Offer one JSON action: '
+                '{"op":"ADD|REWRITE|DELETE|KEEP","target":"Q1","old":"Q1","query":"short search","why":"brief reason"}. '
+                'You may propose an action for any query. Use KEEP if no useful change is possible.', context)
             proposal = parse_json_object(challenger)
             _, verdict = ask("retrieval_debate",
                 'Choose one action from the debate using the evidence state. P keeps the pool. C enacts the '
                 'challenger proposal. Return exactly {"winner":"P"} or {"winner":"C"}.' if variant!="ECAD_A2" else
-                'Judge the arguments. Choose P to keep the pool or C for the challenger. Return only JSON with key winner and value P or C.',
+                'Choose one action from the debate using the retrieved material. P keeps the pool. C enacts the '
+                'challenger proposal. Return exactly {"winner":"P"} or {"winner":"C"}.',
                 dict(context,proponent=pro,challenger=challenger))
             choice = re.fullmatch(r'\s*\{\s*"winner"\s*:\s*"([PC])"\s*\}\s*',verdict)
             winner = choice.group(1) if choice else None
@@ -158,7 +161,8 @@ class LedgerDebateDRAG(EvidenceProcessedDRAG):
                 if ledger["sufficient"]:
                     status,reason = "SUFFICIENT","converged_and_supported"
                     break
-                feedback = "Pool unchanged but evidence insufficient. Propose a distinct, grounded correction."
+                feedback = ("Pool unchanged. Propose a distinct, well-formed correction if warranted." if variant=="ECAD_A2"
+                            else "Pool unchanged but evidence insufficient. Propose a distinct, grounded correction.")
                 continue
             feedback = ""
             if action["op"] in ("DELETE","REWRITE"):
