@@ -48,6 +48,26 @@ def summary(rows):
     return {"n":len(rows),"averages":{k:statistics.mean(v) for k,v in values.items()},
             "metric_n":{k:len(v) for k,v in values.items()}}
 
+def stratify(groups, labels):
+    meta={r["id"]:r for r in map(json.loads,labels.open())}
+    out={}
+    for category in ("question_type","annotated_support_titles"):
+        by={}
+        for arm,rows in groups.items():
+            for row in rows:
+                lab=meta[row["id"]]
+                value=lab.get("type") if category=="question_type" else (
+                    len({f["title"] for f in lab["facts"]}) if lab.get("annotation_status")=="available" else None)
+                if value is not None:
+                    by.setdefault(str(value),{}).setdefault(arm,[]).append(row)
+        if by:
+            out[category]={k:{"n":len(next(iter(ms.values()))),"methods":{
+                arm:{metric:statistics.mean(r[metric] for r in rs)
+                     for metric in ("em","f1","total_tokens","query_rounds","answer_rounds")} for arm,rs in ms.items()}}
+                for k,ms in sorted(by.items())}
+    return out
+
+
 def comparisons(ds,groups):
     ref=groups["B1"];out={}
     for arm,rows in groups.items():
@@ -139,7 +159,8 @@ def pool(ds):
     result={"dataset":ds,"inference_revision":protocol["inference_revision"],"blocks":[b["run"] for b in batches]}
     for name,sl in (("all500",slice(None)),("new468",slice(32,None)),("prefix32",slice(0,32))):
         part={m:v[sl] for m,v in rows.items()}
-        result[name]={"methods":{m:summary(v) for m,v in part.items()},"paired_to_B1":comparisons(ds,part)}
+        result[name]={"methods":{m:summary(v) for m,v in part.items()},"paired_to_B1":comparisons(ds,part),
+                      "strata":stratify(part,labels) if name!="prefix32" else {}}
     record(ds+"_500_result",result)
 
 if __name__=="__main__":
