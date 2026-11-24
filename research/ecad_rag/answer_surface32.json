@@ -1,0 +1,153 @@
+{
+  "scope": "Exploratory formatting sensitivity prompted by the B4 four-question pilot; rules frozen before the full B4 file was scored. Primary QA scores are unchanged. Extract only a single distinct four-digit year for year questions or one explicit initial polarity for polar questions; no gold used to normalize.",
+  "methods": {
+    "b1": {
+      "n": 32,
+      "em_delta": 0.03125,
+      "f1_delta": 0.026041666666666664,
+      "gains": 1,
+      "losses": 0,
+      "surface_changes": [
+        {
+          "id": "dev_1640",
+          "rule": "explicit_initial_polarity",
+          "original": "No",
+          "normalized": "no",
+          "em_delta": 0.0,
+          "f1_delta": 0.0
+        },
+        {
+          "id": "dev_3359",
+          "rule": "explicit_initial_polarity",
+          "original": "No for the Prince of Wales, but it depends for the Flaming beverage",
+          "normalized": "no",
+          "em_delta": 1.0,
+          "f1_delta": 0.8333333333333333
+        },
+        {
+          "id": "dev_611",
+          "rule": "explicit_initial_polarity",
+          "original": "Yes",
+          "normalized": "yes",
+          "em_delta": 0.0,
+          "f1_delta": 0.0
+        }
+      ]
+    },
+    "b2": {
+      "n": 32,
+      "em_delta": 0.0,
+      "f1_delta": 0.0,
+      "gains": 0,
+      "losses": 0,
+      "surface_changes": [
+        {
+          "id": "dev_1640",
+          "rule": "explicit_initial_polarity",
+          "original": "No",
+          "normalized": "no",
+          "em_delta": 0.0,
+          "f1_delta": 0.0
+        },
+        {
+          "id": "dev_3359",
+          "rule": "explicit_initial_polarity",
+          "original": "No",
+          "normalized": "no",
+          "em_delta": 0.0,
+          "f1_delta": 0.0
+        },
+        {
+          "id": "dev_611",
+          "rule": "explicit_initial_polarity",
+          "original": "Yes",
+          "normalized": "yes",
+          "em_delta": 0.0,
+          "f1_delta": 0.0
+        }
+      ]
+    },
+    "b3": {
+      "n": 32,
+      "em_delta": 0.0,
+      "f1_delta": 0.0,
+      "gains": 0,
+      "losses": 0,
+      "surface_changes": [
+        {
+          "id": "dev_1640",
+          "rule": "explicit_initial_polarity",
+          "original": "No",
+          "normalized": "no",
+          "em_delta": 0.0,
+          "f1_delta": 0.0
+        },
+        {
+          "id": "dev_3359",
+          "rule": "explicit_initial_polarity",
+          "original": "No",
+          "normalized": "no",
+          "em_delta": 0.0,
+          "f1_delta": 0.0
+        },
+        {
+          "id": "dev_611",
+          "rule": "explicit_initial_polarity",
+          "original": "Yes",
+          "normalized": "yes",
+          "em_delta": 0.0,
+          "f1_delta": 0.0
+        }
+      ]
+    },
+    "b4": {
+      "n": 32,
+      "em_delta": 0.03125,
+      "f1_delta": 0.026442307692307692,
+      "gains": 1,
+      "losses": 0,
+      "surface_changes": [
+        {
+          "id": "dev_4737",
+          "rule": "unique_four_digit_year",
+          "original": "Galina Vishnevskaya left Russia in 1974 with her cellist husband and daughter",
+          "normalized": "1974",
+          "em_delta": 1.0,
+          "f1_delta": 0.8461538461538461
+        },
+        {
+          "id": "dev_1640",
+          "rule": "explicit_initial_polarity",
+          "original": "Yes",
+          "normalized": "yes",
+          "em_delta": 0.0,
+          "f1_delta": 0.0
+        },
+        {
+          "id": "dev_3359",
+          "rule": "explicit_initial_polarity",
+          "original": "No",
+          "normalized": "no",
+          "em_delta": 0.0,
+          "f1_delta": 0.0
+        },
+        {
+          "id": "dev_2705",
+          "rule": "unique_four_digit_year",
+          "original": "Elle Royal's video \"What Can I Say\" went viral after she was featured as “Female Artist of the Week” by a video blog founded in 2010",
+          "normalized": "2010",
+          "em_delta": 0.0,
+          "f1_delta": 0.0
+        },
+        {
+          "id": "dev_611",
+          "rule": "explicit_initial_polarity",
+          "original": "Yes",
+          "normalized": "yes",
+          "em_delta": 0.0,
+          "f1_delta": 0.0
+        }
+      ]
+    }
+  }
+}
