@@ -13,7 +13,7 @@ esac
 cache_args=()
 if [[ $# -ge 3 ]]; then
   cache_args=(--seed-cache-from "$3")
-  case "$stage" in B4|A3|A4|A5) cache_args+=(--frozen-retrieval) ;; esac
+  case "$stage" in B4|A3|A4|A5|A7) cache_args+=(--frozen-retrieval) ;; esac
 fi
 dir=research/ecad_rag
 py="$HOME/anaconda3/envs/drag/bin/python"

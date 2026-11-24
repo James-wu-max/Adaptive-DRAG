@@ -41,16 +41,22 @@ def run(stage, size, seed_report, baseline_report):
                     counts[label+"_unknown_operation"]+=t["error"]=="unknown_operation"
                     counts[label+"_actual_changes"]+=t["before"]!=t["after"]
         result["proposal_format_audit"]=dict(counts)
-    for r in result["rows"] if same_retrieval else []:
+    prefix_only = stage=="A7"
+    for r in result["rows"] if (same_retrieval or prefix_only) else []:
         name="HotpotQA_"+r["id"]+".json"
         orig=json.loads((Path("experiments")/b3["run"]/"records/ECAD_B3"/name).read_text())
         cand=json.loads((folder/"records"/result["variant"]/name).read_text())
-        assert cand["output"]["ECAD_Final_Ledger"]==orig["output"]["ECAD_Final_Ledger"]
-        assert cand["output"]["ECAD_Response_Context"]==orig["output"]["ECAD_Response_Context"]
+        if same_retrieval:
+            assert cand["output"]["ECAD_Final_Ledger"]==orig["output"]["ECAD_Final_Ledger"]
+            assert cand["output"]["ECAD_Response_Context"]==orig["output"]["ECAD_Response_Context"]
         def retrieval_keys(x):
             return [e["key"] for e in x["generation_events"] if not e["phase"].startswith("response")]
-        assert retrieval_keys(orig)==retrieval_keys(cand)
-        assert [e["key"] for e in orig["search_events"]]==[e["key"] for e in cand["search_events"]]
+        orig_gen,new_gen=retrieval_keys(orig),retrieval_keys(cand)
+        orig_ret=[e["key"] for e in orig["search_events"]];new_ret=[e["key"] for e in cand["search_events"]]
+        if prefix_only:
+            assert orig_gen[:len(new_gen)]==new_gen and orig_ret[:len(new_ret)]==new_ret
+        else:
+            assert orig_gen==new_gen and orig_ret==new_ret
     comparison=paired(baseline,result)
     if size>4:
         scored=lambda rows:{("HotpotQA",r["id"]):r for r in rows}
@@ -61,7 +67,8 @@ def run(stage, size, seed_report, baseline_report):
             "linked_claims":sum(r["citation_linked_claims"] for r in rows),
             "judges_with_answer_and_claims":sum(r["judge_format_valid"] for r in rows),
             "agreed_but_wrong":sum(r["agreed_but_wrong"] for r in rows),
-            "retrieval_verified_against":b3["run"] if same_retrieval else None,"seed_run":seed.parent.name,
+            "retrieval_verified_against":b3["run"] if same_retrieval or prefix_only else None,
+            "verified_prefix_only":prefix_only,"seed_run":seed.parent.name,
             "scope":"Development data; links to a supported ledger claim are a citation proxy. Seeded wall latency excludes reused work."}
     record(key,{"result":result,"paired":comparison,"response":detail})
     if stage=="A2" and not result["proposal_format_audit"].get("candidate_parseable_proposals"):
