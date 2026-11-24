@@ -15,13 +15,18 @@ URL="https://huggingface.co/datasets/bdsaglam/musique/resolve/22873a405dd809893b
 
 def annotations():
     assert hashlib.sha256(PUBLIC.read_bytes()).hexdigest()==HASH
+    converted=Path("tmp/ecad_datasets/musique_dev.jsonl")
+    assert hashlib.sha256(converted.read_bytes()).hexdigest()=="d1cc08bcc91b060ba67c1e12881789e1315fb9f85d46f03a3413dd5e0f2ed02c"
+    signature=lambda rows: [(s["id"],s["paragraph_support_idx"]) for s in rows]
+    decompositions={r["id"]:signature(r["metadata"]["question_decomposition"]) for r in map(json.loads,converted.open())}
     byq=defaultdict(list)
     for r in map(json.loads,PUBLIC.open()):byq[r["question"]].append(r)
     targets=list(map(json.loads,(HERE/"expansion500/MuSiQue_samples.jsonl").open()))
     aligned={}
     for q in targets:
         matched=[r for r in byq[q["question"]] if r["answerable"] and
-                 set([r["answer"],*r["answer_aliases"]])&set(q["golden_answers"])]
+                 set([r["answer"],*r["answer_aliases"]])&set(q["golden_answers"]) and
+                 signature(r["question_decomposition"])==decompositions[q["id"]]]
         if len(matched)!=1:continue
         r=matched[0]
         ids={s["paragraph_support_idx"] for s in r["question_decomposition"]}
@@ -30,11 +35,15 @@ def annotations():
         aligned[q["id"]]={"public_id":r["id"],"paragraphs":list(pars.values())}
     return aligned
 
-def reference():
+def reference_payload():
     aligned=annotations()
-    ref={"source":URL,"sha256":HASH,"scope":"Supplementary official-format answerable development paragraphs. Match by exact question, compatible reference answer, and equality between supporting flags and decomposition paragraph indices. No resampling. Labels opened only offline. These are paragraph references, not sentence annotations.",
+    ref={"source":URL,"sha256":HASH,"scope":"Supplementary official-format answerable development paragraphs. Match by exact question, compatible reference answer, ordered subquestion IDs/paragraph indices, and equality between supporting flags and decomposition paragraph indices. No resampling. Labels opened only offline. These are paragraph references, not sentence annotations.",
          "n":len(aligned),"paragraphs":sum(len(r["paragraphs"]) for r in aligned.values()),
          "items":{q:{"public_id":r["public_id"],"refs":[{"index":p["idx"],"title":p["title"],"text_sha256":hashlib.sha256(p["paragraph_text"].encode()).hexdigest()} for p in r["paragraphs"]]} for q,r in aligned.items()}}
+    return ref
+
+def reference():
+    ref=reference_payload()
     record("MuSiQue_public_paragraph_alignment",ref)
     print(ref["n"],ref["paragraphs"])
 
