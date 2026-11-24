@@ -1,0 +1,306 @@
+{
+  "scope": "AI-assisted post-hoc review of the question and final active selected sentences, allowing inferences directly supported jointly by the question and passages. Earlier eight PASS cases retained as-is. Not blinded, not independent human gold; ambiguous cases excluded from rates. Reference count is questions, not rounds.",
+  "run": "ecad_B3_hotpot_dev32_20261124_070132Z",
+  "confusion": {
+    "TP": 2,
+    "FP": 5,
+    "TN": 19,
+    "FN": 2,
+    "ambiguous": 4
+  },
+  "determinate": 28,
+  "accuracy": 0.75,
+  "always_insufficient_accuracy": 0.8571428571428571,
+  "false_pass_per_reviewed_insufficient": 0.20833333333333334,
+  "false_discovery_per_determinate_pass": 0.7142857142857143,
+  "rows": [
+    {
+      "id": "dev_3850",
+      "question": "Which author wrote a play in 2006 and a book on homosexual sex in 1977?",
+      "rating": "insufficient",
+      "reason": "The passages cover a different play and a film. They do not identify a common author for the two works in the question.",
+      "source_sha256": "fc64485425b0851ba284af9543c3079e83d26c12449f5d8c683c926f3741839b",
+      "system_pass": false,
+      "bucket": "TN"
+    },
+    {
+      "id": "dev_1488",
+      "question": "What has David Bowie done in The Lodge?",
+      "rating": "insufficient",
+      "reason": "Sources identify the Lodger album, not The Lodge mastering studio or a mastering relationship.",
+      "source_sha256": "97d8d9e6d70dd35e2ea46b73817e22269e3882fc76ec9171fa9431072d112e0d",
+      "system_pass": true,
+      "bucket": "FP"
+    },
+    {
+      "id": "dev_5965",
+      "question": "How many miles west of Phoenix, Arizona is the base where the 63d Fighter Squadron is assigned?",
+      "rating": "insufficient",
+      "reason": "The distance number is missing and the unit-to-location link is not established.",
+      "source_sha256": "414413a47734a9536d3de3819d7c4128cde3e525c44280672d6f2e3765796f01",
+      "system_pass": false,
+      "bucket": "TN"
+    },
+    {
+      "id": "dev_4737",
+      "question": "What year did a Russian soprano opera singer born in October 1926 leave Russia with her cellist husband and daughter?",
+      "rating": "insufficient",
+      "reason": "The identity and birth details are present, not the year the family departed.",
+      "source_sha256": "20582f4712b9ecbf837003990e7cade25b0466626e82df12ca72b5ed346907c0",
+      "system_pass": false,
+      "bucket": "TN"
+    },
+    {
+      "id": "dev_2488",
+      "question": "Who played a more important role in the church George Albert Smith or Wong Jing?",
+      "rating": "ambiguous",
+      "reason": "Smith is explicitly church president, a strong clue to the forced choice, but the context does not compare the other person.",
+      "source_sha256": "45932654a0218bf9fc8bf0421fc186ba223f9e38624b1f1d810111ece8a49c35",
+      "system_pass": false,
+      "bucket": "ambiguous"
+    },
+    {
+      "id": "dev_1640",
+      "question": "Are the genera Gordonia and Osbeckia in the same family?",
+      "rating": "insufficient",
+      "reason": "Only one genus and its family are identified.",
+      "source_sha256": "1cc1b2fb45c306c0b10fd88c2cd1089702e2be2f918192b08342fc4ba3aad283",
+      "system_pass": false,
+      "bucket": "TN"
+    },
+    {
+      "id": "dev_7268",
+      "question": "Which American band from Knoxville Tennessee released the album From Birth to Burial?",
+      "rating": "insufficient",
+      "reason": "The retrieved titles concern other bands/albums and do not establish the artist of From Birth to Burial.",
+      "source_sha256": "feda4dfc0cdc5886236fd509c00a48aa34275d843f70fd938c508569fa6ab27f",
+      "system_pass": false,
+      "bucket": "TN"
+    },
+    {
+      "id": "dev_5927",
+      "question": "How many Academy Awards has the writer for the music of The Road to Hong Kong won?",
+      "rating": "insufficient",
+      "reason": "The music writer is named; the award total in the other passage is for Alan Menken.",
+      "source_sha256": "ae38dd7fccb740fb19b717f9c179954104f7f723b5ad8bfad36a230509c4c0ac",
+      "system_pass": false,
+      "bucket": "TN"
+    },
+    {
+      "id": "dev_3359",
+      "question": "Are the Prince of Wales and Flaming beverage both non-alcoholic drinks?",
+      "rating": "ambiguous",
+      "reason": "The cocktail title may suffice for the negative yes/no answer under ordinary usage; the citation for the Flaming beverage instead describes tea. Alcohol content is not explicit.",
+      "source_sha256": "56efcc9b67a28757fad1ec2c65b2fe6678964bf03dbcd90b94c88bd09a94db98",
+      "system_pass": true,
+      "bucket": "ambiguous"
+    },
+    {
+      "id": "dev_6203",
+      "question": "The rapper whose debut album was titled \"Thug Misses\" has sold over how many records worldwide?",
+      "rating": "insufficient",
+      "reason": "US sales of an album cannot give total worldwide sales of its performer.",
+      "source_sha256": "a4555b517662c76b9a9fd504a3117f457c48a316a7b586878d900c4718c3d1d4",
+      "system_pass": false,
+      "bucket": "TN"
+    },
+    {
+      "id": "dev_5870",
+      "question": "The Dalmatian parliamentary election, 1861 was held in what crown land of the Austrian Empire?",
+      "rating": "insufficient",
+      "reason": "An election in Dalmatia is mentioned, but no passage states which Austrian crown land held it. The supported ledger claim says Croatia.",
+      "source_sha256": "24769ce23b30177f6f6f9d066d177faa3135f355479855aea1a10368576af848",
+      "system_pass": true,
+      "bucket": "FP"
+    },
+    {
+      "id": "dev_6214",
+      "question": "Extract starred what American actress who is known for her work on Saturday Night Live from 2005-2012?",
+      "rating": "insufficient",
+      "reason": "The SNL performer has a different tenure and the Extract passage does not identify the actress.",
+      "source_sha256": "acb4f35f16f27d500d9e1b032e61e2b2174c8c0ca25a426d99e8a392523170a5",
+      "system_pass": false,
+      "bucket": "TN"
+    },
+    {
+      "id": "dev_2172",
+      "question": "Which body of water flows through more states, Tamiami Canal or Genesee River?",
+      "rating": "insufficient",
+      "reason": "The river is linked to two states but the other waterway has no coverage, so the requested comparison cannot be verified.",
+      "source_sha256": "6400ef20d3e36acc600378c5611975f4c302982847f7c083b38997411c67f9fa",
+      "system_pass": false,
+      "bucket": "TN"
+    },
+    {
+      "id": "dev_4367",
+      "question": "VIVA Media AG changed it's name in 2004. What does their new acronym stand for?",
+      "rating": "insufficient",
+      "reason": "The new company suffix is present but its expansion is absent.",
+      "source_sha256": "a2c245387282e5ffdde3205ba1928158ad9e687709c2b2b0e33cf71b9360d812",
+      "system_pass": false,
+      "bucket": "TN"
+    },
+    {
+      "id": "dev_2008",
+      "question": "God Is Not Great is by a journalist which due to his actions made him what?",
+      "rating": "insufficient",
+      "reason": "Sales and writing fragments do not identify the journalist or what the referenced action made him.",
+      "source_sha256": "caa59fad27be33d8185391e6d1628d230a9b8c4bb018bc16061622a6d6080aae",
+      "system_pass": false,
+      "bucket": "TN"
+    },
+    {
+      "id": "dev_5211",
+      "question": "Who would you be more worried about playing a chess game against, Marcel Duchamp or Jiang Wen",
+      "rating": "ambiguous",
+      "reason": "Duchamp played a named exhibition match, suggesting an answer to this subjective question. The selected text does not establish relative chess strength.",
+      "source_sha256": "b5ca40d92c6d157c638b74b040752dec82d70f9c38ce0d271992598c59702907",
+      "system_pass": false,
+      "bucket": "ambiguous"
+    },
+    {
+      "id": "dev_6656",
+      "question": "Who wrote the lyrics to the 2016/2017 Australian production that stars Gretel Scarlett as Kathy Selden?",
+      "rating": "insufficient",
+      "reason": "The production and character are identified, but no passage names the lyricist.",
+      "source_sha256": "eaae606ab7b7924753336d3c8b84319231e2e185b2c9381450f04c749801f795",
+      "system_pass": true,
+      "bucket": "FP"
+    },
+    {
+      "id": "dev_6023",
+      "question": "Kingdom Hearts 358/2 Days was made by the company based in what part of Tokyo?",
+      "rating": "insufficient",
+      "reason": "Other developers are described; no link connects the game to its developer and the correct Tokyo district.",
+      "source_sha256": "466ce627e4b2f3a00085635a12c55459f1daac26463fabda6de37bf5eb9ef2e2",
+      "system_pass": false,
+      "bucket": "TN"
+    },
+    {
+      "id": "dev_4082",
+      "question": "The movie Chariots of Fire was based on the true story of which Scottish Christian athlete?",
+      "rating": "sufficient",
+      "reason": "The passage expressly links Liddell, a fellow Scot, his Olympic racing and religious convictions to portrayal in Chariots of Fire.",
+      "source_sha256": "41928751c9302d043901d361d54b02932664970a5d6f01178f4a56e250bea73f",
+      "system_pass": false,
+      "bucket": "FN"
+    },
+    {
+      "id": "dev_2901",
+      "question": "Which documentary was produced first, The Saimaa Gesture or Eclipse of Reason?",
+      "rating": "sufficient",
+      "reason": "Both film titles are linked to their years, 1981 and 1987, permitting the ordering.",
+      "source_sha256": "95172ae66f3185cae5faffa25350ad90ba846699c44ac25f17df334cb49f73df",
+      "system_pass": false,
+      "bucket": "FN"
+    },
+    {
+      "id": "dev_3406",
+      "question": "Who produced the 2015 film starring Jesse Eisenberg, Gabriel Byrne, Isabelle Huppert, David Strathairn, and Amy Ryan?",
+      "rating": "insufficient",
+      "reason": "The cast and director identify the film, but its producer is absent.",
+      "source_sha256": "187558931dce9e72818a0efa9fa8b4cad85e875626c3204581960fb7f75d079a",
+      "system_pass": false,
+      "bucket": "TN"
+    },
+    {
+      "id": "dev_4319",
+      "question": "The poem \"soleil et chair\" was influenced by this Roman poet and philosopher who has only one known work about the tenets and philosophy of Epicureanism?",
+      "rating": "ambiguous",
+      "reason": "A named poem by Lucretius concerns Epicurean doctrine; the Soleil et chair influence and sole-work claim are missing. It is an identification clue, not a verified link.",
+      "source_sha256": "003a987ab88f3968bb747a913dbae6a52e6decc82b109ce23bf0d3fff42a41be",
+      "system_pass": false,
+      "bucket": "ambiguous"
+    },
+    {
+      "id": "dev_5961",
+      "question": "Where is the University Joe Odom played football for located?",
+      "rating": "insufficient",
+      "reason": "The passage is about Sammy Joe Odom in Louisiana, not the intended Joe Odom/university in Indiana.",
+      "source_sha256": "666fc40e69c7ff637475a053228b223ea738f199ccb2df699e5123ae9f92860d",
+      "system_pass": false,
+      "bucket": "TN"
+    },
+    {
+      "id": "dev_5043",
+      "question": "The actress who portrayed C. C. Babcock on \"The Nanny\" played alongside which actor who portrayed Punk #1 in \"Interface\"?",
+      "rating": "insufficient",
+      "reason": "The actress and film appear, but no actor is linked to the Punk #1 role.",
+      "source_sha256": "ef6738968fbdf50c0a6faf97c628b5594a874293a8ba142dd58342afb3738dec",
+      "system_pass": false,
+      "bucket": "TN"
+    },
+    {
+      "id": "dev_1786",
+      "question": "Chandgi Ram won a gold medal in 1970 in a continental multi-sport event held at which city ?",
+      "rating": "insufficient",
+      "reason": "The athlete and Asian Games are linked. No supplied sentence names the host city.",
+      "source_sha256": "12b906912123e668ad1a9dd70eea08191963e7ff873a9b3143d27c0cc121a0fb",
+      "system_pass": true,
+      "bucket": "FP"
+    },
+    {
+      "id": "dev_2535",
+      "question": "What Swedish songwriter worked with Taylor Swift?",
+      "rating": "sufficient",
+      "reason": "Selected text identifies Shellback as a Swedish songwriter and expressly lists Taylor Swift among his songwriting/production collaborations.",
+      "source_sha256": "821e22320126493bb9899de05ad8b00886e63540204b34df7294add71e4da101",
+      "system_pass": true,
+      "bucket": "TP"
+    },
+    {
+      "id": "dev_4455",
+      "question": "What is the population of the county Rockingham County which Little Bay Bridge meet the river between it",
+      "rating": "insufficient",
+      "reason": "The population and geography refer to a different county.",
+      "source_sha256": "691e94149d2e7068242723ae39c8f96ead6e24c4b8c7752a2f5cd4655b0abb7e",
+      "system_pass": false,
+      "bucket": "TN"
+    },
+    {
+      "id": "dev_5767",
+      "question": "The Hong Kong Museum of Coastal Defence is located on an island with a population of what?",
+      "rating": "insufficient",
+      "reason": "The island population is explicit but no selected text links the museum to that island.",
+      "source_sha256": "893f6af8999633db231f41e0cc2733d339d5944927f855c3f13e3b47b3f9921a",
+      "system_pass": false,
+      "bucket": "TN"
+    },
+    {
+      "id": "dev_2705",
+      "question": "Elle Royal's video \"What Can I Say\" went viral after she was featured as “Female Artist of the Week” by a video blog founded in what year?",
+      "rating": "insufficient",
+      "reason": "WorldStarHipHop is identified, but the supplied foundation date belongs to a different blog.",
+      "source_sha256": "54af8e62073c29cdbe6d91050d9139af2e7d17835c3bca95315e4b7f4c39210a",
+      "system_pass": true,
+      "bucket": "FP"
+    },
+    {
+      "id": "dev_4254",
+      "question": "A Car-Tune Portrait was released on June 26, 1937, the cartoon gives an imaginative take on which second in a set of works by composer Franz Liszt?",
+      "rating": "inferable",
+      "reason": "The title prefix Hungarian Rhapsody No. is present. The question supplies second, which allows the numbered title to be inferred despite the extracted sentence ending early.",
+      "source_sha256": "e11a32adf36ebca6d26be4368bfda075647cd4472b3d812ff435202a45d5b476",
+      "system_pass": true,
+      "bucket": "TP"
+    },
+    {
+      "id": "dev_611",
+      "question": "Are Guildford Cathedral and St Paul's Cathedral both located in England?",
+      "rating": "insufficient",
+      "reason": "Only one cathedral is located; the other is absent.",
+      "source_sha256": "2e3bbb7820e94ed8aff896d8d11d9c4ccf8d45ae7465bd97d27b9898d76bf4be",
+      "system_pass": false,
+      "bucket": "TN"
+    },
+    {
+      "id": "dev_5991",
+      "question": "The 2006 NCAA Wrestling Championships crowned Jake Rosholt and another athlete known for powerful punches from what hand?",
+      "rating": "insufficient",
+      "reason": "Neither the other champion nor the hand he used for punches is established.",
+      "source_sha256": "b6b616fe3555c5116c8d1910d3c4ecca4d9cb44d6244397ae4f0b6aeae6b9a9b",
+      "system_pass": false,
+      "bucket": "TN"
+    }
+  ]
+}
