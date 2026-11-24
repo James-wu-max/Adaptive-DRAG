@@ -1,0 +1,2066 @@
+{
+  "scope": "Actual full input-token request keys for B4 vs each response ablation; compare only turns present in both trajectories. Differing hashes alone do not establish factual correctness.",
+  "arms": {
+    "A3": {
+      "counts": {
+        "Proponent_overlap": 94,
+        "Proponent_same": 94,
+        "Proponent_first_same": 32,
+        "Challenger_overlap": 94,
+        "Challenger_same": 94,
+        "Challenger_first_same": 32,
+        "Moderator_overlap": 94,
+        "Moderator_same": 94,
+        "Moderator_first_same": 32
+      },
+      "rows": [
+        {
+          "id": "dev_3850",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_1488",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5965",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_4737",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_2488",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 2,
+              "identical_prompts": 2,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 2,
+              "identical_prompts": 2,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 2,
+              "identical_prompts": 2,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_1640",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_7268",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5927",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_3359",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_6203",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5870",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_6214",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_2172",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_4367",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_2008",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5211",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_6656",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_6023",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_4082",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 2,
+              "identical_prompts": 2,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 2,
+              "identical_prompts": 2,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 2,
+              "identical_prompts": 2,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_2901",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_3406",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_4319",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5961",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5043",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_1786",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_2535",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_4455",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5767",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_2705",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_4254",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_611",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5991",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            }
+          },
+          "em_delta": 0.0
+        }
+      ]
+    },
+    "A4": {
+      "counts": {
+        "Proponent_overlap": 87,
+        "Proponent_same": 32,
+        "Proponent_first_same": 32,
+        "Challenger_overlap": 87,
+        "Challenger_same": 0,
+        "Challenger_first_same": 0,
+        "Moderator_overlap": 87,
+        "Moderator_same": 0,
+        "Moderator_first_same": 0
+      },
+      "rows": [
+        {
+          "id": "dev_3850",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 2,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_1488",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5965",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_4737",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 2,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_2488",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 2,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": -1.0
+        },
+        {
+          "id": "dev_1640",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 2,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_7268",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5927",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 2,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_3359",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_6203",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5870",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_6214",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_2172",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_4367",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_2008",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5211",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_6656",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_6023",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_4082",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 2,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_2901",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 1.0
+        },
+        {
+          "id": "dev_3406",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_4319",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5961",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5043",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_1786",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 2,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_2535",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 2,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_4455",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5767",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 2,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_2705",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_4254",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 1.0
+        },
+        {
+          "id": "dev_611",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5991",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 1,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        }
+      ]
+    },
+    "A5": {
+      "counts": {
+        "Proponent_overlap": 93,
+        "Proponent_same": 93,
+        "Proponent_first_same": 32,
+        "Challenger_overlap": 93,
+        "Challenger_same": 93,
+        "Challenger_first_same": 32,
+        "Moderator_overlap": 93,
+        "Moderator_same": 0,
+        "Moderator_first_same": 0
+      },
+      "rows": [
+        {
+          "id": "dev_3850",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_1488",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5965",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_4737",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_2488",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 2,
+              "identical_prompts": 2,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 2,
+              "identical_prompts": 2,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_1640",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 1.0
+        },
+        {
+          "id": "dev_7268",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5927",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_3359",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_6203",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5870",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_6214",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_2172",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_4367",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_2008",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5211",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_6656",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_6023",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_4082",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 2,
+              "identical_prompts": 2,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 2,
+              "identical_prompts": 2,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_2901",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 1.0
+        },
+        {
+          "id": "dev_3406",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_4319",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5961",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5043",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_1786",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 2,
+              "identical_prompts": 2,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 2,
+              "identical_prompts": 2,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 2,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_2535",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_4455",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5767",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_2705",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_4254",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_611",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        },
+        {
+          "id": "dev_5991",
+          "phases": {
+            "Proponent": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Challenger": {
+              "shared_rounds": 3,
+              "identical_prompts": 3,
+              "identical_first": true
+            },
+            "Moderator": {
+              "shared_rounds": 3,
+              "identical_prompts": 0,
+              "identical_first": false
+            }
+          },
+          "em_delta": 0.0
+        }
+      ]
+    }
+  }
+}
