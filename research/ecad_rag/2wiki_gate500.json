@@ -1,0 +1,52 @@
+{
+  "dataset": "2wiki",
+  "n": 32,
+  "population": "main methods B1-B4; ablations remain development experiments",
+  "rule": "Keep B1. A quality candidate must improve EM or F1 over B1 and be non-dominated on the pair of QA metrics. For identical QA prefer lower logical tokens, with simpler stage as a tie breaker. Also permit B1-equivalent QA with fewer tokens. Selection on point estimates is screening, not proof of superiority or non-inferiority.",
+  "timing": "Rule fixed after HotpotQA development results and before examining any expansion results or other datasets' 32-question outcomes.",
+  "development_inputs": {
+    "research/ecad_rag/2wiki_comparison32.json": "3df52d9c18d9635ea464341a9fd1543d9707011fbfe8354f928a560d3991e05d"
+  },
+  "mechanism_checks": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true
+  },
+  "scores": {
+    "B1": {
+      "em": 0.4375,
+      "f1": 0.5036458333333333,
+      "total_tokens": 12901.59375,
+      "llm_calls": 13.6875
+    },
+    "B2": {
+      "em": 0.5,
+      "f1": 0.5523097826086957,
+      "total_tokens": 11687.59375,
+      "llm_calls": 17
+    },
+    "B3": {
+      "em": 0.5,
+      "f1": 0.5478571682296107,
+      "total_tokens": 13911.375,
+      "llm_calls": 22.21875
+    },
+    "B4": {
+      "em": 0.1875,
+      "f1": 0.2593091804029304,
+      "total_tokens": 13976.40625,
+      "llm_calls": 21.9375
+    }
+  },
+  "selected": [
+    "B1",
+    "B2"
+  ],
+  "reason": {
+    "B1": "mandatory paper baseline",
+    "B2": "quality frontier, improves at least one QA metric over B1",
+    "B3": "no qualifying QA improvement or equal-quality token saving; quality dominated by B2",
+    "B4": "no qualifying QA improvement or equal-quality token saving; quality dominated by B1, B2, B3"
+  }
+}
