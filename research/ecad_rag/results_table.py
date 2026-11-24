@@ -23,10 +23,17 @@ def render():
         for arm in ("B0","B1","B2","B3","B4","A3","A4","A5","A1","A2","A6","A7"):
             key=arm.lower()+("_smoke4" if size==4 else "_dev32")
             x=get(key)
-            if not x:continue
-            r=x.get("result") or x["run"];a=r["averages"]
+            display=arm
+            if not x and arm=="B1" and size==4 and get("b1_dev32"):
+                prefix=get("b1_dev32")["result"]["rows"][:4]
+                keys=("em","f1","llm_calls","total_tokens","answer_rounds")
+                r={"n":4,"averages":{k:sum(v[k] for v in prefix)/4 for k in keys}}
+                display="B1（前四题）"
+            elif x:r=x.get("result") or x["run"]
+            else:continue
+            a=r["averages"]
             ref="B4" if arm.startswith("A") else {"B0":"—","B1":"论文基线","B2":"B1","B3":"B2","B4":"B3"}[arm]
-            lines.append(f'| {arm} | {r["n"]} | {pct(a["em"])} | {pct(a["f1"])} | {a["llm_calls"]:.2f} | {tokens(a["total_tokens"]):,} | {a["answer_rounds"]:.2f} | {ref} |')
+            lines.append(f'| {display} | {r["n"]} | {pct(a["em"])} | {pct(a["f1"])} | {a["llm_calls"]:.2f} | {tokens(a["total_tokens"]):,} | {a["answer_rounds"]:.2f} | {ref} |')
     lines+=["","B0、B1 使用同一论文实现。B2–B4 逐项加入选句与缺口、检索证据状态、回答控制器。B4 与回答访问消融使用已核验的检索回放；逻辑 token 含复用请求，回放墙钟不代表独立部署速度。"]
     for ds in ("2wiki","NQ","MuSiQue"):
         for n in (4,32):
