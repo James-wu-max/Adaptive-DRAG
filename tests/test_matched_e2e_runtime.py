@@ -61,3 +61,16 @@ def test_mixed_topk_batch_preserves_top3_cache_keys_and_slices_each_result(tmp_p
         with pytest.raises(ValueError):retriever.search('same',0)
     finally:retriever.close()
     assert retriever.physical_queries==2
+
+
+def test_frozen_retrieval_requires_exact_query_and_runtime(tmp_path):
+    import hashlib
+    import pytest
+    from scripts.matched_e2e_runtime import FrozenRetriever, RequestCache
+    cache=RequestCache(tmp_path/"seed.sqlite")
+    key=hashlib.sha256(b"contractretrieval_top3:Alice").hexdigest()
+    cache.put(key,[{"corpus_index":17}])
+    frozen=FrozenRetriever(cache,"contract")
+    assert frozen.search("Alice")==([{"corpus_index":17}],True,key)
+    with pytest.raises(ValueError):frozen.search("Bob")
+    with pytest.raises(ValueError):FrozenRetriever(cache,"other").search("Alice")

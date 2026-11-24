@@ -11,7 +11,10 @@ case "$stage" in
   *) echo "Unknown ECAD stage" >&2; exit 2 ;;
 esac
 cache_args=()
-if [[ $# -ge 3 ]]; then cache_args=(--seed-cache-from "$3"); fi
+if [[ $# -ge 3 ]]; then
+  cache_args=(--seed-cache-from "$3")
+  case "$stage" in B4|A3|A4|A5) cache_args+=(--frozen-retrieval) ;; esac
+fi
 dir=research/ecad_rag
 py="$HOME/anaconda3/envs/drag/bin/python"
 export CUDA_VISIBLE_DEVICES=0 OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8

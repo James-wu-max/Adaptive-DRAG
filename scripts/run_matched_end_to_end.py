@@ -35,7 +35,7 @@ from run_cached_response_ablation import answer_scores
 from pcrr_core import anchored_title_rrf,select_minimal_proof_set,validate_anchored_query
 from run_pcrr_retrieval_probe import plan_premises
 from run_pcrr_evidence_probe import budget_context,next_query
-from matched_e2e_runtime import AsyncGeneration,BatchedRetriever,CorpusReader,RequestCache,fingerprint
+from matched_e2e_runtime import AsyncGeneration,BatchedRetriever,CorpusReader,FrozenRetriever,RequestCache,fingerprint
 
 VARIANTS=["Original_DRAG","DRAG_ParserFix","Adaptive_DRAG","Notes_Fixed1","Notes_Fixed3",
           "Notes_Agreement","Notes_Controller_NoVerifier","Notes_Controller_Verifier","Notes_Gated",
@@ -67,12 +67,18 @@ class Runtime:
         self.cache=RequestCache(args.output_dir/"requests.sqlite")
         print(json.dumps({"stage":"loading_native_async_model"}),flush=True)
         self.generation=AsyncGeneration(args.model,self.cache,contract)
-        print(json.dumps({"stage":"loading_full_index_and_encoder"}),flush=True)
-        self.reader=CorpusReader(args.corpus,args.offsets)
-        self.retrieval=BatchedRetriever(args.encoder,args.index,self.reader,self.cache,contract)
+        self.reader = None
+        if args.frozen_retrieval:
+            self.retrieval = FrozenRetriever(self.cache,contract)
+        else:
+            print(json.dumps({"stage":"loading_full_index_and_encoder"}),flush=True)
+            self.reader=CorpusReader(args.corpus,args.offsets)
+            self.retrieval=BatchedRetriever(args.encoder,args.index,self.reader,self.cache,contract)
 
     def close(self):
-        self.retrieval.close();self.reader.close();self.generation.close()
+        self.retrieval.close()
+        if self.reader is not None:self.reader.close()
+        self.generation.close()
 
 
 def make_pipeline(cls,row,runtime,mode="fixed",rounds=3,disable_verifier=False):
@@ -290,6 +296,7 @@ def main():
     parser.add_argument("--per-dataset",type=int,default=500)
     parser.add_argument("--variants",nargs="+",choices=VARIANTS+["ECAD_B2","ECAD_B3"]+sorted(RESPONSE_ARMS),default=VARIANTS)
     parser.add_argument("--seed-cache-from",type=Path)
+    parser.add_argument("--frozen-retrieval",action="store_true")
     parser.add_argument("--workers",type=int,default=128)
     parser.add_argument("--output-dir",type=Path,required=True)
     parser.add_argument("--model",type=Path,default=ROOT/"models/Llama-3.1-8B-Instruct")
@@ -298,6 +305,7 @@ def main():
     parser.add_argument("--index",type=Path,default=ROOT/"wiki_corpus/e5_flat_inner.index")
     parser.add_argument("--offsets",type=Path,default=ROOT/"tmp/matched_e2e/wiki18_offsets.npy")
     args=parser.parse_args();args.output_dir.mkdir(parents=True,exist_ok=True)
+    if args.frozen_retrieval and not args.seed_cache_from:parser.error("frozen retrieval requires a matching seed cache")
     all_rows=[json.loads(line) for line in args.samples.read_text(encoding="utf-8").splitlines() if line.strip()]
     rows,datasets=select_rows(all_rows,args.per_dataset)
     spec=importlib.util.spec_from_file_location("model._matched_original",ROOT/"research/20261016/matched_e2e/original_drag.py")
@@ -318,6 +326,7 @@ def main():
     comparison={"runtime":contract,"cache_contract_sha256":digest,
         "source_sha256":{name:hashlib.sha256((ROOT/name).read_bytes()).hexdigest() for name in source_names},
         "variants":args.variants,"ordered_ids":{d:[r["id"] for r in rows if r["dataset"]==d] for d in datasets}}
+    if args.frozen_retrieval:comparison["frozen_retrieval"]=True
     if args.seed_cache_from:
         seed=args.seed_cache_from.resolve()
         seed_contract=json.loads((seed.parent/"comparison_contract.json").read_text())

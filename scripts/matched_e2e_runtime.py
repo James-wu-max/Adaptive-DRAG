@@ -140,6 +140,25 @@ class AsyncGeneration:
         self.thread.join(timeout=10)
 
 
+class FrozenRetriever:
+    """Serve exact B3 retrieval requests from a verified cache without allocating a second flat index."""
+    physical_queries = 0
+
+    def __init__(self, cache, contract):
+        self.cache = cache
+        self.contract = contract
+
+    def search(self, query, topk=3):
+        key = hashlib.sha256((self.contract+f"retrieval_top{topk}:"+query).encode()).hexdigest()
+        hits = self.cache.get(key)
+        if hits is None:
+            raise ValueError("Missing matching frozen retrieval for query: "+query)
+        return [dict(h) for h in hits], True, key
+
+    def close(self):
+        pass
+
+
 class BatchedRetriever:
     def __init__(self,model_path,index_path,reader,cache,contract):
         import faiss
