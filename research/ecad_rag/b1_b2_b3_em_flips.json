@@ -1,0 +1,164 @@
+{
+  "b1_b2": {
+    "gains": 3,
+    "losses": 3,
+    "changes": [
+      {
+        "id": "dev_3359",
+        "question": "Are the Prince of Wales and Flaming beverage both non-alcoholic drinks?",
+        "answers": [
+          "no"
+        ],
+        "em_delta": 1.0,
+        "before": "No for the Prince of Wales, but it depends for the Flaming beverage",
+        "after": "No",
+        "B1_EM": 0.0,
+        "B3_stop": "converged_and_supported"
+      },
+      {
+        "id": "dev_2172",
+        "question": "Which body of water flows through more states, Tamiami Canal or Genesee River?",
+        "answers": [
+          "Genesee River"
+        ],
+        "em_delta": -1.0,
+        "before": "Genesee River",
+        "after": "We cannot determine which body of water flows through more states",
+        "B1_EM": 1.0,
+        "B3_stop": "maximum_rounds"
+      },
+      {
+        "id": "dev_6023",
+        "question": "Kingdom Hearts 358/2 Days was made by the company based in what part of Tokyo?",
+        "answers": [
+          "Shinjuku"
+        ],
+        "em_delta": -1.0,
+        "before": "Shinjuku",
+        "after": "Setagaya",
+        "B1_EM": 1.0,
+        "B3_stop": "maximum_rounds"
+      },
+      {
+        "id": "dev_4319",
+        "question": "The poem \"soleil et chair\" was influenced by this Roman poet and philosopher who has only one known work about the tenets and philosophy of Epicureanism?",
+        "answers": [
+          "Lucretius"
+        ],
+        "em_delta": -1.0,
+        "before": "Lucretius",
+        "after": "Epicurus",
+        "B1_EM": 1.0,
+        "B3_stop": "maximum_rounds"
+      },
+      {
+        "id": "dev_1786",
+        "question": "Chandgi Ram won a gold medal in 1970 in a continental multi-sport event held at which city ?",
+        "answers": [
+          "Bangkok"
+        ],
+        "em_delta": 1.0,
+        "before": "Bangkok, Thailand",
+        "after": "Bangkok",
+        "B1_EM": 0.0,
+        "B3_stop": "converged_and_supported"
+      },
+      {
+        "id": "dev_2535",
+        "question": "What Swedish songwriter worked with Taylor Swift?",
+        "answers": [
+          "Shellback"
+        ],
+        "em_delta": 1.0,
+        "before": "Max Martin",
+        "after": "Shellback",
+        "B1_EM": 0.0,
+        "B3_stop": "converged_and_supported"
+      }
+    ]
+  },
+  "b2_b3": {
+    "gains": 2,
+    "losses": 0,
+    "changes": [
+      {
+        "id": "dev_2172",
+        "question": "Which body of water flows through more states, Tamiami Canal or Genesee River?",
+        "answers": [
+          "Genesee River"
+        ],
+        "em_delta": 1.0,
+        "before": "We cannot determine which body of water flows through more states",
+        "after": "Genesee River",
+        "B1_EM": 1.0,
+        "B3_stop": "maximum_rounds"
+      },
+      {
+        "id": "dev_6023",
+        "question": "Kingdom Hearts 358/2 Days was made by the company based in what part of Tokyo?",
+        "answers": [
+          "Shinjuku"
+        ],
+        "em_delta": 1.0,
+        "before": "Setagaya",
+        "after": "Shinjuku",
+        "B1_EM": 1.0,
+        "B3_stop": "maximum_rounds"
+      }
+    ]
+  },
+  "b1_b3": {
+    "gains": 3,
+    "losses": 1,
+    "changes": [
+      {
+        "id": "dev_3359",
+        "question": "Are the Prince of Wales and Flaming beverage both non-alcoholic drinks?",
+        "answers": [
+          "no"
+        ],
+        "em_delta": 1.0,
+        "before": "No for the Prince of Wales, but it depends for the Flaming beverage",
+        "after": "No",
+        "B1_EM": 0.0,
+        "B3_stop": "converged_and_supported"
+      },
+      {
+        "id": "dev_4319",
+        "question": "The poem \"soleil et chair\" was influenced by this Roman poet and philosopher who has only one known work about the tenets and philosophy of Epicureanism?",
+        "answers": [
+          "Lucretius"
+        ],
+        "em_delta": -1.0,
+        "before": "Lucretius",
+        "after": "Epicurus",
+        "B1_EM": 1.0,
+        "B3_stop": "maximum_rounds"
+      },
+      {
+        "id": "dev_1786",
+        "question": "Chandgi Ram won a gold medal in 1970 in a continental multi-sport event held at which city ?",
+        "answers": [
+          "Bangkok"
+        ],
+        "em_delta": 1.0,
+        "before": "Bangkok, Thailand",
+        "after": "Bangkok",
+        "B1_EM": 0.0,
+        "B3_stop": "converged_and_supported"
+      },
+      {
+        "id": "dev_2535",
+        "question": "What Swedish songwriter worked with Taylor Swift?",
+        "answers": [
+          "Shellback"
+        ],
+        "em_delta": 1.0,
+        "before": "Max Martin",
+        "after": "Shellback",
+        "B1_EM": 0.0,
+        "B3_stop": "converged_and_supported"
+      }
+    ]
+  }
+}
