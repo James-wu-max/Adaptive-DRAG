@@ -153,6 +153,10 @@ def block(ds,number,arms,resume_cache=None):
     runtime={k:v for k,v in contract["runtime"].items() if k!="samples"}
     controls={"runtime":runtime,"sources":contract["source_sha256"],"workers":protocol["workers"],"threads":contract["execution_environment"]}
     controls_hash=hashlib.sha256(json.dumps(controls,sort_keys=True).encode()).hexdigest()
+    for i in range(1,number):
+        prior=get(f"{ds}_500_block{i:02d}")
+        if not prior or prior["common_runtime_sha256"]!=controls_hash or prior["selection_sha256"]!=file_hash(gate_path):
+            raise ValueError("Expansion blocks do not share the same committed arm selection and inference controls")
     record(key,{"selection_commit":selection_commit,"selection_sha256":file_hash(gate_path),"common_runtime_sha256":controls_hash,"dataset":ds,"block":number,"n":100,"run":folder.name,"inference_revision":protocol["inference_revision"],
                 "methods":methods,"paired_to_B1":comparisons(ds,{a:r["rows"] for a,r in methods.items()}),
                 "scope":"One predetermined 100-question block from the 500 study. Logical tokens include shared requests."})
