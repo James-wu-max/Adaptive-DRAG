@@ -83,6 +83,12 @@ def block(ds,number,arms,resume_cache=None):
     protocol,all_rows,labels=load_protocol(ds)
     selected=get(ds+"_gate500")
     if selected is None:raise ValueError("A committed 32-question performance selection is required")
+    gate_path=HERE/(ds+"_gate500.json")
+    committed=subprocess.check_output(["git","show","HEAD:"+str(gate_path)])
+    if committed!=gate_path.read_bytes():raise ValueError("Development selection differs from its committed result")
+    for file,digest in selected["development_inputs"].items():
+        if file_hash(Path(file))!=digest:raise ValueError("Development data behind selection changed: "+file)
+    selection_commit=subprocess.check_output(["git","log","-1","--format=%H","--",str(gate_path)],text=True).strip()
     if arms is None:arms=selected["selected"]
     if list(arms)!=selected["selected"]:raise ValueError("Requested arms differ from the scored performance gate")
     if "B1" not in arms or len(set(arms))!=len(arms):raise ValueError("Unique arms including the paper reference B1 are required")
@@ -117,7 +123,7 @@ def block(ds,number,arms,resume_cache=None):
     runtime={k:v for k,v in contract["runtime"].items() if k!="samples"}
     controls={"runtime":runtime,"sources":contract["source_sha256"],"workers":protocol["workers"],"threads":contract["execution_environment"]}
     controls_hash=hashlib.sha256(json.dumps(controls,sort_keys=True).encode()).hexdigest()
-    record(key,{"common_runtime_sha256":controls_hash,"dataset":ds,"block":number,"n":100,"run":folder.name,"inference_revision":protocol["inference_revision"],
+    record(key,{"selection_commit":selection_commit,"selection_sha256":file_hash(gate_path),"common_runtime_sha256":controls_hash,"dataset":ds,"block":number,"n":100,"run":folder.name,"inference_revision":protocol["inference_revision"],
                 "methods":methods,"paired_to_B1":comparisons(ds,{a:r["rows"] for a,r in methods.items()}),
                 "scope":"One predetermined 100-question block from the 500 study. Logical tokens include shared requests."})
 
@@ -125,7 +131,7 @@ def pool(ds):
     check_branch();protocol,samples,labels=load_protocol(ds)
     batches=[get(f"{ds}_500_block{i:02d}") for i in range(1,6)]
     if any(b is None for b in batches):raise ValueError("All five committed blocks are required")
-    assert len({b["common_runtime_sha256"] for b in batches})==1
+    assert len({(b["common_runtime_sha256"],b["selection_sha256"]) for b in batches})==1
     arms=batches[0]["methods"].keys()
     assert all(b["methods"].keys()==arms and b["inference_revision"]==protocol["inference_revision"] for b in batches)
     rows={m:[r for b in batches for r in b["methods"][m]["rows"]] for m in arms}
