@@ -1,0 +1,302 @@
+{
+  "result": {
+    "run": "ecad_B3_hotpot_dev4_20261124_065032Z",
+    "commit": "92dd52d13dc60309163dec37467104c61554168a",
+    "variant": "ECAD_B3",
+    "n": 4,
+    "averages": {
+      "em": 0.25,
+      "f1": 0.25,
+      "llm_calls": 21.5,
+      "retriever_calls": 1.25,
+      "prompt_tokens": 13005.75,
+      "completion_tokens": 2206.5,
+      "total_tokens": 15212.25,
+      "parsed_selectors": 1.25,
+      "parsed_judges": 1.25,
+      "selected_unique_sentences": 3.25,
+      "selected_unique_documents": 2,
+      "selector_fallbacks": 0,
+      "response_context_support_recall": 0.0,
+      "evidence_processing_tokens": 1627.5,
+      "retrieval_pass": 0.25,
+      "valid_ledgers": 2.5,
+      "valid_verdicts": 2.5,
+      "pool_changes": 0.25,
+      "blocked_actions": 0,
+      "insufficient_keep_overrides": 0.25,
+      "pass_missing_literal_chain": 0.25,
+      "first_title_precision_at_3": 0.25,
+      "first_title_recall_at_3": 0.375,
+      "final_verbatim_support_recall": 0.0,
+      "query_rounds": 2.5,
+      "answer_rounds": 3,
+      "repeated_searches": 0,
+      "final_queries": 1.25,
+      "question_seconds": 129.20420224871486
+    },
+    "p95_question_seconds": 177.82734178379178,
+    "rows": [
+      {
+        "id": "dev_3850",
+        "prediction": "Larry Kramer",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 23,
+        "retriever_calls": 1,
+        "prompt_tokens": 13853,
+        "completion_tokens": 2915,
+        "total_tokens": 16768,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 2,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1217,
+        "retrieval_pass": 0,
+        "valid_ledgers": 3,
+        "valid_verdicts": 3,
+        "pool_changes": 0,
+        "blocked_actions": 0,
+        "insufficient_keep_overrides": 0,
+        "pass_missing_literal_chain": 0,
+        "stop_reason": "maximum_rounds",
+        "first_title_precision_at_3": 0.0,
+        "first_title_recall_at_3": 0.0,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 3,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 177.82734178379178,
+        "record_sha256": "c965f7a3e6e26f177501cab4b9b934f5e3829ef4f5513af0e944698e5c7eeabd"
+      },
+      {
+        "id": "dev_1488",
+        "prediction": "Created the album \"Lodger\", but there is no evidence of involvement in a project called \"The Lodge\"",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 15,
+        "retriever_calls": 1,
+        "prompt_tokens": 7744,
+        "completion_tokens": 1220,
+        "total_tokens": 8964,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 5,
+        "selected_unique_documents": 2,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1283,
+        "retrieval_pass": 1,
+        "valid_ledgers": 1,
+        "valid_verdicts": 1,
+        "pool_changes": 0,
+        "blocked_actions": 0,
+        "insufficient_keep_overrides": 0,
+        "pass_missing_literal_chain": 1,
+        "stop_reason": "converged_and_supported",
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 106.57427691109478,
+        "record_sha256": "535d07706be72e38dbba4677193dfe79c9172af720cd3c63d2f5d19442e12450"
+      },
+      {
+        "id": "dev_5965",
+        "prediction": "10 miles",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 25,
+        "retriever_calls": 2,
+        "prompt_tokens": 15182,
+        "completion_tokens": 2463,
+        "total_tokens": 17645,
+        "parsed_selectors": 2,
+        "parsed_judges": 2,
+        "selected_unique_sentences": 4,
+        "selected_unique_documents": 3,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 2518,
+        "retrieval_pass": 0,
+        "valid_ledgers": 3,
+        "valid_verdicts": 3,
+        "pool_changes": 1,
+        "blocked_actions": 0,
+        "insufficient_keep_overrides": 1,
+        "pass_missing_literal_chain": 0,
+        "stop_reason": "maximum_rounds",
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 3,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 2,
+        "question_seconds": 149.56183668226004,
+        "record_sha256": "0d40e7e13ca7cff911d508500de0488eafcda6e41e708d4f1fd1acf74f43d8cb"
+      },
+      {
+        "id": "dev_4737",
+        "prediction": "1974",
+        "em": 1.0,
+        "f1": 1.0,
+        "llm_calls": 23,
+        "retriever_calls": 1,
+        "prompt_tokens": 15244,
+        "completion_tokens": 2228,
+        "total_tokens": 17472,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 1,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1492,
+        "retrieval_pass": 0,
+        "valid_ledgers": 3,
+        "valid_verdicts": 3,
+        "pool_changes": 0,
+        "blocked_actions": 0,
+        "insufficient_keep_overrides": 0,
+        "pass_missing_literal_chain": 0,
+        "stop_reason": "maximum_rounds",
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 3,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 82.85335361771286,
+        "record_sha256": "3b712fe680738cc59f0bd098b47deb64c297d0369cc7915d3fe44aaaa46ced00"
+      }
+    ]
+  },
+  "paired": {
+    "baseline": "ecad_B2_hotpot_dev32_20261124_054613Z",
+    "n": 4,
+    "mean_delta": {
+      "em_delta": 0.0,
+      "f1_delta": 0.0,
+      "token_delta": -558.25
+    },
+    "changes": [
+      {
+        "id": "dev_3850",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -947,
+        "baseline_answer": "Larry Kramer",
+        "candidate_answer": "Larry Kramer"
+      },
+      {
+        "id": "dev_1488",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -7700,
+        "baseline_answer": "David Bowie has no involvement in the 2019 film \"The Lodge\" or any other film with the title \"The Lodge\"",
+        "candidate_answer": "Created the album \"Lodger\", but there is no evidence of involvement in a project called \"The Lodge\""
+      },
+      {
+        "id": "dev_5965",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -1129,
+        "baseline_answer": "10 miles",
+        "candidate_answer": "10 miles"
+      },
+      {
+        "id": "dev_4737",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": 7543,
+        "baseline_answer": "1974",
+        "candidate_answer": "1974"
+      }
+    ]
+  },
+  "evidence_losses": {
+    "run": "ecad_B3_hotpot_dev4_20261124_065032Z",
+    "method": "ECAD_B3",
+    "n": 4,
+    "fact_counts": {
+      "absent_from_retrieved_passages": 9
+    },
+    "numbered_available": 0,
+    "first_eight_available": 0,
+    "questions": [
+      {
+        "id": "dev_3850",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 2,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_1488",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_5965",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_4737",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      }
+    ],
+    "scope": "Exact normalized same-title span. A fact split between numbered sentences is not a single-sentence match. First eight is the production parse-error fallback replayed offline; it is not a new model selection."
+  }
+}
