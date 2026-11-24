@@ -144,9 +144,11 @@ def audit(run, dataset, variant=None, dataset_name="HotpotQA", questions=None):
                        question_seconds=r["task_wall_seconds_in_shared_runtime"],
                        record_sha256=hashlib.sha256(path.read_bytes()).hexdigest())
             rows.append(row)
-    averages = {k: statistics.mean(r[k] for r in rows) for k,v in rows[0].items() if isinstance(v, (int, float))}
+    numeric = {k for row in rows for k,v in row.items() if isinstance(v,(int,float))}
+    values = {k:[row[k] for row in rows if isinstance(row.get(k),(int,float))] for k in sorted(numeric)}
+    averages = {k:statistics.mean(v) for k,v in values.items()}
     return {"run": run.name, "commit": manifest["git"]["head"],
-            "variant": variant, "n": len(rows), "averages": averages,
+            "variant": variant, "n": len(rows), "averages": averages,"metric_n":{k:len(v) for k,v in values.items()},
             "p95_question_seconds": sorted(r["question_seconds"] for r in rows)[math.ceil(.95*len(rows))-1],
             "rows": rows}
 

@@ -24,10 +24,9 @@
       "historical_ids_in_exclusion_set": 1300,
       "historical_questions_in_exclusion_set": 1300,
       "sample_sha256": "b4d78c27360763c2363bb88ab863b8f53f15f2289af143611871620361e88f68",
-      "offline_sha256": "6ad0316ec57a55463757033937cdf64cb65e6b0b4acd088b580659450860ff6a",
+      "offline_sha256": "eaea9573da7eb6b3573bb3a210d2a8c5286118776c660ad9b7221407babe4f20",
       "annotation_status": {
-        "available": 479,
-        "nonunique_context_title": 21
+        "available": 500
       }
     },
     "NQ": {

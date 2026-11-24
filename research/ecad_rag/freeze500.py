@@ -26,12 +26,14 @@ def facts(meta):
     ctx=meta.get("context",{});sf=meta.get("supporting_facts",{})
     if not sf:return [],"no_sentence_annotations"
     texts=ctx.get("sentences",ctx.get("content",[]))
-    docs=dict(zip(ctx["title"],texts,strict=True))
-    if len(docs)!=len(texts):return [],"nonunique_context_title"
+    docs=collections.defaultdict(list)
+    for t,body in zip(ctx["title"],texts,strict=True):docs[t].append(body)
     result=[]
     for t,i in zip(sf["title"],sf["sent_id"],strict=True):
-        if t not in docs or not 0<=i<len(docs[t]):return [],"unresolved_reference_pointer"
-        result.append({"title":t,"sentence_id":i,"text":docs[t][i]})
+        candidates={body[i] for body in docs[t] if 0<=i<len(body)}
+        if not candidates:return [],"unresolved_reference_pointer"
+        if len(candidates)>1:return [],"nonunique_support_text"
+        result.append({"title":t,"sentence_id":i,"text":candidates.pop()})
     return result,"available" if result else "no_sentence_annotations"
 
 def main():
