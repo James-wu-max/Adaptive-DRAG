@@ -1,0 +1,382 @@
+{
+  "run": "ecad_B3_hotpot_dev32_20261124_070132Z",
+  "scope": "AI review of all eight PASS decisions after seeing questions, predictions and reference answers; no independent human confirmation. Only active selected passages and question text count as support. No estimate of false negatives or the population false-positive rate.",
+  "counts": {
+    "sufficient": 1,
+    "inferable": 1,
+    "ambiguous": 1,
+    "insufficient": 5
+  },
+  "cases": [
+    {
+      "id": "dev_1488",
+      "question": "What has David Bowie done in The Lodge?",
+      "em": 0.0,
+      "pred": "Created the album \"Lodger\", but there is no evidence of involvement in a project called \"The Lodge\"",
+      "record_sha256": "97d8d9e6d70dd35e2ea46b73817e22269e3882fc76ec9171fa9431072d112e0d",
+      "rating": "insufficient",
+      "reason": "Sources identify the Lodger album, not The Lodge mastering studio or a mastering relationship.",
+      "selected_evidence": [
+        {
+          "id": "9256281:S0",
+          "title": "Lodger (album)",
+          "sentence": "Lodger (album) Lodger is the 13th studio album by English singer-songwriter David Bowie."
+        },
+        {
+          "id": "9256281:S4",
+          "title": "Lodger (album)",
+          "sentence": "The album was not, by Bowie's standards, a major commercial success."
+        },
+        {
+          "id": "11797172:S0",
+          "title": "David Bowie",
+          "sentence": "a concept album that portrays the Lodger as a homeless wanderer, shunned and victimized by life's pressures and technology.\"\" As described by biographer Christopher Sandford, \"\"The record dashed such high hopes with dubious choices, and production that spelt the end—for fifteen years—of Bowie's partnership with Eno.\"\" \"\"Lodger\"\" reached No."
+        },
+        {
+          "id": "11797172:S1",
+          "title": "David Bowie",
+          "sentence": "4 in the UK and No."
+        },
+        {
+          "id": "11797172:S2",
+          "title": "David Bowie",
+          "sentence": "20 in the US, and yielded the UK hit singles \"\"Boys Keep Swinging\"\" and \"\"DJ\"\"."
+        }
+      ],
+      "ledger_claims": {
+        "C1": {
+          "claim": "David Bowie released an album called Lodger",
+          "status": "SUPPORTED",
+          "for": [
+            "9256281:S0"
+          ],
+          "against": [],
+          "why": "Lodger (album)",
+          "fills": [
+            "G1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dev_3359",
+      "question": "Are the Prince of Wales and Flaming beverage both non-alcoholic drinks?",
+      "em": 1.0,
+      "pred": "No",
+      "record_sha256": "56efcc9b67a28757fad1ec2c65b2fe6678964bf03dbcd90b94c88bd09a94db98",
+      "rating": "ambiguous",
+      "reason": "The cocktail title may suffice for the negative yes/no answer under ordinary usage; the citation for the Flaming beverage instead describes tea. Alcohol content is not explicit.",
+      "selected_evidence": [
+        {
+          "id": "4494175:S0",
+          "title": "Prince of Wales tea blend",
+          "sentence": "Prince of Wales tea blend Prince of Wales tea blend is a blend of black teas producing a mild but full-bodied cup with a bright liquor and strong aroma."
+        },
+        {
+          "id": "16900277:S0",
+          "title": "Prince of Wales (cocktail)",
+          "sentence": "Prince of Wales (cocktail) Prince of Wales is a cocktail composed by Albert Edward, Prince of Wales, later to be King Edward VII."
+        }
+      ],
+      "ledger_claims": {
+        "C1": {
+          "claim": "Prince of Wales tea blend is a non-alcoholic drink",
+          "status": "SUPPORTED",
+          "for": [
+            "4494175:S0"
+          ],
+          "against": [],
+          "why": "brief basis",
+          "fills": [
+            "G1"
+          ]
+        },
+        "C2": {
+          "claim": "Prince of Wales (cocktail) is an alcoholic drink",
+          "status": "SUPPORTED",
+          "for": [
+            "16900277:S0"
+          ],
+          "against": [],
+          "why": "brief basis",
+          "fills": [
+            "G2"
+          ]
+        },
+        "C3": {
+          "claim": "Flaming beverage is an alcoholic drink",
+          "status": "SUPPORTED",
+          "for": [
+            "4494175:S0"
+          ],
+          "against": [],
+          "why": "brief basis",
+          "fills": [
+            "G3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dev_5870",
+      "question": "The Dalmatian parliamentary election, 1861 was held in what crown land of the Austrian Empire?",
+      "em": 0.0,
+      "pred": "Dalmatia",
+      "record_sha256": "24769ce23b30177f6f6f9d066d177faa3135f355479855aea1a10368576af848",
+      "rating": "insufficient",
+      "reason": "An election in Dalmatia is mentioned, but no passage states which Austrian crown land held it. The supported ledger claim says Croatia.",
+      "selected_evidence": [
+        {
+          "id": "10384165:S4",
+          "title": "Diet of Dalmatia",
+          "sentence": "Under the constitutional reforms promoted by Emperor Franz Joseph I of Austria, under an imperial decree dated"
+        },
+        {
+          "id": "19012548:S1",
+          "title": "Dalmatianism",
+          "sentence": "In the 1861 elections, the Autonomists won twenty-seven seats in Dalmatia, while Dalmatia's Croatian nationalist movement, the People's Party, won only fourteen seats."
+        }
+      ],
+      "ledger_claims": {
+        "C1": {
+          "claim": "Croatia",
+          "status": "SUPPORTED",
+          "for": [
+            "10384165:S4"
+          ],
+          "against": [],
+          "why": "10384165:S4",
+          "fills": [
+            "G1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dev_6656",
+      "question": "Who wrote the lyrics to the 2016/2017 Australian production that stars Gretel Scarlett as Kathy Selden?",
+      "em": 0.0,
+      "pred": "Not specified",
+      "record_sha256": "eaae606ab7b7924753336d3c8b84319231e2e185b2c9381450f04c749801f795",
+      "rating": "insufficient",
+      "reason": "The production and character are identified, but no passage names the lyricist.",
+      "selected_evidence": [
+        {
+          "id": "2125834:S2",
+          "title": "Gretel Scarlett",
+          "sentence": "In 2016, Scarlett appeared as Kathy Selden in the 2016/2017 Australian production of \"\"Singin' in the Rain\"\" which opened at Her Majesty's Theatre, Melbourne."
+        },
+        {
+          "id": "2125840:S2",
+          "title": "Gretel Scarlett",
+          "sentence": "Her performance of “Nice” is nothing short of sensational.\"\" In April 2015, Scarlett was cast in the leading role of Kathy Selden, to play opposite Adam Garcia, in the 2016/2017"
+        }
+      ],
+      "ledger_claims": {
+        "C1": {
+          "claim": "The 2016/2017 Australian production of \"Singin' in the Rain\" stars Gretel Scarlett as Kathy Selden",
+          "status": "SUPPORTED",
+          "for": [
+            "2125834:S2",
+            "2125840:S2"
+          ],
+          "against": [],
+          "why": "brief basis",
+          "fills": []
+        }
+      }
+    },
+    {
+      "id": "dev_1786",
+      "question": "Chandgi Ram won a gold medal in 1970 in a continental multi-sport event held at which city ?",
+      "em": 1.0,
+      "pred": "Bangkok",
+      "record_sha256": "12b906912123e668ad1a9dd70eea08191963e7ff873a9b3143d27c0cc121a0fb",
+      "rating": "insufficient",
+      "reason": "The athlete and Asian Games are linked. No supplied sentence names the host city.",
+      "selected_evidence": [
+        {
+          "id": "2368118:S4",
+          "title": "Chandgi Ram",
+          "sentence": "In the 1970 Asian Games, he represented India in the 100 kg freestyle event."
+        },
+        {
+          "id": "14547009:S1",
+          "title": "Chandgi Ram",
+          "sentence": "He won gold medal in the 1970 Asian Games and represented India in the 1972 Summer Olympics."
+        }
+      ],
+      "ledger_claims": {
+        "C1": {
+          "claim": "1970 Asian Games",
+          "status": "SUPPORTED",
+          "for": [
+            "14547009:S1",
+            "2368118:S4"
+          ],
+          "against": [],
+          "why": "Chandgi Ram represented India in the 1970 Asian Games.",
+          "fills": [
+            "G1"
+          ]
+        },
+        "C2": {
+          "claim": "multi-sport event",
+          "status": "SUPPORTED",
+          "for": [
+            "14547009:S1"
+          ],
+          "against": [],
+          "why": "Chandgi Ram won a gold medal in the 1970 Asian Games.",
+          "fills": [
+            "G2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dev_2535",
+      "question": "What Swedish songwriter worked with Taylor Swift?",
+      "em": 1.0,
+      "pred": "Shellback",
+      "record_sha256": "821e22320126493bb9899de05ad8b00886e63540204b34df7294add71e4da101",
+      "rating": "sufficient",
+      "reason": "Selected text identifies Shellback as a Swedish songwriter and expressly lists Taylor Swift among his songwriting/production collaborations.",
+      "selected_evidence": [
+        {
+          "id": "18234209:S3",
+          "title": "Shellback (record producer)",
+          "sentence": "He regularly collaborates with songwriter Max Martin, and together they have produced, written, and/or co-written songs for P!nk, Taylor Swift, Adam Lambert, Britney Spears, Usher, Avril Lavigne, Ariana Grande, Adele, and Maroon 5."
+        },
+        {
+          "id": "18234209:S0",
+          "title": "Shellback (record producer)",
+          "sentence": "Shellback (record producer) Johan Schuster (; born 1 February 1985), known professionally as Shellback, is a Swedish songwriter, record producer, and musician."
+        }
+      ],
+      "ledger_claims": {
+        "C1": {
+          "claim": "Shellback is a Swedish songwriter",
+          "status": "SUPPORTED",
+          "for": [
+            "18234209:S0"
+          ],
+          "against": [],
+          "why": "18234209:S0",
+          "fills": []
+        },
+        "C2": {
+          "claim": "Shellback works with Taylor Swift",
+          "status": "SUPPORTED",
+          "for": [
+            "18234209:S3"
+          ],
+          "against": [],
+          "why": "18234209:S3",
+          "fills": []
+        }
+      }
+    },
+    {
+      "id": "dev_2705",
+      "question": "Elle Royal's video \"What Can I Say\" went viral after she was featured as “Female Artist of the Week” by a video blog founded in what year?",
+      "em": 0.0,
+      "pred": "2006",
+      "record_sha256": "54af8e62073c29cdbe6d91050d9139af2e7d17835c3bca95315e4b7f4c39210a",
+      "rating": "insufficient",
+      "reason": "WorldStarHipHop is identified, but the supplied foundation date belongs to a different blog.",
+      "selected_evidence": [
+        {
+          "id": "4754264:S1",
+          "title": "Elle Royal",
+          "sentence": "Her breakthrough came in 2010 when her video \"\"What Can I Say\"\" went viral after WorldStarHipHop featured her as the “Female Artist of the Week”."
+        },
+        {
+          "id": "4754269:S3",
+          "title": "Elle Royal",
+          "sentence": "Her breakthrough came in 2010 when her video \"\"What Can I Say\"\" went viral after WorldStarHipHop featured her as the “Female Artist of the Week”."
+        },
+        {
+          "id": "9288152:S3",
+          "title": "Dear My Blank",
+          "sentence": "The blog was created on March 22, 2015, and within the first week had already received 300 submissions."
+        }
+      ],
+      "ledger_claims": {
+        "C1": {
+          "claim": "Elle Royal's video \"What Can I Say\" went viral after she was featured as “Female Artist of the Week” by a video blog.",
+          "status": "SUPPORTED",
+          "for": [
+            "4754264:S1",
+            "4754269:S3"
+          ],
+          "against": [],
+          "why": "brief basis",
+          "fills": [
+            "G1"
+          ]
+        },
+        "C2": {
+          "claim": "The video blog featured Elle Royal as the “Female Artist of the Week”.",
+          "status": "SUPPORTED",
+          "for": [
+            "4754264:S1",
+            "4754269:S3"
+          ],
+          "against": [],
+          "why": "brief basis",
+          "fills": [
+            "G1"
+          ]
+        },
+        "C3": {
+          "claim": "The video blog was founded in 2015.",
+          "status": "SUPPORTED",
+          "for": [
+            "9288152:S3"
+          ],
+          "against": [],
+          "why": "brief basis",
+          "fills": [
+            "G1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dev_4254",
+      "question": "A Car-Tune Portrait was released on June 26, 1937, the cartoon gives an imaginative take on which second in a set of works by composer Franz Liszt?",
+      "em": 1.0,
+      "pred": "Hungarian Rhapsody No. 2",
+      "record_sha256": "e11a32adf36ebca6d26be4368bfda075647cd4472b3d812ff435202a45d5b476",
+      "rating": "inferable",
+      "reason": "The title prefix Hungarian Rhapsody No. is present. The question supplies second, which allows the numbered title to be inferred despite the extracted sentence ending early.",
+      "selected_evidence": [
+        {
+          "id": "9953139:S1",
+          "title": "A Car-Tune Portrait",
+          "sentence": "Released on June 26, 1937, the cartoon gives an imaginative take on Franz Liszt's \"\"Hungarian Rhapsody No."
+        },
+        {
+          "id": "9953139:S4",
+          "title": "A Car-Tune Portrait",
+          "sentence": "Memorable moments include a Dachshund playing the xylophone using his back legs while the rest of him sleeps, a group of monkeys using a flute as a pea-shooter to fire at their fellow musicians,"
+        }
+      ],
+      "ledger_claims": {
+        "C1": {
+          "claim": "Hungarian Rhapsody No.",
+          "status": "SUPPORTED",
+          "for": [
+            "9953139:S1"
+          ],
+          "against": [],
+          "why": "9953139:S1",
+          "fills": [
+            "G1"
+          ]
+        }
+      }
+    }
+  ]
+}
