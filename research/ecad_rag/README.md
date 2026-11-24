@@ -9,3 +9,8 @@ B0 表示官方 DRAG 代码的本地基线，B1 按研究者指定，以 DRAG �
     ~/anaconda3/envs/drag/bin/python research/ecad_rag/score_baseline.py experiments/<运行目录>
 
 逐题核验预测、返回文档及 token，比较 B0/B1 重叠题的行为。QA 使用共同的 EM 与 token F1。首跳文档 P@3/R@3 按不同金标标题计算；最终池支持事实召回要求标题匹配且规范化后的原句完整出现，是保守的字面召回代理。延迟为单并发下逐题端到端耗时，排除初始化，P95 使用最近秩。错误运行保留 manifest 和日志。
+
+B2 用原版 DRAG 的检索正方、反方、裁判和查询解析器。每次检索后，已有的 S2G-inspired 选句器按原句编号抽取证据，已有的充分性 Judge 在本次返回的选句上判断充分性并给出结构化 Gap。上次 Gap 进入下次选句；其裁决在 B2 不改变查询和停止条件。只有最终活动查询的选句进入原三轮回答辩论。字段 ECAD_Evidence_Trace 记录每次检索的来源、原句、Gap 和子目标，ECAD_Response_Context 记录实际传给回答阶段的材料。逐次保留选句器和 Judge 的原始输出。offline_support_dev32.jsonl 仅用于离线核验抽取指针与支持句召回；Gap 语义 P/R/F1 需要独立的缺口标注。
+
+    bash research/ecad_rag/baseline.sh 4 B2
+    bash research/ecad_rag/baseline.sh 32 B2

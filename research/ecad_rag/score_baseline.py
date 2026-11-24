@@ -31,6 +31,31 @@ def evidence_metrics(facts, first_hits, final_docs):
             "final_verbatim_support_recall": found / len(gold)}
 
 
+def score_extraction(record, facts, first_hits, cache):
+    output = record["output"]
+    trace = output["ECAD_Evidence_Trace"]
+    selected = set()
+    for turn, search in zip(trace, record["search_events"], strict=True):
+        hits = json.loads(cache.execute("SELECT value FROM requests WHERE key=?", (search["key"],)).fetchone()[0])
+        by_id = {hit["corpus_index"]: hit for hit in hits}
+        if turn["query"] != search["query"]:
+            raise ValueError("Selected evidence and retrieval query differ")
+        for e in turn["evidence"]:
+            hit = by_id[e["doc_id"]]
+            body = hit["contents"].partition("\n")[2]
+            sentences = [v.strip() for v in re.split(r"(?<=[.!?])\s+|\n+", body) if v.strip()]
+            if hit["title"] != e["title"] or sentences[e["sentence_id"]] != e["sentence"]:
+                raise ValueError(f"Invalid source pointer: {e['evidence_id']}")
+            selected.add((e["doc_id"], e["sentence_id"]))
+    context = [d for hits in output["ECAD_Response_Context"].values() for d in hits]
+    return {"selected_unique_sentences": len(selected),
+            "selected_unique_documents": len({doc for doc, _ in selected}),
+            "selector_fallbacks": sum(v["parse_fallback"] for k,v in output.items() if k.startswith("Gap_Selector_Turn")),
+            "response_context_support_recall": evidence_metrics(facts, first_hits, context)["final_verbatim_support_recall"],
+            "evidence_processing_tokens": sum(e["total_tokens"] for e in record["generation_events"]
+                                              if e["phase"] in {"gap_evidence_extractor","evidence_sufficiency"})}
+
+
 def audit(run, dataset):
     manifest = read(run / "manifest.json")
     if manifest["status"] != "completed":
@@ -58,6 +83,8 @@ def audit(run, dataset):
             docs = [doc for hits in pool.values() for doc in hits]
             row = {k: r[k] for k in ("id", "prediction", "em", "f1", "llm_calls", "retriever_calls",
                                      "prompt_tokens", "completion_tokens", "total_tokens")}
+            if variant == "ECAD_B2":
+                row.update(score_extraction(r, label["facts"], first_hits, cache))
             queries = [s["query"] for s in r["search_events"]]
             row.update(evidence_metrics(label["facts"], first_hits, docs))
             row.update(query_rounds=sum(k.startswith("QueryStage_Moderator_Round") and k.endswith("_Output")

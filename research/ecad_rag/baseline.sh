@@ -3,7 +3,11 @@
 set -euo pipefail
 n=${1:-4}
 stage=${2:-B0}
-case "$stage" in B0|B1) ;; *) echo "Expected B0 or B1" >&2; exit 2;; esac
+case "$stage" in
+  B0|B1) variant=Original_DRAG ;;
+  B2) variant=ECAD_B2 ;;
+  *) echo "Expected B0, B1 or B2" >&2; exit 2 ;;
+esac
 dir=research/ecad_rag
 py="$HOME/anaconda3/envs/drag/bin/python"
 export CUDA_VISIBLE_DEVICES=0 OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8
@@ -13,4 +17,4 @@ export TOKENIZERS_PARALLELISM=false HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 VLLM_
   --config "$dir/baseline.json" --data "$dir/hotpot_dev32.jsonl" \
   --data dataset/HotpotQA/dev.jsonl --index wiki_corpus/e5_flat_inner.index -- \
   "$py" -u scripts/run_matched_end_to_end.py --samples "$dir/hotpot_dev32.jsonl" \
-  --per-dataset "$n" --variants Original_DRAG --workers 1 --output-dir '{run_dir}'
+  --per-dataset "$n" --variants "$variant" --workers 1 --output-dir '{run_dir}'
