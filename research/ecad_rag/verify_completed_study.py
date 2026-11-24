@@ -33,6 +33,16 @@ def main():
     stages.extend([("句证与缺口审阅","b2_pilot_gap_alignment"),("B3 充分性审阅","b3_sufficiency32_review"),
                    ("B4 主张引文审阅","b4_claims32_review"),("固定轨迹阈值回放","dev_stop_prefix32"),
                    ("MuSiQue 32 题段落覆盖","MuSiQue_paragraph_metrics32"),("MuSiQue 500 题段落覆盖","MuSiQue_paragraph_metrics500")])
+    stages.extend([
+        ("历史同题轨迹回放","history_dev32"),("历史配对区间","history_paired_stats32"),
+        ("B2 候选句覆盖","candidate_supply32"),("本轮 B1 证据复核","b1_evidence_recheck"),
+        ("歧义检索裁判反事实重放","ambiguous_judge18"),("B1 至 B3 的 EM 翻转","b1_b2_b3_em_flips"),
+        ("B3 全部 PASS 审阅","b3_pass8_review"),("B4 小样引用审阅","b4_smoke4_claim_review"),
+        ("短答格式敏感性","answer_surface32"),("回答阶段角色输入核验","response_access_audit32"),
+        ("辩手一致但共同未命中","response_agreement32"),("四个开发集等权汇总","development_macro128"),
+        ("MuSiQue 段落来源对齐","MuSiQue_public_paragraph_alignment"),("MuSiQue 小样段落覆盖","MuSiQue_paragraph_metrics4"),
+        ("扩容前缀复跑一致性","formal_prefix_recheck"),("HotpotQA 首批题型分层","HotpotQA_block01_strata"),
+        ("A2 旧版格式试跑（已排除）","a2_formatcheck_v1_smoke4"),("A2 旧版中断记录（已排除）","a2_formatcheck_v1_partial")])
     lines=["# 实验结果提交索引","","每一行链接到该阶段的核验结果。提交列是保存或更正这份结果的 Git 提交，不是推理启动版本。","","| 步骤 | 结果文件 | 结果提交 |","|---|---|---|"]
     receipt=[]
     for title,k in stages:
