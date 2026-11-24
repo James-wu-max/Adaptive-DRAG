@@ -35,6 +35,8 @@ def render():
             ref="B4" if arm.startswith("A") else {"B0":"—","B1":"论文基线","B2":"B1","B3":"B2","B4":"B3"}[arm]
             lines.append(f'| {display} | {r["n"]} | {pct(a["em"])} | {pct(a["f1"])} | {a["llm_calls"]:.2f} | {tokens(a["total_tokens"]):,} | {a["answer_rounds"]:.2f} | {ref} |')
     lines+=["","B0、B1 使用同一论文实现。B2–B4 逐项加入选句与缺口、检索证据状态、回答控制器。B4 与回答访问消融使用已核验的检索回放；逻辑 token 含复用请求，回放墙钟不代表独立部署速度。"]
+    if get("a2_formatcheck_v1_partial"):
+        lines+=["","A2 首版小样（c290842）因同时改变了 JSON 格式提示而转为格式诊断，不纳入主消融表。修正版保留中性重试反馈和明确的操作示例；原始记录见 a2_formatcheck_v1_smoke4.json。"]
     lines+=["","## 32 题配对差值","",
             "| 方法与对照 | ΔEM（百分点，95% 区间） | ΔF1（百分点，95% 区间） | 每题 Δtoken |",
             "|---|---:|---:|---:|"]
