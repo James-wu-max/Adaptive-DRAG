@@ -1,0 +1,1693 @@
+{
+  "result": {
+    "run": "ecad_B2_hotpot_dev32_20261124_054613Z",
+    "commit": "35c854b1a2480ede27efc8f7aa005cb3ca8e0ca7",
+    "variant": "ECAD_B2",
+    "n": 32,
+    "averages": {
+      "em": 0.34375,
+      "f1": 0.4,
+      "llm_calls": 17.5,
+      "retriever_calls": 1.8125,
+      "prompt_tokens": 10739.78125,
+      "completion_tokens": 1566.6875,
+      "total_tokens": 12306.46875,
+      "parsed_selectors": 1.8125,
+      "parsed_judges": 1.8125,
+      "selected_unique_sentences": 3,
+      "selected_unique_documents": 2.34375,
+      "selector_fallbacks": 0,
+      "response_context_support_recall": 0.078125,
+      "evidence_processing_tokens": 2264.1875,
+      "first_title_precision_at_3": 0.28125,
+      "first_title_recall_at_3": 0.421875,
+      "final_verbatim_support_recall": 0.203125,
+      "query_rounds": 1.625,
+      "answer_rounds": 3,
+      "repeated_searches": 0.21875,
+      "final_queries": 1.1875,
+      "question_seconds": 116.1804559538432
+    },
+    "p95_question_seconds": 210.89000270003453,
+    "rows": [
+      {
+        "id": "dev_3850",
+        "prediction": "Larry Kramer",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 24,
+        "retriever_calls": 3,
+        "prompt_tokens": 15145,
+        "completion_tokens": 2570,
+        "total_tokens": 17715,
+        "parsed_selectors": 3,
+        "parsed_judges": 3,
+        "selected_unique_sentences": 5,
+        "selected_unique_documents": 4,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 3872,
+        "first_title_precision_at_3": 0.0,
+        "first_title_recall_at_3": 0.0,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 3,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 167.28650000318885,
+        "record_sha256": "01501ee0cd869653c85e551ca4bf6ef44e8a770e7b3f7336b3316e3fd149b2c6"
+      },
+      {
+        "id": "dev_1488",
+        "prediction": "David Bowie has no involvement in the 2019 film \"The Lodge\" or any other film with the title \"The Lodge\"",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 26,
+        "retriever_calls": 4,
+        "prompt_tokens": 14922,
+        "completion_tokens": 1742,
+        "total_tokens": 16664,
+        "parsed_selectors": 4,
+        "parsed_judges": 4,
+        "selected_unique_sentences": 8,
+        "selected_unique_documents": 4,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 5023,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 3,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 127.34409910207614,
+        "record_sha256": "b62a8d2db6f0110304468c0b34ade8d67b6671cd6b53cf04d993545d57d98370"
+      },
+      {
+        "id": "dev_5965",
+        "prediction": "10 miles",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 26,
+        "retriever_calls": 4,
+        "prompt_tokens": 16185,
+        "completion_tokens": 2589,
+        "total_tokens": 18774,
+        "parsed_selectors": 4,
+        "parsed_judges": 4,
+        "selected_unique_sentences": 3,
+        "selected_unique_documents": 2,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 5328,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 3,
+        "answer_rounds": 3,
+        "repeated_searches": 2,
+        "final_queries": 1,
+        "question_seconds": 107.89103603595868,
+        "record_sha256": "d3713bd70ce94e708b73c1e0a670bfb318d9bbbaf635eb2e11f57844fac61199"
+      },
+      {
+        "id": "dev_4737",
+        "prediction": "1974",
+        "em": 1.0,
+        "f1": 1.0,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 8638,
+        "completion_tokens": 1291,
+        "total_tokens": 9929,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 1,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1492,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 65.49644712172449,
+        "record_sha256": "090ee0f0e1278d71552184bc3994c1cbad09b21d87c048e9e130a268117195d2"
+      },
+      {
+        "id": "dev_2488",
+        "prediction": "George Albert Smith",
+        "em": 1.0,
+        "f1": 1.0,
+        "llm_calls": 26,
+        "retriever_calls": 4,
+        "prompt_tokens": 19361,
+        "completion_tokens": 2884,
+        "total_tokens": 22245,
+        "parsed_selectors": 4,
+        "parsed_judges": 4,
+        "selected_unique_sentences": 6,
+        "selected_unique_documents": 4,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 5396,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.5,
+        "query_rounds": 3,
+        "answer_rounds": 3,
+        "repeated_searches": 2,
+        "final_queries": 2,
+        "question_seconds": 160.23704699100927,
+        "record_sha256": "934aef8f7c2ce160b64c93f9be137a67326dd1ccececdfef3585f68fd49f9702"
+      },
+      {
+        "id": "dev_1640",
+        "prediction": "No",
+        "em": 1.0,
+        "f1": 1.0,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 8309,
+        "completion_tokens": 975,
+        "total_tokens": 9284,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 4,
+        "selected_unique_documents": 2,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.5,
+        "evidence_processing_tokens": 1392,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.5,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 55.08951338334009,
+        "record_sha256": "760a62fcc2cc167d4add0a6bb9e3c74086f87e9cd6492ae1abff67cbdb345eb5"
+      },
+      {
+        "id": "dev_7268",
+        "prediction": "The Black Lungs",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 19,
+        "retriever_calls": 2,
+        "prompt_tokens": 10754,
+        "completion_tokens": 1478,
+        "total_tokens": 12232,
+        "parsed_selectors": 2,
+        "parsed_judges": 2,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 2,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 2721,
+        "first_title_precision_at_3": 0.0,
+        "first_title_recall_at_3": 0.0,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 2,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 85.45679281186312,
+        "record_sha256": "64b004a3c0ee9efd84e31729d3d5df3cbf2995f0aa62c5ccd2cdddaf031dc5b9"
+      },
+      {
+        "id": "dev_5927",
+        "prediction": "0",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 19,
+        "retriever_calls": 2,
+        "prompt_tokens": 10256,
+        "completion_tokens": 1544,
+        "total_tokens": 11800,
+        "parsed_selectors": 2,
+        "parsed_judges": 2,
+        "selected_unique_sentences": 4,
+        "selected_unique_documents": 4,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 2466,
+        "first_title_precision_at_3": 0.0,
+        "first_title_recall_at_3": 0.0,
+        "final_verbatim_support_recall": 0.5,
+        "query_rounds": 2,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 102.63240694906563,
+        "record_sha256": "b007bbe1795cae4a707135a4577d19c4069691d52ea8fdfb129a911e4323ed20"
+      },
+      {
+        "id": "dev_3359",
+        "prediction": "No",
+        "em": 1.0,
+        "f1": 1.0,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 8752,
+        "completion_tokens": 1812,
+        "total_tokens": 10564,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 2,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.5,
+        "evidence_processing_tokens": 1161,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.5,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 82.08477681921795,
+        "record_sha256": "3e265e66874ec315ed5712f5e7b91e0bf504fb378ff91fd9551814972b3a7bfd"
+      },
+      {
+        "id": "dev_6203",
+        "prediction": "611,000",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 7562,
+        "completion_tokens": 1378,
+        "total_tokens": 8940,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 1,
+        "selected_unique_documents": 1,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1142,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.5,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 67.49756873911247,
+        "record_sha256": "7c7eaa8d456741e15a979db00b4f17612634ed5a8438765eb8953e14b410eabe"
+      },
+      {
+        "id": "dev_5870",
+        "prediction": "Dalmatia",
+        "em": 0.0,
+        "f1": 0.33333333333333337,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 8108,
+        "completion_tokens": 1314,
+        "total_tokens": 9422,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 2,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1301,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 65.82597081596032,
+        "record_sha256": "017e1f64e56204bcd11834584cd71f3255dcdace5ae416f5902aa393818def21"
+      },
+      {
+        "id": "dev_6214",
+        "prediction": "Kristen Wiig",
+        "em": 0.0,
+        "f1": 0.8,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 8024,
+        "completion_tokens": 1320,
+        "total_tokens": 9344,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 2,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1233,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.3333333333333333,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 93.17563231987879,
+        "record_sha256": "baa477452595ad078560eba37486d0bf79e412adc39e816ab5ec375a0cc78e23"
+      },
+      {
+        "id": "dev_2172",
+        "prediction": "We cannot determine which body of water flows through more states",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 26,
+        "retriever_calls": 4,
+        "prompt_tokens": 21336,
+        "completion_tokens": 2509,
+        "total_tokens": 23845,
+        "parsed_selectors": 4,
+        "parsed_judges": 4,
+        "selected_unique_sentences": 5,
+        "selected_unique_documents": 4,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.5,
+        "evidence_processing_tokens": 4787,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.5,
+        "query_rounds": 3,
+        "answer_rounds": 3,
+        "repeated_searches": 1,
+        "final_queries": 3,
+        "question_seconds": 150.90996386203915,
+        "record_sha256": "cc7bdd33a75384608d79708d2f29fa1a81baf06acfe410f5f42d36da09f42452"
+      },
+      {
+        "id": "dev_4367",
+        "prediction": "VIVA Media",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 6699,
+        "completion_tokens": 1020,
+        "total_tokens": 7719,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 1,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1146,
+        "first_title_precision_at_3": 0.0,
+        "first_title_recall_at_3": 0.0,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 51.46934520220384,
+        "record_sha256": "d1956f1939a2d87858d9f351cb78a1ed2115c4a382086867168577c6658a8a96"
+      },
+      {
+        "id": "dev_2008",
+        "prediction": "a provocateur",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 6582,
+        "completion_tokens": 1008,
+        "total_tokens": 7590,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 1,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1108,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 88.3836486232467,
+        "record_sha256": "6ccb92d984913d87abb9d3ab984fb98b14a8549465858aa7aef38c3eb10dc6fd"
+      },
+      {
+        "id": "dev_5211",
+        "prediction": "Marcel Duchamp",
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "llm_calls": 26,
+        "retriever_calls": 4,
+        "prompt_tokens": 21674,
+        "completion_tokens": 3152,
+        "total_tokens": 24826,
+        "parsed_selectors": 4,
+        "parsed_judges": 4,
+        "selected_unique_sentences": 4,
+        "selected_unique_documents": 4,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 5199,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 3,
+        "answer_rounds": 3,
+        "repeated_searches": 2,
+        "final_queries": 2,
+        "question_seconds": 207.51640821434557,
+        "record_sha256": "3eda7440debc22ed96c63c223a79b93db1fa41f5e1529f8ba13c446886148cbe"
+      },
+      {
+        "id": "dev_6656",
+        "prediction": "Not specified",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 26,
+        "retriever_calls": 4,
+        "prompt_tokens": 15336,
+        "completion_tokens": 1848,
+        "total_tokens": 17184,
+        "parsed_selectors": 4,
+        "parsed_judges": 4,
+        "selected_unique_sentences": 5,
+        "selected_unique_documents": 5,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 4939,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 3,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 210.89000270003453,
+        "record_sha256": "d31ed123aac99e6568314492c8ea13bc1151494ae749440d39dc7e66326fd29c"
+      },
+      {
+        "id": "dev_6023",
+        "prediction": "Setagaya",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 19,
+        "retriever_calls": 2,
+        "prompt_tokens": 11126,
+        "completion_tokens": 1665,
+        "total_tokens": 12791,
+        "parsed_selectors": 2,
+        "parsed_judges": 2,
+        "selected_unique_sentences": 4,
+        "selected_unique_documents": 4,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 2831,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 2,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 155.61437114002183,
+        "record_sha256": "aa39d5cddc77e67f41632e9b98788c224703babbf374150bbb6132d169c44524"
+      },
+      {
+        "id": "dev_4082",
+        "prediction": "Eric Liddell",
+        "em": 1.0,
+        "f1": 1.0,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 6781,
+        "completion_tokens": 831,
+        "total_tokens": 7612,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 1,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1089,
+        "first_title_precision_at_3": 0.6666666666666666,
+        "first_title_recall_at_3": 1.0,
+        "final_verbatim_support_recall": 0.5,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 82.96135341888294,
+        "record_sha256": "87f6fdd774abf03ae2ff67d816561b8e03a094336407503855f76a2c199e98d2"
+      },
+      {
+        "id": "dev_2901",
+        "prediction": "The Saimaa Gesture",
+        "em": 1.0,
+        "f1": 1.0,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 7202,
+        "completion_tokens": 1080,
+        "total_tokens": 8282,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 1,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1229,
+        "first_title_precision_at_3": 0.6666666666666666,
+        "first_title_recall_at_3": 1.0,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 101.35404199780896,
+        "record_sha256": "2aa3f6f3a8a56cb3e2a841c123569be4d5a7b4bd4b21553e34f4a1860f1135b4"
+      },
+      {
+        "id": "dev_3406",
+        "prediction": "Marc Turtletaub, Jay Van Hoy, Lars Knudsen, and Jay Van Hoy",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 8386,
+        "completion_tokens": 1213,
+        "total_tokens": 9599,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 3,
+        "selected_unique_documents": 2,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1191,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 108.47601416287944,
+        "record_sha256": "c86b3ba0cb788a39093594f7c6b01e48ced1e6a6e5a0837a89d9056c6c4a2539"
+      },
+      {
+        "id": "dev_4319",
+        "prediction": "Epicurus",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 8817,
+        "completion_tokens": 1649,
+        "total_tokens": 10466,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 2,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1318,
+        "first_title_precision_at_3": 0.0,
+        "first_title_recall_at_3": 0.0,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 140.16316828271374,
+        "record_sha256": "711499016907c1ddc611d1cc5dd4650dce85186f67aab97be8de873165532010"
+      },
+      {
+        "id": "dev_5961",
+        "prediction": "Northwestern State University of Louisiana, Natchitoches, Louisiana",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 7110,
+        "completion_tokens": 816,
+        "total_tokens": 7926,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 2,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1201,
+        "first_title_precision_at_3": 0.0,
+        "first_title_recall_at_3": 0.0,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 82.83734952099621,
+        "record_sha256": "a43b6603c7713fc946ca6085e9f47fbbd51bc34d8f30fbe8abf7684f1670695b"
+      },
+      {
+        "id": "dev_5043",
+        "prediction": "John Stamos",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 8140,
+        "completion_tokens": 1294,
+        "total_tokens": 9434,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 2,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1270,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.5,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 116.20359797496349,
+        "record_sha256": "9b90b282ca9db3949e6490d231a58e6e92825993c50377d8f546dfd90f9f006e"
+      },
+      {
+        "id": "dev_1786",
+        "prediction": "Bangkok",
+        "em": 1.0,
+        "f1": 1.0,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 7432,
+        "completion_tokens": 1124,
+        "total_tokens": 8556,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 2,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.5,
+        "evidence_processing_tokens": 1203,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.5,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 100.45261864410713,
+        "record_sha256": "e9be892cde082f223d99026834921ef9b03877d519f42cd41e4f56916786015d"
+      },
+      {
+        "id": "dev_2535",
+        "prediction": "Shellback",
+        "em": 1.0,
+        "f1": 1.0,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 6604,
+        "completion_tokens": 767,
+        "total_tokens": 7371,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 1,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1084,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 88.54437668109313,
+        "record_sha256": "5ae91354e5f9f586037440660cd8008ed50d7ef602e4fba12204c043505a3b80"
+      },
+      {
+        "id": "dev_4455",
+        "prediction": "147,736",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 24,
+        "retriever_calls": 3,
+        "prompt_tokens": 21941,
+        "completion_tokens": 2646,
+        "total_tokens": 24587,
+        "parsed_selectors": 3,
+        "parsed_judges": 3,
+        "selected_unique_sentences": 6,
+        "selected_unique_documents": 4,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 3873,
+        "first_title_precision_at_3": 0.0,
+        "first_title_recall_at_3": 0.0,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 3,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 3,
+        "question_seconds": 263.2206353601068,
+        "record_sha256": "ac1d2ac9dd95f16585e5082b9fa4defc4fcc5e7a5f3a7be17a3fa53d4a8c8459"
+      },
+      {
+        "id": "dev_5767",
+        "prediction": "1,289,500",
+        "em": 1.0,
+        "f1": 1.0,
+        "llm_calls": 19,
+        "retriever_calls": 2,
+        "prompt_tokens": 10250,
+        "completion_tokens": 1375,
+        "total_tokens": 11625,
+        "parsed_selectors": 2,
+        "parsed_judges": 2,
+        "selected_unique_sentences": 1,
+        "selected_unique_documents": 1,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1886,
+        "first_title_precision_at_3": 0.6666666666666666,
+        "first_title_recall_at_3": 1.0,
+        "final_verbatim_support_recall": 0.6666666666666666,
+        "query_rounds": 2,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 133.0232219430618,
+        "record_sha256": "739cf593f1cd88d8dd395f47cd9e3353d114abec20dc822571145cd6e3792885"
+      },
+      {
+        "id": "dev_2705",
+        "prediction": "2006",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 8786,
+        "completion_tokens": 1395,
+        "total_tokens": 10181,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 3,
+        "selected_unique_documents": 3,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.5,
+        "evidence_processing_tokens": 1135,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.5,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 120.31071803206578,
+        "record_sha256": "4d1e2b9bf12f50f8285f13ab48ca65b8a15ed810bbe438477d5e4537cab6672b"
+      },
+      {
+        "id": "dev_4254",
+        "prediction": "Hungarian Rhapsody No. 2",
+        "em": 1.0,
+        "f1": 1.0,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 7255,
+        "completion_tokens": 1025,
+        "total_tokens": 8280,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 1,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1179,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.5,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 95.10550550790504,
+        "record_sha256": "3a9d28300c91fc2949fd2fd3432bb6d1567c87ed3848f10167f2c1836860deda"
+      },
+      {
+        "id": "dev_611",
+        "prediction": "Yes",
+        "em": 1.0,
+        "f1": 1.0,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 8017,
+        "completion_tokens": 1382,
+        "total_tokens": 9399,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 2,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1058,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 118.24919446837157,
+        "record_sha256": "3bada53e82a8e354c7fe4d1f3df67baf79786cba79419743f82278e40acee1e7"
+      },
+      {
+        "id": "dev_5991",
+        "prediction": "right",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 8183,
+        "completion_tokens": 1438,
+        "total_tokens": 9621,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 2,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1201,
+        "first_title_precision_at_3": 0.0,
+        "first_title_recall_at_3": 0.0,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 122.07126369373873,
+        "record_sha256": "9bfb93fc71ba810f3099329fd41aff6aac40636c431494d92429e21bbdb8518a"
+      }
+    ]
+  },
+  "paired": {
+    "baseline": "ecad_B1_hotpot_dev32_20261124_044957Z",
+    "n": 32,
+    "mean_delta": {
+      "em_delta": 0.0,
+      "f1_delta": -0.04947916666666666,
+      "token_delta": -242.78125
+    },
+    "changes": [
+      {
+        "id": "dev_3850",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": 2851,
+        "baseline_answer": "Larry Kramer",
+        "candidate_answer": "Larry Kramer"
+      },
+      {
+        "id": "dev_1488",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": 2502,
+        "baseline_answer": "There is no notable work or appearance by David Bowie in a film called \"The Lodge\"",
+        "candidate_answer": "David Bowie has no involvement in the 2019 film \"The Lodge\" or any other film with the title \"The Lodge\""
+      },
+      {
+        "id": "dev_5965",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": 3805,
+        "baseline_answer": "10 miles",
+        "candidate_answer": "10 miles"
+      },
+      {
+        "id": "dev_4737",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -1231,
+        "baseline_answer": "1974",
+        "candidate_answer": "1974"
+      },
+      {
+        "id": "dev_2488",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": 1930,
+        "baseline_answer": "George Albert Smith",
+        "candidate_answer": "George Albert Smith"
+      },
+      {
+        "id": "dev_1640",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -2516,
+        "baseline_answer": "No",
+        "candidate_answer": "No"
+      },
+      {
+        "id": "dev_7268",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": 323,
+        "baseline_answer": "The Black Lungs",
+        "candidate_answer": "The Black Lungs"
+      },
+      {
+        "id": "dev_5927",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -125,
+        "baseline_answer": "0",
+        "candidate_answer": "0"
+      },
+      {
+        "id": "dev_3359",
+        "em_delta": 1.0,
+        "f1_delta": 0.8333333333333333,
+        "token_delta": -873,
+        "baseline_answer": "No for the Prince of Wales, but it depends for the Flaming beverage",
+        "candidate_answer": "No"
+      },
+      {
+        "id": "dev_6203",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -724,
+        "baseline_answer": "611,000",
+        "candidate_answer": "611,000"
+      },
+      {
+        "id": "dev_5870",
+        "em_delta": 0.0,
+        "f1_delta": -0.4166666666666665,
+        "token_delta": -5178,
+        "baseline_answer": "The Kingdom of Dalmatia",
+        "candidate_answer": "Dalmatia"
+      },
+      {
+        "id": "dev_6214",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -2154,
+        "baseline_answer": "Kristen Wiig",
+        "candidate_answer": "Kristen Wiig"
+      },
+      {
+        "id": "dev_2172",
+        "em_delta": -1.0,
+        "f1_delta": -1.0,
+        "token_delta": 326,
+        "baseline_answer": "Genesee River",
+        "candidate_answer": "We cannot determine which body of water flows through more states"
+      },
+      {
+        "id": "dev_4367",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -1578,
+        "baseline_answer": "Viacom",
+        "candidate_answer": "VIVA Media"
+      },
+      {
+        "id": "dev_2008",
+        "em_delta": 0.0,
+        "f1_delta": -0.22222222222222224,
+        "token_delta": -1799,
+        "baseline_answer": "a polarizing figure",
+        "candidate_answer": "a provocateur"
+      },
+      {
+        "id": "dev_5211",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": 1301,
+        "baseline_answer": "Marcel Duchamp",
+        "candidate_answer": "Marcel Duchamp"
+      },
+      {
+        "id": "dev_6656",
+        "em_delta": 0.0,
+        "f1_delta": -0.1111111111111111,
+        "token_delta": 2575,
+        "baseline_answer": "Not specified in the given documents, but likely the original writers of the musical 'Singin' in the Rain', which includes Betty Comden and Adolph Green for the book, and Nacio Herb Brown and Arthur Freed for the music and lyrics",
+        "candidate_answer": "Not specified"
+      },
+      {
+        "id": "dev_6023",
+        "em_delta": -1.0,
+        "f1_delta": -1.0,
+        "token_delta": 895,
+        "baseline_answer": "Shinjuku",
+        "candidate_answer": "Setagaya"
+      },
+      {
+        "id": "dev_4082",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -1862,
+        "baseline_answer": "Eric Liddell",
+        "candidate_answer": "Eric Liddell"
+      },
+      {
+        "id": "dev_2901",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -1229,
+        "baseline_answer": "The Saimaa Gesture",
+        "candidate_answer": "The Saimaa Gesture"
+      },
+      {
+        "id": "dev_3406",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -771,
+        "baseline_answer": "Joachim Trier and Eskil Vogt",
+        "candidate_answer": "Marc Turtletaub, Jay Van Hoy, Lars Knudsen, and Jay Van Hoy"
+      },
+      {
+        "id": "dev_4319",
+        "em_delta": -1.0,
+        "f1_delta": -1.0,
+        "token_delta": 1040,
+        "baseline_answer": "Lucretius",
+        "candidate_answer": "Epicurus"
+      },
+      {
+        "id": "dev_5961",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -212,
+        "baseline_answer": "Northwestern State University in Natchitoches, Louisiana",
+        "candidate_answer": "Northwestern State University of Louisiana, Natchitoches, Louisiana"
+      },
+      {
+        "id": "dev_5043",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -231,
+        "baseline_answer": "We cannot determine the actor who portrayed Punk #1 in \"Interface\" based on the given information",
+        "candidate_answer": "John Stamos"
+      },
+      {
+        "id": "dev_1786",
+        "em_delta": 1.0,
+        "f1_delta": 0.33333333333333337,
+        "token_delta": 116,
+        "baseline_answer": "Bangkok, Thailand",
+        "candidate_answer": "Bangkok"
+      },
+      {
+        "id": "dev_2535",
+        "em_delta": 1.0,
+        "f1_delta": 1.0,
+        "token_delta": -1402,
+        "baseline_answer": "Max Martin",
+        "candidate_answer": "Shellback"
+      },
+      {
+        "id": "dev_4455",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -1998,
+        "baseline_answer": "12,472",
+        "candidate_answer": "147,736"
+      },
+      {
+        "id": "dev_5767",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -257,
+        "baseline_answer": "1,289,500",
+        "candidate_answer": "1,289,500"
+      },
+      {
+        "id": "dev_2705",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -285,
+        "baseline_answer": "2006",
+        "candidate_answer": "2006"
+      },
+      {
+        "id": "dev_4254",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -1081,
+        "baseline_answer": "Hungarian Rhapsody No. 2",
+        "candidate_answer": "Hungarian Rhapsody No. 2"
+      },
+      {
+        "id": "dev_611",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -293,
+        "baseline_answer": "Yes",
+        "candidate_answer": "Yes"
+      },
+      {
+        "id": "dev_5991",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": 366,
+        "baseline_answer": "the right hand",
+        "candidate_answer": "right"
+      }
+    ],
+    "bootstrap_95": {
+      "em_delta": [
+        -0.15625,
+        0.15625
+      ],
+      "f1_delta": [
+        -0.18578559027777777,
+        0.0859375
+      ],
+      "token_ratio": [
+        0.9293081889844456,
+        1.0299023114027528
+      ]
+    },
+    "total_token_ratio": 0.9806537243261549
+  },
+  "evidence_losses": {
+    "run": "ecad_B2_hotpot_dev32_20261124_054613Z",
+    "method": "ECAD_B2",
+    "n": 32,
+    "fact_counts": {
+      "absent_from_retrieved_passages": 54,
+      "candidate_not_selected": 6,
+      "present_in_active_selection": 5,
+      "absent_from_single_numbered_sentences": 3
+    },
+    "numbered_available": 11,
+    "first_eight_available": 10,
+    "questions": [
+      {
+        "id": "dev_3850",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 2,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_1488",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_5965",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_4737",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_2488",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "candidate_not_selected"
+          }
+        ],
+        "first_eight_available": 1,
+        "numbered_available": 1
+      },
+      {
+        "id": "dev_1640",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "present_in_active_selection"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 1,
+        "numbered_available": 1
+      },
+      {
+        "id": "dev_7268",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_5927",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "candidate_not_selected"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 1
+      },
+      {
+        "id": "dev_3359",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "present_in_active_selection"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 1,
+        "numbered_available": 1
+      },
+      {
+        "id": "dev_6203",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "candidate_not_selected"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 1,
+        "numbered_available": 1
+      },
+      {
+        "id": "dev_5870",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_6214",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_single_numbered_sentences"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 2,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_2172",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "present_in_active_selection"
+          }
+        ],
+        "first_eight_available": 1,
+        "numbered_available": 1
+      },
+      {
+        "id": "dev_4367",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_2008",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_5211",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_6656",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_6023",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_4082",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "candidate_not_selected"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 1,
+        "numbered_available": 1
+      },
+      {
+        "id": "dev_2901",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_3406",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_4319",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_5961",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_5043",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_single_numbered_sentences"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_1786",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "present_in_active_selection"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 1,
+        "numbered_available": 1
+      },
+      {
+        "id": "dev_2535",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_4455",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 2,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_5767",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "candidate_not_selected"
+          },
+          {
+            "fact_index": 1,
+            "stage": "candidate_not_selected"
+          },
+          {
+            "fact_index": 2,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 2,
+        "numbered_available": 2
+      },
+      {
+        "id": "dev_2705",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "present_in_active_selection"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 1,
+        "numbered_available": 1
+      },
+      {
+        "id": "dev_4254",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_single_numbered_sentences"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_611",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_5991",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      }
+    ],
+    "scope": "Exact normalized same-title span. A fact split between numbered sentences is not a single-sentence match. First eight is the production parse-error fallback replayed offline; it is not a new model selection."
+  }
+}
