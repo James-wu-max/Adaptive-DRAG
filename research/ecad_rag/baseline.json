@@ -50,5 +50,14 @@
   "dev_comparison": "32 archived development IDs in original order; historical overlap, no held-out claim",
   "inference_input": "question only; retrieved Wiki18 passages; answers used only by scorer, supporting facts only used offline",
   "paper": "https://arxiv.org/abs/2505.18581",
-  "paper_scope": "Sections 3.2-4.3 and Appendix A.2-A.3; official implementation resolves prompt details. Each query retrieves three passages. Query judge selects a winner, up to three rounds. Three asymmetric response rounds; the official implementation also includes retrieved passages in the moderator input and logs a verdict after each round."
+  "paper_scope": "Sections 3.2-4.3 and Appendix A.2-A.3; official implementation resolves prompt details. Each query retrieves three passages. Query judge selects a winner, up to three rounds. Three asymmetric response rounds; the official implementation also includes retrieved passages in the moderator input and logs a verdict after each round.",
+  "offline_support": {
+    "url": "https://hf-mirror.com/datasets/hotpotqa/hotpot_qa/resolve/refs%2Fconvert%2Fparquet/distractor/validation/0000.parquet",
+    "artifact": "public_hotpot_distractor_validation.parquet",
+    "bytes": 27452575,
+    "sha256": "c20b638ca82b21d04fe12e14ff417ad05153d4d215a65de54497fca4e972f7c6",
+    "frozen_labels": "research/ecad_rag/offline_support_dev32.jsonl",
+    "frozen_labels_sha256": "8c44a7593b255c1ec0deecf52f86f26850398291da974013865e50d3577795b0",
+    "join": "unique exact question, identical reference answer, exact document title and zero-based sentence ID"
+  }
 }

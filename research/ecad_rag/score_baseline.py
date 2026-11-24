@@ -18,12 +18,8 @@ def norm(text):
     return " ".join(re.findall(r"[^\W_]+", unicodedata.normalize("NFKC", text).casefold()))
 
 
-def evidence_metrics(metadata, first_hits, final_docs):
-    titles = metadata["context"]["title"]
-    sentences = metadata["context"]["sentences"]
-    facts = metadata["supporting_facts"]
-    gold = {(norm(title), norm(sentences[titles.index(title)][i]))
-            for title, i in zip(facts["title"], facts["sent_id"], strict=True)}
+def evidence_metrics(facts, first_hits, final_docs):
+    gold = {(norm(f["title"]), norm(f["text"])) for f in facts}
     gold_titles = {t for t, _ in gold}
     hits = {norm(doc["title"]) for doc in first_hits} & gold_titles
     corpus = [(norm(doc["title"]), " " + norm(doc["contents"].partition("\n")[2]) + " ")
@@ -63,7 +59,7 @@ def audit(run, dataset):
             row = {k: r[k] for k in ("id", "prediction", "em", "f1", "llm_calls", "retriever_calls",
                                      "prompt_tokens", "completion_tokens", "total_tokens")}
             queries = [s["query"] for s in r["search_events"]]
-            row.update(evidence_metrics(label["metadata"], first_hits, docs))
+            row.update(evidence_metrics(label["facts"], first_hits, docs))
             row.update(query_rounds=sum(k.startswith("QueryStage_Moderator_Round") and k.endswith("_Output")
                                         for k in r["output"]),
                        answer_rounds=sum(k.startswith("AnswerStage_Moderator_Round") and k.endswith("_Output")
@@ -82,6 +78,6 @@ def audit(run, dataset):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("run", type=Path)
-    parser.add_argument("--dataset", type=Path, default=Path("dataset/HotpotQA/dev.jsonl"))
+    parser.add_argument("--dataset", type=Path, default=Path(__file__).with_name("offline_support_dev32.jsonl"))
     args = parser.parse_args()
     print(json.dumps(audit(args.run, args.dataset), ensure_ascii=False, indent=2))
