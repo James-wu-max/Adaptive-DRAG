@@ -108,9 +108,10 @@ def make_pipeline(cls,row,runtime,mode="fixed",rounds=3,disable_verifier=False):
               candidates if getattr(runtime.retrieval,"fixed_packet",False) else candidates[:3])
         self.retriever_call_count+=1
         self.search_events.append({"query":str(query),"key":key,"reused_physical_request":reused,
-            "candidate_topk":topk,"candidate_indices":[int(h["corpus_index"]) for h in candidates],
+            "candidate_topk":len(candidates) if getattr(runtime.retrieval,"fixed_packet",False) else topk,"candidate_indices":[int(h["corpus_index"]) for h in candidates],
             "selected_indices":[int(h["corpus_index"]) for h in hits],
             "local_reranking":getattr(self,"rerank_retrieval_candidates",False)})
+        if getattr(runtime.retrieval,"fixed_packet",False):self.search_events[-1]["scope"]="fixed_controlled_packet"
         return hits
     def reset(self):
         self.llm_call_count=0;self.llm_attempt_count=0;self.retriever_call_count=0

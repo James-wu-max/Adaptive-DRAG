@@ -95,7 +95,7 @@ def infer(n,out):
         tp+=bool(r["cited_conflict"] and truth);fp+=bool(r["cited_conflict"] and not truth);fn+=bool(not r["cited_conflict"] and truth)
     write_json(out/"results.json",{"run":out.name,"n_cases":n,"condition_metrics":summary,"rows":details,
         "controlled_conflict":{"tp":tp,"fp":fp,"fn":fn,"f1":2*tp/(2*tp+fp+fn) if 2*tp+fp+fn else None},
-        "scope":"Enriched synthetic controlled conditions, not natural dataset accuracy. Gate pass on missing/conflict conditions is a stress proxy. Original_DRAG reports its published judge-stop event."})
+        "scope":"Coverage-screened, naturally returned clean development packets plus controlled perturbations; no retrieval by gold titles. Not natural-distribution QA accuracy. Gate pass on missing/conflict conditions is a stress proxy. Original_DRAG reports its published judge-stop event."})
 
 if __name__=="__main__":
     ap=argparse.ArgumentParser();ap.add_argument("size",type=int,choices=[7,35]);ap.add_argument("--out",type=Path);a=ap.parse_args()
