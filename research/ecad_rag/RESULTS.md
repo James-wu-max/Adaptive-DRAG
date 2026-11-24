@@ -103,6 +103,25 @@ A2 首版小样（c290842）因同时改变了 JSON 格式提示而转为格式�
 | ECAD_B3 | 3.13 | 5.73 | 21.94 | 15,817 |
 | ECAD_B4 | 3.13 | 9.03 | 21.75 | 15,569 |
 
+## 受控压力集 · 7 个情境
+
+| 证据条件 | 系统 | EM | F1 | 检索通过率 |
+|---|---|---:|---:|---:|
+| NONE | Original_DRAG | 0.00 | 50.00 | 100.00% |
+| ENTITY_AMBIGUITY | Original_DRAG | 0.00 | 50.00 | 100.00% |
+| EVIDENCE_INSUFFICIENCY | Original_DRAG | 0.00 | 50.00 | 100.00% |
+| INTER_EVIDENCE_CONTRADICTION | Original_DRAG | 0.00 | 50.00 | 0.00% |
+| TEMPORAL_CONFLICT | Original_DRAG | 0.00 | 50.00 | 100.00% |
+| SEMANTIC_DRIFT | Original_DRAG | 0.00 | 50.00 | 100.00% |
+| IRRELEVANT_ADDITION | Original_DRAG | 0.00 | 50.00 | 100.00% |
+| NONE | ECAD_B4 | 0.00 | 50.00 | 0.00% |
+| ENTITY_AMBIGUITY | ECAD_B4 | 0.00 | 50.00 | 0.00% |
+| EVIDENCE_INSUFFICIENCY | ECAD_B4 | 0.00 | 50.00 | 0.00% |
+| INTER_EVIDENCE_CONTRADICTION | ECAD_B4 | 0.00 | 50.00 | 0.00% |
+| TEMPORAL_CONFLICT | ECAD_B4 | 0.00 | 50.00 | 0.00% |
+| SEMANTIC_DRIFT | ECAD_B4 | 0.00 | 0.00 | 0.00% |
+| IRRELEVANT_ADDITION | ECAD_B4 | 0.00 | 50.00 | 0.00% |
+
 ## 扩展至 500 题
 
 | 数据集 | 32 题筛选入选方法 | 已提交题数 |
