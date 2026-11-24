@@ -1,0 +1,133 @@
+{
+  "scope": "AI-assisted direct-citation entailment review on all raw final moderator claims in the 4-question development pilot, including the otherwise malformed open field on one verdict. Judgements concern support from the supplied evidence, not external truth or the 32-question population; no independent human review.",
+  "n_questions": 4,
+  "n_raw_claims": 11,
+  "claims_supported_by_their_citations": 0,
+  "categories": {
+    "no_refs": 1,
+    "nonexistent_ref": 4,
+    "citation_does_not_entail": 6
+  },
+  "cases": [
+    {
+      "id": "dev_3850",
+      "claim": "Dennis Cooper wrote a play in 2006",
+      "refs": [
+        "This information is not available"
+      ],
+      "active_citations": {},
+      "category": "nonexistent_ref",
+      "review": "Placeholder instead of a supplied ID; the selected text does not establish Dennis Cooper's authorship."
+    },
+    {
+      "id": "dev_3850",
+      "claim": "Dennis Cooper wrote a book on homosexual sex in 1977",
+      "refs": [
+        "This information is not available"
+      ],
+      "active_citations": {},
+      "category": "nonexistent_ref",
+      "review": "Placeholder instead of a supplied ID; the selected text does not establish that book or its author."
+    },
+    {
+      "id": "dev_3850",
+      "claim": "The author of The Seven Year Itch (play) also wrote a book on homosexual sex in 1977",
+      "refs": [
+        "20038306:S4"
+      ],
+      "active_citations": {
+        "20038306:S4": "The stage version"
+      },
+      "category": "citation_does_not_entail",
+      "review": "The cited text is the fragment 'The stage version'; it cannot establish common authorship or year."
+    },
+    {
+      "id": "dev_1488",
+      "claim": "David Bowie appeared in the 2019 film The Lodge",
+      "refs": [
+        "The film The Lodge (2019) features a posthumous appearance by David Bowie."
+      ],
+      "active_citations": {},
+      "category": "nonexistent_ref",
+      "review": "The citation field contains a model-written sentence, not a supplied ID; the supplied documents concern Lodger the album."
+    },
+    {
+      "id": "dev_1488",
+      "claim": "The film The Lodge (2019) was released in 2019",
+      "refs": [],
+      "active_citations": {},
+      "category": "no_refs",
+      "review": "No citation, and no selected passage dates this film."
+    },
+    {
+      "id": "dev_1488",
+      "claim": "David Bowie died in 2016",
+      "refs": [
+        "David Bowie died on January 10, 2016."
+      ],
+      "active_citations": {},
+      "category": "nonexistent_ref",
+      "review": "The cited death statement is not a supplied sentence ID."
+    },
+    {
+      "id": "dev_5965",
+      "claim": "The 63d Fighter Squadron is assigned to Luke Air Force Base.",
+      "refs": [
+        "8704217:S1"
+      ],
+      "active_citations": {
+        "8704217:S1": "It is about west of Phoenix, Arizona."
+      },
+      "category": "citation_does_not_entail",
+      "review": "The cited passage only describes a location relative to the city; it does not assign the unit to it."
+    },
+    {
+      "id": "dev_5965",
+      "claim": "Luke Air Force Base is approximately 30 miles west of Phoenix, Arizona.",
+      "refs": [
+        "8704217:S1"
+      ],
+      "active_citations": {
+        "8704217:S1": "It is about west of Phoenix, Arizona."
+      },
+      "category": "citation_does_not_entail",
+      "review": "The cited passage has a missing numeric distance; it cannot support the asserted number."
+    },
+    {
+      "id": "dev_4737",
+      "claim": "Galina Vishnevskaya left Russia in 1974",
+      "refs": [
+        "15113362:S0"
+      ],
+      "active_citations": {
+        "15113362:S0": "Galina Vishnevskaya Galina Pavlovna Vishnevskaya (née Ivanova, ; 25 October 192611 December 2012) was a Russian soprano opera singer and recitalist who was named a People's Artist of the USSR in 1966."
+      },
+      "category": "citation_does_not_entail",
+      "review": "The cited text gives a birth date and title, not a departure year."
+    },
+    {
+      "id": "dev_4737",
+      "claim": "Galina Vishnevskaya was married to a cellist",
+      "refs": [
+        "15113362:S4"
+      ],
+      "active_citations": {
+        "15113362:S4": "After a year studying with Vera Nikolayevna Garina, she won a competition held by the Bolshoi Theatre in Moscow (with Rachmaninoff's song \"\"O, Do Not Grieve\"\" and Verdi's aria \"\"O patria mia\"\" from \"\"Aida\"\") in"
+      },
+      "category": "citation_does_not_entail",
+      "review": "The cited text describes a competition, not the husband's occupation."
+    },
+    {
+      "id": "dev_4737",
+      "claim": "Galina Vishnevskaya had a daughter",
+      "refs": [
+        "15113362:S0"
+      ],
+      "active_citations": {
+        "15113362:S0": "Galina Vishnevskaya Galina Pavlovna Vishnevskaya (née Ivanova, ; 25 October 192611 December 2012) was a Russian soprano opera singer and recitalist who was named a People's Artist of the USSR in 1966."
+      },
+      "category": "citation_does_not_entail",
+      "review": "The cited birth/occupation sentence says nothing about a daughter."
+    }
+  ]
+}
