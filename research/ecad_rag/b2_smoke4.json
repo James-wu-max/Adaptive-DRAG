@@ -1,0 +1,263 @@
+{
+  "result": {
+    "run": "ecad_B2_hotpot_dev4_20261124_053605Z",
+    "commit": "596aa8608d5d0946eb4d2a6525d2d75618958e60",
+    "variant": "ECAD_B2",
+    "n": 4,
+    "averages": {
+      "em": 0.25,
+      "f1": 0.25,
+      "llm_calls": 22.5,
+      "retriever_calls": 3,
+      "prompt_tokens": 13722.5,
+      "completion_tokens": 2048,
+      "total_tokens": 15770.5,
+      "parsed_selectors": 3,
+      "parsed_judges": 3,
+      "selected_unique_sentences": 4.5,
+      "selected_unique_documents": 2.75,
+      "selector_fallbacks": 0,
+      "response_context_support_recall": 0.0,
+      "evidence_processing_tokens": 3928.75,
+      "first_title_precision_at_3": 0.25,
+      "first_title_recall_at_3": 0.375,
+      "final_verbatim_support_recall": 0.0,
+      "query_rounds": 2.5,
+      "answer_rounds": 3,
+      "repeated_searches": 0.5,
+      "final_queries": 1,
+      "question_seconds": 116.33071311772801
+    },
+    "p95_question_seconds": 148.7778676059097,
+    "rows": [
+      {
+        "id": "dev_3850",
+        "prediction": "Larry Kramer",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 24,
+        "retriever_calls": 3,
+        "prompt_tokens": 15145,
+        "completion_tokens": 2570,
+        "total_tokens": 17715,
+        "parsed_selectors": 3,
+        "parsed_judges": 3,
+        "selected_unique_sentences": 5,
+        "selected_unique_documents": 4,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 3872,
+        "first_title_precision_at_3": 0.0,
+        "first_title_recall_at_3": 0.0,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 3,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 148.7778676059097,
+        "record_sha256": "66d54d3d0c9c5eee4054a52490502967268d085868cc220f767b99fb75ae81c8"
+      },
+      {
+        "id": "dev_1488",
+        "prediction": "David Bowie has no involvement in the 2019 film \"The Lodge\" or any other film with the title \"The Lodge\"",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 26,
+        "retriever_calls": 4,
+        "prompt_tokens": 14922,
+        "completion_tokens": 1742,
+        "total_tokens": 16664,
+        "parsed_selectors": 4,
+        "parsed_judges": 4,
+        "selected_unique_sentences": 8,
+        "selected_unique_documents": 4,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 5023,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 3,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 133.44172467198223,
+        "record_sha256": "d25a55741a590aa0a4f76135ed5d320d77726214fe33c04e1299eb2eef0c974f"
+      },
+      {
+        "id": "dev_5965",
+        "prediction": "10 miles",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 26,
+        "retriever_calls": 4,
+        "prompt_tokens": 16185,
+        "completion_tokens": 2589,
+        "total_tokens": 18774,
+        "parsed_selectors": 4,
+        "parsed_judges": 4,
+        "selected_unique_sentences": 3,
+        "selected_unique_documents": 2,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 5328,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 3,
+        "answer_rounds": 3,
+        "repeated_searches": 2,
+        "final_queries": 1,
+        "question_seconds": 97.02919287420809,
+        "record_sha256": "79c565b100cb443488ace56abe7788516a17bed3fecdc675f9db07a0c2ac0d2a"
+      },
+      {
+        "id": "dev_4737",
+        "prediction": "1974",
+        "em": 1.0,
+        "f1": 1.0,
+        "llm_calls": 14,
+        "retriever_calls": 1,
+        "prompt_tokens": 8638,
+        "completion_tokens": 1291,
+        "total_tokens": 9929,
+        "parsed_selectors": 1,
+        "parsed_judges": 1,
+        "selected_unique_sentences": 2,
+        "selected_unique_documents": 1,
+        "selector_fallbacks": 0,
+        "response_context_support_recall": 0.0,
+        "evidence_processing_tokens": 1492,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 86.07406731881201,
+        "record_sha256": "45d779f36383f92c42c19fc47bf6540f4dc97d3ea44a1812f6da3d413f1c0e08"
+      }
+    ]
+  },
+  "paired": {
+    "baseline": "ecad_B1_hotpot_dev32_20261124_044957Z",
+    "n": 4,
+    "mean_delta": {
+      "em_delta": 0.0,
+      "f1_delta": 0.0,
+      "token_delta": 1981.75
+    },
+    "changes": [
+      {
+        "id": "dev_3850",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": 2851,
+        "baseline_answer": "Larry Kramer",
+        "candidate_answer": "Larry Kramer"
+      },
+      {
+        "id": "dev_1488",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": 2502,
+        "baseline_answer": "There is no notable work or appearance by David Bowie in a film called \"The Lodge\"",
+        "candidate_answer": "David Bowie has no involvement in the 2019 film \"The Lodge\" or any other film with the title \"The Lodge\""
+      },
+      {
+        "id": "dev_5965",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": 3805,
+        "baseline_answer": "10 miles",
+        "candidate_answer": "10 miles"
+      },
+      {
+        "id": "dev_4737",
+        "em_delta": 0.0,
+        "f1_delta": 0.0,
+        "token_delta": -1231,
+        "baseline_answer": "1974",
+        "candidate_answer": "1974"
+      }
+    ]
+  },
+  "evidence_losses": {
+    "run": "ecad_B2_hotpot_dev4_20261124_053605Z",
+    "method": "ECAD_B2",
+    "n": 4,
+    "fact_counts": {
+      "absent_from_retrieved_passages": 9
+    },
+    "numbered_available": 0,
+    "first_eight_available": 0,
+    "questions": [
+      {
+        "id": "dev_3850",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 2,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_1488",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_5965",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      },
+      {
+        "id": "dev_4737",
+        "facts": [
+          {
+            "fact_index": 0,
+            "stage": "absent_from_retrieved_passages"
+          },
+          {
+            "fact_index": 1,
+            "stage": "absent_from_retrieved_passages"
+          }
+        ],
+        "first_eight_available": 0,
+        "numbered_available": 0
+      }
+    ],
+    "scope": "Exact normalized same-title span. A fact split between numbered sentences is not a single-sentence match. First eight is the production parse-error fallback replayed offline; it is not a new model selection."
+  }
+}
