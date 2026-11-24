@@ -6,7 +6,8 @@ stage=${2:-B0}
 case "$stage" in
   B0|B1) variant=Original_DRAG ;;
   B2) variant=ECAD_B2 ;;
-  *) echo "Expected B0, B1 or B2" >&2; exit 2 ;;
+  B3) variant=ECAD_B3 ;;
+  *) echo "Expected B0, B1, B2 or B3" >&2; exit 2 ;;
 esac
 dir=research/ecad_rag
 py="$HOME/anaconda3/envs/drag/bin/python"

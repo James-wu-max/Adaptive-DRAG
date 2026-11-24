@@ -96,8 +96,26 @@ def audit(run, dataset):
             docs = [doc for hits in pool.values() for doc in hits]
             row = {k: r[k] for k in ("id", "prediction", "em", "f1", "llm_calls", "retriever_calls",
                                      "prompt_tokens", "completion_tokens", "total_tokens")}
-            if variant == "ECAD_B2":
+            if variant in ("ECAD_B2","ECAD_B3"):
                 row.update(score_extraction(r, label["facts"], first_hits, cache))
+            if variant == "ECAD_B3":
+                rounds = r["output"]["ECAD_Ledger_Rounds"]
+                stop = r["output"]["ECAD_Retrieval_Stop"]
+                active = r["output"]["ECAD_Response_Context"]
+                assert {q for q in active} == {q for q in pool}
+                passed = stop["status"] == "SUFFICIENT"
+                if passed:
+                    last = rounds[-1]
+                    assert last["before"] == last["after"] and last["state"]["sufficient"]
+                    assert last["state"]["valid"] and not last["state"]["open_gaps"]
+                    assert all(c["status"]=="SUPPORTED" and c["for"] for c in last["state"]["claims"].values())
+                row.update(retrieval_pass=int(passed), valid_ledgers=sum(k["state"]["valid"] for k in rounds),
+                           valid_verdicts=sum(k["error"]!="invalid_verdict" for k in rounds),
+                           pool_changes=sum(k["before"]!=k["after"] for k in rounds),
+                           blocked_actions=sum(bool(k["error"]) for k in rounds),
+                           insufficient_keep_overrides=sum(k["insufficiency_override"] for k in rounds),
+                           pass_missing_literal_chain=int(passed and row["response_context_support_recall"]<1),
+                           stop_reason=stop["reason"])
             queries = [s["query"] for s in r["search_events"]]
             row.update(evidence_metrics(label["facts"], first_hits, docs))
             row.update(query_rounds=sum(k.startswith("QueryStage_Moderator_Round") and k.endswith("_Output")
