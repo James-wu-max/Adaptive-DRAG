@@ -26,6 +26,7 @@ from model.s2g_drag import S2GDRAG
 from model.gap_controlled_drag import GapControlledDRAG
 from model.ecad_evidence import EvidenceProcessedDRAG
 from model.ecad_retrieval import LedgerDebateDRAG
+from model.ecad_response import adaptive_response
 from model.retrieval_reranking import rerank_e5_candidates
 from model.coverage_budget_drag import CoverageBudgetDRAG,C_SETTINGS
 from model.merged_coverage_drag import MergedCoverageDRAG
@@ -40,6 +41,9 @@ VARIANTS=["Original_DRAG","DRAG_ParserFix","Adaptive_DRAG","Notes_Fixed1","Notes
           "Notes_Agreement","Notes_Controller_NoVerifier","Notes_Controller_Verifier","Notes_Gated",
           "Naive_Notes_Fixed1","PCRR_Legacy_Fixed1","PCRR_Anchored_Fixed1",
           "PCRR_SourceBound_Fixed1","PCRR_SourceBound_Protected","S2G_DRAG","Gap_DRAG_A","Original_DRAG_Dense20","Gap_DRAG_B_Dense20","Gap_DRAG_B"]+list(C_SETTINGS)+["Gap_DRAG_D900"]
+
+
+RESPONSE_ARMS = {"ECAD_B4","ECAD_A3","ECAD_A4","ECAD_A5"}
 
 
 def write_json(path,value):
@@ -175,7 +179,7 @@ def run_variant(variant,row,runtime,original):
     started=time.perf_counter()
     cls=original if variant in {"Original_DRAG","Original_DRAG_Dense20"} else DebateAugmentedRAG if variant=="DRAG_ParserFix" else AdaptiveDebateAugmentedRAG if variant=="Adaptive_DRAG" else S2GDRAG if variant=="S2G_DRAG" else MergedCoverageDRAG if variant=="Gap_DRAG_D900" else CoverageBudgetDRAG if variant in C_SETTINGS else GapControlledDRAG if variant in {"Gap_DRAG_A","Gap_DRAG_B_Dense20","Gap_DRAG_B"} else EvidenceControlledDRAG
     if variant=="ECAD_B2":cls=EvidenceProcessedDRAG
-    if variant=="ECAD_B3":cls=LedgerDebateDRAG
+    if variant=="ECAD_B3" or variant in RESPONSE_ARMS:cls=LedgerDebateDRAG
     mode={"Notes_Agreement":"agreement","Notes_Controller_NoVerifier":"evidence",
           "Notes_Controller_Verifier":"evidence","Notes_Gated":"gated"}.get(variant,"fixed")
     rounds=1 if variant in {"Notes_Fixed1","Naive_Notes_Fixed1"} or variant.startswith("PCRR_") else 3
@@ -192,6 +196,9 @@ def run_variant(variant,row,runtime,original):
         elif variant=="ECAD_B2":
             pool=p.evidence_query_pool(item,lambda:official_pool(p,item,original))
             p.phase="response";original.answer_stage_debate(p,item,pool)
+        elif variant in RESPONSE_ARMS:
+            p.debate_query_pool(item)
+            adaptive_response(p,item,variant)
         elif variant=="ECAD_B3":
             pool=p.debate_query_pool(item)
             p.phase="response";original.answer_stage_debate(p,item,pool)
@@ -279,7 +286,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--samples",type=Path,default=ROOT/"research/20261016/matched_e2e/samples500.jsonl")
     parser.add_argument("--per-dataset",type=int,default=500)
-    parser.add_argument("--variants",nargs="+",choices=VARIANTS+["ECAD_B2","ECAD_B3"],default=VARIANTS)
+    parser.add_argument("--variants",nargs="+",choices=VARIANTS+["ECAD_B2","ECAD_B3"]+sorted(RESPONSE_ARMS),default=VARIANTS)
     parser.add_argument("--seed-cache-from",type=Path)
     parser.add_argument("--workers",type=int,default=128)
     parser.add_argument("--output-dir",type=Path,required=True)
@@ -303,8 +310,9 @@ def main():
     source_names=["model/drag.py","model/s2g_drag.py","model/gap_controlled_drag.py","model/retrieval_reranking.py","model/coverage_budget_drag.py","model/merged_coverage_drag.py",
                   "research/20261016/matched_e2e/original_drag.py",
                   "scripts/run_matched_end_to_end.py","scripts/matched_e2e_runtime.py"]
-    if {"ECAD_B2","ECAD_B3"}.intersection(args.variants):source_names.append("model/ecad_evidence.py")
-    if "ECAD_B3" in args.variants:source_names.extend(["model/ecad_ledger.py","model/ecad_retrieval.py"])
+    if ({"ECAD_B2","ECAD_B3"}|RESPONSE_ARMS).intersection(args.variants):source_names.append("model/ecad_evidence.py")
+    if RESPONSE_ARMS.intersection(args.variants):source_names.append("model/ecad_response.py")
+    if ({"ECAD_B3"}|RESPONSE_ARMS).intersection(args.variants):source_names.extend(["model/ecad_ledger.py","model/ecad_retrieval.py"])
     comparison={"runtime":contract,"cache_contract_sha256":digest,
         "source_sha256":{name:hashlib.sha256((ROOT/name).read_bytes()).hexdigest() for name in source_names},
         "variants":args.variants,"ordered_ids":{d:[r["id"] for r in rows if r["dataset"]==d] for d in datasets}}

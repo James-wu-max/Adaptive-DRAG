@@ -96,9 +96,9 @@ def audit(run, dataset):
             docs = [doc for hits in pool.values() for doc in hits]
             row = {k: r[k] for k in ("id", "prediction", "em", "f1", "llm_calls", "retriever_calls",
                                      "prompt_tokens", "completion_tokens", "total_tokens")}
-            if variant in ("ECAD_B2","ECAD_B3"):
+            if variant.startswith("ECAD_"):
                 row.update(score_extraction(r, label["facts"], first_hits, cache))
-            if variant == "ECAD_B3":
+            if "ECAD_Ledger_Rounds" in r["output"]:
                 rounds = r["output"]["ECAD_Ledger_Rounds"]
                 stop = r["output"]["ECAD_Retrieval_Stop"]
                 active = r["output"]["ECAD_Response_Context"]
@@ -116,6 +116,20 @@ def audit(run, dataset):
                            insufficient_keep_overrides=sum(k["insufficiency_override"] for k in rounds),
                            pass_missing_literal_chain=int(passed and row["response_context_support_recall"]<1),
                            stop_reason=stop["reason"])
+            if "ECAD_Response_Rounds" in r["output"]:
+                turns = r["output"]["ECAD_Response_Rounds"]
+                state = turns[-1]["state"]
+                reason = r["output"]["ECAD_Response_Stop"]
+                assert 1 <= len(turns) <= 3 and len([e for e in events if e["phase"].startswith("response_")])==3*len(turns)
+                if reason in ("stable_supported","fixed_supported"):
+                    assert turns[-1]["stable"] and state["grounded"] and passed
+                row.update(response_reason=reason, final_claims=state["claim_count"],
+                           citation_linked_claims=state["linked_claims"], parsed_response_rounds=sum(t["state"]["valid"] for t in turns),
+                           judge_format_valid=int(bool(state["signature"][0])), answer_rounds_saved=3-len(turns),
+                           agreed_but_wrong=int(state["agreed"] and not r["em"]))
+            reads = [e for e in events if e["phase"]=="response" or e["phase"].startswith("response_")]
+            row.update(response_tokens=sum(e["total_tokens"] for e in reads),response_calls=len(reads),
+                       logical_generation_seconds=sum(e["latency_seconds"] for e in events))
             queries = [s["query"] for s in r["search_events"]]
             row.update(evidence_metrics(label["facts"], first_hits, docs))
             row.update(query_rounds=sum(k.startswith("QueryStage_Moderator_Round") and k.endswith("_Output")
