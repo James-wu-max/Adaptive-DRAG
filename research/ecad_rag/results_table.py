@@ -35,6 +35,18 @@ def render():
             ref="B4" if arm.startswith("A") else {"B0":"—","B1":"论文基线","B2":"B1","B3":"B2","B4":"B3"}[arm]
             lines.append(f'| {display} | {r["n"]} | {pct(a["em"])} | {pct(a["f1"])} | {a["llm_calls"]:.2f} | {tokens(a["total_tokens"]):,} | {a["answer_rounds"]:.2f} | {ref} |')
     lines+=["","B0、B1 使用同一论文实现。B2–B4 逐项加入选句与缺口、检索证据状态、回答控制器。B4 与回答访问消融使用已核验的检索回放；逻辑 token 含复用请求，回放墙钟不代表独立部署速度。"]
+    lines+=["","## 32 题配对差值","",
+            "| 方法与对照 | ΔEM（百分点，95% 区间） | ΔF1（百分点，95% 区间） | 每题 Δtoken |",
+            "|---|---:|---:|---:|"]
+    for arm in ("B2","B3","B4","A3","A4","A5","A1","A2","A6","A7"):
+        x=get(arm.lower()+"_dev32")
+        if not x:continue
+        paired=x["paired"];diff=paired["mean_delta"];ci=paired.get("bootstrap_95")
+        def interval(k):
+            return (f'{pct(diff[k]):+} [{pct(ci[k][0]):+}, {pct(ci[k][1]):+}]' if ci else f'{pct(diff[k]):+}')
+        ref={"B2":"B1","B3":"B2","B4":"B3"}.get(arm,"B4")
+        lines.append(f'| {arm} − {ref} | {interval("em_delta")} | {interval("f1_delta")} | {diff["token_delta"]:+,.1f} |')
+    lines+=["","区间为逐题配对 bootstrap 的未校正区间。样本量小，点估计和方向均需结合区间解读。"]
     for ds in ("2wiki","NQ","MuSiQue"):
         for n in (4,32):
             x=get(f"{ds}_comparison{n}")
