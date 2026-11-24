@@ -1,0 +1,80 @@
+{
+  "datasets": {
+    "HotpotQA": {
+      "source": "dataset/HotpotQA/dev.jsonl",
+      "source_sha256": "434ec155867019396312f3d466ce3406c71fe8a2917f49f63bb646ec5ad2ff52",
+      "n": 500,
+      "prefix": 32,
+      "additional": 468,
+      "historical_ids_in_exclusion_set": 1700,
+      "historical_questions_in_exclusion_set": 1700,
+      "sample_sha256": "ae2cd99b61a5cd39ded167cb8c33d41d0e350ef56c4f9356d438018ae50eb64b",
+      "offline_sha256": "9b0a2ebd027f4f344a9fe4f1babd70cf339dcfcfe7f1d18dfe4d4ae6024e3794",
+      "annotation_status": {
+        "available": 499,
+        "unresolved_reference_pointer": 1
+      }
+    },
+    "2wiki": {
+      "source": "dataset/2wiki/dev.jsonl",
+      "source_sha256": "b4d74d73d1cb3c0632c665a85e1e5060e3411968b807721618cfd2464fc905e3",
+      "n": 500,
+      "prefix": 32,
+      "additional": 468,
+      "historical_ids_in_exclusion_set": 1300,
+      "historical_questions_in_exclusion_set": 1300,
+      "sample_sha256": "b4d78c27360763c2363bb88ab863b8f53f15f2289af143611871620361e88f68",
+      "offline_sha256": "6ad0316ec57a55463757033937cdf64cb65e6b0b4acd088b580659450860ff6a",
+      "annotation_status": {
+        "available": 479,
+        "nonunique_context_title": 21
+      }
+    },
+    "NQ": {
+      "source": "dataset/NQ/dev.jsonl",
+      "source_sha256": "10d5ee25e813f3e2092247a5d2797793dd47ef5853959989cb34bf80a110d607",
+      "n": 500,
+      "prefix": 32,
+      "additional": 468,
+      "historical_ids_in_exclusion_set": 0,
+      "historical_questions_in_exclusion_set": 0,
+      "sample_sha256": "4d4f3e40288ffb6e9009bf2f6c8f6e20135c7749e2e7925ad18fc17db4320a52",
+      "offline_sha256": "74fc75373252be4e7bc739381869ce8f2fd5a51c95408ea4c1ccf37ad767343f",
+      "annotation_status": {
+        "no_sentence_annotations": 500
+      }
+    },
+    "MuSiQue": {
+      "source": "tmp/ecad_datasets/musique_dev.jsonl",
+      "source_sha256": "d1cc08bcc91b060ba67c1e12881789e1315fb9f85d46f03a3413dd5e0f2ed02c",
+      "n": 500,
+      "prefix": 32,
+      "additional": 468,
+      "historical_ids_in_exclusion_set": 0,
+      "historical_questions_in_exclusion_set": 0,
+      "sample_sha256": "4328bbb41e99cd835cdd00f4834ac68e59e11ffe478ce19723a1243334fbb929",
+      "offline_sha256": "2c24308621ce60df0f3aebb97780dba905a3ff0a2d332bf6515f37788a9b34a0",
+      "annotation_status": {
+        "no_sentence_annotations": 500
+      }
+    }
+  },
+  "excluded_known_manifests": {
+    "research/20261016/matched_e2e/samples500.jsonl": "428f6fda56eeb3f31f29e190e7484b1dc496ca79abe1a4fef85e9d94fdfcb812",
+    "research/20261018/s2g_benchmark_addon/samples100.jsonl": "e8914be1dfa338e5fffc801395b4aaf6734c9fec8c3c143c1c856c8d7aa944a8",
+    "research/20261026/retrieval_stages/samples100.jsonl": "353be5d8f6a70f302169d25c963ec733015b94b8da25489417df1cba001e1119",
+    "research/20261030/relation_validation/data/abl400_questions.jsonl": "c781ed8d0d588178648a2cd7d0074ef2e1879cd72fcdec5e6aa035267706c2ba",
+    "research/20261030/relation_validation/data/audit100_questions.jsonl": "59e8e7d8003b94cae18fe78bf11e465eee2d3dc6549b2015b694be228f5dc573",
+    "research/20261030/relation_validation/data/dev400_questions.jsonl": "3e6ea3c37774187572bccf48e05ece27d3d3b9d85c68e98fbfdf02fae5649f65",
+    "research/20261030/relation_validation/data/format20_questions.jsonl": "d0273f66554094d1d2f2df35dcf32bc286ac1daf96b0148dcbff3052da3a17dd",
+    "research/20261030/relation_validation/data/format8_questions.jsonl": "30595c7acb8e7abc61e07b73120ebed962c086d2d545f3e890ce56f285938879",
+    "research/20261030/relation_validation/data/pilot80_questions.jsonl": "1c61dd67aae51371b0013a84b242a3fb45d7a0b2948a3bf30edea0e9a022cfa6",
+    "research/20261030/relation_validation/data/test800_questions.jsonl": "7fe4c445e625c4f6b70f4e04c8f17ca80bd70eab719e52d53f2652fdf4c1852a",
+    "research/20261104/retrieval_holdout_validation/data/holdout1600_questions.jsonl": "6cc639721b865ff8ebff8cede726393fc02f6be7d81f4e17670d7d8a58b4a93f",
+    "research/20261105/llama_sampled_validation/data/format4_questions.jsonl": "b6ce9983b4b0bc2da4f2d3a936b76461ea78380fae57bdb95f2567758a56151d",
+    "research/20261105/llama_sampled_validation/data/sampled_questions.jsonl": "dff1789abe87fd91a9f43e461cf3d38daf9c7e222f5dd7d1f45957e6ec306c3c"
+  },
+  "selection": "Development prefix 32 plus 468 by SHA256(ECAD-expand500:2024:dataset:id). Exclude IDs and normalized duplicate question text in the listed historical manifests and in the prefix/additions. No outcome, difficulty or support label filtering.",
+  "scope": "Converted public development sets. Report full 500 and the reserved additional 468 separately. Previous unrecorded exposure or model pretraining exposure cannot be excluded.",
+  "generation": "Shared local Llama, E5, full Wiki18, frozen decoding. Evaluate each method under the same worker setting for the 500-pair study, including the prefix; do not splice latency or predictions from differently batched older runs."
+}

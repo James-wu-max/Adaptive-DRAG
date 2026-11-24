@@ -1,0 +1,500 @@
+{"dataset": "HotpotQA", "id": "dev_3850", "question": "Which author wrote a play in 2006 and a book on homosexual sex in 1977?", "golden_answers": ["Edmund Valentine White III"]}
+{"dataset": "HotpotQA", "id": "dev_1488", "question": "What has David Bowie done in The Lodge?", "golden_answers": ["mastered recordings"]}
+{"dataset": "HotpotQA", "id": "dev_5965", "question": "How many miles west of Phoenix, Arizona is the base where the 63d Fighter Squadron is assigned?", "golden_answers": ["15"]}
+{"dataset": "HotpotQA", "id": "dev_4737", "question": "What year did a Russian soprano opera singer born in October 1926 leave Russia with her cellist husband and daughter?", "golden_answers": ["1974"]}
+{"dataset": "HotpotQA", "id": "dev_2488", "question": "Who played a more important role in the church George Albert Smith or Wong Jing?", "golden_answers": ["George Albert Smith"]}
+{"dataset": "HotpotQA", "id": "dev_1640", "question": "Are the genera Gordonia and Osbeckia in the same family?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_7268", "question": "Which American band from Knoxville Tennessee released the album From Birth to Burial?", "golden_answers": ["10 Years"]}
+{"dataset": "HotpotQA", "id": "dev_5927", "question": "How many Academy Awards has the writer for the music of The Road to Hong Kong won?", "golden_answers": ["four"]}
+{"dataset": "HotpotQA", "id": "dev_3359", "question": "Are the Prince of Wales and Flaming beverage both non-alcoholic drinks?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_6203", "question": "The rapper whose debut album was titled \"Thug Misses\" has sold over how many records worldwide?", "golden_answers": ["2 million"]}
+{"dataset": "HotpotQA", "id": "dev_5870", "question": "The Dalmatian parliamentary election, 1861 was held in what crown land of the Austrian Empire?", "golden_answers": ["held in Kingdom of Dalmatia"]}
+{"dataset": "HotpotQA", "id": "dev_6214", "question": "Extract starred what American actress who is known for her work on Saturday Night Live from 2005-2012?", "golden_answers": ["Kristen Carroll Wiig"]}
+{"dataset": "HotpotQA", "id": "dev_2172", "question": "Which body of water flows through more states, Tamiami Canal or Genesee River?", "golden_answers": ["Genesee River"]}
+{"dataset": "HotpotQA", "id": "dev_4367", "question": "VIVA Media AG changed it's name in 2004. What does their new acronym stand for?", "golden_answers": ["Gesellschaft mit beschränkter Haftung"]}
+{"dataset": "HotpotQA", "id": "dev_2008", "question": "God Is Not Great is by a journalist which due to his actions made him what?", "golden_answers": ["both a lauded intellectual and a controversial public figure"]}
+{"dataset": "HotpotQA", "id": "dev_5211", "question": "Who would you be more worried about playing a chess game against, Marcel Duchamp or Jiang Wen", "golden_answers": ["Duchamp"]}
+{"dataset": "HotpotQA", "id": "dev_6656", "question": "Who wrote the lyrics to the 2016/2017 Australian production that stars Gretel Scarlett as Kathy Selden?", "golden_answers": ["Arthur Freed"]}
+{"dataset": "HotpotQA", "id": "dev_6023", "question": "Kingdom Hearts 358/2 Days was made by the company based in what part of Tokyo?", "golden_answers": ["Shinjuku"]}
+{"dataset": "HotpotQA", "id": "dev_4082", "question": "The movie Chariots of Fire was based on the true story of which Scottish Christian athlete?", "golden_answers": ["Eric Liddell"]}
+{"dataset": "HotpotQA", "id": "dev_2901", "question": "Which documentary was produced first, The Saimaa Gesture or Eclipse of Reason?", "golden_answers": ["The Saimaa Gesture"]}
+{"dataset": "HotpotQA", "id": "dev_3406", "question": "Who produced the 2015 film starring Jesse Eisenberg, Gabriel Byrne, Isabelle Huppert, David Strathairn, and Amy Ryan?", "golden_answers": ["Thomas Robsahm"]}
+{"dataset": "HotpotQA", "id": "dev_4319", "question": "The poem \"soleil et chair\" was influenced by this Roman poet and philosopher who has only one known work about the tenets and philosophy of Epicureanism?", "golden_answers": ["Lucretius"]}
+{"dataset": "HotpotQA", "id": "dev_5961", "question": "Where is the University Joe Odom played football for located?", "golden_answers": ["West Lafayette, Indiana"]}
+{"dataset": "HotpotQA", "id": "dev_5043", "question": "The actress who portrayed C. C. Babcock on \"The Nanny\" played alongside which actor who portrayed Punk #1 in \"Interface\"?", "golden_answers": ["Lou Diamond Phillips"]}
+{"dataset": "HotpotQA", "id": "dev_1786", "question": "Chandgi Ram won a gold medal in 1970 in a continental multi-sport event held at which city ?", "golden_answers": ["Bangkok"]}
+{"dataset": "HotpotQA", "id": "dev_2535", "question": "What Swedish songwriter worked with Taylor Swift?", "golden_answers": ["Shellback"]}
+{"dataset": "HotpotQA", "id": "dev_4455", "question": "What is the population of the county Rockingham County which Little Bay Bridge meet the river between it", "golden_answers": ["The population was 753"]}
+{"dataset": "HotpotQA", "id": "dev_5767", "question": "The Hong Kong Museum of Coastal Defence is located on an island with a population of what?", "golden_answers": ["1,289,500"]}
+{"dataset": "HotpotQA", "id": "dev_2705", "question": "Elle Royal's video \"What Can I Say\" went viral after she was featured as “Female Artist of the Week” by a video blog founded in what year?", "golden_answers": ["2005"]}
+{"dataset": "HotpotQA", "id": "dev_4254", "question": "A Car-Tune Portrait was released on June 26, 1937, the cartoon gives an imaginative take on which second in a set of works by composer Franz Liszt?", "golden_answers": ["Hungarian Rhapsody No. 2"]}
+{"dataset": "HotpotQA", "id": "dev_611", "question": "Are Guildford Cathedral and St Paul's Cathedral both located in England?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_5991", "question": "The 2006 NCAA Wrestling Championships crowned Jake Rosholt and another athlete known for powerful punches from what hand?", "golden_answers": ["left"]}
+{"dataset": "HotpotQA", "id": "dev_6672", "question": "Brandy was handpicked by a producer that herself had been recognized by the \"Guinness World Records\" for what?", "golden_answers": ["most awarded female act of all-time"]}
+{"dataset": "HotpotQA", "id": "dev_3045", "question": "Where is Greensky Bluegrass band's home and location of where they created their first album?", "golden_answers": ["Bell's Brewery, Inc."]}
+{"dataset": "HotpotQA", "id": "dev_6694", "question": "What Was the name of Juan Manuel Márquez's  WBO champion holding younger brother?", "golden_answers": ["Rafael Márquez"]}
+{"dataset": "HotpotQA", "id": "dev_2586", "question": "Who founded O Magazine that contained Elissa Schappell's second book of fiction?", "golden_answers": ["Oprah Winfrey and Hearst Communications"]}
+{"dataset": "HotpotQA", "id": "dev_831", "question": "Do the operas Vanessa and Le roi malgré lui contain that same number of acts?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_66", "question": "Vince Phillips held a junior welterweight title by an organization recognized by what larger Hall of Fame?", "golden_answers": ["International Boxing Hall of Fame"]}
+{"dataset": "HotpotQA", "id": "dev_3213", "question": "What is the altitude of the town in England that has Leadgate between it and Garrigill?", "golden_answers": ["about 1,000 ft above sea level"]}
+{"dataset": "HotpotQA", "id": "dev_1568", "question": "Which goalkeeper was nicknamed the \"Black Spider\", Turgay Şeren or Lev Yashin?", "golden_answers": ["Lev Yashin"]}
+{"dataset": "HotpotQA", "id": "dev_1453", "question": "Which has more species Laurus or Liriodendron?", "golden_answers": ["Laurus"]}
+{"dataset": "HotpotQA", "id": "dev_1465", "question": "Kevin Watson currently manages which Southern League football team?", "golden_answers": ["Bishop's Stortford"]}
+{"dataset": "HotpotQA", "id": "dev_124", "question": "The youngest daughter of Lady Mary-Gaye Curzon stars with Douglas Smith and Lucien Laviscount  in what 2017 film?", "golden_answers": ["The Bye Bye Man"]}
+{"dataset": "HotpotQA", "id": "dev_1235", "question": "How many more singles titles did Kim Warwick win than Jorge Lozano?", "golden_answers": ["three singles titles"]}
+{"dataset": "HotpotQA", "id": "dev_5622", "question": "Baltic Neopaganism was a religious movement that included which poet and humanist?", "golden_answers": ["Vilius Storostas-Vydūnas"]}
+{"dataset": "HotpotQA", "id": "dev_3061", "question": "Which of the actors starred in \"Sollathaan Ninaikkiren\" was born in 7 November 1954?", "golden_answers": ["Kamal Haasan"]}
+{"dataset": "HotpotQA", "id": "dev_2329", "question": "Where is the host of the American survival skills reality show, The Island, originally from?", "golden_answers": ["Northern Ireland"]}
+{"dataset": "HotpotQA", "id": "dev_3087", "question": "The Belton Estate is a novel by an English novelist of the Victorian era, whose best known works are a series of novels that are collectively known as what?", "golden_answers": ["Chronicles of Barsetshire"]}
+{"dataset": "HotpotQA", "id": "dev_157", "question": "What retailer in ABQ Uptown is headquarted in Poole, Dorset, United Kingdom?", "golden_answers": ["Lush Ltd."]}
+{"dataset": "HotpotQA", "id": "dev_1003", "question": "The Cineplex Odeon Theatres are now operated as which American movie theater chain majority-owned by Chinese conglomerate Dalian Wanda Group?", "golden_answers": ["AMC Theatres"]}
+{"dataset": "HotpotQA", "id": "dev_5814", "question": "What award won by only twelve people has a man who Ted Kooshian has performed with won?", "golden_answers": ["EGOT"]}
+{"dataset": "HotpotQA", "id": "dev_4307", "question": "What type of profession do Dave Pirner and Les McKeown both have?", "golden_answers": ["singer"]}
+{"dataset": "HotpotQA", "id": "dev_5292", "question": "Alex Yemenidjian is the CEO of the company that owns what Las Vegas Strip hotel?", "golden_answers": ["Tropicana Las Vegas"]}
+{"dataset": "HotpotQA", "id": "dev_3958", "question": "Who starred in Smurfs: The Lost Village and was also in The Office?", "golden_answers": ["Ellie Kemper"]}
+{"dataset": "HotpotQA", "id": "dev_6986", "question": "While at the University of Michigan, Louis Smith played with what American jazz trumpeter, bandleader, and composer?", "golden_answers": ["Miles Dewey Davis III"]}
+{"dataset": "HotpotQA", "id": "dev_7008", "question": "Claudine's Return starred the actress who played which role on \"Married...with Children\"?", "golden_answers": ["Kelly Bundy"]}
+{"dataset": "HotpotQA", "id": "dev_5360", "question": "In which county is the university, at which Roger Groot was the Class of 1975 Alumni Professor of Law, located?", "golden_answers": ["Rockbridge County"]}
+{"dataset": "HotpotQA", "id": "dev_6577", "question": "Which rapper released the album Big Fish Theory featuring a number of styles of music including Detroit techno?", "golden_answers": ["Vince Staples"]}
+{"dataset": "HotpotQA", "id": "dev_3979", "question": "What is the name of the conditions that the radiologist who served as chief of radiology at the U.S. Army's flagship medical center from 1909 to 2011?", "golden_answers": ["Hampton's hump and Hampton's line"]}
+{"dataset": "HotpotQA", "id": "dev_2589", "question": "Which voice actor plays the voice of the cartoon character that is most famous for his semi-intelligible speech and his mischievous and temperamental personality?", "golden_answers": ["Clarence Nash"]}
+{"dataset": "HotpotQA", "id": "dev_6469", "question": "Of what ethnicity is the founder of the Orchestra which debuted on January 1, 1988?", "golden_answers": ["Dutch"]}
+{"dataset": "HotpotQA", "id": "dev_2914", "question": "Is Edison Sault Power Canal somehow linked with or used with the Cayuga–Seneca Canal?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_7178", "question": "What year was the album featuring the trio made up of Posdnuos, Dave, and Maseo, alongside Lebanese-Syrian rapper Eslam Jawaad release?", "golden_answers": ["2009"]}
+{"dataset": "HotpotQA", "id": "dev_4062", "question": "Ashes in the Snow is a World War II drama based on a best-seller novel that was translated to how many languages ?", "golden_answers": ["27 languages"]}
+{"dataset": "HotpotQA", "id": "dev_2376", "question": "Mehdi Hashemi was thought to be guilty of opposition to the Iranian regime's dealings during what President's administration?", "golden_answers": ["Reagan"]}
+{"dataset": "HotpotQA", "id": "dev_5689", "question": "Tikkun and Moment are both what?", "golden_answers": ["magazine"]}
+{"dataset": "HotpotQA", "id": "dev_4446", "question": "How much Argentina currency was involved in Boudougate?", "golden_answers": ["2.3 million pesos"]}
+{"dataset": "HotpotQA", "id": "dev_4995", "question": "In which year was the choreographer for \"Best Foot Forward\" born?", "golden_answers": ["1912"]}
+{"dataset": "HotpotQA", "id": "dev_3343", "question": "How many European Jews died in the catastrophe of which Eva Hayman is a survivor?", "golden_answers": ["six million"]}
+{"dataset": "HotpotQA", "id": "dev_327", "question": "What studio album did Kanye West record with Roc-A-Fella Records and soul singer Dwele?", "golden_answers": ["My Beautiful Dark Twisted Fantasy"]}
+{"dataset": "HotpotQA", "id": "dev_4764", "question": "When was the father of the professional ice hockey player with the middle name \"Fosgaard\" born?", "golden_answers": ["June 13, 1960"]}
+{"dataset": "HotpotQA", "id": "dev_2453", "question": "Which park is larger, Timanfaya National Park or Sierra Nevada National Park?", "golden_answers": ["Sierra Nevada National Park"]}
+{"dataset": "HotpotQA", "id": "dev_3929", "question": "Sean Frazier served as deputy athletic director at the University of Wisconsin–Madison under an athletic director that stepped down after what season? ", "golden_answers": ["2005 season"]}
+{"dataset": "HotpotQA", "id": "dev_898", "question": "Which film director is younger, Robert Z. Leonard or Sinclair Hill?", "golden_answers": ["Sinclair Hill"]}
+{"dataset": "HotpotQA", "id": "dev_6263", "question": "Who starred alongside South Korean actor and singer Kim Ki-bum in the 2012 romantic comedy series I Love Lee Tae-ri?", "golden_answers": ["Park Ye-jin"]}
+{"dataset": "HotpotQA", "id": "dev_2506", "question": "Which band was formed in a country closer to England, Kodaline or Rivermaya ?", "golden_answers": ["Kodaline"]}
+{"dataset": "HotpotQA", "id": "dev_6357", "question": "Ali Eren Balıkel started a restaurant which hosted a number of famous figures including an English actor who won three consecutive what?", "golden_answers": ["BAFTA Awards for Best Actress"]}
+{"dataset": "HotpotQA", "id": "dev_18", "question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?", "golden_answers": ["1969 until 1974"]}
+{"dataset": "HotpotQA", "id": "dev_5815", "question": "Oprah Winfrey narrated a documentary about this athlete who rode 400 miles across his country to bring attention to the plight of the disabled in the country?", "golden_answers": ["Emmanuel Ofosu Yeboah"]}
+{"dataset": "HotpotQA", "id": "dev_5938", "question": "Performers that have played at the L.B. Amphitheatre include an American rock band that originally formed in Jacksonville, Florida, in 1964, as who?", "golden_answers": ["My Backyard"]}
+{"dataset": "HotpotQA", "id": "dev_6213", "question": "The son of former Giants co-owner Bob Tisch worked with who to produce The Testimony?", "golden_answers": ["Mitchell Block and Michael Sarnoski"]}
+{"dataset": "HotpotQA", "id": "dev_6686", "question": "The musician who did \"Khalaara\" was born on what date?", "golden_answers": ["15 March 1983"]}
+{"dataset": "HotpotQA", "id": "dev_1796", "question": "What party was Johan Henrik Deuntzer a part of before the party that translates to the \"Radical Left?\"", "golden_answers": ["Liberal \"Venstre\" party"]}
+{"dataset": "HotpotQA", "id": "dev_3988", "question": "Which radio station did Nic Nolan Programme Director for? ", "golden_answers": ["5AA"]}
+{"dataset": "HotpotQA", "id": "dev_3902", "question": "What is a luxury goods company long Northern Boulevard in the Miracle Mile?", "golden_answers": ["Gucci"]}
+{"dataset": "HotpotQA", "id": "dev_5638", "question": "Are Muzzle and Screaming Trees both alternative rock bands?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_2750", "question": "Which genus has more species, Cymbidium or Patrinia?", "golden_answers": ["Cymbidium"]}
+{"dataset": "HotpotQA", "id": "dev_2330", "question": "Where does Tiko's Spanish football club hold home games at?", "golden_answers": ["Estadio de López Cortázar"]}
+{"dataset": "HotpotQA", "id": "dev_3193", "question": "At what intersection was the former home of the wooden roller coaster now located at Six Flags Great America in Gurnee, Illinois located?", "golden_answers": ["North Avenue and First Avenue"]}
+{"dataset": "HotpotQA", "id": "dev_6635", "question": "What kind of creative artist was Howell Conant, famed for his work with Grace Kelly?", "golden_answers": ["photographer"]}
+{"dataset": "HotpotQA", "id": "dev_5746", "question": "What band has been around longer, Mazzy Star of Pendragon?", "golden_answers": ["Pendragon"]}
+{"dataset": "HotpotQA", "id": "dev_5771", "question": "Who wrote the lyrics for Linda Eder's Broadway debut?", "golden_answers": ["Wildhorn, Bricusse and Cuden"]}
+{"dataset": "HotpotQA", "id": "dev_4718", "question": "Co-Dependents' Day is an episode of a tv show season which began when?", "golden_answers": ["Sunday, November 2, 2003"]}
+{"dataset": "HotpotQA", "id": "dev_6894", "question": "Ricky Martin's concert tour in 1999 featured an American heavy metal band formed in what year?", "golden_answers": ["1991"]}
+{"dataset": "HotpotQA", "id": "dev_2439", "question": "When Jeris Pendleton was first drafted out of college, what was the name of the field that him and his teammates played their home games on?", "golden_answers": ["EverBank Field"]}
+{"dataset": "HotpotQA", "id": "dev_1332", "question": "Which member of The New Russian School was both a doctor and a chemist besides being a composer?", "golden_answers": ["Alexander Porfiryevich Borodin"]}
+{"dataset": "HotpotQA", "id": "dev_5845", "question": "What type of submarine was the non-nuclear U-32?", "golden_answers": ["German Type 212 class"]}
+{"dataset": "HotpotQA", "id": "dev_3832", "question": "What production company was co-created by the lead singer of the band Poison?", "golden_answers": ["Sheen Michaels Entertainment"]}
+{"dataset": "HotpotQA", "id": "dev_6283", "question": "During the 2012-13 Blackppol F.C. season, their top scorer was what English professional footballer who plays as wither an attacking midfielder, winger, or forward for Premier League club Huddersfield Town?", "golden_answers": ["Thomas Christopher Ince"]}
+{"dataset": "HotpotQA", "id": "dev_4299", "question": "Roger Stuart Woolhouse is a biographer of a philosopher commonly known as what ?", "golden_answers": ["Father of Liberalism"]}
+{"dataset": "HotpotQA", "id": "dev_7346", "question": "Lee Sung-jae stars in the film Barking Dogs Never Bite which is what film genre?", "golden_answers": ["comedy-drama"]}
+{"dataset": "HotpotQA", "id": "dev_3043", "question": "Are the 1908 Ex parte Young and 1948 McCollum v. Board of Education United States Supreme Court cases related to each other in any way?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_158", "question": "What football club plays in the area between the old tool gates: Brook Bar and Trafford bar?", "golden_answers": ["Manchester United"]}
+{"dataset": "HotpotQA", "id": "dev_1725", "question": "Kasimir Bileski was a noted stamp dealer based in a Canadian province that is bordered by which 2 US states?", "golden_answers": ["North Dakota and Minnesota"]}
+{"dataset": "HotpotQA", "id": "dev_3534", "question": "What is the name of second extended play by the artists of the mini-abum Code#01?", "golden_answers": ["Code#02 Pretty Pretty"]}
+{"dataset": "HotpotQA", "id": "dev_2593", "question": "Who was the another star in the television series Ma Boy who worked with the South Korean actress who began her career as a child actress in 2006 and initially gained public attention for \"Moon Embracing the Sun\" (2012)?", "golden_answers": ["Sun Woong"]}
+{"dataset": "HotpotQA", "id": "dev_3084", "question": "What is name of the mountains near this autonomous community, in which Spanish politician Felipe Alcaraz was born?", "golden_answers": ["Sierra Nevada mountains"]}
+{"dataset": "HotpotQA", "id": "dev_7288", "question": "What was the breakthrough role of the actor starring in Good Boy! and was a native of Atlanta?", "golden_answers": ["Tai Frasier in \"Clueless\""]}
+{"dataset": "HotpotQA", "id": "dev_7110", "question": "Phillip Pullman's book set in a parallel universe featuring a character named Lyra Belacqua was put into audio in what year?", "golden_answers": ["2002"]}
+{"dataset": "HotpotQA", "id": "dev_2944", "question": "Prince Michael of Prussia was a member of the house that arose in what town in the 11th century?", "golden_answers": ["Hechingen in Swabia"]}
+{"dataset": "HotpotQA", "id": "dev_6032", "question": "Which market town in Lancashire is part of the BB postcode area?", "golden_answers": ["Burnley"]}
+{"dataset": "HotpotQA", "id": "dev_6340", "question": "How close to Louisville was Randal Malone born?", "golden_answers": ["107 mi southwest of Louisville"]}
+{"dataset": "HotpotQA", "id": "dev_4966", "question": "What year did the father of Willem van Oldenbarnevelt die?", "golden_answers": ["1619"]}
+{"dataset": "HotpotQA", "id": "dev_3178", "question": "What actor had his final performance in the film based on a dytopian novel by David Eggers called The Circle?", "golden_answers": ["Bill Paxton"]}
+{"dataset": "HotpotQA", "id": "dev_1830", "question": "What was the birth name of the ex-slave abolitionist featured in the art installation The Dinner Party?", "golden_answers": ["Isabella (Belle) Baumfree"]}
+{"dataset": "HotpotQA", "id": "dev_2133", "question": "Name the movie that was cowritten by Paul Rudd and the director of the 2011 British science fiction horror comedy film written and directed by Joe Cornish and starring John Boyega, Nick Frost, Jodie Whittaker and Luke Treadaway.", "golden_answers": ["Ant-Man"]}
+{"dataset": "HotpotQA", "id": "dev_3860", "question": "Are Tweedia and Crossandra in separate families?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_564", "question": "Who is the author of the 1993 production Madge Ryan participated in?", "golden_answers": ["Euripides"]}
+{"dataset": "HotpotQA", "id": "dev_5846", "question": "What is the full name of the captain of the Australian team that won the 1930 Ashes series?", "golden_answers": ["William Maldon \"Bill\" Woodfull"]}
+{"dataset": "HotpotQA", "id": "dev_7126", "question": "What is unique about the forum an American poet, memoirist, and civil rights activist spoke at?", "golden_answers": ["oldest free public lecture series"]}
+{"dataset": "HotpotQA", "id": "dev_702", "question": "What was the location of the execution of Roger David Casement, the Irish Nationalist who made made efforts during World War I to gain German military aid for the 1916 Easter Rising that sought to gain Irish independence?", "golden_answers": ["Casement's Fort"]}
+{"dataset": "HotpotQA", "id": "dev_587", "question": "When was the date of birth of one of the founder of Congo Reform Association?", "golden_answers": ["1 September 1864"]}
+{"dataset": "HotpotQA", "id": "dev_378", "question": "Which of the movie which has Rich Lee 3-D previsualizations was directed by Francis Lawrence?", "golden_answers": ["Constantine"]}
+{"dataset": "HotpotQA", "id": "dev_3003", "question": "Zhangye and Nan'an, Fujian are both located where?", "golden_answers": ["People's Republic of China"]}
+{"dataset": "HotpotQA", "id": "dev_1606", "question": "Did Minersville School District v. Gobitis and Gravel v. United States occur in the same decade?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_473", "question": "Which \"Official Ireland\" group comprises about  78.3% of the population of Ireland? ", "golden_answers": ["The Catholic Church in Ireland"]}
+{"dataset": "HotpotQA", "id": "dev_3596", "question": "Who conceived the rapid transit system that Klemzig Interchange is a part of?", "golden_answers": ["Daimler-Benz"]}
+{"dataset": "HotpotQA", "id": "dev_6199", "question": "when did they start the award which  Russell get for his  \"Little Green Apples\" ", "golden_answers": ["since 1965"]}
+{"dataset": "HotpotQA", "id": "dev_2833", "question": "After Patrick Mercer's suspension in April 2014, who won the seat for Newark?", "golden_answers": ["Robert Jenrick"]}
+{"dataset": "HotpotQA", "id": "dev_876", "question": "Russia Soviet pianist, composer and teacher, Tatiana Nikolayeva taught what Polish pianist and music educator?", "golden_answers": ["Maria Szraiber"]}
+{"dataset": "HotpotQA", "id": "dev_2813", "question": "In what event was Harold Davis a former record holder, but now is held by Usain Bolt?", "golden_answers": ["100 metres"]}
+{"dataset": "HotpotQA", "id": "dev_6574", "question": "When did the first bank come into existence that is part of an organization that serves rural areas of India with basic banking and financial services?", "golden_answers": ["on 20 July 2009"]}
+{"dataset": "HotpotQA", "id": "dev_5863", "question": "Ocean Springs School District is located in the city in what Mississippi county?", "golden_answers": ["Jackson"]}
+{"dataset": "HotpotQA", "id": "dev_4644", "question": "What type of radio stations played songs by the group who released the album Holiday Harmony?", "golden_answers": ["pop/soft rock stations"]}
+{"dataset": "HotpotQA", "id": "dev_2584", "question": "Bridgewater Triangle is an area where the phenomenon associated with what type of tradition has been seen?", "golden_answers": ["Native American"]}
+{"dataset": "HotpotQA", "id": "dev_694", "question": "Who did Fredric Rieders tesify agains who had killed as many as 60 patients and recieved three consecutive life terms to be served in Florence Colorado?", "golden_answers": ["Michael Swango"]}
+{"dataset": "HotpotQA", "id": "dev_4462", "question": "Shannon Purser played the role of June Acosta in a 2017 horror film directed by who?", "golden_answers": ["John R. Leonetti"]}
+{"dataset": "HotpotQA", "id": "dev_1714", "question": "U.S. Representative Mike Conaway is investigating interference in what US elections with the help of American attorney, politician and former prosecutor Trey Gowdy and Tom Rooney?", "golden_answers": ["2016 United States elections"]}
+{"dataset": "HotpotQA", "id": "dev_3995", "question": " La Yesca Dam was inaugurated by which Mexican politiician and President of the country from 2006-2012?", "golden_answers": ["Felipe de Jesús Calderón Hinojosa"]}
+{"dataset": "HotpotQA", "id": "dev_6092", "question": "Rimo I and Passu Sar are both part of which mountain range?", "golden_answers": ["Karakoram mountain range"]}
+{"dataset": "HotpotQA", "id": "dev_5770", "question": "The series in which Sharon Gless played Debbie Novotny was developed and written by who?", "golden_answers": ["Ron Cowen and Daniel Lipman"]}
+{"dataset": "HotpotQA", "id": "dev_190", "question": "Joe Walker played for which team that ends their regular season with the Civil War rivalry game?", "golden_answers": ["Oregon Ducks football"]}
+{"dataset": "HotpotQA", "id": "dev_1618", "question": "What nationality was the noble house that employed Frntisek Rint to organize the human bones interred at the Sedlec Ossuary?", "golden_answers": ["Czech (Bohemian) and German (Franconian)"]}
+{"dataset": "HotpotQA", "id": "dev_84", "question": "What was the name of a woman from the book titled \"Their Lives: The Women Targeted by the Clinton Machine \" and was also a former white house intern?", "golden_answers": ["Monica Lewinsky"]}
+{"dataset": "HotpotQA", "id": "dev_975", "question": "Selena Quintanilla-Pérez's assistant and head of her fan club will be eligible for parole on what date?", "golden_answers": ["March 30, 2025"]}
+{"dataset": "HotpotQA", "id": "dev_2317", "question": "What Brooklyn-based rapper has worked with both Rafeal Casal and Mos Def?", "golden_answers": ["Talib Kweli"]}
+{"dataset": "HotpotQA", "id": "dev_2003", "question": "To whom does the term Pietro Colonna Galatino is sometimes referred to as the inventor of refer?", "golden_answers": ["the God of Israel"]}
+{"dataset": "HotpotQA", "id": "dev_648", "question": "What role did Thomas Doherty play in sitcom based on the Israeli series \"North Star\"?", "golden_answers": ["Sean"]}
+{"dataset": "HotpotQA", "id": "dev_6765", "question": "The King who opened Newcastle Civic Center in 1968 was born in what year?", "golden_answers": ["1903"]}
+{"dataset": "HotpotQA", "id": "dev_7301", "question": "Devorah Adler worked as Director of Research for a 2008 presidential candidate, who served until when in the U.S. Senate?", "golden_answers": ["2008"]}
+{"dataset": "HotpotQA", "id": "dev_4834", "question": "What role did Ben Keaton play in the british film East is East written by Ayub Khan-Din?", "golden_answers": ["a priest"]}
+{"dataset": "HotpotQA", "id": "dev_874", "question": "The birthplace of George McCall Theal is a port city of what bay?", "golden_answers": ["Bay of Fundy"]}
+{"dataset": "HotpotQA", "id": "dev_1687", "question": "Piano Concerto No. 6 in D major, Hess 15 is an unfinished piano concerto by a composer who passed away in which year ?", "golden_answers": ["1827"]}
+{"dataset": "HotpotQA", "id": "dev_6703", "question": "Which restaurant was founded first, Papa Murphy's or Gino's Pizza and Spaghetti?", "golden_answers": ["Gino's Pizza and Spaghetti"]}
+{"dataset": "HotpotQA", "id": "dev_3735", "question": "Where did the free agent quarterback acquired for the 2015 Buffalo Bills season play college football at?", "golden_answers": ["Virginia Tech"]}
+{"dataset": "HotpotQA", "id": "dev_6319", "question": "What was the nickname of the player who played his final season for the 2016 Miami Dolphins before dying in an accident?", "golden_answers": ["Niño"]}
+{"dataset": "HotpotQA", "id": "dev_1925", "question": "What German state was Karl Julius Perleb born in?", "golden_answers": ["Baden-Württemberg"]}
+{"dataset": "HotpotQA", "id": "dev_70", "question": "Which of Tara Strong major voice role in animated series is an American animated television series based on the DC Comics fictional superhero team, the \"Teen Titans\"?", "golden_answers": ["Teen Titans Go!"]}
+{"dataset": "HotpotQA", "id": "dev_4570", "question": "What is the origin of the National Space Olympiad and Kalpana Chawla ?", "golden_answers": ["Indian"]}
+{"dataset": "HotpotQA", "id": "dev_4239", "question": "Who is the host of Wall of Fame known for his partnership with?", "golden_answers": ["Matt Lucas"]}
+{"dataset": "HotpotQA", "id": "dev_4481", "question": "Were the Commodore 16 and Prológica CP-400 from the same country?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_771", "question": "What is the name of this White House Cheif of Staff, born in 1950, who assumed the role at the same time as Elaine Duke became Secretary of Homeland Security?", "golden_answers": ["John Francis Kelly"]}
+{"dataset": "HotpotQA", "id": "dev_2220", "question": "Phoebe Ruguru created a 2014 film on a smartphone marketed by what company?", "golden_answers": ["Apple"]}
+{"dataset": "HotpotQA", "id": "dev_5260", "question": "Who died in the battle located near the River Boyne in Ireland?", "golden_answers": ["Eochaid or Eochu Étgudach"]}
+{"dataset": "HotpotQA", "id": "dev_7237", "question": "When was the host of the Los Angeles talk radio program Religion on the Line born?", "golden_answers": ["August 2, 1948"]}
+{"dataset": "HotpotQA", "id": "dev_6041", "question": "What was the population in 2016 of the city that Norman Foote is originally from?", "golden_answers": ["631,486"]}
+{"dataset": "HotpotQA", "id": "dev_1581", "question": "Gretchen Gotay graduated from what American public research university that is located approximately 72 miles northeast of Atlanta?", "golden_answers": ["The University of Georgia"]}
+{"dataset": "HotpotQA", "id": "dev_100", "question": "Where did the descendants of the group of black Indians associated with the Seminole people settle?", "golden_answers": ["Coahuila, Mexico"]}
+{"dataset": "HotpotQA", "id": "dev_1146", "question": "The Bay Plaza Shopping Center contains a store that headquartered where? ", "golden_answers": ["Hoffman Estates, Illinois"]}
+{"dataset": "HotpotQA", "id": "dev_366", "question": "What is the name of this Fortune 500 American company that operates a chain of retail home improvement stores that sponsored House Rules?", "golden_answers": ["Lowe's"]}
+{"dataset": "HotpotQA", "id": "dev_3997", "question": "The uncle of Paul Capellani died at a military operation during a battle was fought between who?", "golden_answers": ["the Allies and Nazi Germany"]}
+{"dataset": "HotpotQA", "id": "dev_849", "question": "when does the role William Vere Reeve King-Fane change?", "golden_answers": ["The High Sheriff changes every March."]}
+{"dataset": "HotpotQA", "id": "dev_2588", "question": "What electronic attack squadron is permanently stationed on two pieces of land near Oak Harbor?", "golden_answers": ["Black Ravens"]}
+{"dataset": "HotpotQA", "id": "dev_1500", "question": "The director of a film about Wong Fei-hung also made what film? ", "golden_answers": ["\"The 36th Chamber of Shaolin\""]}
+{"dataset": "HotpotQA", "id": "dev_5183", "question": "How many disciplines are combined in the degree that Hector Janse van Rensburg graduated from the University of York with?", "golden_answers": ["three"]}
+{"dataset": "HotpotQA", "id": "dev_1063", "question": "An Cat Dubh / Into the Heart is a song from the U2 album released on what date?", "golden_answers": ["20 October 1980"]}
+{"dataset": "HotpotQA", "id": "dev_6817", "question": "How many Studio albums did the group that released the debut album The Cactus Al/Bum release in their initial career?", "golden_answers": ["two studio albums"]}
+{"dataset": "HotpotQA", "id": "dev_2387", "question": "Lesley Foxcroft worked with MDF, Card, and which material that is produced by pressing together moist fibres?", "golden_answers": ["Paper"]}
+{"dataset": "HotpotQA", "id": "dev_4404", "question": "Which was secretary to President Richard Nixon: Rose Mary Woods or H. R. Haldeman?", "golden_answers": ["Rose Mary Woods"]}
+{"dataset": "HotpotQA", "id": "dev_2023", "question": "In addition to the best known comic servant from Commedia dell'arte, who else is featured in La Surprise de l'amour?", "golden_answers": ["Columbine"]}
+{"dataset": "HotpotQA", "id": "dev_4427", "question": "Are Mike Bryan and Ray Ruffels both tennis players?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_5775", "question": "What singer-songwriter performed the country pop sing \"Fifteen\"?", "golden_answers": ["Taylor Swift"]}
+{"dataset": "HotpotQA", "id": "dev_1957", "question": "What was the companion piece that Poe's brother published?", "golden_answers": ["\"The Whalestoe Letters\""]}
+{"dataset": "HotpotQA", "id": "dev_7025", "question": "Jamie Campbell Bower was a cast member of the TNT show that was canceled after how many seasons?", "golden_answers": ["one"]}
+{"dataset": "HotpotQA", "id": "dev_3710", "question": "Which British Indian novelist and essayist did Anthony Burgess address in a lengthy letter?", "golden_answers": ["Salman Rushdie"]}
+{"dataset": "HotpotQA", "id": "dev_2982", "question": "Genealogy is an Armenian supergroup that competed in a 2015 singing contest in what city?", "golden_answers": ["Vienna, Austria"]}
+{"dataset": "HotpotQA", "id": "dev_1527", "question": "From which team did the linebacker for four NFL teams between 1985-1996 get fired by on November 29?", "golden_answers": ["The Jacksonville Jaguars"]}
+{"dataset": "HotpotQA", "id": "dev_5452", "question": "Which film stars more animals, The Jungle Book or The Lone Ranger?", "golden_answers": ["The Jungle Book"]}
+{"dataset": "HotpotQA", "id": "dev_1348", "question": "What ABC television series was inspired by a 2011 film and cast Dominic Cooper as young Howard Stark?", "golden_answers": ["Agent Carter"]}
+{"dataset": "HotpotQA", "id": "dev_3047", "question": "What was the job of the character Jack Nicholson played in a 1992 French-American biographical crime film directed by Danny DeVito?", "golden_answers": ["Teamsters leader"]}
+{"dataset": "HotpotQA", "id": "dev_3914", "question": "What is the current model of the iconic mascot co-created by Harold Bell?", "golden_answers": ["\"Lend a hand — care for the land!\""]}
+{"dataset": "HotpotQA", "id": "dev_2134", "question": " Om and SIx Organs of Admittance are both what?", "golden_answers": ["heavy metal band"]}
+{"dataset": "HotpotQA", "id": "dev_3755", "question": "Are Yoo-hoo and Faygo both carbonated drinks?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_4888", "question": "What running back ended his career in 2006 and was one of the rushers Matt O'Dwyer blocked for?", "golden_answers": ["Curtis Martin"]}
+{"dataset": "HotpotQA", "id": "dev_5288", "question": "Is the U.S. Bank Stadium home to the Minnesota Vikings, open air or fixed-roof?", "golden_answers": ["fixed-roof"]}
+{"dataset": "HotpotQA", "id": "dev_6066", "question": "The movie \"100 Million BC\" continues the urban myth of an experiment allegedly carried out at waht shipyard?", "golden_answers": ["Philadelphia Naval Shipyard"]}
+{"dataset": "HotpotQA", "id": "dev_1130", "question": "The Extreme Centre: A Warning was a book by the activist who studied at which college?", "golden_answers": ["Exeter College"]}
+{"dataset": "HotpotQA", "id": "dev_6580", "question": "Name three common things that are used in playing Monopoly and King of Tokyo?", "golden_answers": ["dice, cards, and boards"]}
+{"dataset": "HotpotQA", "id": "dev_1711", "question": "What years was the auto racing series held that was followed on by the 2016 Blancpain GT Series Sprint Cup?", "golden_answers": ["2010 to 2012"]}
+{"dataset": "HotpotQA", "id": "dev_2402", "question": "Kenneth L. Gile is the Chief Operating Officer of an airline with its head office in what airport?", "golden_answers": ["Dubai International Airport"]}
+{"dataset": "HotpotQA", "id": "dev_2608", "question": "George Molnar was born in a constitutional union of the Austrian Empire and the Kingdom of Hungary that existed from 1867 until when?", "golden_answers": ["1918"]}
+{"dataset": "HotpotQA", "id": "dev_1986", "question": "What company founded in 1886 has owned the K-Y brand?", "golden_answers": ["Johnson & Johnson"]}
+{"dataset": "HotpotQA", "id": "dev_2367", "question": "Where does the region where Jews supported by Kolel Chibas Jerusalem are from get its name?", "golden_answers": ["the medieval city of Halych"]}
+{"dataset": "HotpotQA", "id": "dev_958", "question": "Do Bloody Mary and Sidecar share any ingredients in common?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_6983", "question": "The Environment Act 1995 passed under the tutelage of a politician associated with what political party?", "golden_answers": ["British Conservative Party"]}
+{"dataset": "HotpotQA", "id": "dev_3844", "question": "Additi Gupta is known for negative roles in the drama series that broadcasts on what country's Star Plus network?", "golden_answers": ["Indian"]}
+{"dataset": "HotpotQA", "id": "dev_2585", "question": "Who created the first rule of chemistry?", "golden_answers": ["Friedrich Hermann Hund"]}
+{"dataset": "HotpotQA", "id": "dev_5691", "question": "Which film, The Happiest Millionaire or Mars Needs Moms, was created first?", "golden_answers": ["The Happiest Millionaire"]}
+{"dataset": "HotpotQA", "id": "dev_5548", "question": "Who directed the film based on the rock opera 5:15 appeared in?", "golden_answers": ["Franc Roddam"]}
+{"dataset": "HotpotQA", "id": "dev_2426", "question": "Which magazine was founded first, Diva or Elle?", "golden_answers": ["Elle"]}
+{"dataset": "HotpotQA", "id": "dev_3613", "question": "When is the football club which Stan Spinks played for founded", "golden_answers": ["in 1902"]}
+{"dataset": "HotpotQA", "id": "dev_729", "question": "Which musician is older, Philip Labonte or Alexi Laiho?", "golden_answers": ["Philip Steven Labonte"]}
+{"dataset": "HotpotQA", "id": "dev_7191", "question": "Isaac Live Schreiber, better known as Live Schrieber, acted in Salt, a 2010 American action thriller film directed by whom?", "golden_answers": ["Phillip Noyce"]}
+{"dataset": "HotpotQA", "id": "dev_4904", "question": "what movie starring Melissa McCarthy features a character named Slimer?", "golden_answers": ["Ghostbusters: Answer the Call"]}
+{"dataset": "HotpotQA", "id": "dev_3302", "question": "Where was the company, of which David DeVoe is Chief Financial Officer, ranked in the world, in 2014, in terms of revenue, against similar types of company ?  ", "golden_answers": ["fourth-largest"]}
+{"dataset": "HotpotQA", "id": "dev_2093", "question": "Who has a wider scope of profession,  José Echegaray or Graham Swift?", "golden_answers": ["José Echegaray"]}
+{"dataset": "HotpotQA", "id": "dev_4328", "question": "What Taylor swift song released December 7, 2008 was written by the same writer as \"You Belong to Me\"?", "golden_answers": ["White Horse"]}
+{"dataset": "HotpotQA", "id": "dev_4946", "question": "Which pirate-themed Las Vegas resort is one of many developed by Steve Wynn?", "golden_answers": ["Treasure Island"]}
+{"dataset": "HotpotQA", "id": "dev_96", "question": "Bordan Tkachuk was the CEO of a company that provides what sort of products?", "golden_answers": ["IT products and services"]}
+{"dataset": "HotpotQA", "id": "dev_5035", "question": "When was the film containing the song \"I'm still Here (Jim's Theme)\" published?", "golden_answers": ["November 27, 2002."]}
+{"dataset": "HotpotQA", "id": "dev_807", "question": "Alfie Allen played Theon Greyjoy on which show?", "golden_answers": ["Game of Thrones"]}
+{"dataset": "HotpotQA", "id": "dev_4424", "question": "In which sport does both Virginia Ruzici and Andy Murray participate?", "golden_answers": ["professional tennis player"]}
+{"dataset": "HotpotQA", "id": "dev_45", "question": "A medieval fortress in Dirleton, East Lothian, Scotland borders on the south side of what coastal area?", "golden_answers": ["Yellowcraig"]}
+{"dataset": "HotpotQA", "id": "dev_3900", "question": "During what months of the 2003 invasion of the Iraq were the media outlets accused of having a pro war basis?", "golden_answers": ["20 March to 1 May 2003"]}
+{"dataset": "HotpotQA", "id": "dev_5273", "question": "Are Euptelea and Muehlenbeckia both genuses?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_6917", "question": "Who set Nietzche's philosophical novel to music? ", "golden_answers": ["Richard Strauss"]}
+{"dataset": "HotpotQA", "id": "dev_6898", "question": "Are Wolfgang Becker and Jacques Audiard both German film directors?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_2745", "question": "the work of The Last Poets and Gil Scott Heron inspired music that fits under what larger sub-genre?", "golden_answers": ["underground hip hop"]}
+{"dataset": "HotpotQA", "id": "dev_2999", "question": "Who had more career changes, Charles A. Agemian or Arshile Gorky?", "golden_answers": ["Charles A. Agemian"]}
+{"dataset": "HotpotQA", "id": "dev_5999", "question": "Who owns the broadcasting platform where Games Done Quick is broadcast?", "golden_answers": ["Amazon.com"]}
+{"dataset": "HotpotQA", "id": "dev_1576", "question": "What occupation do Graham Streeter and Geir Hansteen Jörgensen both have in common.", "golden_answers": ["film director"]}
+{"dataset": "HotpotQA", "id": "dev_2029", "question": "How many legs does the animal, in which Karl Kraepelin discusses in \"Scorpiones und Pedipalpi,\" have?", "golden_answers": ["eight"]}
+{"dataset": "HotpotQA", "id": "dev_966", "question": "1990 Film Lionheart stars this actor who is best known for what type of films?", "golden_answers": ["martial arts action films"]}
+{"dataset": "HotpotQA", "id": "dev_4260", "question": "Which South African born singer featured the musical revue \"Sigh No More\"?", "golden_answers": ["Graham Payn"]}
+{"dataset": "HotpotQA", "id": "dev_1164", "question": "What was the career that Sidney Lumet and Albert Ward share in common?", "golden_answers": ["screenwriter"]}
+{"dataset": "HotpotQA", "id": "dev_398", "question": "Snowdrop is a proprietary game engine first revealed with an online-only action role-playing video game developed by who?", "golden_answers": ["Massive Entertainment"]}
+{"dataset": "HotpotQA", "id": "dev_4724", "question": "What American actress stars in Tainted?", "golden_answers": ["Shari Shattuck"]}
+{"dataset": "HotpotQA", "id": "dev_5120", "question": "Are both, Boise State University and Syracuse University, public colleges?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_3485", "question": "Was Talking Heads and Man or Astro-man? formed further north?", "golden_answers": ["Talking Heads"]}
+{"dataset": "HotpotQA", "id": "dev_3136", "question": "Which racecar driver who performed in the 1971 Canadian Grand Prix was born in 1937?", "golden_answers": ["Mark Neary Donohue Jr."]}
+{"dataset": "HotpotQA", "id": "dev_7345", "question": "Telescope Hill is near the hamlet that is in what Suffolk County, New York town?", "golden_answers": ["Brookhaven"]}
+{"dataset": "HotpotQA", "id": "dev_2216", "question": "What IBF Light Flyweight Championship winner was related to the Mexican boxer born on May 28, 1986 in Mexico City?", "golden_answers": ["Ricardo “El Finito” López Nava"]}
+{"dataset": "HotpotQA", "id": "dev_1248", "question": "What was the name of Kalyanji Virji Shah's brother who won the Filmfare Award for Best Music Director?", "golden_answers": ["Anandji Virji Shah"]}
+{"dataset": "HotpotQA", "id": "dev_5023", "question": "Which of the people that helped Max Hoffmann do defeat the Russia army was born on 9 April 1865?", "golden_answers": ["Erich Friedrich Wilhelm Ludendorff"]}
+{"dataset": "HotpotQA", "id": "dev_4654", "question": "AnnoZero had a collaborator who is a member of which ancient aristocratic house?", "golden_answers": ["House of Borromeo"]}
+{"dataset": "HotpotQA", "id": "dev_5706", "question": "How many periods in office were held by the British Prime Minister who led the \"Who? Who?\" ministry?", "golden_answers": ["3"]}
+{"dataset": "HotpotQA", "id": "dev_5046", "question": "How old was William DuVall when Black Gives Way to Blue was certified gold by the RIAA?", "golden_answers": ["William Bradley DuVall (born September 6, 1967)"]}
+{"dataset": "HotpotQA", "id": "dev_2567", "question": "Pashto is the main language among a diaspora that has it's largest community in which country ?", "golden_answers": ["Pakistan"]}
+{"dataset": "HotpotQA", "id": "dev_1621", "question": "What 1991 Disney film is also a 1946 French romantic fantasy film directed by French poet and filmmaker Jean Cocteau?", "golden_answers": ["Beauty and the Beast"]}
+{"dataset": "HotpotQA", "id": "dev_97", "question": "Which filmmaker was known for animation, Lev Yilmaz or Pamela B. Green?", "golden_answers": ["Levni Yilmaz"]}
+{"dataset": "HotpotQA", "id": "dev_2721", "question": "Of which painting was this German dancer, actress, and writer who lived during the Weimar period and appeared in the 1918 German silent drama film \"The Story of Dida Ibsen\" the subject?", "golden_answers": ["an Otto Dix painting"]}
+{"dataset": "HotpotQA", "id": "dev_7127", "question": "What occupation do Anita Loos and Grace Metalious share? ", "golden_answers": ["American author"]}
+{"dataset": "HotpotQA", "id": "dev_24", "question": "What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?", "golden_answers": ["World's Best Goalkeeper"]}
+{"dataset": "HotpotQA", "id": "dev_4410", "question": "Which long-established US university is older: University of California, Berkeley or Syracuse University?", "golden_answers": ["University of California, Berkeley"]}
+{"dataset": "HotpotQA", "id": "dev_692", "question": "Where will the 2017 Atlantic 10 Men's Basketball Tournament be hosted?", "golden_answers": ["PPG Paints Arena"]}
+{"dataset": "HotpotQA", "id": "dev_1395", "question": "What was the nickname of the 76er who was drafted 3rd in the 2014 draft? ", "golden_answers": ["The Process"]}
+{"dataset": "HotpotQA", "id": "dev_1626", "question": "Simone de Beauvoir partnered with the person whose journal would be called what?", "golden_answers": ["Les Temps modernes"]}
+{"dataset": "HotpotQA", "id": "dev_3943", "question": "Laurie Davidson is an English actor known for playing a fictionalized version of a young William Shakespeare on a show that was canceled on what date?", "golden_answers": ["September 5, 2017"]}
+{"dataset": "HotpotQA", "id": "dev_3152", "question": "Which film was not a 3D computer-animation Cars 3 or Smith!?", "golden_answers": ["Smith!"]}
+{"dataset": "HotpotQA", "id": "dev_5350", "question": "When was the person who did the music for Manru born?", "golden_answers": ["18 November"]}
+{"dataset": "HotpotQA", "id": "dev_2658", "question": "John Alexander and Trent Alexander-Arnold are professional footballers from which country?", "golden_answers": ["England"]}
+{"dataset": "HotpotQA", "id": "dev_2844", "question": "Which of these is further south in China, the Pulandian District or Kaiyuan, Liaoning?", "golden_answers": ["Pulandian District"]}
+{"dataset": "HotpotQA", "id": "dev_1244", "question": "Which airport Grand Forks International Airport or El Paso International Airport is closer to their town ?", "golden_answers": ["El Paso International Airport"]}
+{"dataset": "HotpotQA", "id": "dev_1819", "question": "What writer is older, Bernard Malamud or Lois McMaster Bujold?", "golden_answers": ["Bernard Malamud"]}
+{"dataset": "HotpotQA", "id": "dev_497", "question": "What edition of tennis' US Open was the 2017 US Open when Petra Kvitova was a quarterfinalist?", "golden_answers": ["137th"]}
+{"dataset": "HotpotQA", "id": "dev_377", "question": "Jens Risom introduced what type of design, characterized by minimalism and functionality?", "golden_answers": ["Scandinavian design"]}
+{"dataset": "HotpotQA", "id": "dev_1808", "question": "Are Brainerd Lakes Regional Airport and Sawyer International Airport located in Europe?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_2293", "question": "What is the birthdate of this King of Italy, claiming thrones of Ethiopia and Albania and father of Princess Yolanda of Savoy?", "golden_answers": ["11 November 1869"]}
+{"dataset": "HotpotQA", "id": "dev_7284", "question": "TimeCamp enables what type of commercial documents from a seller to a buyer?", "golden_answers": ["invoice"]}
+{"dataset": "HotpotQA", "id": "dev_4572", "question": "When was the New Orleans Pelicans player featured on the NBA 2K16 cover first drafted?", "golden_answers": ["2012"]}
+{"dataset": "HotpotQA", "id": "dev_1325", "question": "Which school is named after a person, Sir Syed University of Engineering and Technology or Manhattan College? ", "golden_answers": ["Sir Syed University of Engineering and Technology"]}
+{"dataset": "HotpotQA", "id": "dev_3964", "question": "What mixed martial arts promotion that was purchased by the Ultimate Fighting Championship in 2001 used to feature Nate Diaz as a competitor?", "golden_answers": ["World Extreme Cagefighting"]}
+{"dataset": "HotpotQA", "id": "dev_3295", "question": "Which mechanical device which engages and disengages power transmission  uses brake fluid?", "golden_answers": ["hydraulic clutch"]}
+{"dataset": "HotpotQA", "id": "dev_2063", "question": "Who signed into law the act made to lower barriers to adoption?", "golden_answers": ["President Bill Clinton"]}
+{"dataset": "HotpotQA", "id": "dev_4603", "question": "Which director won an Academy Award for best director for his work on the film, \"Midnight Cowboy?\"", "golden_answers": ["John Schlesinger"]}
+{"dataset": "HotpotQA", "id": "dev_2660", "question": "Where was the NBA Draft held in which Harrison Bryce Jordan Barnes was selected by the Golden State Warriors in the first round of the draft with the seventh overall pick?", "golden_answers": ["Prudential Center in Newark"]}
+{"dataset": "HotpotQA", "id": "dev_4033", "question": "Which date occurred first the end of Riley Hawk's amateur career or end of production of Skateboard Magazine ?", "golden_answers": ["October 15, 2013"]}
+{"dataset": "HotpotQA", "id": "dev_423", "question": "One of the coaches of Southern Methodist University also played what role at the Arizona State Sun Devils?", "golden_answers": ["defensive coordinator"]}
+{"dataset": "HotpotQA", "id": "dev_5633", "question": "Where did the character  Xavin  changed into a black female just for the sake first appeared ", "golden_answers": ["\"Runaways\"."]}
+{"dataset": "HotpotQA", "id": "dev_4766", "question": "Who replaced the manager of the Aston Villa that began at Leeds United?", "golden_answers": ["Martin O'Neill"]}
+{"dataset": "HotpotQA", "id": "dev_1982", "question": "What genre of music is Adnan Sami noted for playing on the piano created through a trapezoid-shapped hammered dulcimer?", "golden_answers": ["Indian classical music"]}
+{"dataset": "HotpotQA", "id": "dev_3337", "question": "Which opera had more contributions to its making from friends of the composer of the opera, Eugene Onegin or The Devil and Kate?", "golden_answers": ["Eugene Onegin"]}
+{"dataset": "HotpotQA", "id": "dev_3513", "question": "The English chef known for his back-to-basics philosphy has a sister named what?", "golden_answers": ["Sophy"]}
+{"dataset": "HotpotQA", "id": "dev_3160", "question": "What book did the president and CEO of Tracinda Corporation buy?", "golden_answers": ["Fade Out: The Calamitous Final Days of MGM"]}
+{"dataset": "HotpotQA", "id": "dev_5014", "question": "How many major novels did the author write, whose 1811 book was adapted for a 2008 film with a screenplay by Andrew Davies ?", "golden_answers": ["six"]}
+{"dataset": "HotpotQA", "id": "dev_1180", "question": "When was the American patriot Hamilton, New York Wass named after born?", "golden_answers": ["January 11, 1755 or 1757July"]}
+{"dataset": "HotpotQA", "id": "dev_5779", "question": "Who was the creator of the American political satire comedy television series in which Sufe Bradshaw plays an acerbic secretary named Sue?", "golden_answers": ["Armando Iannucci"]}
+{"dataset": "HotpotQA", "id": "dev_2692", "question": "Loughborough Students' Union serves the students at what public research university that has been a university since 1966, but the institution dates back to 1909?", "golden_answers": ["Loughborough University"]}
+{"dataset": "HotpotQA", "id": "dev_6120", "question": "Chantal Thomas wrote a book that was turned into a 2012 film directed by whom?", "golden_answers": ["Benoît Jacquot"]}
+{"dataset": "HotpotQA", "id": "dev_6391", "question": "At which arena does the team, for which Adam McKenzi is currently a member, play their home games?", "golden_answers": ["Hara Arena"]}
+{"dataset": "HotpotQA", "id": "dev_3180", "question": "Which occupations did Ralph Smart and Trey Parker have in common?", "golden_answers": ["producer, director, and writer"]}
+{"dataset": "HotpotQA", "id": "dev_7200", "question": "What song was on an American radio network that is owned by Disney Channels Worldwide, Inc. is a song by Senegalese-American R&B and rapper Akon? ", "golden_answers": ["\"Lonely\""]}
+{"dataset": "HotpotQA", "id": "dev_3749", "question": "Who lived longer, American author Owen Wister or Canadian author Lucy Maud Montgomery? ", "golden_answers": ["Owen Wister"]}
+{"dataset": "HotpotQA", "id": "dev_1684", "question": "What kind of teacher is the actress who was killed off along with Sonny?", "golden_answers": ["model and yoga teacher"]}
+{"dataset": "HotpotQA", "id": "dev_3288", "question": "How many of the 12 million immigrants to the United States through Ellis Island were Italian immigrants?", "golden_answers": ["5.3 million"]}
+{"dataset": "HotpotQA", "id": "dev_5925", "question": "Until when did this region exist as an organized incorporated territory of the United States, for which Samuel Thurston served as its first delegate?", "golden_answers": ["February 14, 1859"]}
+{"dataset": "HotpotQA", "id": "dev_5968", "question": "Crestfallen's artwork is done by a photographer of which nationality?", "golden_answers": ["Ukrainian"]}
+{"dataset": "HotpotQA", "id": "dev_4004", "question": "Renáta Tomanová and Larisa Neiland are former professional athletes for what sport?", "golden_answers": ["professional tennis"]}
+{"dataset": "HotpotQA", "id": "dev_3224", "question": "Which character did this Australian-American actress who appeared in the movie \"Felony\" play in the Australian soap opera \"Home and Away?\"", "golden_answers": ["Angel Parrish"]}
+{"dataset": "HotpotQA", "id": "dev_1176", "question": "What is the name of the independent candidate in Maine's 2010 gubernatorial race who finished ahead of Libby Mitchell?", "golden_answers": ["Eliot Cutler"]}
+{"dataset": "HotpotQA", "id": "dev_5669", "question": "Were Dee Dee Ramone and Ben Weasel ever in the same band?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_5059", "question": "Which teams did Jimmy Butler play and what role did he play on these teams?", "golden_answers": ["swingman"]}
+{"dataset": "HotpotQA", "id": "dev_6730", "question": "What city is the army division that conducted Operation Blue Hearts in the Korean War based out of?", "golden_answers": ["Fort Hood, Texas"]}
+{"dataset": "HotpotQA", "id": "dev_548", "question": "In the 2012-13 FC Sion they brought in Gennaro Gattuso and a player who now plays for what Scottish team?", "golden_answers": ["Scottish Premiership club Hearts"]}
+{"dataset": "HotpotQA", "id": "dev_6612", "question": "Which canal was built between 1836 and 1847, Washington City Canal or Whitewater Canal?", "golden_answers": ["The Whitewater Canal"]}
+{"dataset": "HotpotQA", "id": "dev_2250", "question": "Are both Leycesteria and Anigozanthos native to Australia?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_2838", "question": "Where was the rapper in 13 Dead Men from?", "golden_answers": ["New Orleans"]}
+{"dataset": "HotpotQA", "id": "dev_3241", "question": "Who is the film dedicated to that Paramount Classics and MTV Films co-purchased the rights to?", "golden_answers": ["Sam Phillips"]}
+{"dataset": "HotpotQA", "id": "dev_2246", "question": "Aughton Park railway station is on a branch of the Northern Line how far from Liverpool?", "golden_answers": ["12+3/4 mi northeast of Liverpool"]}
+{"dataset": "HotpotQA", "id": "dev_1875", "question": "In what city did Brian Mannal convene when he was a member of the 188th and 189th General Court?", "golden_answers": ["Boston"]}
+{"dataset": "HotpotQA", "id": "dev_2765", "question": " Worldview Entertainment is an American independent motion picture company that produced a 2015 mystery thriller film based on a novel by who?", "golden_answers": ["Tom Rob"]}
+{"dataset": "HotpotQA", "id": "dev_7175", "question": "Who died more recently, Ferdinand Anton Ernst Porsche or Ferdinand Porsche", "golden_answers": ["Ferdinand Anton Ernst Porsche"]}
+{"dataset": "HotpotQA", "id": "dev_7350", "question": "What did the American writer who wrote Into Thin Air  primarily known for in his writings ", "golden_answers": ["the outdoors"]}
+{"dataset": "HotpotQA", "id": "dev_2274", "question": "What heritage site, known for a British explorer, is listed Seventeen Seventy Australia?", "golden_answers": ["Captain Cook's Landing Place"]}
+{"dataset": "HotpotQA", "id": "dev_6713", "question": "Barbara Streisand's 34th album Partners features a duet with which of her children?", "golden_answers": ["Jason Emanuel Gould"]}
+{"dataset": "HotpotQA", "id": "dev_2404", "question": "Mr. & Mrs. Mxyzptlk is an episode of the superhero TV series that originally aired on what network?", "golden_answers": ["CBS"]}
+{"dataset": "HotpotQA", "id": "dev_6536", "question": "American singer-songwriter, Taylor Swift, self-penned the song, Change, alongside Nathan Chapman, which was featured on her second studio album released by who?", "golden_answers": ["Big Machine Records"]}
+{"dataset": "HotpotQA", "id": "dev_3861", "question": "In what New York town did Glenn Martin Hughes attend high school?", "golden_answers": ["Mineola, New York"]}
+{"dataset": "HotpotQA", "id": "dev_6239", "question": "Which movie was Valeria Golino in that also stared Tom Cruise?", "golden_answers": ["Rain Man"]}
+{"dataset": "HotpotQA", "id": "dev_2199", "question": "When was the University established where Laura Landweber is a professor ?", "golden_answers": ["1754"]}
+{"dataset": "HotpotQA", "id": "dev_679", "question": "Henry Roth and Lewis Mumford are both this nationality?", "golden_answers": ["American"]}
+{"dataset": "HotpotQA", "id": "dev_2277", "question": "Cooperative Living Organization is located in a city that is the county seat of what county in Florida?", "golden_answers": ["Alachua"]}
+{"dataset": "HotpotQA", "id": "dev_954", "question": "What is another name for the LRA featured in A Brilliant Genocide?", "golden_answers": ["United Holy Salvation Army and Uganda Christian Army/Movement"]}
+{"dataset": "HotpotQA", "id": "dev_2643", "question": "How many years did the creator of the The Jackie Thomas Show star in a a comedy named after herself?", "golden_answers": ["nine"]}
+{"dataset": "HotpotQA", "id": "dev_2486", "question": "In what type of imprisonment where the inmates Arne Berge helped rescue during operation White Buses?", "golden_answers": ["concentration camp"]}
+{"dataset": "HotpotQA", "id": "dev_2169", "question": "Which award David Hersey had got for Equus a play by Peter Shaffer ?", "golden_answers": ["Outstanding Lighting Design"]}
+{"dataset": "HotpotQA", "id": "dev_3341", "question": "Which American novelist was notable primarily for publishing science fiction, Allen Drury or Philip K. Dick?", "golden_answers": ["Philip Kindred Dick"]}
+{"dataset": "HotpotQA", "id": "dev_3865", "question": "Which of these is a genus of flowering plants, Anemopaegma or Semele?", "golden_answers": ["Anemopaegma"]}
+{"dataset": "HotpotQA", "id": "dev_492", "question": "The actor who appeared on Charlotte's Shorts and Weeds was born in what year?", "golden_answers": ["1966"]}
+{"dataset": "HotpotQA", "id": "dev_319", "question": "Two positions were filled in The Voice of Ireland b which British-Irish girl group based in London, England?", "golden_answers": ["The Saturdays"]}
+{"dataset": "HotpotQA", "id": "dev_5791", "question": "What is the nickname of the island that is 1,415 km further to the east-southeast of Tokyo?", "golden_answers": ["Wake Atoll"]}
+{"dataset": "HotpotQA", "id": "dev_3070", "question": "Band-e-Amir Dragons is named after the lakes in which Afghan national park?", "golden_answers": ["Band-e Amir National Park"]}
+{"dataset": "HotpotQA", "id": "dev_1137", "question": "Channel 8 has broadcast which American sports series that premiered in 1973?", "golden_answers": ["HBO World Championship Boxing"]}
+{"dataset": "HotpotQA", "id": "dev_6227", "question": "The creators of the product designation TSR 2002 was the first to publish what kind of game?", "golden_answers": ["role-playing game"]}
+{"dataset": "HotpotQA", "id": "dev_3242", "question": "Was the famous opera comique that was based on a Prosper Merimee novella a comedy or a tragedy? ", "golden_answers": ["\"Carmen\", perhaps the most famous \"opéra comique\", is a tragedy"]}
+{"dataset": "HotpotQA", "id": "dev_4632", "question": "What industry does Edgar Selwyn and Chantal Akerman work in?", "golden_answers": ["theater and film"]}
+{"dataset": "HotpotQA", "id": "dev_1595", "question": "What county was Matt Herr raised in?", "golden_answers": ["Bergen"]}
+{"dataset": "HotpotQA", "id": "dev_5312", "question": "Human Shadow Etched in Stone is an exhibition to showcase which bombing that killed 129,000 people in 1945?", "golden_answers": ["Hiroshima and Nagasaki"]}
+{"dataset": "HotpotQA", "id": "dev_5381", "question": "Who is older Carrie Akre or Shifty Shellshock?", "golden_answers": ["Carrie Akre"]}
+{"dataset": "HotpotQA", "id": "dev_1771", "question": "Are the bands \"Black Grape\" and \"Balance and Composure\" from the same country?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_5308", "question": "Rosemary Willis was seen in the grass in what Texas town, where John F. Kennedy was assassinated?", "golden_answers": ["Dallas"]}
+{"dataset": "HotpotQA", "id": "dev_5022", "question": "W41AP is a station owned by the daily newspaper serving what nearby city in Erie County?", "golden_answers": ["Port Clinton"]}
+{"dataset": "HotpotQA", "id": "dev_2489", "question": "Kalle Mäkinen is nicknamed after a Spanish football that captains what two teams?", "golden_answers": ["Real Madrid and the Spain national team"]}
+{"dataset": "HotpotQA", "id": "dev_482", "question": "How did Emilie du Chatelet, Voltaire's love, contribute to the basic laws of physics?", "golden_answers": ["commentary on Isaac Newton's book \"Principia\""]}
+{"dataset": "HotpotQA", "id": "dev_1901", "question": "Which movie came out first, \"Bambi\" or \"Underdog\"?", "golden_answers": ["Bambi"]}
+{"dataset": "HotpotQA", "id": "dev_79", "question": "In which year was the King who made the 1925 Birthday Honours born?", "golden_answers": ["1865"]}
+{"dataset": "HotpotQA", "id": "dev_7220", "question": "The eldest daughter of Princess Louise of Denmark and Norway was the wife of a king whose motto was what?", "golden_answers": ["God and the just cause"]}
+{"dataset": "HotpotQA", "id": "dev_83", "question": "Handi-Snacks are a snack food product line sold by what American multinational confectionery, food, and beverage company that is based in Illinois?", "golden_answers": ["Mondelez International, Inc."]}
+{"dataset": "HotpotQA", "id": "dev_3073", "question": "How much was Ammon Bundy's son ordered to pay in grazing fees?", "golden_answers": ["over $1 million"]}
+{"dataset": "HotpotQA", "id": "dev_3208", "question": "Which profession do David Breashears and Richard Bass have in common?", "golden_answers": ["mountaineer"]}
+{"dataset": "HotpotQA", "id": "dev_1612", "question": "KSCW-DT is part of a duopoly with which virtual channel 12 in Wichita?", "golden_answers": ["KWCH-DT"]}
+{"dataset": "HotpotQA", "id": "dev_6225", "question": "What nationality was the pirate who along with Robert Culliford stole Jean Fantin's ship ?", "golden_answers": ["Scottish"]}
+{"dataset": "HotpotQA", "id": "dev_5985", "question": "The runner-up in The Celebrity Apprentice 2 has written an autobiography titled what?", "golden_answers": ["\"How I Raised, Folded, Bluffed, Flirted, Cursed, and Won Millions at the World Series of Poker\""]}
+{"dataset": "HotpotQA", "id": "dev_1323", "question": "The movie that was the directorial debut of Jonathan Glazer included the musical piece Lujon. Which other movie that has the letter \"B\" in it also includes this piece?", "golden_answers": ["The Big Lebowski"]}
+{"dataset": "HotpotQA", "id": "dev_5502", "question": "Which European based oil giant bought the commodities trading arm of J.P. Morgan in 2014?", "golden_answers": ["Mercuria Energy Group Ltd"]}
+{"dataset": "HotpotQA", "id": "dev_5982", "question": "When was the actor who plays Marius Josipovic in Sneaky Pete born?", "golden_answers": ["December 17, 1974"]}
+{"dataset": "HotpotQA", "id": "dev_3529", "question": "What is the genre of music shared by vocalists Barney Greenway and Jens Kidman?", "golden_answers": ["extreme metal"]}
+{"dataset": "HotpotQA", "id": "dev_6286", "question": "Both WAGS Atlanta and WAGS are what?", "golden_answers": ["American reality television series"]}
+{"dataset": "HotpotQA", "id": "dev_6744", "question": "Who is the player that is Dutch who was the head of the Arsenal Football Club?", "golden_answers": ["Andries Jonker"]}
+{"dataset": "HotpotQA", "id": "dev_1068", "question": "When was the magazine Sam Duckworth got his name Get Cape. Wear Cape. Fly from launched?", "golden_answers": ["January 2004"]}
+{"dataset": "HotpotQA", "id": "dev_6395", "question": "What is the middle name of the singer who recorded Would You Like to Take a Walk? with Louis Armstrong in 1951", "golden_answers": ["Jane"]}
+{"dataset": "HotpotQA", "id": "dev_4947", "question": "Who preceded the man who had the Nassak Diamond cut and placed into the handle of his sword?", "golden_answers": ["1st Earl Grosvenor"]}
+{"dataset": "HotpotQA", "id": "dev_6895", "question": "What was the previous name of the hotel Bill Cosby recorded his comedy album, For Adults Only, in?", "golden_answers": ["the Las Vegas Hilton"]}
+{"dataset": "HotpotQA", "id": "dev_5154", "question": "Which internationl football team has had a player endorse the \"Nike Hypervenom\" football boot?", "golden_answers": ["England"]}
+{"dataset": "HotpotQA", "id": "dev_164", "question": "Who did the Star and Dagger bass player marry?", "golden_answers": ["Sean Yseult."]}
+{"dataset": "HotpotQA", "id": "dev_6273", "question": "Where was the singer born who performs Pon de Replay and was born Robyn Fenty?", "golden_answers": ["Saint Michael, Barbados"]}
+{"dataset": "HotpotQA", "id": "dev_4499", "question": "Which member of Odd Future also had a guest appearance on the album too Cozy?", "golden_answers": ["Frank Ocean"]}
+{"dataset": "HotpotQA", "id": "dev_6888", "question": "The subject of the biography \"Name Dropper\" was born in what year?", "golden_answers": ["1961"]}
+{"dataset": "HotpotQA", "id": "dev_2755", "question": "Which case was brought to court first Miller v. California or Gates v. Collier ?", "golden_answers": ["Miller v. California"]}
+{"dataset": "HotpotQA", "id": "dev_5611", "question": "What is another name for the people that the Torra di Tizzà was created to protect against?", "golden_answers": ["Ottoman corsairs"]}
+{"dataset": "HotpotQA", "id": "dev_4280", "question": "What kind of song did Alexander Grant produce for Eminem?", "golden_answers": ["a midtempo hip hop ballad"]}
+{"dataset": "HotpotQA", "id": "dev_7283", "question": "Who directed the nuclear war drama where Rita May played Jimmy Kemp's mother?", "golden_answers": ["Mick Jackson"]}
+{"dataset": "HotpotQA", "id": "dev_2055", "question": "Maine State Route 111 connects Alfred to Biddenford but what county is Alfred in?", "golden_answers": ["York County"]}
+{"dataset": "HotpotQA", "id": "dev_2727", "question": "In the 1962 German Grand Prix, a racer came second. What did this racer found?", "golden_answers": ["Surtees Racing Organisation team"]}
+{"dataset": "HotpotQA", "id": "dev_4386", "question": "Which constituent college of the University of Oxford in England was Francis Leighton warden of?", "golden_answers": ["All Souls College, Oxford"]}
+{"dataset": "HotpotQA", "id": "dev_7315", "question": "Where does Śivarāma Swami conduct courses on Vaishnava Theology?", "golden_answers": ["in the village of Aldenham"]}
+{"dataset": "HotpotQA", "id": "dev_3602", "question": "Hoy Es Manana is by what Mexican Actress and singer, who is the current First Lady of Chiapas State, Mexico?", "golden_answers": ["Anahí"]}
+{"dataset": "HotpotQA", "id": "dev_834", "question": "The USS Tortuga was named after the Dry Tortugas, a group of desert coral islets 60 miles west of which city with the motto \"One Human Family\"?", "golden_answers": ["Key West"]}
+{"dataset": "HotpotQA", "id": "dev_2181", "question": "What WikiLeaks using whistleblower is notable for having a hacking organization with a user base of over 1,800,000?", "golden_answers": ["Jeremy Hammond"]}
+{"dataset": "HotpotQA", "id": "dev_4338", "question": "Thomas Francis Murphy had a role in which 2008 comedy film?", "golden_answers": ["Leatherheads"]}
+{"dataset": "HotpotQA", "id": "dev_5405", "question": "Australian Associated Press was established by a journalist born in which year ?", "golden_answers": ["1885"]}
+{"dataset": "HotpotQA", "id": "dev_1079", "question": "How many venues was in the complex at which Night of Joy was held? ", "golden_answers": ["9 venues"]}
+{"dataset": "HotpotQA", "id": "dev_7083", "question": "Are Tetrastigma and Spruce both types of plants?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_220", "question": "Which Netflix series \"Unbreakable\" character is Elizabeth Claire Kemper known for playing?", "golden_answers": ["Kimberly Couger \"Kimmy\" Schmidt"]}
+{"dataset": "HotpotQA", "id": "dev_2736", "question": "What country of origin does  Dana Ivey and Two Weeks Notice have in common?", "golden_answers": ["American"]}
+{"dataset": "HotpotQA", "id": "dev_6", "question": "Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?", "golden_answers": ["Eenasul Fateh"]}
+{"dataset": "HotpotQA", "id": "dev_1326", "question": "What is the occupation of the father of the actor that plays Will Graham on teh series \"Hannibal\"?", "golden_answers": ["Philosophy professor"]}
+{"dataset": "HotpotQA", "id": "dev_1699", "question": "Para Hills West, South Australia lies within a city with what estimated population?", "golden_answers": ["138,535"]}
+{"dataset": "HotpotQA", "id": "dev_5002", "question": "Rex Salas is an American record producer who worked with an American singer and actress who has been described as embodying female autonomy in a male-dominated industry, and is sometimes referred to as what?", "golden_answers": ["Goddess of Pop"]}
+{"dataset": "HotpotQA", "id": "dev_5741", "question": "When did the 2005 Ladbrokes.com World Darts Championship begin?", "golden_answers": ["the day after Christmas Day"]}
+{"dataset": "HotpotQA", "id": "dev_3176", "question": "Special K is a slang word for a medication whose main effects last how long?", "golden_answers": ["up to 25 minutes"]}
+{"dataset": "HotpotQA", "id": "dev_5103", "question": "Friedrich Ratzel coined the phrase Lebensraum; which political movement made it notorious by taking it to extremes?", "golden_answers": ["the Nazi Party"]}
+{"dataset": "HotpotQA", "id": "dev_6638", "question": "What actress from \"The House of Mirth\" played an FBI agent involved in the cover up of extraterrestrials?", "golden_answers": ["Gillian Anderson"]}
+{"dataset": "HotpotQA", "id": "dev_4255", "question": "In what year did the American Record company established in 1958 release a record co-produced by Adam Faith?", "golden_answers": ["January 1974"]}
+{"dataset": "HotpotQA", "id": "dev_4700", "question": "The Midland Regional Hospital in managed by what cabinet that exercises executive authority in the Republic of Ireland?", "golden_answers": ["managed by the Irish Government's Health Service Executive"]}
+{"dataset": "HotpotQA", "id": "dev_1271", "question": "Which basketball club located in Alytus, Lithuania does Anatoly Kashirov play for?", "golden_answers": ["BC Dzūkija"]}
+{"dataset": "HotpotQA", "id": "dev_3938", "question": "Dan Scalco is best known as a contributing author for a magazine owned by who?", "golden_answers": ["Peter Shea"]}
+{"dataset": "HotpotQA", "id": "dev_2351", "question": "Which filmmaker, Stan Brakhage or Alfred L. Werker, was a non-narrative filmmaker?", "golden_answers": ["James Stanley Brakhage"]}
+{"dataset": "HotpotQA", "id": "dev_38", "question": "Are both Elko Regional Airport and Gerald R. Ford International Airport located in Michigan?", "golden_answers": ["no"]}
+{"dataset": "HotpotQA", "id": "dev_813", "question": "Which of the music composed for Operation Amsterdam originated in the middle of the 19th century in Bohemia, now part of the Czech Republic?", "golden_answers": ["Polka"]}
+{"dataset": "HotpotQA", "id": "dev_6953", "question": "In which film did Emilio Estevez star in in the same year as Nightmares", "golden_answers": ["The Outsiders"]}
+{"dataset": "HotpotQA", "id": "dev_6488", "question": "...Ready for It? is a Taylor Swift song from the album scheduled to be released on what date?", "golden_answers": ["November 10, 2017"]}
+{"dataset": "HotpotQA", "id": "dev_5241", "question": "Annette Crosbie was nominated for the BAFTA Award for Best Actress in a Supporting Role for a 1976 film that is a retelling of what classic fairy tale?", "golden_answers": ["Cinderella"]}
+{"dataset": "HotpotQA", "id": "dev_80", "question": "What is the county seat of the county where East Lempster, New Hampshire is located?", "golden_answers": ["Newport"]}
+{"dataset": "HotpotQA", "id": "dev_7081", "question": "Louis XVI style sought to evoke the artistic styles that were just then being rediscovered in  Pompeii and this ancient Roman town that was destroyed in what year", "golden_answers": ["79 AD"]}
+{"dataset": "HotpotQA", "id": "dev_3846", "question": "Khushi Ek Roag is broadcast by a company based out of where?", "golden_answers": ["Dubai"]}
+{"dataset": "HotpotQA", "id": "dev_3159", "question": "In which movie the Stephanie Kay Panabaker was alongside with her elder sister Danielle Nicole Panabaker?", "golden_answers": ["\"Read It and Weep\" (2006)"]}
+{"dataset": "HotpotQA", "id": "dev_5417", "question": "What was the slogan  that came about from the idea of Lebensraum which had its most extreme form supported by the Nazi Party until the end of World War II?", "golden_answers": ["Blood and soil"]}
+{"dataset": "HotpotQA", "id": "dev_3175", "question": "The title Grigory Drozd lost in May 2016 was won by a boxer who made his acting debut in what film?", "golden_answers": ["\"Creed\""]}
+{"dataset": "HotpotQA", "id": "dev_5472", "question": "What Argentinian retired defensive midfielder, and current manager of C.D. Guadalajara, was traded to Parma alongside Sérgio Conçeicão at the end of the 1999–2000 season? ", "golden_answers": ["Matías Jesús Almeyda"]}
+{"dataset": "HotpotQA", "id": "dev_2634", "question": "What song featured on the Beatles' album \"Please Please Me\" was covered by Tiffany? ", "golden_answers": ["I Saw Her Standing There"]}
+{"dataset": "HotpotQA", "id": "dev_2998", "question": "In what year did the manager of the singer-songwriter best known for \"American Pie\" die?", "golden_answers": ["2005"]}
+{"dataset": "HotpotQA", "id": "dev_3179", "question": "What is the rule that makes a major difference between the National League and the American League that allows another player to bat for the pitcher?", "golden_answers": ["the designated hitter rule"]}
+{"dataset": "HotpotQA", "id": "dev_3559", "question": "Who appeared in the Olympics first, Piet Norval or Emilio Sánchez?", "golden_answers": ["Sanchez"]}
+{"dataset": "HotpotQA", "id": "dev_2976", "question": "What line featured characters from a DC Comic creator by Bob Kane and Bill Finger?", "golden_answers": ["action figure toyline"]}
+{"dataset": "HotpotQA", "id": "dev_2247", "question": "Larry Porter was formerly assistant head coach under what  American coach that served as head coach at Louisiana State University from 2005 to 2016", "golden_answers": ["Les Miles"]}
+{"dataset": "HotpotQA", "id": "dev_6400", "question": "When was the game, in which Drew Gehling voices Gord, released for PlayStation 2?", "golden_answers": ["17 October 2006"]}
+{"dataset": "HotpotQA", "id": "dev_3444", "question": "Which American musician and songwriter was born earlier, Adam Duritz or Cherie Currie?", "golden_answers": ["Cherie Ann Currie"]}
+{"dataset": "HotpotQA", "id": "dev_1052", "question": "what did the second largest city by population in vietnam also serve as in the first indochina war? ", "golden_answers": ["Viet Minh's base"]}
+{"dataset": "HotpotQA", "id": "dev_3034", "question": "What year did Francesca Caccini's father die?", "golden_answers": ["1618"]}
+{"dataset": "HotpotQA", "id": "dev_2176", "question": "Who co-wrote The Hidden History of the Human Race with a man know devotionally as Drutakarma dasa?", "golden_answers": ["Richard L. Thompson"]}
+{"dataset": "HotpotQA", "id": "dev_2186", "question": "What classmate of Tony Hendra is the Director of Research at the Centre for Theoretical Cosmology within the University of Cambridge?", "golden_answers": ["Stephen Hawking"]}
+{"dataset": "HotpotQA", "id": "dev_6272", "question": "How many episodes were made for the science fiction series with Gus Birney?", "golden_answers": ["ten"]}
+{"dataset": "HotpotQA", "id": "dev_5257", "question": "The Kahn Trussed Bar for beams and columns was invented by a man raised in what US city?", "golden_answers": ["Detroit"]}
+{"dataset": "HotpotQA", "id": "dev_1464", "question": "Which Star of British-Canadian-American satirical comedy, co starting with Ricky Gervais, began his career in sketch comedy series\"Full Frontal\" ?", "golden_answers": ["Eric Banadinović"]}
+{"dataset": "HotpotQA", "id": "dev_6329", "question": "Future Rhythm is the fourth album from a rap group that is from what city?", "golden_answers": ["Oakland"]}
+{"dataset": "HotpotQA", "id": "dev_6847", "question": "Since what historic period has the area known for its Crottin de Chavignol goat cheese been inhabited?", "golden_answers": ["Middle Palaeolithic period"]}
+{"dataset": "HotpotQA", "id": "dev_2641", "question": "What king took away John Erskine, Earl of Mar's office?", "golden_answers": ["George I"]}
+{"dataset": "HotpotQA", "id": "dev_5786", "question": "What space mission is the Rear Admiral astronuat born 1923 known for?", "golden_answers": ["Mercury Seven"]}
+{"dataset": "HotpotQA", "id": "dev_2149", "question": "Which Dutch media tycoon transferred all of its media activities to Talpa Holding?", "golden_answers": ["John de Mol Jr."]}
+{"dataset": "HotpotQA", "id": "dev_3211", "question": "The German geographer and geopolitician Otto Maull was part of a team led by Haushofer whose close associate was a prominent politician in Nazi Germany born in 1894 who served under Hitler in 1933 as what capacity?", "golden_answers": ["Appointed Deputy Führer"]}
+{"dataset": "HotpotQA", "id": "dev_2024", "question": "In what town does the one-time star of \"And There's More\" now live?", "golden_answers": ["Rochdale"]}
+{"dataset": "HotpotQA", "id": "dev_7278", "question": "Who is older, Jed Hoyer or John William Henry II?", "golden_answers": ["John William Henry II"]}
+{"dataset": "HotpotQA", "id": "dev_3237", "question": "What kind of action does Mark's Pizzeria and Patxi's Chicago Pizza have in common?", "golden_answers": ["founded"]}
+{"dataset": "HotpotQA", "id": "dev_5940", "question": "What film genre links Baghdad ER and Olympia?", "golden_answers": ["documentary"]}
+{"dataset": "HotpotQA", "id": "dev_6569", "question": "Which Canadian Province was captured with the support of the Mi'kmaq, Maliseet, Passamaquoddy, Abenaki, and Penobscot?", "golden_answers": ["Nova Scotia"]}
+{"dataset": "HotpotQA", "id": "dev_2369", "question": "Which genus has more species Babiana or Ceratophyllum ?", "golden_answers": ["Babiana"]}
+{"dataset": "HotpotQA", "id": "dev_3059", "question": "Predelta National Park is located in which area of Argentina comprising of the provinces Misiones, Entre Ríos and Corrientes?", "golden_answers": ["Mesopotamia"]}
+{"dataset": "HotpotQA", "id": "dev_4569", "question": "The royal anthem is changed from what to \"long live our noble Duke\"?", "golden_answers": ["Long live our noble Queen"]}
+{"dataset": "HotpotQA", "id": "dev_6267", "question": "Runaway Scrape events of the Texas Revolution, culminating in this Battle, was a fight that lasted how long?", "golden_answers": ["18 minutes"]}
+{"dataset": "HotpotQA", "id": "dev_506", "question": "Is Gasherbrum II or Nuptse closest to the tallest mountain in the world?", "golden_answers": ["It lies two kilometres WSW of Mount Everest."]}
+{"dataset": "HotpotQA", "id": "dev_4018", "question": "In what city did Nancy Winstel coach women's collegiate basketball?", "golden_answers": ["Highland Heights"]}
+{"dataset": "HotpotQA", "id": "dev_5011", "question": "Who was one of the star in the South Korean horror romantic comedy film of Hwang In-ho?", "golden_answers": ["Son Ye-jin"]}
+{"dataset": "HotpotQA", "id": "dev_4812", "question": "Whistle and Yodel both specialize in what service?", "golden_answers": ["delivery service company"]}
+{"dataset": "HotpotQA", "id": "dev_3595", "question": "When was the actor in the CW show developed by Greg Berlanti who also appears in \"Gods and Generals\" born?", "golden_answers": ["1970"]}
+{"dataset": "HotpotQA", "id": "dev_1772", "question": "Who is younger, Billy Idol or Ray Wilson?", "golden_answers": ["Raymond Wilson"]}
+{"dataset": "HotpotQA", "id": "dev_1688", "question": "What's the NASDAQ ticker code for Spirit Airlines, based at Detroit Metro Airport among others and an ultra low cost carrier?", "golden_answers": ["SAVE"]}
+{"dataset": "HotpotQA", "id": "dev_7091", "question": "What other two divisions of Argentine forces were involved in the war with Britain that incurred losses in aircraft?", "golden_answers": ["Army, Navy"]}
+{"dataset": "HotpotQA", "id": "dev_2213", "question": "Consider the band formed in 2015 by JYP Entertainment through the reality show \"Sixteen\". How many tracks are on the reissue of their third album?", "golden_answers": ["13"]}
+{"dataset": "HotpotQA", "id": "dev_5314", "question": "How old was Virginia Bruce when she starred in Let Freedom Ring?", "golden_answers": ["29"]}
+{"dataset": "HotpotQA", "id": "dev_5553", "question": "Which field of studies did Semyon Aranovich Gershgorin and Anatoly Maltsev work in?", "golden_answers": ["He was a mathematician"]}
+{"dataset": "HotpotQA", "id": "dev_651", "question": "What is the birthdate of this American comedian, actress, and writer, who was a supporting cast remember in Brooklyn Nine-Nine as Gina?", "golden_answers": ["February 20, 1978"]}
+{"dataset": "HotpotQA", "id": "dev_194", "question": "What is the full name of the viral respiratory disease in which Yi Guan's research helped to prevent the outbreak of?", "golden_answers": ["severe acute respiratory syndrome"]}
+{"dataset": "HotpotQA", "id": "dev_1545", "question": "What year was the company, who released Forever Kingdom for PlayStation 2, founded?", "golden_answers": ["1986"]}
+{"dataset": "HotpotQA", "id": "dev_7314", "question": "what city was the chapel that Princess Anne got married in located?", "golden_answers": ["City of Westminster"]}
+{"dataset": "HotpotQA", "id": "dev_6581", "question": "when the Marlins are the home team, games are played at this park which was LEED certified as the greenest MLB park in what year?", "golden_answers": ["2012"]}
+{"dataset": "HotpotQA", "id": "dev_6968", "question": "Which magazine ran for only one year, Kilobaud Microcomputing or Humbug?", "golden_answers": ["Humbug"]}
+{"dataset": "HotpotQA", "id": "dev_4704", "question": "Grigori 3's music is commonly compared to an American rock band founded in what year?", "golden_answers": ["1995"]}
+{"dataset": "HotpotQA", "id": "dev_4329", "question": "Who won more Grand Slam Titles, Liezel Huber or Billie Jean King?", "golden_answers": ["Billie Jean King"]}
+{"dataset": "HotpotQA", "id": "dev_308", "question": "Which dog is considered a giant dog breed, the  Leonberger or the Basset Hound?", "golden_answers": ["The Leonberger is a giant dog breed."]}
+{"dataset": "HotpotQA", "id": "dev_4647", "question": "What are the publishing years of this American and New York based film magazine published by Hachette Filipacchi Media U.S., where April Bernard worked as senior editor?", "golden_answers": ["between 1987 and 2010"]}
+{"dataset": "HotpotQA", "id": "dev_1490", "question": "Li Yitong made her television debut on which network?", "golden_answers": ["Dragon TV"]}
+{"dataset": "HotpotQA", "id": "dev_3937", "question": "Where did the tribe Mato-tope chief over reside?", "golden_answers": ["North Dakota"]}
+{"dataset": "HotpotQA", "id": "dev_3441", "question": "Jasmin Geljo is known for his role in a 2005 post-apocalyptic horror film written and directed by who?", "golden_answers": ["George A. Romero"]}
+{"dataset": "HotpotQA", "id": "dev_2102", "question": "What network does the original presenter of ITV Nightly News currently present for?", "golden_answers": ["Sky News"]}
+{"dataset": "HotpotQA", "id": "dev_4036", "question": "What 1986 drama directed by Lee Doo-yong starred Lee Mi-sook?", "golden_answers": ["Mulberry"]}
+{"dataset": "HotpotQA", "id": "dev_5116", "question": "Live at Radio City is a live Album recorded in what City?", "golden_answers": ["New York City"]}
+{"dataset": "HotpotQA", "id": "dev_6166", "question": "What program did this Basham brother who appeared with World Wrestling Entertainment between 2002 and 2007 participated in 2007?", "golden_answers": ["Total Nonstop Action Wrestling"]}
+{"dataset": "HotpotQA", "id": "dev_7293", "question": "Which was developed first, Dick Smith Super-80 Computer or Pecom 32?", "golden_answers": ["Dick Smith Super-80"]}
+{"dataset": "HotpotQA", "id": "dev_888", "question": "Keene is an unincorporated community in Wabaunsee County, Kansas, in what federal republic composed of 50 states?", "golden_answers": ["The United States of America"]}
+{"dataset": "HotpotQA", "id": "dev_1104", "question": "What occupation is shared by both Marge Piercy and Richard Aldington?", "golden_answers": ["poet"]}
+{"dataset": "HotpotQA", "id": "dev_2668", "question": "Who was born first, Teru or Mike Shinoda?", "golden_answers": ["Teruhiko"]}
+{"dataset": "HotpotQA", "id": "dev_4806", "question": "Is The Devils of Loudun and Maskarade both operas?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_2790", "question": "In which division does this team, for which Kyle Skipworth played a catcher, compete?", "golden_answers": ["East division"]}
+{"dataset": "HotpotQA", "id": "dev_4940", "question": "John Douglas Gibson lived his whole life in a suburb of what city?", "golden_answers": ["Wollongong, Australia"]}
+{"dataset": "HotpotQA", "id": "dev_6863", "question": "In which year was the coach of the 1917 Pittsburgh Panthers football team inducted into the College Football Hall of Fame?", "golden_answers": ["1951"]}
+{"dataset": "HotpotQA", "id": "dev_402", "question": "American Blues included the drummer from which American rock band?", "golden_answers": ["ZZ Top"]}
+{"dataset": "HotpotQA", "id": "dev_5219", "question": "The man tried for the murder of Anthony \"White Tony\" Johnson is suspected of how many unsolved murders along with his younger brother?", "golden_answers": ["96"]}
+{"dataset": "HotpotQA", "id": "dev_4313", "question": "What group did the 253 West 125th Street-contest winner Spyder Turner sing back up for?", "golden_answers": ["The Stereophonics and The Fabulous Counts"]}
+{"dataset": "HotpotQA", "id": "dev_6576", "question": "What team was formed in 1996 that starred players like Robert Parish?", "golden_answers": ["50 Greatest Players in National Basketball Association History"]}
+{"dataset": "HotpotQA", "id": "dev_3531", "question": "Wagner Moura received what nomination for playing the lead role of \"The King of Cocaine\"? ", "golden_answers": ["Golden Globe"]}
+{"dataset": "HotpotQA", "id": "dev_4402", "question": "What man, born in 1963, was instrumental in bringing the Boston Red Sox to the stadium City of Palms Park in Fort Myers, Florida?", "golden_answers": ["Mike Greenwell"]}
+{"dataset": "HotpotQA", "id": "dev_3768", "question": "The Bachelor was based on what novel written by an Austrian author?", "golden_answers": ["\"Dr. Gräsler, Badearzt\""]}
+{"dataset": "HotpotQA", "id": "dev_5559", "question": "The Swallow Bluff Island Mounds is a Mississippian culture archaeological site that is located in this river which was once known by what name?", "golden_answers": ["the Cherokee River"]}
+{"dataset": "HotpotQA", "id": "dev_1037", "question": "William McGrath was a loyalist from Northern Ireland, and was known for opposing what? ", "golden_answers": ["united Ireland"]}
+{"dataset": "HotpotQA", "id": "dev_4493", "question": "The 2016 San Jose State Spartans football team were members of a NCAA conference that officially began operations in what year?", "golden_answers": ["1999"]}
+{"dataset": "HotpotQA", "id": "dev_1999", "question": "What American corporation owns Claim Jumper?", "golden_answers": ["Landry's"]}
+{"dataset": "HotpotQA", "id": "dev_37", "question": "The Livesey Hal War Memorial commemorates the fallen of which war, that had over 60 million casualties?", "golden_answers": ["World War II"]}
+{"dataset": "HotpotQA", "id": "dev_323", "question": "Folie à Deux is a studio album by the American rock band formed in which city?", "golden_answers": ["Wilmette"]}
+{"dataset": "HotpotQA", "id": "dev_5642", "question": "What are the professions of Tom Johnston and Daryl Palumbo?", "golden_answers": ["American musician"]}
+{"dataset": "HotpotQA", "id": "dev_3835", "question": "Were both Peter Duffell and Fred Niblo actors?", "golden_answers": ["yes"]}
+{"dataset": "HotpotQA", "id": "dev_1592", "question": "Batthyany belongs to a Hungarian family with what Latin meaning?", "golden_answers": ["great man"]}
+{"dataset": "HotpotQA", "id": "dev_1429", "question": "Which band was formed first, Circus Diablo or Magic Dirt?", "golden_answers": ["Magic Dirt"]}
+{"dataset": "HotpotQA", "id": "dev_6448", "question": "In addition to Hyerim and the individual who left the group in January 2010 to pursue her academic career, who were the other two final members of the group Wonder Girls?", "golden_answers": ["Yubin, Yeeun"]}
+{"dataset": "HotpotQA", "id": "dev_3732", "question": "Jim Atchison was the President of the theme park that had headquarters in what city?", "golden_answers": ["Orlando"]}
+{"dataset": "HotpotQA", "id": "dev_4608", "question": "WHich college is located in the United States, Grand Valley State University or Carleton University?", "golden_answers": ["Carleton University"]}
+{"dataset": "HotpotQA", "id": "dev_1028", "question": "Where is the transportation company that owns Talbot based in?", "golden_answers": ["Montreal"]}
+{"dataset": "HotpotQA", "id": "dev_2490", "question": "On what street would one find the \"Journal Record Building\" in Oklahoma?", "golden_answers": ["NW 5th"]}
+{"dataset": "HotpotQA", "id": "dev_3110", "question": "\"Waputik\" is the Stoney Indian word for a large hoofed mammal endemic to what continet?", "golden_answers": ["North America"]}
+{"dataset": "HotpotQA", "id": "dev_4990", "question": "Mooreville, Mississippi is located on which Interstate highway that follows US Route 78?", "golden_answers": ["Interstate 22"]}
