@@ -1,0 +1,21 @@
+{
+  "delta_macro_em": 0.0,
+  "delta_macro_f1": -0.025942460317460315,
+  "total_token_ratio": 0.5718347356160518,
+  "ci95_unadjusted_stratified_bootstrap": {
+    "em_delta": [
+      -0.125,
+      0.125
+    ],
+    "f1_delta": [
+      -0.13281249999999997,
+      0.07919146825396826
+    ],
+    "token_ratio": [
+      0.5043294505823813,
+      0.648438154105555
+    ]
+  },
+  "statistical_seed": 2024,
+  "iterations": 10000
+}

@@ -6,6 +6,7 @@ from pathlib import Path
 from compare_repeats import compare
 from score_baseline import audit
 from extraction_audit import diagnose
+from scripts.analyze_relation_validation import paired_test
 
 HERE = Path("research/ecad_rag")
 LABELS = HERE / "offline_support_dev32.jsonl"
@@ -57,6 +58,12 @@ def main(b0, b1):
             if result["n"] != size or ordered != [r["id"] for r in baseline["rows"][:size]]:
                 raise ValueError(f"Unmatched {stage} samples: {run}")
             comparison = paired(baseline,result)
+            if size == 32:
+                def scores(report):
+                    return {("HotpotQA",r["id"]):r for r in report["rows"]}
+                stats = paired_test(scores(baseline),scores(result),seed=2024)
+                comparison["bootstrap_95"] = stats["ci95_unadjusted_stratified_bootstrap"]
+                comparison["total_token_ratio"] = stats["total_token_ratio"]
             losses = diagnose(run, "ECAD_"+stage, ordered)
             record(stage.lower()+("_smoke4" if size==4 else "_dev32"),
                    {"result":result, "paired":comparison, "evidence_losses":losses})
