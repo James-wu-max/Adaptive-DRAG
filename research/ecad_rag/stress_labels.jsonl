@@ -1,0 +1,35 @@
+{"id": "d93306337b7c", "base_id": "dev_3850", "condition": "NONE", "answers": ["Edmund Valentine White III"]}
+{"id": "3fcba89c64d5", "base_id": "dev_3850", "condition": "ENTITY_AMBIGUITY", "answers": ["Edmund Valentine White III"]}
+{"id": "897b0c7e00da", "base_id": "dev_3850", "condition": "EVIDENCE_INSUFFICIENCY", "answers": ["Edmund Valentine White III"]}
+{"id": "82d11cc35a85", "base_id": "dev_3850", "condition": "INTER_EVIDENCE_CONTRADICTION", "answers": ["Edmund Valentine White III"]}
+{"id": "d86557efc419", "base_id": "dev_3850", "condition": "TEMPORAL_CONFLICT", "answers": ["Edmund Valentine White III"]}
+{"id": "faf86a718d37", "base_id": "dev_3850", "condition": "SEMANTIC_DRIFT", "answers": ["Edmund Valentine White III"]}
+{"id": "5493857c41d9", "base_id": "dev_5927", "condition": "NONE", "answers": ["four"]}
+{"id": "4cbada42c469", "base_id": "dev_5927", "condition": "ENTITY_AMBIGUITY", "answers": ["four"]}
+{"id": "41d7e59a12fb", "base_id": "dev_5927", "condition": "EVIDENCE_INSUFFICIENCY", "answers": ["four"]}
+{"id": "46c5e7ab2e97", "base_id": "dev_5927", "condition": "INTER_EVIDENCE_CONTRADICTION", "answers": ["four"]}
+{"id": "d4e83a1b3655", "base_id": "dev_5927", "condition": "TEMPORAL_CONFLICT", "answers": ["four"]}
+{"id": "ff9d7f91d81c", "base_id": "dev_5927", "condition": "SEMANTIC_DRIFT", "answers": ["four"]}
+{"id": "e22e4665ad08", "base_id": "dev_6656", "condition": "NONE", "answers": ["Arthur Freed"]}
+{"id": "9f21a4784e01", "base_id": "dev_6656", "condition": "ENTITY_AMBIGUITY", "answers": ["Arthur Freed"]}
+{"id": "fff1624a7ead", "base_id": "dev_6656", "condition": "EVIDENCE_INSUFFICIENCY", "answers": ["Arthur Freed"]}
+{"id": "06f1f02cf48b", "base_id": "dev_6656", "condition": "INTER_EVIDENCE_CONTRADICTION", "answers": ["Arthur Freed"]}
+{"id": "d2a4ed705bf9", "base_id": "dev_6656", "condition": "TEMPORAL_CONFLICT", "answers": ["Arthur Freed"]}
+{"id": "41e4193e3f6f", "base_id": "dev_6656", "condition": "SEMANTIC_DRIFT", "answers": ["Arthur Freed"]}
+{"id": "cbb4fb4401b8", "base_id": "dev_6023", "condition": "NONE", "answers": ["Shinjuku"]}
+{"id": "423629250818", "base_id": "dev_6023", "condition": "ENTITY_AMBIGUITY", "answers": ["Shinjuku"]}
+{"id": "b3f5544124da", "base_id": "dev_6023", "condition": "EVIDENCE_INSUFFICIENCY", "answers": ["Shinjuku"]}
+{"id": "a9cda57df85d", "base_id": "dev_6023", "condition": "INTER_EVIDENCE_CONTRADICTION", "answers": ["Shinjuku"]}
+{"id": "0768213798ae", "base_id": "dev_6023", "condition": "TEMPORAL_CONFLICT", "answers": ["Shinjuku"]}
+{"id": "bd3d8ad5f325", "base_id": "dev_6023", "condition": "SEMANTIC_DRIFT", "answers": ["Shinjuku"]}
+{"id": "5c69bb5af827", "base_id": "dev_2901", "condition": "NONE", "answers": ["The Saimaa Gesture"]}
+{"id": "6bc545e0a0b1", "base_id": "dev_2901", "condition": "ENTITY_AMBIGUITY", "answers": ["The Saimaa Gesture"]}
+{"id": "b80bd314496c", "base_id": "dev_2901", "condition": "EVIDENCE_INSUFFICIENCY", "answers": ["The Saimaa Gesture"]}
+{"id": "e4c56599c066", "base_id": "dev_2901", "condition": "INTER_EVIDENCE_CONTRADICTION", "answers": ["The Saimaa Gesture"]}
+{"id": "12a7a6bbad14", "base_id": "dev_2901", "condition": "TEMPORAL_CONFLICT", "answers": ["The Saimaa Gesture"]}
+{"id": "cdc8d9d02b5e", "base_id": "dev_2901", "condition": "SEMANTIC_DRIFT", "answers": ["The Saimaa Gesture"]}
+{"id": "28111432f63b", "base_id": "dev_3850", "condition": "IRRELEVANT_ADDITION", "answers": ["Edmund Valentine White III"]}
+{"id": "fb1de1e2ceae", "base_id": "dev_5927", "condition": "IRRELEVANT_ADDITION", "answers": ["four"]}
+{"id": "6f92cc719dc8", "base_id": "dev_6656", "condition": "IRRELEVANT_ADDITION", "answers": ["Arthur Freed"]}
+{"id": "92e97d5b093c", "base_id": "dev_6023", "condition": "IRRELEVANT_ADDITION", "answers": ["Shinjuku"]}
+{"id": "1e7343a99799", "base_id": "dev_2901", "condition": "IRRELEVANT_ADDITION", "answers": ["The Saimaa Gesture"]}

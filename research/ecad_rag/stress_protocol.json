@@ -1,0 +1,31 @@
+{
+  "corpus": "dataset/retrieval_issue_stress/wiki18_hotpot_dev30.json",
+  "sha256": "3ccaae65dbbd3fb82b96439cabf6922e9c2769177520f02dc6459c05b14ae6c5",
+  "bases": [
+    "dev_3850",
+    "dev_5927",
+    "dev_6656",
+    "dev_6023",
+    "dev_2901"
+  ],
+  "conditions": [
+    "NONE",
+    "ENTITY_AMBIGUITY",
+    "EVIDENCE_INSUFFICIENCY",
+    "INTER_EVIDENCE_CONTRADICTION",
+    "TEMPORAL_CONFLICT",
+    "SEMANTIC_DRIFT",
+    "IRRELEVANT_ADDITION"
+  ],
+  "pilot_ids": [
+    "d93306337b7c",
+    "3fcba89c64d5",
+    "897b0c7e00da",
+    "82d11cc35a85",
+    "d86557efc419",
+    "faf86a718d37",
+    "28111432f63b"
+  ],
+  "n": 35,
+  "scope": "Controlled evidence packets, identical for both methods and returned on each search. Pre-existing enriched development cases, synthetic counterevidence, and an added unrelated passage. Condition names and answer keys excluded from inference."
+}
