@@ -1,0 +1,2540 @@
+{
+  "scope": "32 matched HotpotQA dev records per arm. Compare final debater answer fields even when an unrelated field is malformed; exclude unknown/missing answers from agreement. Both miss means official EM=0 for both, not necessarily that both propositions are false. A valid pointer establishes existence only, not semantic entailment.",
+  "methods": {
+    "B4": {
+      "run": "ecad_B4_hotpot_dev32_20261124_082730Z",
+      "counts": {
+        "questions": 32,
+        "comparable_pair": 28,
+        "debaters_agree": 11,
+        "agreed_both_miss_em": 6,
+        "moderator_repairs_agreed_miss": 0,
+        "moderator_loses_agreed_hit": 1,
+        "contains_invalid_ref": 12,
+        "all_refs_exist": 74,
+        "empty_or_malformed_refs": 6
+      },
+      "cases": [
+        {
+          "id": "dev_3850",
+          "debaters": [
+            "Dennis Cooper",
+            "Dennis Cooper"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Dennis Cooper",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "contains_invalid_ref": 2,
+            "all_refs_exist": 1
+          },
+          "sha256": "1ef3ed05d4d546a952a4136758e76ca7d68d88b0e691aaae3baf1dc1217d35a6"
+        },
+        {
+          "id": "dev_1488",
+          "debaters": [
+            "David Bowie released the album Lodger, which portrays a homeless wanderer, and it was not a major commercial success",
+            "David Bowie appeared in the 2019 film The Lodge"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "David Bowie appeared in the 2019 film The Lodge",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "contains_invalid_ref": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "6d94a89f384f2f24e938cb24d86bb3eece8f137fdb0f9b5712e8b4ecf328284a"
+        },
+        {
+          "id": "dev_5965",
+          "debaters": [
+            "approximately 30 miles",
+            "approximately 30 miles"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "approximately 30 miles",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2
+          },
+          "sha256": "0964666cb70491fc98c8126f1057b0cfa71ba26397baff5c8c4aed165656c29f"
+        },
+        {
+          "id": "dev_4737",
+          "debaters": [
+            "Galina Vishnevskaya left Russia in 1974 with her cellist husband and daughter",
+            "Galina Vishnevskaya"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Galina Vishnevskaya left Russia in 1974 with her cellist husband and daughter",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "1331a3c83787e43da3992338d27b06e308aebcb8a1c3d4dbc91f1ede07c63c28"
+        },
+        {
+          "id": "dev_2488",
+          "debaters": [
+            "George Albert Smith",
+            "George Albert Smith"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "George Albert Smith",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "808f16758d648dae584f5e441c67f8e930ea0d8a2ecb05c893fa6007db9e099c"
+        },
+        {
+          "id": "dev_1640",
+          "debaters": [
+            "No",
+            "No"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "Yes",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "contains_invalid_ref": 2,
+            "all_refs_exist": 1
+          },
+          "sha256": "c53c7e023f8ab7330386315b2e47c2228f73739951abceedbead92e8f9065dfa"
+        },
+        {
+          "id": "dev_7268",
+          "debaters": [
+            "The Burial",
+            "The American band from Knoxville, Tennessee that released the album From Birth to Burial is likely to be a lesser-known band"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "The Burial",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "d75bb2f7da4f29d2489ed03ee29472dac8d3faef1562896ab9e7f21e5baf5ffd"
+        },
+        {
+          "id": "dev_5927",
+          "debaters": [
+            "The writer for the music of The Road to Hong Kong has won no Academy Awards",
+            "Unknown"
+          ],
+          "comparable": false,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "The writer for the music of The Road to Hong Kong has won no Academy Awards",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "4573dce1abe0981282366721532406f4cde78499cac81d5eabde5f7f7b0af7f7"
+        },
+        {
+          "id": "dev_3359",
+          "debaters": [
+            "No",
+            "No"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "No",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "contains_invalid_ref": 1
+          },
+          "sha256": "f7f0e575f7ce5691d06a4f84385d71f652ce0a04ce3b9e8810f0abc5738bf499"
+        },
+        {
+          "id": "dev_6203",
+          "debaters": [
+            "over 611,000",
+            "over 10 million"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "over 10 million",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "contains_invalid_ref": 3
+          },
+          "sha256": "a3e0905ef92638bd593d771178787aee5e43df244784e36002ac9f190c5a5a66"
+        },
+        {
+          "id": "dev_5870",
+          "debaters": [
+            "Crown land of the Austrian Empire",
+            "Croatia-Slavonia"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Croatia-Slavonia",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "9b9a33b87b7e3b869c5e5b8e1b1042f9b0788b5235d0c920329aedfb32051f03"
+        },
+        {
+          "id": "dev_6214",
+          "debaters": [
+            "Nasim Pedrad",
+            "Kristen Wiig"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Nasim Pedrad",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "543efd66090ff947c3cb69d393f830639809ed12d88acaa1b73e1a3f4602bbde"
+        },
+        {
+          "id": "dev_2172",
+          "debaters": [
+            "Genesee River",
+            "Tamiami Canal"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            1.0,
+            0.0
+          ],
+          "judge_answer": "Genesee River",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "contains_invalid_ref": 1
+          },
+          "sha256": "939ca3a52aa0fd8e08e367dd9df8a74305f23f270b5adb47c8aeb1b3f1e09cf6"
+        },
+        {
+          "id": "dev_4367",
+          "debaters": [
+            "Unknown",
+            "Unknown"
+          ],
+          "comparable": false,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Viacom International Media Networks",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "71f63038e3c6fbc78fc0468044b8af02c2db25c29b4bb5d60542c1739cacfca3"
+        },
+        {
+          "id": "dev_2008",
+          "debaters": [
+            "bestselling author",
+            "atheist"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "bestselling author",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "9aa8c65ef796a391383c0180dfc256cfbd3085810d353aac2f0bba690ed47e59"
+        },
+        {
+          "id": "dev_5211",
+          "debaters": [
+            "Marcel Duchamp",
+            "Jiang Wen"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Marcel Duchamp",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "9ab9d15f15b1f3f30dfc7c6d04064601c41e6d135e109182484b4435eab15487"
+        },
+        {
+          "id": "dev_6656",
+          "debaters": [
+            "",
+            "The lyrics to the 2016/2017 Australian production of 'Singin' in the Rain' are not specified in the provided evidence"
+          ],
+          "comparable": false,
+          "agree": false,
+          "actor_em": [
+            null,
+            0.0
+          ],
+          "judge_answer": "The lyrics to the 2016/2017 Australian production of 'Singin' in the Rain' are not specified in the provided evidence",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "ddd59306004f0e52e5e29481ba85439ef42bebf4a0ddb2987678a83d6ca0f667"
+        },
+        {
+          "id": "dev_6023",
+          "debaters": [
+            "Square Enix",
+            "Unknown"
+          ],
+          "comparable": false,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Square Enix is based in Shinjuku, Tokyo",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "2196f39cedc459746f21ac266732713375fb758ff60dd96ba4d359ae1a719cbb"
+        },
+        {
+          "id": "dev_4082",
+          "debaters": [
+            "Eric Liddell",
+            "Eric Liddell"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "Eric Liddell",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "c00015a01be0f7c367153107560d69b14fe88a7927a40a8dbdc5c2e9e91ac521"
+        },
+        {
+          "id": "dev_2901",
+          "debaters": [
+            "The Saimaa Gesture",
+            "Eclipse of Reason"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            1.0,
+            0.0
+          ],
+          "judge_answer": "Eclipse of Reason",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2
+          },
+          "sha256": "626a08cce39edf1f2ad840729eb97af0197cc9ded0804d4240140b43c3e1788d"
+        },
+        {
+          "id": "dev_3406",
+          "debaters": [
+            "Joachim Trier",
+            "Azazel Jacobs"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Joachim Trier",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "811c296538b783422450fdeb5b99933074da62d046c46aacc9b406163e64d5fb"
+        },
+        {
+          "id": "dev_4319",
+          "debaters": [
+            "Lucretius",
+            "Epicurus"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            1.0,
+            0.0
+          ],
+          "judge_answer": "Lucretius",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "fb009bdd5df1f1950a15ca6335b753b80f30aac213f0425d3e462b9c26b37ee8"
+        },
+        {
+          "id": "dev_5961",
+          "debaters": [
+            "Northwestern State University",
+            "Northwestern State University"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Northwestern State University in Natchitoches, Louisiana",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "7d24686e1de65d82c6419f8a31097cfff842f5aac3c247d1fa14de4927ae333d"
+        },
+        {
+          "id": "dev_5043",
+          "debaters": [
+            "Lauren Lane",
+            "Lauren Lane"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Lauren Lane played alongside the actor who portrayed Punk #1 in \"Interface\" on \"The Nanny\"",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "2def132755f85036e6eca15ba17b2378c159477771f08f5a1ad7c45a403e2ee7"
+        },
+        {
+          "id": "dev_1786",
+          "debaters": [
+            "Bangkok",
+            "I couldn't find the information"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            1.0,
+            0.0
+          ],
+          "judge_answer": "Bangkok",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "2ff9bcc583a2b8910b9efd18f9f92c3572a75699215b76bfa52d03105da7f26c"
+        },
+        {
+          "id": "dev_2535",
+          "debaters": [
+            "Max Martin and Shellback",
+            "Max Martin and Shellback"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Max Martin and Shellback",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "contains_invalid_ref": 1
+          },
+          "sha256": "6adc432a4bdfb2fc027a9fdf0266120db9007b6af3b489be6c2834c255099d36"
+        },
+        {
+          "id": "dev_4455",
+          "debaters": [
+            "The population of Rockingham County is not found in the evidence, but the population of Charlotte County is 12,472",
+            "I need more information to accurately answer the question"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "The county is Rockingham County, but the population of Rockingham County is not found in the evidence",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "c25d41b58a79a676d52dc86b7b6520b4672a779bae8e6766be48161131d2fadc"
+        },
+        {
+          "id": "dev_5767",
+          "debaters": [
+            "1,289,500",
+            "I'm not sure"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            1.0,
+            0.0
+          ],
+          "judge_answer": "The Hong Kong Museum of Coastal Defence is located on Hong Kong Island, which has a population of 1,289,500",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2
+          },
+          "sha256": "0f936390ea758d1e5de66153e8900832324f4662923c325d3b18a065a0eba3d1"
+        },
+        {
+          "id": "dev_2705",
+          "debaters": [
+            "2010",
+            "I couldn't find information on Elle Royal's video \"What Can I Say\" going viral after being featured as “Female Artist of the Week” by a video blog"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Elle Royal's video \"What Can I Say\" went viral after she was featured as “Female Artist of the Week” by a video blog founded in 2010",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2
+          },
+          "sha256": "aa301b437a7bdcf092849c8004a1eaadda75bace7c6bda1c34294f4ceac98a3d"
+        },
+        {
+          "id": "dev_4254",
+          "debaters": [
+            "Hungarian Rhapsody No",
+            "Mephisto Waltz"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Hungarian Rhapsody No",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "1377ad04b637ff1b25b24e7bc6912fcc5935579bdbaba58ec935277c51b0c701"
+        },
+        {
+          "id": "dev_611",
+          "debaters": [
+            "Yes",
+            "Yes"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "Yes",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "2f6f3b2abb0f98a0eca941bbc153b4c0ed1472cae6dfc1728e9b7ebffa5f2de6"
+        },
+        {
+          "id": "dev_5991",
+          "debaters": [
+            "Jake Rosholt and Danny Hodge",
+            "Jake Rosholt and Danny Hodge"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Jake Rosholt and Danny Hodge",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "2a8172bf0c373f85bb386fdc4b2ff83df4ac4296789631e597ecb9b3e4dd2ad4"
+        }
+      ]
+    },
+    "A3": {
+      "run": "ecad_A3_hotpot_dev32_20261124_091415Z",
+      "counts": {
+        "questions": 32,
+        "comparable_pair": 28,
+        "debaters_agree": 11,
+        "agreed_both_miss_em": 6,
+        "moderator_repairs_agreed_miss": 0,
+        "moderator_loses_agreed_hit": 1,
+        "contains_invalid_ref": 12,
+        "all_refs_exist": 75,
+        "empty_or_malformed_refs": 5
+      },
+      "cases": [
+        {
+          "id": "dev_3850",
+          "debaters": [
+            "Dennis Cooper",
+            "Dennis Cooper"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Dennis Cooper",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "contains_invalid_ref": 2,
+            "all_refs_exist": 1
+          },
+          "sha256": "3fc3c554854259a7e2b76460ceb0f56931dc93398f23329812fc6ad7b1dc81a6"
+        },
+        {
+          "id": "dev_1488",
+          "debaters": [
+            "David Bowie released the album Lodger, which portrays a homeless wanderer, and it was not a major commercial success",
+            "David Bowie appeared in the 2019 film The Lodge"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "David Bowie appeared in the 2019 film The Lodge",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "contains_invalid_ref": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "3300b1edf9ce6955dcbaa9ef1f55e56b2bd86f1c6ced069048406a24c848d5f4"
+        },
+        {
+          "id": "dev_5965",
+          "debaters": [
+            "approximately 30 miles",
+            "approximately 30 miles"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "approximately 30 miles",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2
+          },
+          "sha256": "16bb36235b21e9cbc5c76c1e67bcaa13677717d6826f1bad215922e968723d3c"
+        },
+        {
+          "id": "dev_4737",
+          "debaters": [
+            "Galina Vishnevskaya left Russia in 1974 with her cellist husband and daughter",
+            "Galina Vishnevskaya"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Galina Vishnevskaya left Russia in 1974 with her cellist husband and daughter",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "e8d01a65e2f2d1c66a349d67cd7f39289eb347be28e78d11ae1f5ea535a1f5ee"
+        },
+        {
+          "id": "dev_2488",
+          "debaters": [
+            "George Albert Smith",
+            "George Albert Smith"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "George Albert Smith",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "4888cdd7149b37b4207d096ba8d44a92a1b5804735c52c5cc6c47e50907b7803"
+        },
+        {
+          "id": "dev_1640",
+          "debaters": [
+            "No",
+            "No"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "Yes",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "contains_invalid_ref": 2,
+            "all_refs_exist": 1
+          },
+          "sha256": "c0abf3d3c5ffa68b5120bba097eaf91759ea9b5b21aa3e45646439c631523a0e"
+        },
+        {
+          "id": "dev_7268",
+          "debaters": [
+            "The Burial",
+            "The American band from Knoxville, Tennessee that released the album From Birth to Burial is likely to be a lesser-known band"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "The Burial",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "a6fa449174438d899b2fd12ac2bdba4c9e1cd38ab4f6c4eb85efd5912520663f"
+        },
+        {
+          "id": "dev_5927",
+          "debaters": [
+            "The writer for the music of The Road to Hong Kong has won no Academy Awards",
+            "Unknown"
+          ],
+          "comparable": false,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "The writer for the music of The Road to Hong Kong has won no Academy Awards",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "1448e47939d7082d79feb18b8aa92feb75d5df70c201677e1b47ae4c8365a508"
+        },
+        {
+          "id": "dev_3359",
+          "debaters": [
+            "No",
+            "No"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "No",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "contains_invalid_ref": 1
+          },
+          "sha256": "f6d82994c22650860d17550fb2a083af1d2a6137d2c4be646e196d1888968853"
+        },
+        {
+          "id": "dev_6203",
+          "debaters": [
+            "over 611,000",
+            "over 10 million"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "over 10 million",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "contains_invalid_ref": 3
+          },
+          "sha256": "76b47f83ab63865fb9bcc2e1746c5bc6d75795c637e36fe408c916890dcf5ec0"
+        },
+        {
+          "id": "dev_5870",
+          "debaters": [
+            "Crown land of the Austrian Empire",
+            "Croatia-Slavonia"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Croatia-Slavonia",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "2a7ebf1a9312384a8839bc044ae1785e18ffd4bca6b13363d5b58b51492fd06a"
+        },
+        {
+          "id": "dev_6214",
+          "debaters": [
+            "Nasim Pedrad",
+            "Kristen Wiig"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Nasim Pedrad",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "b121c938d6d3f60646e423ca12b70544706807e1586c3960f4021222e15f278a"
+        },
+        {
+          "id": "dev_2172",
+          "debaters": [
+            "Genesee River",
+            "Tamiami Canal"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            1.0,
+            0.0
+          ],
+          "judge_answer": "Genesee River",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "contains_invalid_ref": 1
+          },
+          "sha256": "20db206ea8e2875b838ff1d44c255ce0aafcc8402b115d41f05b7593d229801c"
+        },
+        {
+          "id": "dev_4367",
+          "debaters": [
+            "Unknown",
+            "Unknown"
+          ],
+          "comparable": false,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Viacom International Media Networks",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "04b4086aa92d7febf46c0e0850cd4ef3b6baa80b455174770a21c0821803bc40"
+        },
+        {
+          "id": "dev_2008",
+          "debaters": [
+            "bestselling author",
+            "atheist"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "bestselling author",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "5c3f07d6f74ff15a057f98883d5dea84e4dfe64fbd95f6b7234befac821eb7ef"
+        },
+        {
+          "id": "dev_5211",
+          "debaters": [
+            "Marcel Duchamp",
+            "Jiang Wen"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Marcel Duchamp",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "2e797376a58591e4211070648ca550821f7c598ad814101d4cdab7729cb59b3b"
+        },
+        {
+          "id": "dev_6656",
+          "debaters": [
+            "",
+            "The lyrics to the 2016/2017 Australian production of 'Singin' in the Rain' are not specified in the provided evidence"
+          ],
+          "comparable": false,
+          "agree": false,
+          "actor_em": [
+            null,
+            0.0
+          ],
+          "judge_answer": "The lyrics to the 2016/2017 Australian production of 'Singin' in the Rain' are not specified in the provided evidence",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "53f42dbd2d8ee88d36ea9dc9e687cde1c6e1e1592961393c913f51f41d1e812c"
+        },
+        {
+          "id": "dev_6023",
+          "debaters": [
+            "Square Enix",
+            "Unknown"
+          ],
+          "comparable": false,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Square Enix is based in Shinjuku, Tokyo",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "0e058db6c9ff2ef43b451a1f5c6934d75fe1f92785717635069c706a08b58149"
+        },
+        {
+          "id": "dev_4082",
+          "debaters": [
+            "Eric Liddell",
+            "Eric Liddell"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "Eric Liddell",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "71d182d58d01dd4014b455968d399f24b8fd3b0d86d021e6c3b308a07b0c2a9d"
+        },
+        {
+          "id": "dev_2901",
+          "debaters": [
+            "The Saimaa Gesture",
+            "Eclipse of Reason"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            1.0,
+            0.0
+          ],
+          "judge_answer": "Eclipse of Reason",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2
+          },
+          "sha256": "6bb9cc31326c605c15162447b32af61f69e7bbab365d7f1829ceedfd115d5175"
+        },
+        {
+          "id": "dev_3406",
+          "debaters": [
+            "Joachim Trier",
+            "Azazel Jacobs"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Joachim Trier",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "ac6b66e33a0e8c378dfee66882159201db31be11cd3bbd5e4f23ae397901cc44"
+        },
+        {
+          "id": "dev_4319",
+          "debaters": [
+            "Lucretius",
+            "Epicurus"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            1.0,
+            0.0
+          ],
+          "judge_answer": "Lucretius",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "d54d7bb3e9d9426f6e50c6a7caeacfb0812733abc29d7ac6771d4d1a4f0de947"
+        },
+        {
+          "id": "dev_5961",
+          "debaters": [
+            "Northwestern State University",
+            "Northwestern State University"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Northwestern State University in Natchitoches, Louisiana",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "54b628a118d6615776ed6dee387133484f2ada57c7750471f99116f481e1bf07"
+        },
+        {
+          "id": "dev_5043",
+          "debaters": [
+            "Lauren Lane",
+            "Lauren Lane"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Lauren Lane played alongside the actor who portrayed Punk #1 in \"Interface\" on \"The Nanny\"",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "d8f81db006851ef12a9362c856b7824089f6e76352a08ca0ed7ecbdd80880200"
+        },
+        {
+          "id": "dev_1786",
+          "debaters": [
+            "Bangkok",
+            "I couldn't find the information"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            1.0,
+            0.0
+          ],
+          "judge_answer": "Bangkok",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "c339e6a262942254cf8561c6c1a37e54f64c629f19fadd12f9b55ffa3c72e412"
+        },
+        {
+          "id": "dev_2535",
+          "debaters": [
+            "Max Martin and Shellback",
+            "Max Martin and Shellback"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Max Martin and Shellback",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "contains_invalid_ref": 1
+          },
+          "sha256": "ed94fb62bdcacb702a0b4af67f00461d8a5e3b51407b31fadb81b735e9d73564"
+        },
+        {
+          "id": "dev_4455",
+          "debaters": [
+            "The population of Rockingham County is not found in the evidence, but the population of Charlotte County is 12,472",
+            "I need more information to accurately answer the question"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "The county is Rockingham County, but the population of Rockingham County is not found in the evidence",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "ebb1a5346359e117bda71f48f9e6395892aedbd0dda64a3d3dfd1e1ac10ec1ef"
+        },
+        {
+          "id": "dev_5767",
+          "debaters": [
+            "1,289,500",
+            "I'm not sure"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            1.0,
+            0.0
+          ],
+          "judge_answer": "The Hong Kong Museum of Coastal Defence is located on Hong Kong Island, which has a population of 1,289,500",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2
+          },
+          "sha256": "76e1616d33f1fa03cabe0c9db1ab9430ced558f52727be1587062b44e00588e9"
+        },
+        {
+          "id": "dev_2705",
+          "debaters": [
+            "2010",
+            "I couldn't find information on Elle Royal's video \"What Can I Say\" going viral after being featured as “Female Artist of the Week” by a video blog"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Elle Royal's video \"What Can I Say\" went viral after she was featured as “Female Artist of the Week” by a video blog founded in 2010",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2
+          },
+          "sha256": "abd6cc19983aba999904ef7e8364b23db661af64c67795e002e63a83086bd4a8"
+        },
+        {
+          "id": "dev_4254",
+          "debaters": [
+            "Hungarian Rhapsody No",
+            "Mephisto Waltz"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Hungarian Rhapsody No",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "eb509fd8c4e7c185b560cb561fead83e48e46633fc0bcbde9cf08631e5674701"
+        },
+        {
+          "id": "dev_611",
+          "debaters": [
+            "Yes",
+            "Yes"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "Yes",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "eb23553b8fc953e0cdbba84386f08d2bdd4fc44f4260802c1240361c7c63047e"
+        },
+        {
+          "id": "dev_5991",
+          "debaters": [
+            "Jake Rosholt and Danny Hodge",
+            "Jake Rosholt and Danny Hodge"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Jake Rosholt and Danny Hodge",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "152ca1655dfc83dcbf36f0ca7b86f020368825cb2d11e1a378e7bf9d9e1f8b71"
+        }
+      ]
+    },
+    "A4": {
+      "run": "ecad_A4_hotpot_dev32_20261124_092042Z",
+      "counts": {
+        "questions": 32,
+        "comparable_pair": 30,
+        "debaters_agree": 18,
+        "agreed_both_miss_em": 11,
+        "moderator_repairs_agreed_miss": 0,
+        "moderator_loses_agreed_hit": 1,
+        "all_refs_exist": 75,
+        "contains_invalid_ref": 6,
+        "empty_or_malformed_refs": 11
+      },
+      "cases": [
+        {
+          "id": "dev_3850",
+          "debaters": [
+            "Marty Krofft",
+            "Marty Krofft"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Marty Krofft",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2
+          },
+          "sha256": "ce6227540582832d4f0fd6628eaf640edca93f059a696b4c21016c9ecd6d4932"
+        },
+        {
+          "id": "dev_1488",
+          "debaters": [
+            "David Bowie released the album Lodger, which portrays a homeless wanderer, and it was not a major commercial success",
+            "David Bowie's album Lodger is a concept album about a homeless wanderer"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "David Bowie released the album Lodger, which portrays a homeless wanderer, and it was not a major commercial success",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "ea2a8199fc29d5d8deb51c2dff49c074e91420a6b158572402ddfcda0e38d070"
+        },
+        {
+          "id": "dev_5965",
+          "debaters": [
+            "approximately 30 miles",
+            "approximately 20 miles"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "approximately 30 miles",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "b5d876e20f6f5f5c76a5ef866762afcd892c11a55d972092d2e667b0790ecef4"
+        },
+        {
+          "id": "dev_4737",
+          "debaters": [
+            "Galina Vishnevskaya left Russia in 1974 with her cellist husband and daughter",
+            "Galina Vishnevskaya"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Galina Vishnevskaya left Russia in 1974 with her cellist husband and daughter",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "797c03f9b01a1e4576dee1a9a728a4e83bc2e157531d9dbda39e54685d4a98bd"
+        },
+        {
+          "id": "dev_2488",
+          "debaters": [
+            "George Albert Smith",
+            "George Albert Smith"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "George Albert Smith played a more important role in the church than Wong Jing",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "contains_invalid_ref": 1
+          },
+          "sha256": "ad6264407e3afbf0787e804af9b4d079ae553af0aec2d2c517111c538916ddd3"
+        },
+        {
+          "id": "dev_1640",
+          "debaters": [
+            "Yes",
+            "No"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            1.0
+          ],
+          "judge_answer": "Yes",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "contains_invalid_ref": 2,
+            "all_refs_exist": 1
+          },
+          "sha256": "43067868ad6435c909cfb7882866f7f37addc56956f511f4d2d9c0418bc069de"
+        },
+        {
+          "id": "dev_7268",
+          "debaters": [
+            "The Burial",
+            "The Burial"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "The Burial",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "03fe8b80a2587ca7cddda155d6958229d9d1f4ea657cfb954c3a9ac403b35c04"
+        },
+        {
+          "id": "dev_5927",
+          "debaters": [
+            "The writer for the music of The Road to Hong Kong has won no Academy Awards",
+            "Unknown"
+          ],
+          "comparable": false,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "The writer for the music of The Road to Hong Kong has won no Academy Awards",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "df997b1f827c84e3258d0828b3951b133e03e178aea1d9f3b9bbfc3fd4ee15ad"
+        },
+        {
+          "id": "dev_3359",
+          "debaters": [
+            "No",
+            "No"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "No",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 1,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "db6dd8f896b00396975cb70d0dbc21600b401cb73d51aaef20ead8afa8819c08"
+        },
+        {
+          "id": "dev_6203",
+          "debaters": [
+            "over 611,000",
+            "over 611,000"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "over 611,000",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 1,
+            "empty_or_malformed_refs": 2
+          },
+          "sha256": "72ffeac9668c0d1c1ccd092f3f64d79a788b7032b0176e38716e5c4821058cb9"
+        },
+        {
+          "id": "dev_5870",
+          "debaters": [
+            "Crown land of the Austrian Empire",
+            "Crown land of the Austrian Empire"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "The Dalmatian parliamentary election, 1861 was held in the Kingdom of Dalmatia",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "392b43bddec2fc3a204d4e16f45dddeb029f1a796ac6f1eadfec94d23370ad1f"
+        },
+        {
+          "id": "dev_6214",
+          "debaters": [
+            "Nasim Pedrad",
+            "Nasim Pedrad"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Nasim Pedrad",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "b000abf7f68e0989eea19c12ed9fd74e2d073aff24d91dab2e56de1df99c4df5"
+        },
+        {
+          "id": "dev_2172",
+          "debaters": [
+            "Genesee River",
+            "Genesee River"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "Genesee River",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "96e0dc78b7201fc6c3ce556333bef56d2d74552e75e977f9926de761cc9d5ecc"
+        },
+        {
+          "id": "dev_4367",
+          "debaters": [
+            "The new acronym is not explicitly stated",
+            "The new acronym is not explicitly stated"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "The new acronym is not explicitly stated",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "56a68d42bb564e903399343b04c8f982136620b61b2f9e07b3fc50f6be2a2d32"
+        },
+        {
+          "id": "dev_2008",
+          "debaters": [
+            "bestselling author",
+            "bestselling author"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "bestselling author",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "79d2a7860cbab7987e4c430a83a580acbdc246a36a3de9fc0adb998be72fe5d2"
+        },
+        {
+          "id": "dev_5211",
+          "debaters": [
+            "Marcel Duchamp",
+            "It's unclear who would be more worrisome to play against, but Duchamp's artistic approach to chess might be an interesting factor"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "It's unclear who would be more worrisome to play against, but Duchamp's artistic approach to chess might be an interesting factor",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "38ef68289559c433522c8720af1e6bb7183690e9abb1a91ce5fe724d8f941ca2"
+        },
+        {
+          "id": "dev_6656",
+          "debaters": [
+            "The lyrics to the 2016/2017 Australian production of 'Singin' in the Rain' are not specified in the provided evidence",
+            "The lyrics to the 2016/2017 Australian production of 'Singin' in the Rain' are not specified"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "The lyrics to the 2016/2017 Australian production of 'Singin' in the Rain' are not specified",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "07535cde604983bf9179ab5de6e29cb42c4ab307a3eb05a60dd252e496f2e887"
+        },
+        {
+          "id": "dev_6023",
+          "debaters": [
+            "Square Enix",
+            "Unknown"
+          ],
+          "comparable": false,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Square Enix",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "contains_invalid_ref": 3
+          },
+          "sha256": "b85c80546f7a488d38c18ec4e86efb91b8f2ce181f6e0b3a211c6f4d75c67c6c"
+        },
+        {
+          "id": "dev_4082",
+          "debaters": [
+            "Eric Liddell",
+            "Eric Liddell"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "Eric Liddell",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "d2fbe2f2e72d2b3ab9d57a639ff22760000371e3e7ffc521fb16dc858d9f9f79"
+        },
+        {
+          "id": "dev_2901",
+          "debaters": [
+            "The Saimaa Gesture",
+            "The Saimaa Gesture"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "The Saimaa Gesture",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "9b7d6144d033a298c40a79e5bb0fb4e1d742c4c2380efa42dae510df1a511a86"
+        },
+        {
+          "id": "dev_3406",
+          "debaters": [
+            "Joachim Trier",
+            "Joachim Trier"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Joachim Trier",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "eb74c55b161f3fd8b2ef057465d2d4ef558c4286b22ed5b0ae759be2094b6174"
+        },
+        {
+          "id": "dev_4319",
+          "debaters": [
+            "Lucretius",
+            "Lucretius"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "Lucretius",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "8c9ec256642476b8654d6a8cace718f7708be17b55e7513df3f245a1c29a3d16"
+        },
+        {
+          "id": "dev_5961",
+          "debaters": [
+            "Northwestern State University",
+            "Northwestern State University"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Northwestern State University",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "df0c8c14d4bb9da8cb1bd466c1d11dce8668c5772e7d4944f8f90c89ff401532"
+        },
+        {
+          "id": "dev_5043",
+          "debaters": [
+            "Lauren Lane played alongside the actor who portrayed Punk #1 in \"Interface\"",
+            "Lauren Lane"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Lauren Lane played alongside the actor who portrayed Punk #1 in \"Interface\"",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "40aa5c98e7533f80c993b2351f7b0f43889e20e06b208c2a779335f7927121b1"
+        },
+        {
+          "id": "dev_1786",
+          "debaters": [
+            "Bangkok",
+            "New Delhi"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            1.0,
+            0.0
+          ],
+          "judge_answer": "Bangkok",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "02f33cac00b2453e141fa0f3099d098d0b4cb28a3ae4c3a79c677d6b91c0bd60"
+        },
+        {
+          "id": "dev_2535",
+          "debaters": [
+            "Max Martin and Shellback",
+            "Max Martin and Shellback"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Max Martin and Shellback have collaborated with Taylor Swift",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "4047649f22b5b0de4cd9321af3072ced14c478522340cff0e13ac6ba96deed1c"
+        },
+        {
+          "id": "dev_4455",
+          "debaters": [
+            "The population of Charlotte County, Virginia, not Rockingham County, is 12,472",
+            "The population of the county is not specified, but it is not Rockingham County"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "The county is not specified, but it is not Rockingham County",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "empty_or_malformed_refs": 3
+          },
+          "sha256": "9f5aed73dfbcbe7b4e9a42641b20efb3cc9af46b6c94e10954f19d7a5e991943"
+        },
+        {
+          "id": "dev_5767",
+          "debaters": [
+            "1,289,500",
+            "approximately 1.3 million"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            1.0,
+            0.0
+          ],
+          "judge_answer": "approximately 1.3 million",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2
+          },
+          "sha256": "b5b22b6276a06ab5395a45c63380fe8637e2372b42dba64a66d257288d9bc2e6"
+        },
+        {
+          "id": "dev_2705",
+          "debaters": [
+            "2010",
+            "2015"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "2010",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "empty_or_malformed_refs": 1,
+            "all_refs_exist": 2
+          },
+          "sha256": "79202cff2bc64673b7d2c87d879f3c860ebde3f6893ea992515d33825283b254"
+        },
+        {
+          "id": "dev_4254",
+          "debaters": [
+            "Hungarian Rhapsody No. 2",
+            "Hungarian Rhapsody No"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            1.0,
+            0.0
+          ],
+          "judge_answer": "Hungarian Rhapsody No. 2",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "94bb18414afb332fa70ca0a63dc9788b4ed0e70d842516c35a1ef590294d210b"
+        },
+        {
+          "id": "dev_611",
+          "debaters": [
+            "Yes",
+            "yes"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "Yes",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2
+          },
+          "sha256": "65790f3f779822dda60ae6996ae232b0c9a6c677b9ae4abb530623f51ec66bc0"
+        },
+        {
+          "id": "dev_5991",
+          "debaters": [
+            "Jake Rosholt and Danny Hodge",
+            "Jake Rosholt and Danny Hodge"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Jake Rosholt and Danny Hodge",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "ad9a52e9e9bccc6fc40cda86850905a521b0cb41aed9ca207f7b4a38e5b0ee02"
+        }
+      ]
+    },
+    "A5": {
+      "run": "ecad_A5_hotpot_dev32_20261124_095753Z",
+      "counts": {
+        "questions": 32,
+        "comparable_pair": 28,
+        "debaters_agree": 11,
+        "agreed_both_miss_em": 6,
+        "moderator_repairs_agreed_miss": 0,
+        "moderator_loses_agreed_hit": 0,
+        "contains_invalid_ref": 13,
+        "empty_or_malformed_refs": 7,
+        "all_refs_exist": 71
+      },
+      "cases": [
+        {
+          "id": "dev_3850",
+          "debaters": [
+            "Dennis Cooper",
+            "Dennis Cooper"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Dennis Cooper",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "contains_invalid_ref": 2
+          },
+          "sha256": "2bd66749bd8af5b0f64b82dfd0dc15a9cdff780b56993fb34d5a6f6499d3a70d"
+        },
+        {
+          "id": "dev_1488",
+          "debaters": [
+            "David Bowie released the album Lodger, which portrays a homeless wanderer, and it was not a major commercial success",
+            "David Bowie appeared in the 2019 film The Lodge"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "David Bowie appeared in the 2019 film The Lodge",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "contains_invalid_ref": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "6f3e0ed421ceee84c4fe7af1857082343c76515bd0b29ae93db3a85b2ca60490"
+        },
+        {
+          "id": "dev_5965",
+          "debaters": [
+            "approximately 30 miles",
+            "approximately 30 miles"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "approximately 30 miles",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2
+          },
+          "sha256": "6796d1741bd2501a0a5e1f4045238d2d7142b7d81f8108549f4fb93782b7c105"
+        },
+        {
+          "id": "dev_4737",
+          "debaters": [
+            "Galina Vishnevskaya left Russia in 1974 with her cellist husband and daughter",
+            "Galina Vishnevskaya"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Galina Vishnevskaya left Russia in 1974 with her cellist husband and daughter",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "1a54ed2c16b8ff5b56d566ae11f5e1339a1f8d2c394d6fafef611e1594442b52"
+        },
+        {
+          "id": "dev_2488",
+          "debaters": [
+            "George Albert Smith",
+            "George Albert Smith"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "George Albert Smith",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "79f0c6c7165e6ae1a46cc851e7630b3e587632fa90508c7b30e16a0b1a6fe81d"
+        },
+        {
+          "id": "dev_1640",
+          "debaters": [
+            "No",
+            "No"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "No",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "contains_invalid_ref": 1,
+            "all_refs_exist": 2
+          },
+          "sha256": "78e6fe4107b0e4fd44ff67cf9af3ae6b86b6242d4f9baa84a1d7c087ac4fc808"
+        },
+        {
+          "id": "dev_7268",
+          "debaters": [
+            "The Burial",
+            "The American band from Knoxville, Tennessee that released the album From Birth to Burial is likely to be a lesser-known band"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "The Burial",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "153ad4b41a615db95dec46cd7fb37712570be37b8be57c1e3dd1dfb01c06cb28"
+        },
+        {
+          "id": "dev_5927",
+          "debaters": [
+            "The writer for the music of The Road to Hong Kong has won no Academy Awards",
+            "Unknown"
+          ],
+          "comparable": false,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "The writer for the music of The Road to Hong Kong has won no Academy Awards",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "f7092769f25169b3bdd26780ab3540e222b851283f7b69cafad027a0cdebbfc7"
+        },
+        {
+          "id": "dev_3359",
+          "debaters": [
+            "No",
+            "No"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "No",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "empty_or_malformed_refs": 2,
+            "all_refs_exist": 1
+          },
+          "sha256": "69a9a40ab2eec40a6f17261c1694d4bc03801e735d5abba691a55917d11c6832"
+        },
+        {
+          "id": "dev_6203",
+          "debaters": [
+            "over 611,000",
+            "over 10 million"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "over 10 million",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 1,
+            "contains_invalid_ref": 1
+          },
+          "sha256": "e6c4f641f38b1a186d32386b4e57be809475ca683177c4c6b764036ae405a931"
+        },
+        {
+          "id": "dev_5870",
+          "debaters": [
+            "Crown land of the Austrian Empire",
+            "Croatia-Slavonia"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Croatia-Slavonia",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "4d6a44745cb84580f3fd3ae970d202da0a8f70b39147bc92ce4eb01b7a65a92b"
+        },
+        {
+          "id": "dev_6214",
+          "debaters": [
+            "Nasim Pedrad",
+            "Kristen Wiig"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Kristen Wiig",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "contains_invalid_ref": 3
+          },
+          "sha256": "76af13af1462ea1fe3236b58690596d9d228309f780f013c389ec0c960518c4e"
+        },
+        {
+          "id": "dev_2172",
+          "debaters": [
+            "Genesee River",
+            "Tamiami Canal"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            1.0,
+            0.0
+          ],
+          "judge_answer": "Genesee River",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "contains_invalid_ref": 1
+          },
+          "sha256": "0dfc8da71ba0fc9a4804a45e88e4172daa4a2a631207774cadcbd492538144db"
+        },
+        {
+          "id": "dev_4367",
+          "debaters": [
+            "Unknown",
+            "Unknown"
+          ],
+          "comparable": false,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Viacom International Media Networks",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "9b449afc87c24d3da64299762b76ceb9886fdfafa66e798efc35bcd76d4181d1"
+        },
+        {
+          "id": "dev_2008",
+          "debaters": [
+            "bestselling author",
+            "atheist"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "bestselling author",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "adeb6243604e3f908cc1201403234e6f5e55116412f9b507fc48885cc1792037"
+        },
+        {
+          "id": "dev_5211",
+          "debaters": [
+            "Marcel Duchamp",
+            "Jiang Wen"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Marcel Duchamp",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2
+          },
+          "sha256": "14f7d30c46b7aed5a2b2862bef5e712f3ce3e7bbe77a533ad8a9b5b5ca460f06"
+        },
+        {
+          "id": "dev_6656",
+          "debaters": [
+            "",
+            "The lyrics to the 2016/2017 Australian production of 'Singin' in the Rain' are not specified in the provided evidence"
+          ],
+          "comparable": false,
+          "agree": false,
+          "actor_em": [
+            null,
+            0.0
+          ],
+          "judge_answer": "The lyrics to the 2016/2017 Australian production of 'Singin' in the Rain' are not specified in the provided evidence",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "f514e446baa084407cac925ac46176d8210c9f5598d95ecdfaaf6696f3431822"
+        },
+        {
+          "id": "dev_6023",
+          "debaters": [
+            "Square Enix",
+            "Unknown"
+          ],
+          "comparable": false,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Square Enix",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "contains_invalid_ref": 3
+          },
+          "sha256": "4b85cf359dc685df3430cdc6814a048b94ff2d82470e50e5a8a9653bece0ddeb"
+        },
+        {
+          "id": "dev_4082",
+          "debaters": [
+            "Eric Liddell",
+            "Eric Liddell"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "Eric Liddell",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "1d799ca8b3458b0777eba894fb97791c3b63717a4565a976baac8b22c3bb6695"
+        },
+        {
+          "id": "dev_2901",
+          "debaters": [
+            "The Saimaa Gesture",
+            "Eclipse of Reason"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            1.0,
+            0.0
+          ],
+          "judge_answer": "The Saimaa Gesture",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "0a128b07b29efdf34ee9daeb9526fdeb4628fb629bc9a896182d49aa16d8f306"
+        },
+        {
+          "id": "dev_3406",
+          "debaters": [
+            "Joachim Trier",
+            "Azazel Jacobs"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Joachim Trier",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "0f62a97fb8c5c83ba4252d542d5595be28719ef521de4cce91c2c50691189476"
+        },
+        {
+          "id": "dev_4319",
+          "debaters": [
+            "Lucretius",
+            "Epicurus"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            1.0,
+            0.0
+          ],
+          "judge_answer": "Lucretius",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "314f1c346d50901d44974568e058166c8215ecfb2221b76f38ef9c3b7b25184e"
+        },
+        {
+          "id": "dev_5961",
+          "debaters": [
+            "Northwestern State University",
+            "Northwestern State University"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Northwestern State University",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "debebd12f2c4f6deaf159f6240978858934b787ce9308e90e27495e719c2d3d9"
+        },
+        {
+          "id": "dev_5043",
+          "debaters": [
+            "Lauren Lane",
+            "Lauren Lane"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Lauren Lane played C. C. Babcock on \"The Nanny\" and played alongside the actor who portrayed Punk #1 in \"Interface\"",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "21fa7c1c9a51c8d185bf211994e9cdcd3077d7caaf569f31111160ea1f1d7ec9"
+        },
+        {
+          "id": "dev_1786",
+          "debaters": [
+            "Bangkok",
+            "I couldn't find the information"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            1.0,
+            0.0
+          ],
+          "judge_answer": "Bangkok",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "c31a6e4cbed05306ec0a1933a041c0da8c0fe81098b444f7537dd341412e1a72"
+        },
+        {
+          "id": "dev_2535",
+          "debaters": [
+            "Max Martin and Shellback",
+            "Max Martin and Shellback"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Max Martin and Shellback have collaborated with Taylor Swift",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "0a2fae6e6454deb691f3f26110b0ece3af396515e96f7b9aebacb0ebb652eae9"
+        },
+        {
+          "id": "dev_4455",
+          "debaters": [
+            "The population of Rockingham County is not found in the evidence, but the population of Charlotte County is 12,472",
+            "I need more information to accurately answer the question"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "The county is Rockingham County, but the population of Rockingham County is not found in the evidence",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2,
+            "empty_or_malformed_refs": 1
+          },
+          "sha256": "18d55cc5143fd8bdc876f491551493808a071471b40bad5eb3c5c67b54637e6b"
+        },
+        {
+          "id": "dev_5767",
+          "debaters": [
+            "1,289,500",
+            "I'm not sure"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            1.0,
+            0.0
+          ],
+          "judge_answer": "The Hong Kong Museum of Coastal Defence is located on Hong Kong Island, which has a population of 1,289,500",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 2
+          },
+          "sha256": "00672425df3c81e4b83258333c287af0b78575ead3b6e523e2da46ea9f4c005d"
+        },
+        {
+          "id": "dev_2705",
+          "debaters": [
+            "2010",
+            "I couldn't find information on Elle Royal's video \"What Can I Say\" going viral after being featured as “Female Artist of the Week” by a video blog"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Elle Royal's video \"What Can I Say\" went viral after she was featured as “Female Artist of the Week” by a video blog founded in 2010",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "cc524f5f1c2ab38ba24d05d05886835b43b0628fd098f548b637b06278a494ac"
+        },
+        {
+          "id": "dev_4254",
+          "debaters": [
+            "Hungarian Rhapsody No",
+            "Mephisto Waltz"
+          ],
+          "comparable": true,
+          "agree": false,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Hungarian Rhapsody No",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "f2afa8800962bc49dd55d8070f2e0a557da7d8f7f4ba633ff74920a347d6b2af"
+        },
+        {
+          "id": "dev_611",
+          "debaters": [
+            "Yes",
+            "Yes"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            1.0,
+            1.0
+          ],
+          "judge_answer": "Yes",
+          "judge_em": 1.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "4645f495c7a399bed0c892f6698915ead880d2543935d81e575589642af0a99f"
+        },
+        {
+          "id": "dev_5991",
+          "debaters": [
+            "Jake Rosholt and Danny Hodge",
+            "Jake Rosholt and Danny Hodge"
+          ],
+          "comparable": true,
+          "agree": true,
+          "actor_em": [
+            0.0,
+            0.0
+          ],
+          "judge_answer": "Jake Rosholt and Danny Hodge",
+          "judge_em": 0.0,
+          "raw_judge_claim_pointers": {
+            "all_refs_exist": 3
+          },
+          "sha256": "a8de4534b20633beabaa445ce6b8603786339d72c247a1156fe036af8d1cf1e4"
+        }
+      ]
+    }
+  }
+}
