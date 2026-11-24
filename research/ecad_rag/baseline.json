@@ -15,7 +15,7 @@
       "maintain_query_pool": false
     }
   },
-  "B1": "unresolved: current baseline uses official retrieval prompts and a different parser",
+  "B1": "Original_DRAG (the DRAG paper baseline, per user clarification); independent run with empty cache",
   "model": "models/Llama-3.1-8B-Instruct",
   "encoder": "models/e5-base-v2",
   "index": "wiki_corpus/e5_flat_inner.index",
@@ -48,5 +48,7 @@
   },
   "pilot": "first 4 of 32 frozen HotpotQA development IDs; repeat in a separate fresh run",
   "dev_comparison": "32 archived development IDs in original order; historical overlap, no held-out claim",
-  "inference_input": "question only; retrieved Wiki18 passages; answers used only by scorer, supporting facts only used offline"
+  "inference_input": "question only; retrieved Wiki18 passages; answers used only by scorer, supporting facts only used offline",
+  "paper": "https://arxiv.org/abs/2505.18581",
+  "paper_scope": "Sections 3.2-4.3 and Appendix A.2-A.3; official implementation resolves prompt details. Each query retrieves three passages. Query judge selects a winner, up to three rounds. Three asymmetric response rounds; the official implementation also includes retrieved passages in the moderator input and logs a verdict after each round."
 }
