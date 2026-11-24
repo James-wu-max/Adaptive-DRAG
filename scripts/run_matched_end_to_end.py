@@ -98,7 +98,8 @@ def make_pipeline(cls,row,runtime,mode="fixed",rounds=3,disable_verifier=False):
                          else runtime.retrieval.search(str(query)))
         candidates=hits
         hits=(rerank_e5_candidates(row["question"],str(query),candidates,3)
-              if getattr(self,"rerank_retrieval_candidates",False) else candidates[:3])
+              if getattr(self,"rerank_retrieval_candidates",False) else
+              candidates if getattr(runtime.retrieval,"fixed_packet",False) else candidates[:3])
         self.retriever_call_count+=1
         self.search_events.append({"query":str(query),"key":key,"reused_physical_request":reused,
             "candidate_topk":topk,"candidate_indices":[int(h["corpus_index"]) for h in candidates],
