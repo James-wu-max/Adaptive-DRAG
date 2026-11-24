@@ -1,0 +1,121 @@
+{
+  "scope": "Four local development cohorts, 32 questions per dataset, equally weighted. Descriptive primary QA/cost only; per-dataset execution/concurrency differed, so no wall-time comparison. Stratified paired bootstrap intervals are unadjusted across candidate methods. These are not the separate 500-question evaluation.",
+  "runs": {
+    "HotpotQA": {
+      "B1": "ecad_B1_hotpot_dev32_20261124_044957Z",
+      "B2": "ecad_B2_hotpot_dev32_20261124_054613Z",
+      "B3": "ecad_B3_hotpot_dev32_20261124_070132Z",
+      "B4": "ecad_B4_hotpot_dev32_20261124_082730Z"
+    },
+    "2wiki": {
+      "B1": "ecad_2wiki_paired32_20261124_142651Z",
+      "B2": "ecad_2wiki_paired32_20261124_142651Z",
+      "B3": "ecad_2wiki_paired32_20261124_142651Z",
+      "B4": "ecad_2wiki_paired32_20261124_142651Z"
+    },
+    "NQ": {
+      "B1": "ecad_NQ_paired32_20261124_151415Z",
+      "B2": "ecad_NQ_paired32_20261124_151415Z",
+      "B3": "ecad_NQ_paired32_20261124_151415Z",
+      "B4": "ecad_NQ_paired32_20261124_151415Z"
+    },
+    "MuSiQue": {
+      "B1": "ecad_MuSiQue_paired32_20261124_155456Z",
+      "B2": "ecad_MuSiQue_paired32_20261124_155456Z",
+      "B3": "ecad_MuSiQue_paired32_20261124_155456Z",
+      "B4": "ecad_MuSiQue_paired32_20261124_155456Z"
+    }
+  },
+  "methods": {
+    "B1": {
+      "em": 0.296875,
+      "f1": 0.37916200179131215,
+      "llm_calls": 13.4296875,
+      "total_tokens": 11916.7578125,
+      "answer_rounds": 3
+    },
+    "B2": {
+      "em": 0.3125,
+      "f1": 0.3812412263159546,
+      "llm_calls": 16.5078125,
+      "total_tokens": 11229.1171875,
+      "answer_rounds": 3
+    },
+    "B3": {
+      "em": 0.3203125,
+      "f1": 0.3838736760761617,
+      "llm_calls": 21.1796875,
+      "total_tokens": 13477.453125,
+      "answer_rounds": 3
+    },
+    "B4": {
+      "em": 0.171875,
+      "f1": 0.2765604456396296,
+      "llm_calls": 20.8515625,
+      "total_tokens": 13584.609375,
+      "answer_rounds": 2.890625
+    }
+  },
+  "paired_to_B1": {
+    "B2": {
+      "n_pairs": 128,
+      "delta_macro_em": 0.015625,
+      "delta_macro_f1": 0.0020792245246424416,
+      "total_token_ratio": 0.94229633296074,
+      "ci95_unadjusted_stratified_bootstrap": {
+        "em_delta": [
+          -0.0546875,
+          0.0859375
+        ],
+        "f1_delta": [
+          -0.06513268868220787,
+          0.06944698403385563
+        ],
+        "token_ratio": [
+          0.9209845486700079,
+          0.9636225972413426
+        ]
+      }
+    },
+    "B3": {
+      "n_pairs": 128,
+      "delta_macro_em": 0.0234375,
+      "delta_macro_f1": 0.004711674284849553,
+      "total_token_ratio": 1.1309664371011148,
+      "ci95_unadjusted_stratified_bootstrap": {
+        "em_delta": [
+          -0.0390625,
+          0.0859375
+        ],
+        "f1_delta": [
+          -0.05734067807096062,
+          0.06854455404629733
+        ],
+        "token_ratio": [
+          1.0646420122499018,
+          1.2014920771142794
+        ]
+      }
+    },
+    "B4": {
+      "n_pairs": 128,
+      "delta_macro_em": -0.125,
+      "delta_macro_f1": -0.10260155615168251,
+      "total_token_ratio": 1.1399585011915336,
+      "ci95_unadjusted_stratified_bootstrap": {
+        "em_delta": [
+          -0.203125,
+          -0.046875
+        ],
+        "f1_delta": [
+          -0.17676770538182418,
+          -0.029960012475048054
+        ],
+        "token_ratio": [
+          1.0704507826158935,
+          1.2138342172575087
+        ]
+      }
+    }
+  }
+}
