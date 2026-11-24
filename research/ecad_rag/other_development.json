@@ -1,0 +1,38 @@
+{
+  "sampling": "Ascending SHA256 of ECAD-dev:2024:{dataset}:{id}, drawn from development; first four for smoke.",
+  "methods": [
+    "Original_DRAG",
+    "ECAD_B2",
+    "ECAD_B3",
+    "ECAD_B4"
+  ],
+  "workers": 8,
+  "seed": 2024,
+  "comparison": "Within-dataset paired greedy inference; logical token and call totals include shared requests. Do not compare batched wall latency with the HotpotQA single-worker runs.",
+  "datasets": [
+    {
+      "dataset": "2wiki",
+      "source": "dataset/2wiki/dev.jsonl",
+      "source_sha256": "b4d74d73d1cb3c0632c665a85e1e5060e3411968b807721618cfd2464fc905e3",
+      "population": 12576,
+      "frozen_files": {
+        "2wiki_dev32.jsonl": "d3059c786e111369deff1dbe29ebf68f7172b1f192900a8962103a3d5e778ed5",
+        "2wiki_offline32.jsonl": "fccf24ff81e94e9af2bea3a3fa4dcbea6f24dbdc9ef3d5474074d7e2dcc661c7"
+      },
+      "n": 32,
+      "facts": 80
+    },
+    {
+      "dataset": "NQ",
+      "source": "dataset/NQ/dev.jsonl",
+      "source_sha256": "10d5ee25e813f3e2092247a5d2797793dd47ef5853959989cb34bf80a110d607",
+      "population": 8757,
+      "frozen_files": {
+        "NQ_dev32.jsonl": "e4711224e34ac02fdab63002c0091610dcf72b1350e90a4b2da01bd5fc4e45f4",
+        "NQ_offline32.jsonl": "b47c68d1022825009459abbe494560e28c7fec360a39ac8bba8be983268ea49e"
+      },
+      "n": 32,
+      "facts": 0
+    }
+  ]
+}
