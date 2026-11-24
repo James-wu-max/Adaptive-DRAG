@@ -1,0 +1,314 @@
+{
+  "n": 18,
+  "n_facts": 37,
+  "archived_top3_agreement": 18,
+  "plan_sha256": "9fb437d95074bb390c0b1020fa39166a8d5dfe61db10a5f69ec234c07fbcab93",
+  "arms": {
+    "keep3": {
+      "matched_facts": 9,
+      "complete_chains": 0,
+      "gained_vs_keep3": 0,
+      "lost_vs_keep3": 0
+    },
+    "challenger_action": {
+      "matched_facts": 9,
+      "complete_chains": 0,
+      "gained_vs_keep3": 2,
+      "lost_vs_keep3": 2
+    },
+    "deeper6": {
+      "matched_facts": 12,
+      "complete_chains": 2,
+      "gained_vs_keep3": 3,
+      "lost_vs_keep3": 0
+    },
+    "keep3_plus_challenge3": {
+      "matched_facts": 11,
+      "complete_chains": 1,
+      "gained_vs_keep3": 2,
+      "lost_vs_keep3": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "dev_4737",
+      "n_facts": 2,
+      "matches_archived_top3": true,
+      "facts": {
+        "keep3": [],
+        "challenger_action": [],
+        "deeper6": [],
+        "keep3_plus_challenge3": []
+      }
+    },
+    {
+      "id": "dev_1640",
+      "n_facts": 2,
+      "matches_archived_top3": true,
+      "facts": {
+        "keep3": [
+          0
+        ],
+        "challenger_action": [
+          0
+        ],
+        "deeper6": [
+          0
+        ],
+        "keep3_plus_challenge3": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "dev_3359",
+      "n_facts": 2,
+      "matches_archived_top3": true,
+      "facts": {
+        "keep3": [
+          0
+        ],
+        "challenger_action": [
+          0
+        ],
+        "deeper6": [
+          0
+        ],
+        "keep3_plus_challenge3": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "dev_6203",
+      "n_facts": 2,
+      "matches_archived_top3": true,
+      "facts": {
+        "keep3": [
+          0
+        ],
+        "challenger_action": [
+          0
+        ],
+        "deeper6": [
+          0
+        ],
+        "keep3_plus_challenge3": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "dev_6214",
+      "n_facts": 3,
+      "matches_archived_top3": true,
+      "facts": {
+        "keep3": [
+          0
+        ],
+        "challenger_action": [
+          0
+        ],
+        "deeper6": [
+          0
+        ],
+        "keep3_plus_challenge3": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "dev_4367",
+      "n_facts": 2,
+      "matches_archived_top3": true,
+      "facts": {
+        "keep3": [],
+        "challenger_action": [],
+        "deeper6": [],
+        "keep3_plus_challenge3": []
+      }
+    },
+    {
+      "id": "dev_2008",
+      "n_facts": 2,
+      "matches_archived_top3": true,
+      "facts": {
+        "keep3": [],
+        "challenger_action": [],
+        "deeper6": [],
+        "keep3_plus_challenge3": []
+      }
+    },
+    {
+      "id": "dev_4082",
+      "n_facts": 2,
+      "matches_archived_top3": true,
+      "facts": {
+        "keep3": [
+          0
+        ],
+        "challenger_action": [],
+        "deeper6": [
+          0
+        ],
+        "keep3_plus_challenge3": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "dev_3406",
+      "n_facts": 2,
+      "matches_archived_top3": true,
+      "facts": {
+        "keep3": [],
+        "challenger_action": [],
+        "deeper6": [],
+        "keep3_plus_challenge3": []
+      }
+    },
+    {
+      "id": "dev_4319",
+      "n_facts": 2,
+      "matches_archived_top3": true,
+      "facts": {
+        "keep3": [],
+        "challenger_action": [
+          0
+        ],
+        "deeper6": [
+          0
+        ],
+        "keep3_plus_challenge3": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "dev_5961",
+      "n_facts": 2,
+      "matches_archived_top3": true,
+      "facts": {
+        "keep3": [],
+        "challenger_action": [],
+        "deeper6": [],
+        "keep3_plus_challenge3": []
+      }
+    },
+    {
+      "id": "dev_5043",
+      "n_facts": 2,
+      "matches_archived_top3": true,
+      "facts": {
+        "keep3": [
+          1
+        ],
+        "challenger_action": [
+          0
+        ],
+        "deeper6": [
+          0,
+          1
+        ],
+        "keep3_plus_challenge3": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "dev_1786",
+      "n_facts": 2,
+      "matches_archived_top3": true,
+      "facts": {
+        "keep3": [
+          0
+        ],
+        "challenger_action": [
+          0
+        ],
+        "deeper6": [
+          0
+        ],
+        "keep3_plus_challenge3": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "dev_2535",
+      "n_facts": 2,
+      "matches_archived_top3": true,
+      "facts": {
+        "keep3": [],
+        "challenger_action": [],
+        "deeper6": [],
+        "keep3_plus_challenge3": []
+      }
+    },
+    {
+      "id": "dev_2705",
+      "n_facts": 2,
+      "matches_archived_top3": true,
+      "facts": {
+        "keep3": [
+          0
+        ],
+        "challenger_action": [
+          0
+        ],
+        "deeper6": [
+          0
+        ],
+        "keep3_plus_challenge3": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "dev_4254",
+      "n_facts": 2,
+      "matches_archived_top3": true,
+      "facts": {
+        "keep3": [
+          0
+        ],
+        "challenger_action": [
+          0
+        ],
+        "deeper6": [
+          0,
+          1
+        ],
+        "keep3_plus_challenge3": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "dev_611",
+      "n_facts": 2,
+      "matches_archived_top3": true,
+      "facts": {
+        "keep3": [],
+        "challenger_action": [],
+        "deeper6": [],
+        "keep3_plus_challenge3": []
+      }
+    },
+    {
+      "id": "dev_5991",
+      "n_facts": 2,
+      "matches_archived_top3": true,
+      "facts": {
+        "keep3": [],
+        "challenger_action": [],
+        "deeper6": [],
+        "keep3_plus_challenge3": []
+      }
+    }
+  ],
+  "run": "ecad_ambiguous_judge_wiki18_20261124_050944Z",
+  "commit": "ad63dff12cd1a20583f354685443e3aff58c3f86",
+  "interpretation": "Retrieval-only intervention on the 18 double-winner first rounds of the 32 historical development questions. Challenger used its original action, 15 replacements and 3 expansions. CPU top-3 exactly matched all archived controls. No new answers were generated."
+}
