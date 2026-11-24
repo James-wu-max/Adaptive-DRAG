@@ -5,6 +5,7 @@ import subprocess
 from pathlib import Path
 from compare_repeats import compare
 from score_baseline import audit
+from extraction_audit import diagnose
 
 HERE = Path("research/ecad_rag")
 LABELS = HERE / "offline_support_dev32.jsonl"
@@ -54,7 +55,8 @@ def main(b0, b1):
         if result["n"] != size or [r["id"] for r in result["rows"]] != [r["id"] for r in baseline["rows"][:size]]:
             raise ValueError(f"Unmatched B2 samples: {run}")
         comparison = paired(baseline,result)
-        record(f"b2_{'smoke4' if size == 4 else 'dev32'}", {"result":result, "paired":comparison})
+        evidence_losses = diagnose(run, "ECAD_B2", [r["id"] for r in result["rows"]])
+        record(f"b2_{'smoke4' if size == 4 else 'dev32'}", {"result":result, "paired":comparison, "evidence_losses":evidence_losses})
         for metric in ("parsed_selectors","parsed_judges","selected_unique_sentences"):
             if not any(r[metric] for r in result["rows"]):
                 raise RuntimeError(f"B2 component check failed: {metric}; see {run}")
