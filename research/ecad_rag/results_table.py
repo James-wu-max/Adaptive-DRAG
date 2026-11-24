@@ -28,7 +28,7 @@ def render():
             ref="B4" if arm.startswith("A") else {"B0":"—","B1":"论文基线","B2":"B1","B3":"B2","B4":"B3"}[arm]
             lines.append(f'| {arm} | {r["n"]} | {pct(a["em"])} | {pct(a["f1"])} | {a["llm_calls"]:.2f} | {tokens(a["total_tokens"]):,} | {a["answer_rounds"]:.2f} | {ref} |')
     lines+=["","B0、B1 使用同一论文实现。B2–B4 逐项加入选句与缺口、检索证据状态、回答控制器。B4 与回答访问消融使用已核验的检索回放；逻辑 token 含复用请求，回放墙钟不代表独立部署速度。"]
-    for ds in ("2wiki","NQ"):
+    for ds in ("2wiki","NQ","MuSiQue"):
         for n in (4,32):
             x=get(f"{ds}_comparison{n}")
             if not x:continue
