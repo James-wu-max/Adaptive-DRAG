@@ -92,6 +92,7 @@ def main():
          "selection":"Development prefix 32 plus 468 by SHA256(ECAD-expand500:2024:dataset:id). Exclude IDs and normalized duplicate question text in the listed historical manifests and in the prefix/additions. No outcome, difficulty or support label filtering.",
          "scope":"Converted public development sets. Report full 500 and the reserved additional 468 separately. Previous unrecorded exposure or model pretraining exposure cannot be excluded.",
          "generation":"Shared local Llama, E5, full Wiki18, frozen decoding. Evaluate each method under the same worker setting for the 500-pair study, including the prefix; do not splice latency or predictions from differently batched older runs."}
+    doc.update(inference_revision="594d3e6c1308d8810f566259149b8892e379aac0",workers=8,block_size=100)
     (OUT/"protocol.json").write_text(json.dumps(doc,indent=2,ensure_ascii=False)+"\n")
     print({ds:(d["n"],d["prefix"],d["additional"],d["annotation_status"]) for ds,d in manifest.items()})
 

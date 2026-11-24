@@ -36,8 +36,11 @@ def prepare(ds, n=32):
         with p.open("x") as f:
             for r in data:f.write(json.dumps(r,ensure_ascii=False)+"\n")
         paths.append(p)
-    return {"dataset":ds,"source":str(source),"source_sha256":file_hash(source),"population":len(ids),
+    info={"dataset":ds,"source":str(source),"source_sha256":file_hash(source),"population":len(ids),
             "frozen_files":{p.name:file_hash(p) for p in paths},"n":n,"facts":sum(len(r["facts"]) for r in labels)}
+    if ds=="MuSiQue":
+        info.update(pinned_release='https://huggingface.co/datasets/RUC-NLPIR/FlashRAG_datasets/resolve/bcafb8dd07d453be3cbeeeb3f78be1841bddf92c/musique/dev.jsonl',support_note='The released split contains hop decompositions, not original supporting sentence text. Report QA and hop strata; do not infer sentence recall.')
+    return info
 
 if __name__=="__main__":
     config={"sampling":"Ascending SHA256 of ECAD-dev:2024:{dataset}:{id}, drawn from development; first four for smoke.",
