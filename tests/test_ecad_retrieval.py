@@ -20,7 +20,7 @@ def test_action_requires_open_target_and_preserves_unique_sources():
     assert check({"op":"ADD","query":"unrelated turtles"})=="unanchored_query"
 
 
-def test_double_stop_rejects_early_keep_exposes_a_gap_then_requires_support_and_convergence():
+def test_double_stop_rejects_early_keep_exposes_a_gap_then_requires_support_and_convergence(monkeypatch):
     class Search:
         def search(self, query):
             i = 2 if query=="Alice birthplace" else 1
@@ -65,3 +65,15 @@ def test_double_stop_rejects_early_keep_exposes_a_gap_then_requires_support_and_
     g.sole_winner=False
     out=run(); assert all(r["error"]=="invalid_verdict" for r in out["ECAD_Ledger_Rounds"])
     assert out["ECAD_Retrieval_Stop"]["status"]=="UNRESOLVED"
+    # With one retrieval debate round the last new passages still receive a final ledger review.
+    import scripts.run_matched_end_to_end as runner
+    make_pipeline=runner.make_pipeline
+    def one_round(*args):
+        pipeline=make_pipeline(*args)
+        pipeline.max_query_debate_rounds=1
+        return pipeline
+    monkeypatch.setattr(runner,"make_pipeline",one_round)
+    g.sole_winner=True; g.broken=False
+    out=run()
+    assert out["ECAD_Final_Ledger"]["claims"]["C1"]["for"]==["2:S0"]
+    assert out["ECAD_Retrieval_Stop"]=={"status":"UNRESOLVED","reason":"maximum_rounds"}

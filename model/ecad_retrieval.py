@@ -73,10 +73,7 @@ class LedgerDebateDRAG(EvidenceProcessedDRAG):
             return self._generate_messages([{"role":"system","content":system},
                    {"role":"user","content":json.dumps(payload,ensure_ascii=False)}])
 
-        retrieve(item.question, [])
-        feedback = ""
-        status, reason = "UNRESOLVED", "maximum_rounds"
-        for turn in range(self.max_query_debate_rounds):
+        def review(previous):
             evidence = {e["evidence_id"]:e for v in pool.values() for e in v["evidence"]}
             queries = {k:v["query"] for k,v in pool.items()}
             payload = {"question":item.question, "queries":queries, "gaps":gap_book,
@@ -89,6 +86,14 @@ class LedgerDebateDRAG(EvidenceProcessedDRAG):
                 'fills lists gap IDs actually resolved by this claim. Preserve previous IDs and claim text. '
                 'Set complete=false for missing links. Use short strings.', dict(payload, previous=previous))
             ledger = update_ledger(raw, previous, evidence, gap_book)
+            return payload, prompt, raw, ledger
+
+        retrieve(item.question, [])
+        feedback = ""
+        status, reason = "UNRESOLVED", "maximum_rounds"
+        for turn in range(self.max_query_debate_rounds):
+            payload, prompt, raw, ledger = review(previous)
+            queries = payload["queries"]
             previous = ledger["claims"]
             context = dict(payload, state=ledger, previous_decision_issue=feedback)
             _, pro = ask("retrieval_proponent",
@@ -137,6 +142,10 @@ class LedgerDebateDRAG(EvidenceProcessedDRAG):
                 retrieve(action["query"].strip(),[gap_book[g] for g in ledger["open_gaps"]])
             log["after"] = {k:v["query"] for k,v in pool.items()}
 
+        if not rounds or rounds[-1]["before"] != rounds[-1]["after"]:
+            _, prompt, raw, ledger = review(previous)
+            item.update_output("ECAD_Final_Review", {"prompt":prompt,"output":raw})
+        item.update_output("ECAD_Final_Ledger", ledger)
         raw_pool = {v["query"]:v["hits"] for v in pool.values()}
         context = {v["query"]:v["docs"] for v in pool.values()}
         item.update_output("QueryStage_QueryPool",raw_pool)
