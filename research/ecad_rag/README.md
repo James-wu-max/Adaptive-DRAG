@@ -1,0 +1,11 @@
+# ECAD-RAG 实验记录
+
+B0 表示官方 DRAG 代码的本地基线，B1 按研究者指定，以 DRAG 原论文为准。两者目前共用经上游核对的 Original_DRAG，用独立进程、独立空缓存检查重复性。检索端按论文附录 A.2 由裁判选择胜方；回答端保留发布代码的三轮实现、首轮反方仅看问题及每轮裁判。原文公式 13 描述最终仲裁，发布代码的裁判还收到原始检索材料。本实验采用发布实现，不额外发明 B1 的 Prompt。论文 Table 1 的 HotpotQA EM 30.80、F1 41.74 是文献参照。小规模开发样本用于验证工程和同条件对比。
+
+从项目根目录运行。配置、起点提交、依赖版本和已归档资产摘要见 baseline.json。原始样本来自既有 HotpotQA dev 冻结列表，本次按既有顺序取前 32 题，前 4 题用于小样。只把问题和现场检索文本提供给推理流程。每次以新目录保存预测、查询、逐角色输入输出、耗时和检索文档；各次运行的 requests.sqlite 可按检索事件 key 取回已从最终池删除的原文。
+
+    bash research/ecad_rag/baseline.sh 4 B0
+    bash research/ecad_rag/baseline.sh 32 B1
+    ~/anaconda3/envs/drag/bin/python research/ecad_rag/score_baseline.py experiments/<运行目录>
+
+逐题核验预测、返回文档及 token，比较 B0/B1 重叠题的行为。QA 使用共同的 EM 与 token F1。首跳文档 P@3/R@3 按不同金标标题计算；最终池支持事实召回要求标题匹配且规范化后的原句完整出现，是保守的字面召回代理。延迟为单并发下逐题端到端耗时，排除初始化，P95 使用最近秩。错误运行保留 manifest 和日志。

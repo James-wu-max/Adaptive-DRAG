@@ -73,7 +73,7 @@ def audit(run, dataset):
                        record_sha256=hashlib.sha256(path.read_bytes()).hexdigest())
             rows.append(row)
     averages = {k: statistics.mean(r[k] for r in rows) for k,v in rows[0].items() if isinstance(v, (int, float))}
-    return {"run": run.name, "commit": manifest["git"]["commit"] if "commit" in manifest["git"] else manifest["git"]["head"],
+    return {"run": run.name, "commit": manifest["git"]["head"],
             "variant": variant, "n": len(rows), "averages": averages,
             "p95_question_seconds": sorted(r["question_seconds"] for r in rows)[math.ceil(.95*len(rows))-1],
             "rows": rows}
