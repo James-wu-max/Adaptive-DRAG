@@ -1,0 +1,21 @@
+{
+  "run": "ecad_B1_hotpot_dev32_20261124_044957Z",
+  "method": "Original_DRAG",
+  "n": 32,
+  "fact_counts": {
+    "absent_from_retrieved_passages": 54,
+    "available_to_B2_selector": 11,
+    "absent_from_single_numbered_sentences": 3
+  },
+  "numbered_available": 11,
+  "first_eight_available": 10,
+  "scope": "Exact normalized same-title span. A fact split between numbered sentences is not a single-sentence match. First eight is the production parse-error fallback replayed offline; it is not a new model selection.",
+  "experiment": "ecad_fresh_B1_candidate_supply32_20261124_053708Z",
+  "historical_agreement": {
+    "same_prediction": 28,
+    "same_scores": 28,
+    "same_queries": 31,
+    "same_final_passages": 31,
+    "same_cost": 10
+  }
+}
