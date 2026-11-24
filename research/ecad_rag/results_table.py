@@ -60,6 +60,27 @@ def render():
         lines+=["",f"## 受控压力集 · {n} 个情境","","| 证据条件 | 系统 | EM | F1 | 检索通过率 |","|---|---|---:|---:|---:|"]
         for m,conds in x["condition_metrics"].items():
             for c,v in conds.items():lines.append(f'| {c} | {m} | {pct(v["em"])} | {pct(v["f1"])} | {pct(v["retrieval_pass"])}% |')
+    gated=[ds for ds in ("HotpotQA","2wiki","NQ","MuSiQue") if get(ds+"_gate500")]
+    if gated:
+        lines+=["","## 扩展至 500 题","","| 数据集 | 32 题筛选入选方法 | 已提交题数 |","|---|---|---:|"]
+        for ds in gated:
+            g=get(ds+"_gate500")
+            n=sum(100 for i in range(1,6) if get(f"{ds}_500_block{i:02d}"))
+            lines.append(f'| {ds} | {", ".join(g["selected"])} | {n}/500 |')
+        for ds in gated:
+            batches=[b for i in range(1,6) if (b:=get(f"{ds}_500_block{i:02d}"))]
+            if not batches:continue
+            lines+=["",f"### {ds} 扩容结果","","| 范围 | 方法 | EM | F1 | 平均 token |","|---|---|---:|---:|---:|"]
+            final=get(ds+"_500_result")
+            if final:
+                for group in ("all500","new468","prefix32"):
+                    for m,v in final[group]["methods"].items():
+                        a=v["averages"];lines.append(f'| {group} | {m} | {pct(a["em"])} | {pct(a["f1"])} | {tokens(a["total_tokens"]):,} |')
+            else:
+                for m in batches[0]["methods"]:
+                    rows=[row for b in batches for row in b["methods"][m]["rows"]];n=len(rows)
+                    avg=lambda k:sum(r[k] for r in rows)/n
+                    lines.append(f'| 已提交 {n}/500 | {m} | {pct(avg("em"))} | {pct(avg("f1"))} | {tokens(avg("total_tokens")):,} |')
     return "\n".join(lines)+"\n"
 
 if __name__=="__main__":
