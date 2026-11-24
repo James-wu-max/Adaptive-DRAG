@@ -15,7 +15,7 @@ from types import SimpleNamespace
 
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
-sys.path[:0]=[str(ROOT),str(ROOT/"scripts")]
+sys.path[:0]=[str(HERE),str(ROOT),str(ROOT/"scripts")]
 from scripts.run_matched_end_to_end import PromptTemplate, run_variant, write_json
 from scripts.matched_e2e_runtime import AsyncGeneration, RequestCache
 from scripts.run_cached_response_ablation import answer_scores
