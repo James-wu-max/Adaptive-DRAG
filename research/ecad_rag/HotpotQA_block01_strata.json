@@ -1,0 +1,67 @@
+{
+  "run": "ecad_HotpotQA_500_block01_20261124_113403Z",
+  "scope": "Descriptive first 100 pairs. Type-labelled counts only; annotated title count is not necessarily hop count. Does not alter method selection.",
+  "strata": {
+    "question_type": {
+      "bridge": {
+        "n": 81,
+        "methods": {
+          "B1": {
+            "em": 0.24691358024691357,
+            "f1": 0.3364534784075014,
+            "total_tokens": 11381.567901234568,
+            "query_rounds": 1.4814814814814814,
+            "answer_rounds": 3
+          },
+          "B3": {
+            "em": 0.2345679012345679,
+            "f1": 0.34840045071526554,
+            "total_tokens": 12767.765432098766,
+            "query_rounds": 2.432098765432099,
+            "answer_rounds": 3
+          }
+        }
+      },
+      "comparison": {
+        "n": 19,
+        "methods": {
+          "B1": {
+            "em": 0.631578947368421,
+            "f1": 0.6877192982456141,
+            "total_tokens": 14222.368421052632,
+            "query_rounds": 1.6842105263157894,
+            "answer_rounds": 3
+          },
+          "B3": {
+            "em": 0.631578947368421,
+            "f1": 0.631578947368421,
+            "total_tokens": 13368.947368421053,
+            "query_rounds": 2.5789473684210527,
+            "answer_rounds": 3
+          }
+        }
+      }
+    },
+    "annotated_support_titles": {
+      "2": {
+        "n": 100,
+        "methods": {
+          "B1": {
+            "em": 0.32,
+            "f1": 0.4031939841767428,
+            "total_tokens": 11921.32,
+            "query_rounds": 1.52,
+            "answer_rounds": 3
+          },
+          "B3": {
+            "em": 0.31,
+            "f1": 0.4022043650793651,
+            "total_tokens": 12881.99,
+            "query_rounds": 2.46,
+            "answer_rounds": 3
+          }
+        }
+      }
+    }
+  }
+}
