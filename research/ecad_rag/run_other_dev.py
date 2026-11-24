@@ -52,7 +52,7 @@ def run(ds,n):
            "B4_difficulty":{k:{"n":len(v),"em":sum(r["em"] for r in v)/len(v),"f1":sum(r["f1"] for r in v)/len(v),
                                "answer_rounds":sum(r["answer_rounds"] for r in v)/len(v)} for k,v in strata.items()},
            "support_annotations_available":any(r["facts"] for r in metadata.values())})
-    if not any(r["parsed_response_rounds"] for r in reports["ECAD_B4"]["rows"]):raise RuntimeError("No valid structured debates")
+    if n==4 and not any(r["parsed_response_rounds"] for r in reports["ECAD_B4"]["rows"]):raise RuntimeError("No valid structured debates in the four-question preflight")
     if n==32:gate(ds)
 
 if __name__=="__main__":

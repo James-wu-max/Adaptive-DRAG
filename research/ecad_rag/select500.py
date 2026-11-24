@@ -42,12 +42,20 @@ def gate(ds):
     for a,r in reports.items():
         assert r["n"]==32 and [x["id"] for x in r["rows"]]==ids
         values[a]={k:r["averages"][k] for k in ("em","f1","total_tokens","llm_calls")}
-    selected,why=select(values)
+    eligible={"B1":True}
+    for a in ("B2","B3","B4"):
+        keys=["parsed_selectors","parsed_judges","selected_unique_sentences"]
+        if a in ("B3","B4"):keys+=["valid_ledgers","valid_verdicts"]
+        if a=="B4":keys+=["parsed_response_rounds"]
+        eligible[a]=all(any(row.get(k,0)>0 for row in reports[a]["rows"]) for k in keys)
+    selected,why=select({a:v for a,v in values.items() if eligible[a]})
+    for a,ok in eligible.items():
+        if not ok:why[a]="development mechanism did not produce any valid results for a required component"
     inputs={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}
     record(ds+"_gate500",{"dataset":ds,"n":32,"population":"main methods B1-B4; ablations remain development experiments",
            "rule":"Keep B1. A quality candidate must improve EM or F1 over B1 and be non-dominated on the pair of QA metrics. For identical QA prefer lower logical tokens, with simpler stage as a tie breaker. Also permit B1-equivalent QA with fewer tokens. Selection on point estimates is screening, not proof of superiority or non-inferiority.",
            "timing":"Rule fixed after HotpotQA development results and before examining any expansion results or other datasets' 32-question outcomes.",
-           "development_inputs":inputs,"scores":values,"selected":selected,"reason":why})
+           "development_inputs":inputs,"mechanism_checks":eligible,"scores":values,"selected":selected,"reason":why})
     print(ds,selected,flush=True)
 
 if __name__=="__main__":
