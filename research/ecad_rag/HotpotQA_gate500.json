@@ -1,0 +1,49 @@
+{
+  "dataset": "HotpotQA",
+  "n": 32,
+  "population": "main methods B1-B4; ablations remain development experiments",
+  "rule": "Keep B1. A quality candidate must improve EM or F1 over B1 and be non-dominated on the pair of QA metrics. For identical QA prefer lower logical tokens, with simpler stage as a tie breaker. Also permit B1-equivalent QA with fewer tokens. Selection on point estimates is screening, not proof of superiority or non-inferiority.",
+  "timing": "Rule fixed after HotpotQA development results and before examining any expansion results or other datasets' 32-question outcomes.",
+  "development_inputs": {
+    "research/ecad_rag/b1_dev32.json": "d015ed2fc6f0951594f6a2a1764c66719533ef02288ceae8d49d3a6a483c9089",
+    "research/ecad_rag/b2_dev32.json": "58a0d7a341217cd2e7ac7ad9d14d5e27ea3d886e5e01ce6b52e64dcf363883d6",
+    "research/ecad_rag/b3_dev32.json": "cdf0042c7d4b2052a60b06fde864f84c988d3ab4e424389837d4454cf5cd4a02",
+    "research/ecad_rag/b4_dev32.json": "516281aa505b70b204701fa2d4a8dd01c391faa5611e733c8199328ad25f375a"
+  },
+  "scores": {
+    "B1": {
+      "em": 0.34375,
+      "f1": 0.44947916666666665,
+      "total_tokens": 12549.25,
+      "llm_calls": 14.0625
+    },
+    "B2": {
+      "em": 0.34375,
+      "f1": 0.4,
+      "total_tokens": 12306.46875,
+      "llm_calls": 17.5
+    },
+    "B3": {
+      "em": 0.40625,
+      "f1": 0.44166666666666665,
+      "total_tokens": 14041.28125,
+      "llm_calls": 22.0625
+    },
+    "B4": {
+      "em": 0.21875,
+      "f1": 0.3111379327371974,
+      "total_tokens": 14243.25,
+      "llm_calls": 21.875
+    }
+  },
+  "selected": [
+    "B1",
+    "B3"
+  ],
+  "reason": {
+    "B1": "mandatory paper baseline",
+    "B2": "no qualifying QA improvement or equal-quality token saving; quality dominated by B1, B3",
+    "B3": "quality frontier, improves at least one QA metric over B1",
+    "B4": "no qualifying QA improvement or equal-quality token saving; quality dominated by B1, B2, B3"
+  }
+}
