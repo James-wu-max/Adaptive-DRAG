@@ -1,4 +1,4 @@
-"""After B1 finishes, archive the paired baseline and run B2 smoke then development."""
+"""Archive B1 and run B2, then B3, with paired four-question and 32-question checks."""
 import argparse
 import json
 import subprocess
@@ -47,19 +47,26 @@ def main(b0, b1):
     for metric in ("same_prediction","same_queries","same_final_passages"):
         if repeat["equal_counts"][metric] != repeat["n"]:
             raise RuntimeError(f"Inspect baseline reproducibility: {metric}; see b1_dev32.json")
-    for size in (4,32):
-        check_branch()
-        receipt = subprocess.check_output(["bash",str(HERE/"baseline.sh"),str(size),"B2"], text=True)
-        run = Path(json.loads(receipt.strip().splitlines()[-1])["run_dir"])
-        result = audit(run, LABELS)
-        if result["n"] != size or [r["id"] for r in result["rows"]] != [r["id"] for r in baseline["rows"][:size]]:
-            raise ValueError(f"Unmatched B2 samples: {run}")
-        comparison = paired(baseline,result)
-        evidence_losses = diagnose(run, "ECAD_B2", [r["id"] for r in result["rows"]])
-        record(f"b2_{'smoke4' if size == 4 else 'dev32'}", {"result":result, "paired":comparison, "evidence_losses":evidence_losses})
-        for metric in ("parsed_selectors","parsed_judges","selected_unique_sentences"):
-            if not any(r[metric] for r in result["rows"]):
-                raise RuntimeError(f"B2 component check failed: {metric}; see {run}")
+    for stage in ("B2","B3"):
+        for size in (4,32):
+            check_branch()
+            receipt = subprocess.check_output(["bash",str(HERE/"baseline.sh"),str(size),stage], text=True)
+            run = Path(json.loads(receipt.strip().splitlines()[-1])["run_dir"])
+            result = audit(run, LABELS)
+            ordered = [r["id"] for r in result["rows"]]
+            if result["n"] != size or ordered != [r["id"] for r in baseline["rows"][:size]]:
+                raise ValueError(f"Unmatched {stage} samples: {run}")
+            comparison = paired(baseline,result)
+            losses = diagnose(run, "ECAD_"+stage, ordered)
+            record(stage.lower()+("_smoke4" if size==4 else "_dev32"),
+                   {"result":result, "paired":comparison, "evidence_losses":losses})
+            checks = ["parsed_selectors","parsed_judges","selected_unique_sentences"]
+            if stage=="B3":
+                checks.extend(["valid_ledgers","valid_verdicts"])
+            for metric in checks:
+                if not any(r[metric] for r in result["rows"]):
+                    raise RuntimeError(f"{stage} component check failed: {metric}; see {run}")
+        baseline = result
 
 
 if __name__ == "__main__":

@@ -31,7 +31,7 @@ def diagnose(run, variant, ids):
             raw, candidates, selected, active = set(), set(), set(), set()
             fallback = set()
             trace = record["output"].get("ECAD_Evidence_Trace")
-            if variant == "ECAD_B2":
+            if variant in ("ECAD_B2","ECAD_B3"):
                 assert trace is not None and len(trace) == len(record["search_events"])
             final_by_query = {}
             for i, event in enumerate(record["search_events"]):
@@ -77,7 +77,7 @@ def diagnose(run, variant, ids):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("run",type=Path)
-    parser.add_argument("variant",choices=("Original_DRAG","ECAD_B2"))
+    parser.add_argument("variant",choices=("Original_DRAG","ECAD_B2","ECAD_B3"))
     parser.add_argument("output",type=Path)
     args = parser.parse_args()
     assert read(args.run/"manifest.json")["status"] == "completed"
