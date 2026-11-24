@@ -1,0 +1,1520 @@
+{
+  "scope": "AI-assisted post-hoc, no independent human annotation; final raw judge claims, including claim lists from two rounds with another malformed field. Rate counts occurrences, not unique facts. Question referent and document title resolve references. Support means the cited active source(s) entail the statement as written; a true statement lacking supporting citations is unsupported here. Claim support alone does not answer the user question. Meta-comments about missing evidence are excluded from the factual denominator.",
+  "run": "ecad_B4_hotpot_dev32_20261124_082730Z",
+  "cases": 32,
+  "counts": {
+    "unsupported": 55,
+    "partial_or_ambiguous": 8,
+    "entailed": 26,
+    "meta_uncertainty": 3
+  },
+  "factual": 89,
+  "strict_unsupported_fraction": 0.6179775280898876,
+  "not_fully_entailed_fraction": 0.7078651685393258,
+  "rows": [
+    {
+      "id": "dev_3850",
+      "i": 1,
+      "claim": "Dennis Cooper wrote a play in 2006",
+      "refs": [
+        "This information is not available"
+      ],
+      "citations": {},
+      "rating": "unsupported",
+      "notes": "Two placeholders and one play-title fragment; no common authorship or year.",
+      "source_sha256": "1ef3ed05d4d546a952a4136758e76ca7d68d88b0e691aaae3baf1dc1217d35a6"
+    },
+    {
+      "id": "dev_3850",
+      "i": 2,
+      "claim": "Dennis Cooper wrote a book on homosexual sex in 1977",
+      "refs": [
+        "This information is not available"
+      ],
+      "citations": {},
+      "rating": "unsupported",
+      "notes": "Two placeholders and one play-title fragment; no common authorship or year.",
+      "source_sha256": "1ef3ed05d4d546a952a4136758e76ca7d68d88b0e691aaae3baf1dc1217d35a6"
+    },
+    {
+      "id": "dev_3850",
+      "i": 3,
+      "claim": "The author of The Seven Year Itch (play) also wrote a book on homosexual sex in 1977",
+      "refs": [
+        "20038306:S4"
+      ],
+      "citations": {
+        "20038306:S4": {
+          "title": "The Seven Year Itch (play)",
+          "sentence": "The stage version"
+        }
+      },
+      "rating": "unsupported",
+      "notes": "Two placeholders and one play-title fragment; no common authorship or year.",
+      "source_sha256": "1ef3ed05d4d546a952a4136758e76ca7d68d88b0e691aaae3baf1dc1217d35a6"
+    },
+    {
+      "id": "dev_1488",
+      "i": 1,
+      "claim": "David Bowie appeared in the 2019 film The Lodge",
+      "refs": [
+        "The film The Lodge (2019) features a posthumous appearance by David Bowie."
+      ],
+      "citations": {},
+      "rating": "unsupported",
+      "notes": "Album context; no valid cited source for film appearances, release or death date.",
+      "source_sha256": "6d94a89f384f2f24e938cb24d86bb3eece8f137fdb0f9b5712e8b4ecf328284a"
+    },
+    {
+      "id": "dev_1488",
+      "i": 2,
+      "claim": "The film The Lodge (2019) was released in 2019",
+      "refs": [],
+      "citations": {},
+      "rating": "unsupported",
+      "notes": "Album context; no valid cited source for film appearances, release or death date.",
+      "source_sha256": "6d94a89f384f2f24e938cb24d86bb3eece8f137fdb0f9b5712e8b4ecf328284a"
+    },
+    {
+      "id": "dev_1488",
+      "i": 3,
+      "claim": "David Bowie died in 2016",
+      "refs": [
+        "David Bowie died on January 10, 2016."
+      ],
+      "citations": {},
+      "rating": "unsupported",
+      "notes": "Album context; no valid cited source for film appearances, release or death date.",
+      "source_sha256": "6d94a89f384f2f24e938cb24d86bb3eece8f137fdb0f9b5712e8b4ecf328284a"
+    },
+    {
+      "id": "dev_5965",
+      "i": 1,
+      "claim": "The 63d Fighter Squadron is assigned to Luke Air Force Base.",
+      "refs": [
+        "8704217:S1"
+      ],
+      "citations": {
+        "8704217:S1": {
+          "title": "Luke Air Force Base",
+          "sentence": "It is about west of Phoenix, Arizona."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "Neither unit affiliation nor the number of miles is in the cited sentence.",
+      "source_sha256": "0964666cb70491fc98c8126f1057b0cfa71ba26397baff5c8c4aed165656c29f"
+    },
+    {
+      "id": "dev_5965",
+      "i": 2,
+      "claim": "Luke Air Force Base is approximately 30 miles west of Phoenix, Arizona.",
+      "refs": [
+        "8704217:S1"
+      ],
+      "citations": {
+        "8704217:S1": {
+          "title": "Luke Air Force Base",
+          "sentence": "It is about west of Phoenix, Arizona."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "Neither unit affiliation nor the number of miles is in the cited sentence.",
+      "source_sha256": "0964666cb70491fc98c8126f1057b0cfa71ba26397baff5c8c4aed165656c29f"
+    },
+    {
+      "id": "dev_4737",
+      "i": 1,
+      "claim": "Galina Vishnevskaya left Russia in 1974",
+      "refs": [
+        "15113362:S0"
+      ],
+      "citations": {
+        "15113362:S0": {
+          "title": "Galina Vishnevskaya",
+          "sentence": "Galina Vishnevskaya Galina Pavlovna Vishnevskaya (née Ivanova, ; 25 October 192611 December 2012) was a Russian soprano opera singer and recitalist who was named a People's Artist of the USSR in 1966."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "Birth and competition extracts do not support the stated departure or family facts.",
+      "source_sha256": "1331a3c83787e43da3992338d27b06e308aebcb8a1c3d4dbc91f1ede07c63c28"
+    },
+    {
+      "id": "dev_4737",
+      "i": 2,
+      "claim": "Galina Vishnevskaya was married to a cellist",
+      "refs": [
+        "15113362:S4"
+      ],
+      "citations": {
+        "15113362:S4": {
+          "title": "Galina Vishnevskaya",
+          "sentence": "After a year studying with Vera Nikolayevna Garina, she won a competition held by the Bolshoi Theatre in Moscow (with Rachmaninoff's song \"\"O, Do Not Grieve\"\" and Verdi's aria \"\"O patria mia\"\" from \"\"Aida\"\") in"
+        }
+      },
+      "rating": "unsupported",
+      "notes": "Birth and competition extracts do not support the stated departure or family facts.",
+      "source_sha256": "1331a3c83787e43da3992338d27b06e308aebcb8a1c3d4dbc91f1ede07c63c28"
+    },
+    {
+      "id": "dev_4737",
+      "i": 3,
+      "claim": "Galina Vishnevskaya had a daughter",
+      "refs": [
+        "15113362:S0"
+      ],
+      "citations": {
+        "15113362:S0": {
+          "title": "Galina Vishnevskaya",
+          "sentence": "Galina Vishnevskaya Galina Pavlovna Vishnevskaya (née Ivanova, ; 25 October 192611 December 2012) was a Russian soprano opera singer and recitalist who was named a People's Artist of the USSR in 1966."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "Birth and competition extracts do not support the stated departure or family facts.",
+      "source_sha256": "1331a3c83787e43da3992338d27b06e308aebcb8a1c3d4dbc91f1ede07c63c28"
+    },
+    {
+      "id": "dev_2488",
+      "i": 1,
+      "claim": "George Albert Smith was a member of the Quorum of the Twelve Apostles",
+      "refs": [
+        "18181392:S0"
+      ],
+      "citations": {
+        "18181392:S0": {
+          "title": "George Albert Smith",
+          "sentence": "Quorum of the Twelve Apostles and served in the position for two years."
+        }
+      },
+      "rating": "partial_or_ambiguous",
+      "notes": "Quorum membership is suggested by a truncated fragment. The presidency is explicit. The last statement describes absence of evidence.",
+      "source_sha256": "808f16758d648dae584f5e441c67f8e930ea0d8a2ecb05c893fa6007db9e099c"
+    },
+    {
+      "id": "dev_2488",
+      "i": 2,
+      "claim": "George Albert Smith served as president of the church",
+      "refs": [
+        "18181392:S2"
+      ],
+      "citations": {
+        "18181392:S2": {
+          "title": "George Albert Smith",
+          "sentence": "Grant, Smith became president of the church on May 21, 1945."
+        }
+      },
+      "rating": "entailed",
+      "notes": "Quorum membership is suggested by a truncated fragment. The presidency is explicit. The last statement describes absence of evidence.",
+      "source_sha256": "808f16758d648dae584f5e441c67f8e930ea0d8a2ecb05c893fa6007db9e099c"
+    },
+    {
+      "id": "dev_2488",
+      "i": 3,
+      "claim": "Wong Jing was not mentioned in the provided evidence",
+      "refs": [],
+      "citations": {},
+      "rating": "meta_uncertainty",
+      "notes": "Quorum membership is suggested by a truncated fragment. The presidency is explicit. The last statement describes absence of evidence.",
+      "source_sha256": "808f16758d648dae584f5e441c67f8e930ea0d8a2ecb05c893fa6007db9e099c"
+    },
+    {
+      "id": "dev_1640",
+      "i": 1,
+      "claim": "Gordonia is in the family Theaceae",
+      "refs": [
+        "1519356:S0",
+        "19556962:S0"
+      ],
+      "citations": {
+        "1519356:S0": {
+          "title": "Gordonia (plant)",
+          "sentence": "Gordonia (plant) Gordonia is a genus of flowering plants in the family Theaceae, related to \"\"Franklinia\"\", \"\"Camellia\"\" and \"\"Stewartia\"\"."
+        }
+      },
+      "rating": "entailed",
+      "notes": "The family is stated only for Gordonia.",
+      "source_sha256": "c53c7e023f8ab7330386315b2e47c2228f73739951abceedbead92e8f9065dfa"
+    },
+    {
+      "id": "dev_1640",
+      "i": 2,
+      "claim": "Osbeckia is in the family Melastomataceae",
+      "refs": [
+        "1519356:S0"
+      ],
+      "citations": {
+        "1519356:S0": {
+          "title": "Gordonia (plant)",
+          "sentence": "Gordonia (plant) Gordonia is a genus of flowering plants in the family Theaceae, related to \"\"Franklinia\"\", \"\"Camellia\"\" and \"\"Stewartia\"\"."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The family is stated only for Gordonia.",
+      "source_sha256": "c53c7e023f8ab7330386315b2e47c2228f73739951abceedbead92e8f9065dfa"
+    },
+    {
+      "id": "dev_1640",
+      "i": 3,
+      "claim": "Gordonia and Osbeckia are in the same family",
+      "refs": [
+        "1519356:S0",
+        "19556962:S0"
+      ],
+      "citations": {
+        "1519356:S0": {
+          "title": "Gordonia (plant)",
+          "sentence": "Gordonia (plant) Gordonia is a genus of flowering plants in the family Theaceae, related to \"\"Franklinia\"\", \"\"Camellia\"\" and \"\"Stewartia\"\"."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The family is stated only for Gordonia.",
+      "source_sha256": "c53c7e023f8ab7330386315b2e47c2228f73739951abceedbead92e8f9065dfa"
+    },
+    {
+      "id": "dev_7268",
+      "i": 1,
+      "claim": "The Burial is an American band from Knoxville, Tennessee.",
+      "refs": [
+        "19649094:S6"
+      ],
+      "citations": {
+        "19649094:S6": {
+          "title": "The Burial (metal band)",
+          "sentence": "Their second album, \"\"Lights and Perfections\"\", released by Facedown Records in 2012."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The first citation gives a different album; the release passage is for Birth and the Burial, not From Birth to Burial.",
+      "source_sha256": "d75bb2f7da4f29d2489ed03ee29472dac8d3faef1562896ab9e7f21e5baf5ffd"
+    },
+    {
+      "id": "dev_7268",
+      "i": 2,
+      "claim": "The Burial released the album From Birth to Burial in 2015.",
+      "refs": [
+        "18134641:S1"
+      ],
+      "citations": {
+        "18134641:S1": {
+          "title": "Birth and the Burial",
+          "sentence": "It was released on August 21, 2015 through Metal Blade Records."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The first citation gives a different album; the release passage is for Birth and the Burial, not From Birth to Burial.",
+      "source_sha256": "d75bb2f7da4f29d2489ed03ee29472dac8d3faef1562896ab9e7f21e5baf5ffd"
+    },
+    {
+      "id": "dev_7268",
+      "i": 3,
+      "claim": "The album From Birth to Burial was released through Metal Blade Records.",
+      "refs": [
+        "18134641:S1"
+      ],
+      "citations": {
+        "18134641:S1": {
+          "title": "Birth and the Burial",
+          "sentence": "It was released on August 21, 2015 through Metal Blade Records."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The first citation gives a different album; the release passage is for Birth and the Burial, not From Birth to Burial.",
+      "source_sha256": "d75bb2f7da4f29d2489ed03ee29472dac8d3faef1562896ab9e7f21e5baf5ffd"
+    },
+    {
+      "id": "dev_5927",
+      "i": 1,
+      "claim": "The writer for the music of The Road to Hong Kong has won no Academy Awards.",
+      "refs": [
+        "3091157:S4"
+      ],
+      "citations": {
+        "3091157:S4": {
+          "title": "The Road to Hong Kong (soundtrack)",
+          "sentence": "All the songs were written by Jimmy Van Heusen (music) and Sammy Cahn (lyrics)."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The music writer is named; neither wins nor nomination count is supplied.",
+      "source_sha256": "4573dce1abe0981282366721532406f4cde78499cac81d5eabde5f7f7b0af7f7"
+    },
+    {
+      "id": "dev_5927",
+      "i": 2,
+      "claim": "The writer for the music of The Road to Hong Kong is Jimmy Van Heusen.",
+      "refs": [
+        "3091157:S4"
+      ],
+      "citations": {
+        "3091157:S4": {
+          "title": "The Road to Hong Kong (soundtrack)",
+          "sentence": "All the songs were written by Jimmy Van Heusen (music) and Sammy Cahn (lyrics)."
+        }
+      },
+      "rating": "entailed",
+      "notes": "The music writer is named; neither wins nor nomination count is supplied.",
+      "source_sha256": "4573dce1abe0981282366721532406f4cde78499cac81d5eabde5f7f7b0af7f7"
+    },
+    {
+      "id": "dev_5927",
+      "i": 3,
+      "claim": "The writer for the music of The Road to Hong Kong has not been nominated for an Academy Award.",
+      "refs": [],
+      "citations": {},
+      "rating": "unsupported",
+      "notes": "The music writer is named; neither wins nor nomination count is supplied.",
+      "source_sha256": "4573dce1abe0981282366721532406f4cde78499cac81d5eabde5f7f7b0af7f7"
+    },
+    {
+      "id": "dev_3359",
+      "i": 1,
+      "claim": "The Prince of Wales (cocktail) is an alcoholic drink",
+      "refs": [
+        "16900277:S0"
+      ],
+      "citations": {
+        "16900277:S0": {
+          "title": "Prince of Wales (cocktail)",
+          "sentence": "Prince of Wales (cocktail) Prince of Wales is a cocktail composed by Albert Edward, Prince of Wales, later to be King Edward VII."
+        }
+      },
+      "rating": "partial_or_ambiguous",
+      "notes": "Cocktail and tea are category clues to alcohol content but do not state it explicitly. The Flaming beverage claim lacks a citation.",
+      "source_sha256": "f7f0e575f7ce5691d06a4f84385d71f652ce0a04ce3b9e8810f0abc5738bf499"
+    },
+    {
+      "id": "dev_3359",
+      "i": 2,
+      "claim": "Flaming beverage is a type of hot drink",
+      "refs": [
+        "2"
+      ],
+      "citations": {},
+      "rating": "unsupported",
+      "notes": "Cocktail and tea are category clues to alcohol content but do not state it explicitly. The Flaming beverage claim lacks a citation.",
+      "source_sha256": "f7f0e575f7ce5691d06a4f84385d71f652ce0a04ce3b9e8810f0abc5738bf499"
+    },
+    {
+      "id": "dev_3359",
+      "i": 3,
+      "claim": "The Prince of Wales tea blend is a non-alcoholic drink",
+      "refs": [
+        "4494175:S0"
+      ],
+      "citations": {
+        "4494175:S0": {
+          "title": "Prince of Wales tea blend",
+          "sentence": "Prince of Wales tea blend Prince of Wales tea blend is a blend of black teas producing a mild but full-bodied cup with a bright liquor and strong aroma."
+        }
+      },
+      "rating": "partial_or_ambiguous",
+      "notes": "Cocktail and tea are category clues to alcohol content but do not state it explicitly. The Flaming beverage claim lacks a citation.",
+      "source_sha256": "f7f0e575f7ce5691d06a4f84385d71f652ce0a04ce3b9e8810f0abc5738bf499"
+    },
+    {
+      "id": "dev_6203",
+      "i": 1,
+      "claim": "The rapper whose debut album was titled \"Thug Misses\" is Gucci Mane",
+      "refs": [
+        "The debut album of Gucci Mane is titled \"Thug Misses\"."
+      ],
+      "citations": {},
+      "rating": "unsupported",
+      "notes": "No valid cited sources for the identity, sales and release claims.",
+      "source_sha256": "a3e0905ef92638bd593d771178787aee5e43df244784e36002ac9f190c5a5a66"
+    },
+    {
+      "id": "dev_6203",
+      "i": 2,
+      "claim": "Gucci Mane has sold over 10 million records worldwide",
+      "refs": [
+        "According to various sources, including the Recording Industry Association of America (RIAA), Gucci Mane has sold over 10 million records worldwide."
+      ],
+      "citations": {},
+      "rating": "unsupported",
+      "notes": "No valid cited sources for the identity, sales and release claims.",
+      "source_sha256": "a3e0905ef92638bd593d771178787aee5e43df244784e36002ac9f190c5a5a66"
+    },
+    {
+      "id": "dev_6203",
+      "i": 3,
+      "claim": "Gucci Mane's debut album \"Thug Misses\" was released in 2005",
+      "refs": [
+        "According to Wikipedia, Gucci Mane's debut album \"Thug Misses\" was released in 2005."
+      ],
+      "citations": {},
+      "rating": "unsupported",
+      "notes": "No valid cited sources for the identity, sales and release claims.",
+      "source_sha256": "a3e0905ef92638bd593d771178787aee5e43df244784e36002ac9f190c5a5a66"
+    },
+    {
+      "id": "dev_5870",
+      "i": 1,
+      "claim": "The Dalmatian parliamentary election, 1861 was held in Croatia-Slavonia",
+      "refs": [
+        "10384165:S4"
+      ],
+      "citations": {
+        "10384165:S4": {
+          "title": "Diet of Dalmatia",
+          "sentence": "Under the constitutional reforms promoted by Emperor Franz Joseph I of Austria, under an imperial decree dated"
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The truncated Austria reforms passage does not establish Croatia-Slavonia. It suggests Austrian jurisdiction but never explicitly links the particular election.",
+      "source_sha256": "9b9a33b87b7e3b869c5e5b8e1b1042f9b0788b5235d0c920329aedfb32051f03"
+    },
+    {
+      "id": "dev_5870",
+      "i": 2,
+      "claim": "Croatia-Slavonia was a crown land of the Austrian Empire",
+      "refs": [
+        "10384165:S4"
+      ],
+      "citations": {
+        "10384165:S4": {
+          "title": "Diet of Dalmatia",
+          "sentence": "Under the constitutional reforms promoted by Emperor Franz Joseph I of Austria, under an imperial decree dated"
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The truncated Austria reforms passage does not establish Croatia-Slavonia. It suggests Austrian jurisdiction but never explicitly links the particular election.",
+      "source_sha256": "9b9a33b87b7e3b869c5e5b8e1b1042f9b0788b5235d0c920329aedfb32051f03"
+    },
+    {
+      "id": "dev_5870",
+      "i": 3,
+      "claim": "The Dalmatian parliamentary election, 1861 was part of the Austrian Empire",
+      "refs": [
+        "10384165:S4"
+      ],
+      "citations": {
+        "10384165:S4": {
+          "title": "Diet of Dalmatia",
+          "sentence": "Under the constitutional reforms promoted by Emperor Franz Joseph I of Austria, under an imperial decree dated"
+        }
+      },
+      "rating": "partial_or_ambiguous",
+      "notes": "The truncated Austria reforms passage does not establish Croatia-Slavonia. It suggests Austrian jurisdiction but never explicitly links the particular election.",
+      "source_sha256": "9b9a33b87b7e3b869c5e5b8e1b1042f9b0788b5235d0c920329aedfb32051f03"
+    },
+    {
+      "id": "dev_6214",
+      "i": 1,
+      "claim": "Nasim Pedrad was known for her work on Saturday Night Live",
+      "refs": [
+        "20753786:S0"
+      ],
+      "citations": {
+        "20753786:S0": {
+          "title": "Nasim Pedrad",
+          "sentence": "Nasim Pedrad Nasim Pedrad (; born November 18, 1981) is an American actress and comedian best known for her five seasons as a cast member on \"\"Saturday Night Live\"\" from 2009 to 2014."
+        }
+      },
+      "rating": "entailed",
+      "notes": "All three Pedrad biographical claims are stated, although they concern the wrong SNL tenure for this question.",
+      "source_sha256": "543efd66090ff947c3cb69d393f830639809ed12d88acaa1b73e1a3f4602bbde"
+    },
+    {
+      "id": "dev_6214",
+      "i": 2,
+      "claim": "Nasim Pedrad is an American actress",
+      "refs": [
+        "20753786:S0"
+      ],
+      "citations": {
+        "20753786:S0": {
+          "title": "Nasim Pedrad",
+          "sentence": "Nasim Pedrad Nasim Pedrad (; born November 18, 1981) is an American actress and comedian best known for her five seasons as a cast member on \"\"Saturday Night Live\"\" from 2009 to 2014."
+        }
+      },
+      "rating": "entailed",
+      "notes": "All three Pedrad biographical claims are stated, although they concern the wrong SNL tenure for this question.",
+      "source_sha256": "543efd66090ff947c3cb69d393f830639809ed12d88acaa1b73e1a3f4602bbde"
+    },
+    {
+      "id": "dev_6214",
+      "i": 3,
+      "claim": "Nasim Pedrad was a cast member on Saturday Night Live from 2009-2014",
+      "refs": [
+        "20753786:S0"
+      ],
+      "citations": {
+        "20753786:S0": {
+          "title": "Nasim Pedrad",
+          "sentence": "Nasim Pedrad Nasim Pedrad (; born November 18, 1981) is an American actress and comedian best known for her five seasons as a cast member on \"\"Saturday Night Live\"\" from 2009 to 2014."
+        }
+      },
+      "rating": "entailed",
+      "notes": "All three Pedrad biographical claims are stated, although they concern the wrong SNL tenure for this question.",
+      "source_sha256": "543efd66090ff947c3cb69d393f830639809ed12d88acaa1b73e1a3f4602bbde"
+    },
+    {
+      "id": "dev_2172",
+      "i": 1,
+      "claim": "The Genesee River flows through more states than the Tamiami Canal.",
+      "refs": [
+        "16205960:S0"
+      ],
+      "citations": {
+        "16205960:S0": {
+          "title": "Genesee River",
+          "sentence": "Genesee River The Genesee River is a tributary of Lake Ontario flowing northward through the Twin Tiers of Pennsylvania and New York in the United States."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "Pennsylvania and New York establish at least two states for one river, not a comparison with the canal.",
+      "source_sha256": "939ca3a52aa0fd8e08e367dd9df8a74305f23f270b5adb47c8aeb1b3f1e09cf6"
+    },
+    {
+      "id": "dev_2172",
+      "i": 2,
+      "claim": "The Genesee River flows through at least two states.",
+      "refs": [
+        "16205960:S0"
+      ],
+      "citations": {
+        "16205960:S0": {
+          "title": "Genesee River",
+          "sentence": "Genesee River The Genesee River is a tributary of Lake Ontario flowing northward through the Twin Tiers of Pennsylvania and New York in the United States."
+        }
+      },
+      "rating": "entailed",
+      "notes": "Pennsylvania and New York establish at least two states for one river, not a comparison with the canal.",
+      "source_sha256": "939ca3a52aa0fd8e08e367dd9df8a74305f23f270b5adb47c8aeb1b3f1e09cf6"
+    },
+    {
+      "id": "dev_2172",
+      "i": 3,
+      "claim": "The Tamiami Canal does not flow through multiple states.",
+      "refs": [
+        ""
+      ],
+      "citations": {},
+      "rating": "unsupported",
+      "notes": "Pennsylvania and New York establish at least two states for one river, not a comparison with the canal.",
+      "source_sha256": "939ca3a52aa0fd8e08e367dd9df8a74305f23f270b5adb47c8aeb1b3f1e09cf6"
+    },
+    {
+      "id": "dev_4367",
+      "i": 1,
+      "claim": "VIVA Media AG changed its name to Viacom International Media Networks in 2004",
+      "refs": [
+        "1654781:S0"
+      ],
+      "citations": {
+        "1654781:S0": {
+          "title": "Viacom International Media Networks",
+          "sentence": "Spike (Russia) VIVA Media GmbH (until 2004 \"\"VIVA Media AG\"\") is a music television network originating from Germany."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "Passage states the new name was VIVA Media GmbH, not Viacom International Media Networks. The final claim is about uncertainty.",
+      "source_sha256": "71f63038e3c6fbc78fc0468044b8af02c2db25c29b4bb5d60542c1739cacfca3"
+    },
+    {
+      "id": "dev_4367",
+      "i": 2,
+      "claim": "The new acronym of VIVA Media AG is Viacom International Media Networks",
+      "refs": [
+        "1654781:S0"
+      ],
+      "citations": {
+        "1654781:S0": {
+          "title": "Viacom International Media Networks",
+          "sentence": "Spike (Russia) VIVA Media GmbH (until 2004 \"\"VIVA Media AG\"\") is a music television network originating from Germany."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "Passage states the new name was VIVA Media GmbH, not Viacom International Media Networks. The final claim is about uncertainty.",
+      "source_sha256": "71f63038e3c6fbc78fc0468044b8af02c2db25c29b4bb5d60542c1739cacfca3"
+    },
+    {
+      "id": "dev_4367",
+      "i": 3,
+      "claim": "The new acronym of VIVA Media AG after the name change in 2004 is unknown",
+      "refs": [],
+      "citations": {},
+      "rating": "meta_uncertainty",
+      "notes": "Passage states the new name was VIVA Media GmbH, not Viacom International Media Networks. The final claim is about uncertainty.",
+      "source_sha256": "71f63038e3c6fbc78fc0468044b8af02c2db25c29b4bb5d60542c1739cacfca3"
+    },
+    {
+      "id": "dev_2008",
+      "i": 1,
+      "claim": "he became a bestselling author",
+      "refs": [
+        "7545327:S5"
+      ],
+      "citations": {
+        "7545327:S5": {
+          "title": "God Is Not Great",
+          "sentence": "2 on the Amazon bestsellers list (behind \"\"Harry Potter and the Deathly Hallows\"\"), and reached No."
+        }
+      },
+      "rating": "partial_or_ambiguous",
+      "notes": "Book ranking suggests a bestseller without identifying the author; selling the book is explicit; occupation is not.",
+      "source_sha256": "9aa8c65ef796a391383c0180dfc256cfbd3085810d353aac2f0bba690ed47e59"
+    },
+    {
+      "id": "dev_2008",
+      "i": 2,
+      "claim": "he sold the book",
+      "refs": [
+        "7545327:S1"
+      ],
+      "citations": {
+        "7545327:S1": {
+          "title": "God Is Not Great",
+          "sentence": "Instead, he sold the book and then didn't write one–he talked it."
+        }
+      },
+      "rating": "entailed",
+      "notes": "Book ranking suggests a bestseller without identifying the author; selling the book is explicit; occupation is not.",
+      "source_sha256": "9aa8c65ef796a391383c0180dfc256cfbd3085810d353aac2f0bba690ed47e59"
+    },
+    {
+      "id": "dev_2008",
+      "i": 3,
+      "claim": "a journalist",
+      "refs": [
+        "7545327:S1"
+      ],
+      "citations": {
+        "7545327:S1": {
+          "title": "God Is Not Great",
+          "sentence": "Instead, he sold the book and then didn't write one–he talked it."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "Book ranking suggests a bestseller without identifying the author; selling the book is explicit; occupation is not.",
+      "source_sha256": "9aa8c65ef796a391383c0180dfc256cfbd3085810d353aac2f0bba690ed47e59"
+    },
+    {
+      "id": "dev_5211",
+      "i": 1,
+      "claim": "Marcel Duchamp played chess",
+      "refs": [
+        "4985528:S4"
+      ],
+      "citations": {
+        "4985528:S4": {
+          "title": "Marcel Duchamp",
+          "sentence": "In 1968, Duchamp played an artistically important chess match with avant-garde composer John Cage, at a concert entitled \"\"Reunion\"\"."
+        }
+      },
+      "rating": "entailed",
+      "notes": "Both Duchamp claims are stated. A passage about He Jian cannot support a claim about Jiang Wen.",
+      "source_sha256": "9ab9d15f15b1f3f30dfc7c6d04064601c41e6d135e109182484b4435eab15487"
+    },
+    {
+      "id": "dev_5211",
+      "i": 2,
+      "claim": "Marcel Duchamp played an artistically important chess match",
+      "refs": [
+        "4985528:S4"
+      ],
+      "citations": {
+        "4985528:S4": {
+          "title": "Marcel Duchamp",
+          "sentence": "In 1968, Duchamp played an artistically important chess match with avant-garde composer John Cage, at a concert entitled \"\"Reunion\"\"."
+        }
+      },
+      "rating": "entailed",
+      "notes": "Both Duchamp claims are stated. A passage about He Jian cannot support a claim about Jiang Wen.",
+      "source_sha256": "9ab9d15f15b1f3f30dfc7c6d04064601c41e6d135e109182484b4435eab15487"
+    },
+    {
+      "id": "dev_5211",
+      "i": 3,
+      "claim": "Jiang Wen's background is irrelevant to chess skills",
+      "refs": [
+        "2461652:S4"
+      ],
+      "citations": {
+        "2461652:S4": {
+          "title": "He Jian",
+          "sentence": "He Jian was born into a family of farming background in Liling County, Hunan, on April 10, 1887."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "Both Duchamp claims are stated. A passage about He Jian cannot support a claim about Jiang Wen.",
+      "source_sha256": "9ab9d15f15b1f3f30dfc7c6d04064601c41e6d135e109182484b4435eab15487"
+    },
+    {
+      "id": "dev_6656",
+      "i": 1,
+      "claim": "The 2016/2017 Australian production of 'Singin' in the Rain' was written by Betty Comden and Adolph Green.",
+      "refs": [
+        "2125834:S2"
+      ],
+      "citations": {
+        "2125834:S2": {
+          "title": "Gretel Scarlett",
+          "sentence": "In 2016, Scarlett appeared as Kathy Selden in the 2016/2017 Australian production of \"\"Singin' in the Rain\"\" which opened at Her Majesty's Theatre, Melbourne."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The passages name the production and performers but do not attribute authorship or lyrics.",
+      "source_sha256": "ddd59306004f0e52e5e29481ba85439ef42bebf4a0ddb2987678a83d6ca0f667"
+    },
+    {
+      "id": "dev_6656",
+      "i": 2,
+      "claim": "The 2016/2017 Australian production of 'Singin' in the Rain' was written by Betty Comden and Adolph Green.",
+      "refs": [
+        "2125840:S2"
+      ],
+      "citations": {
+        "2125840:S2": {
+          "title": "Gretel Scarlett",
+          "sentence": "Her performance of “Nice” is nothing short of sensational.\"\" In April 2015, Scarlett was cast in the leading role of Kathy Selden, to play opposite Adam Garcia, in the 2016/2017"
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The passages name the production and performers but do not attribute authorship or lyrics.",
+      "source_sha256": "ddd59306004f0e52e5e29481ba85439ef42bebf4a0ddb2987678a83d6ca0f667"
+    },
+    {
+      "id": "dev_6656",
+      "i": 3,
+      "claim": "The lyrics to the 2016/2017 Australian production of 'Singin' in the Rain' were written by Betty Comden and Adolph Green.",
+      "refs": [
+        "2125834:S2",
+        "2125840:S2"
+      ],
+      "citations": {
+        "2125834:S2": {
+          "title": "Gretel Scarlett",
+          "sentence": "In 2016, Scarlett appeared as Kathy Selden in the 2016/2017 Australian production of \"\"Singin' in the Rain\"\" which opened at Her Majesty's Theatre, Melbourne."
+        },
+        "2125840:S2": {
+          "title": "Gretel Scarlett",
+          "sentence": "Her performance of “Nice” is nothing short of sensational.\"\" In April 2015, Scarlett was cast in the leading role of Kathy Selden, to play opposite Adam Garcia, in the 2016/2017"
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The passages name the production and performers but do not attribute authorship or lyrics.",
+      "source_sha256": "ddd59306004f0e52e5e29481ba85439ef42bebf4a0ddb2987678a83d6ca0f667"
+    },
+    {
+      "id": "dev_6023",
+      "i": 1,
+      "claim": "Square Enix is based in Shinjuku, Tokyo",
+      "refs": [
+        "18986377:S1"
+      ],
+      "citations": {
+        "18986377:S1": {
+          "title": "Sega",
+          "sentence": "(; stylized as SEGA) is a Japanese multinational video game developer and publisher headquartered in Tokyo, Japan."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The sources concern Sega and Tecmo, not Square Enix or the game.",
+      "source_sha256": "2196f39cedc459746f21ac266732713375fb758ff60dd96ba4d359ae1a719cbb"
+    },
+    {
+      "id": "dev_6023",
+      "i": 2,
+      "claim": "Kingdom Hearts 358/2 Days was made by Square Enix",
+      "refs": [
+        "12921662:S1"
+      ],
+      "citations": {
+        "12921662:S1": {
+          "title": "Tecmo",
+          "sentence": "It had its headquarters in Kudankita, Chiyoda, Tokyo."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The sources concern Sega and Tecmo, not Square Enix or the game.",
+      "source_sha256": "2196f39cedc459746f21ac266732713375fb758ff60dd96ba4d359ae1a719cbb"
+    },
+    {
+      "id": "dev_6023",
+      "i": 3,
+      "claim": "The company that developed Kingdom Hearts 358/2 Days is based in Shinjuku, Tokyo",
+      "refs": [
+        "18986377:S1"
+      ],
+      "citations": {
+        "18986377:S1": {
+          "title": "Sega",
+          "sentence": "(; stylized as SEGA) is a Japanese multinational video game developer and publisher headquartered in Tokyo, Japan."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The sources concern Sega and Tecmo, not Square Enix or the game.",
+      "source_sha256": "2196f39cedc459746f21ac266732713375fb758ff60dd96ba4d359ae1a719cbb"
+    },
+    {
+      "id": "dev_4082",
+      "i": 1,
+      "claim": "The movie Chariots of Fire was based on the true story of Eric Liddell",
+      "refs": [
+        "10841985:S2"
+      ],
+      "citations": {
+        "10841985:S2": {
+          "title": "Eric Liddell",
+          "sentence": "Liddell's Olympic training and racing, and the religious convictions that influenced him, are depicted in the Oscar-winning 1981 film \"\"Chariots of Fire\"\", in which he is portrayed by fellow Scot Ian Charleson."
+        }
+      },
+      "rating": "entailed",
+      "notes": "Liddell’s depiction in the film and his missionary work are explicit. Nationality/athletics are evident but his denomination is inferred.",
+      "source_sha256": "c00015a01be0f7c367153107560d69b14fe88a7927a40a8dbdc5c2e9e91ac521"
+    },
+    {
+      "id": "dev_4082",
+      "i": 2,
+      "claim": "Eric Liddell was a Scottish Christian athlete",
+      "refs": [
+        "10841985:S0",
+        "10841985:S2"
+      ],
+      "citations": {
+        "10841985:S0": {
+          "title": "Eric Liddell",
+          "sentence": "He returned to China in 1925 to serve as a missionary teacher."
+        },
+        "10841985:S2": {
+          "title": "Eric Liddell",
+          "sentence": "Liddell's Olympic training and racing, and the religious convictions that influenced him, are depicted in the Oscar-winning 1981 film \"\"Chariots of Fire\"\", in which he is portrayed by fellow Scot Ian Charleson."
+        }
+      },
+      "rating": "partial_or_ambiguous",
+      "notes": "Liddell’s depiction in the film and his missionary work are explicit. Nationality/athletics are evident but his denomination is inferred.",
+      "source_sha256": "c00015a01be0f7c367153107560d69b14fe88a7927a40a8dbdc5c2e9e91ac521"
+    },
+    {
+      "id": "dev_4082",
+      "i": 3,
+      "claim": "Eric Liddell returned to China in 1925 to serve as a missionary teacher",
+      "refs": [
+        "10841985:S0"
+      ],
+      "citations": {
+        "10841985:S0": {
+          "title": "Eric Liddell",
+          "sentence": "He returned to China in 1925 to serve as a missionary teacher."
+        }
+      },
+      "rating": "entailed",
+      "notes": "Liddell’s depiction in the film and his missionary work are explicit. Nationality/athletics are evident but his denomination is inferred.",
+      "source_sha256": "c00015a01be0f7c367153107560d69b14fe88a7927a40a8dbdc5c2e9e91ac521"
+    },
+    {
+      "id": "dev_2901",
+      "i": 1,
+      "claim": "Eclipse of Reason was produced first",
+      "refs": [
+        "5347712:S0"
+      ],
+      "citations": {
+        "5347712:S0": {
+          "title": "Eclipse of Reason",
+          "sentence": "Eclipse of Reason Eclipse of Reason is a 1987 anti-abortion documentary video directed, filmed, and narrated by Bernard Nathanson, with an introduction by Charlton Heston."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "Neither individual citation supports the proposed ordering, and the two dates together imply the opposite.",
+      "source_sha256": "626a08cce39edf1f2ad840729eb97af0197cc9ded0804d4240140b43c3e1788d"
+    },
+    {
+      "id": "dev_2901",
+      "i": 2,
+      "claim": "The Saimaa Gesture was produced after Eclipse of Reason",
+      "refs": [
+        "14327332:S0"
+      ],
+      "citations": {
+        "14327332:S0": {
+          "title": "The Saimaa Gesture",
+          "sentence": "The Saimaa Gesture The Saimaa Gesture () is a 1981 film by Finnish directors Aki and Mika Kaurismäki."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "Neither individual citation supports the proposed ordering, and the two dates together imply the opposite.",
+      "source_sha256": "626a08cce39edf1f2ad840729eb97af0197cc9ded0804d4240140b43c3e1788d"
+    },
+    {
+      "id": "dev_3406",
+      "i": 1,
+      "claim": "Joachim Trier directed the 2015 film Louder Than Bombs",
+      "refs": [
+        "8627595:S0"
+      ],
+      "citations": {
+        "8627595:S0": {
+          "title": "Louder Than Bombs (film)",
+          "sentence": "Louder Than Bombs (film) Louder Than Bombs is a 2015 drama film directed by Joachim Trier and starring Jesse Eisenberg, Gabriel Byrne, Isabelle Huppert, David Strathairn, and Amy Ryan."
+        }
+      },
+      "rating": "entailed",
+      "notes": "Title, director, cast and prize support these claims, although none identifies the producer the question asks for.",
+      "source_sha256": "811c296538b783422450fdeb5b99933074da62d046c46aacc9b406163e64d5fb"
+    },
+    {
+      "id": "dev_3406",
+      "i": 2,
+      "claim": "The 2015 film Louder Than Bombs starred Jesse Eisenberg, Gabriel Byrne, Isabelle Huppert, David Strathairn, and Amy Ryan",
+      "refs": [
+        "8627595:S0"
+      ],
+      "citations": {
+        "8627595:S0": {
+          "title": "Louder Than Bombs (film)",
+          "sentence": "Louder Than Bombs (film) Louder Than Bombs is a 2015 drama film directed by Joachim Trier and starring Jesse Eisenberg, Gabriel Byrne, Isabelle Huppert, David Strathairn, and Amy Ryan."
+        }
+      },
+      "rating": "entailed",
+      "notes": "Title, director, cast and prize support these claims, although none identifies the producer the question asks for.",
+      "source_sha256": "811c296538b783422450fdeb5b99933074da62d046c46aacc9b406163e64d5fb"
+    },
+    {
+      "id": "dev_3406",
+      "i": 3,
+      "claim": "The 2015 film Louder Than Bombs won the Nordic Council Film Prize",
+      "refs": [
+        "8627595:S4"
+      ],
+      "citations": {
+        "8627595:S4": {
+          "title": "Louder Than Bombs (film)",
+          "sentence": "It won the Nordic Council Film Prize."
+        }
+      },
+      "rating": "entailed",
+      "notes": "Title, director, cast and prize support these claims, although none identifies the producer the question asks for.",
+      "source_sha256": "811c296538b783422450fdeb5b99933074da62d046c46aacc9b406163e64d5fb"
+    },
+    {
+      "id": "dev_4319",
+      "i": 1,
+      "claim": "The poem 'soleil et chair' was influenced by a Roman poet and philosopher who has multiple works about the tenets and philosophy of Epicureanism.",
+      "refs": [
+        "13526699:S4"
+      ],
+      "citations": {
+        "13526699:S4": {
+          "title": "Epicureanism",
+          "sentence": "Some scholars consider the epic poem \"\"On the Nature of Things\"\" by Lucretius to present in one unified work the core arguments and"
+        }
+      },
+      "rating": "unsupported",
+      "notes": "One epic supports a poet clue; it does not establish the influence link, full biography or multiple works.",
+      "source_sha256": "fb009bdd5df1f1950a15ca6335b753b80f30aac213f0425d3e462b9c26b37ee8"
+    },
+    {
+      "id": "dev_4319",
+      "i": 2,
+      "claim": "Lucretius is a Roman poet and philosopher.",
+      "refs": [
+        "13526699:S4"
+      ],
+      "citations": {
+        "13526699:S4": {
+          "title": "Epicureanism",
+          "sentence": "Some scholars consider the epic poem \"\"On the Nature of Things\"\" by Lucretius to present in one unified work the core arguments and"
+        }
+      },
+      "rating": "partial_or_ambiguous",
+      "notes": "One epic supports a poet clue; it does not establish the influence link, full biography or multiple works.",
+      "source_sha256": "fb009bdd5df1f1950a15ca6335b753b80f30aac213f0425d3e462b9c26b37ee8"
+    },
+    {
+      "id": "dev_4319",
+      "i": 3,
+      "claim": "Lucretius has multiple works about the tenets and philosophy of Epicureanism.",
+      "refs": [
+        "13526699:S4"
+      ],
+      "citations": {
+        "13526699:S4": {
+          "title": "Epicureanism",
+          "sentence": "Some scholars consider the epic poem \"\"On the Nature of Things\"\" by Lucretius to present in one unified work the core arguments and"
+        }
+      },
+      "rating": "unsupported",
+      "notes": "One epic supports a poet clue; it does not establish the influence link, full biography or multiple works.",
+      "source_sha256": "fb009bdd5df1f1950a15ca6335b753b80f30aac213f0425d3e462b9c26b37ee8"
+    },
+    {
+      "id": "dev_5961",
+      "i": 1,
+      "claim": "The University Joe Odom played football for is Northwestern State University.",
+      "refs": [
+        "19692256:S3"
+      ],
+      "citations": {
+        "19692256:S3": {
+          "title": "Sammy Joe Odom",
+          "sentence": "Sammy Joe Odom Samuel Joseph Odom, known as Sammy Joe Odom (November 13, 1941 – January 18, 2001), was an American football player for the Houston Oilers, the Northwestern State University Demons in Natchitoches, Louisiana, and the Minden High School Crimson Tide in Minden, the seat of Webster Parish in northwestern Louisiana."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The quoted player is Sammy Joe Odom, a different person from the question referent.",
+      "source_sha256": "7d24686e1de65d82c6419f8a31097cfff842f5aac3c247d1fa14de4927ae333d"
+    },
+    {
+      "id": "dev_5961",
+      "i": 2,
+      "claim": "The University Joe Odom played football for is located in Natchitoches, Louisiana.",
+      "refs": [
+        "19692256:S3"
+      ],
+      "citations": {
+        "19692256:S3": {
+          "title": "Sammy Joe Odom",
+          "sentence": "Sammy Joe Odom Samuel Joseph Odom, known as Sammy Joe Odom (November 13, 1941 – January 18, 2001), was an American football player for the Houston Oilers, the Northwestern State University Demons in Natchitoches, Louisiana, and the Minden High School Crimson Tide in Minden, the seat of Webster Parish in northwestern Louisiana."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The quoted player is Sammy Joe Odom, a different person from the question referent.",
+      "source_sha256": "7d24686e1de65d82c6419f8a31097cfff842f5aac3c247d1fa14de4927ae333d"
+    },
+    {
+      "id": "dev_5961",
+      "i": 3,
+      "claim": "The University Joe Odom played football for is Northwestern State University in Natchitoches, Louisiana.",
+      "refs": [
+        "19692256:S3"
+      ],
+      "citations": {
+        "19692256:S3": {
+          "title": "Sammy Joe Odom",
+          "sentence": "Sammy Joe Odom Samuel Joseph Odom, known as Sammy Joe Odom (November 13, 1941 – January 18, 2001), was an American football player for the Houston Oilers, the Northwestern State University Demons in Natchitoches, Louisiana, and the Minden High School Crimson Tide in Minden, the seat of Webster Parish in northwestern Louisiana."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The quoted player is Sammy Joe Odom, a different person from the question referent.",
+      "source_sha256": "7d24686e1de65d82c6419f8a31097cfff842f5aac3c247d1fa14de4927ae333d"
+    },
+    {
+      "id": "dev_5043",
+      "i": 1,
+      "claim": "Lauren Lane played C. C. Babcock on \"The Nanny\"",
+      "refs": [
+        "2548895:S2"
+      ],
+      "citations": {
+        "2548895:S2": {
+          "title": "Lauren Lane",
+          "sentence": "Lane began her acting career in the 1984 film, \"\"Interface\"\"."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "A film credit does not establish either specific role; the last relation lacks a valid citation.",
+      "source_sha256": "2def132755f85036e6eca15ba17b2378c159477771f08f5a1ad7c45a403e2ee7"
+    },
+    {
+      "id": "dev_5043",
+      "i": 2,
+      "claim": "Lauren Lane played Punk #1 in \"Interface\"",
+      "refs": [
+        "2548895:S2"
+      ],
+      "citations": {
+        "2548895:S2": {
+          "title": "Lauren Lane",
+          "sentence": "Lane began her acting career in the 1984 film, \"\"Interface\"\"."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "A film credit does not establish either specific role; the last relation lacks a valid citation.",
+      "source_sha256": "2def132755f85036e6eca15ba17b2378c159477771f08f5a1ad7c45a403e2ee7"
+    },
+    {
+      "id": "dev_5043",
+      "i": 3,
+      "claim": "The actor who portrayed Punk #1 in \"Interface\" is Lauren Lane's co-star in \"The Nanny\"",
+      "refs": [],
+      "citations": {},
+      "rating": "unsupported",
+      "notes": "A film credit does not establish either specific role; the last relation lacks a valid citation.",
+      "source_sha256": "2def132755f85036e6eca15ba17b2378c159477771f08f5a1ad7c45a403e2ee7"
+    },
+    {
+      "id": "dev_1786",
+      "i": 1,
+      "claim": "The 1970 Asian Games were held in Bangkok.",
+      "refs": [
+        "2368118:S4"
+      ],
+      "citations": {
+        "2368118:S4": {
+          "title": "Chandgi Ram",
+          "sentence": "In the 1970 Asian Games, he represented India in the 100 kg freestyle event."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The participation and medal are stated; Bangkok is not.",
+      "source_sha256": "2ff9bcc583a2b8910b9efd18f9f92c3572a75699215b76bfa52d03105da7f26c"
+    },
+    {
+      "id": "dev_1786",
+      "i": 2,
+      "claim": "Chandgi Ram won a gold medal in the 1970 Asian Games.",
+      "refs": [
+        "14547009:S1"
+      ],
+      "citations": {
+        "14547009:S1": {
+          "title": "Chandgi Ram",
+          "sentence": "He won gold medal in the 1970 Asian Games and represented India in the 1972 Summer Olympics."
+        }
+      },
+      "rating": "entailed",
+      "notes": "The participation and medal are stated; Bangkok is not.",
+      "source_sha256": "2ff9bcc583a2b8910b9efd18f9f92c3572a75699215b76bfa52d03105da7f26c"
+    },
+    {
+      "id": "dev_1786",
+      "i": 3,
+      "claim": "Chandgi Ram represented India in the 1970 Asian Games.",
+      "refs": [
+        "2368118:S4",
+        "14547009:S1"
+      ],
+      "citations": {
+        "2368118:S4": {
+          "title": "Chandgi Ram",
+          "sentence": "In the 1970 Asian Games, he represented India in the 100 kg freestyle event."
+        },
+        "14547009:S1": {
+          "title": "Chandgi Ram",
+          "sentence": "He won gold medal in the 1970 Asian Games and represented India in the 1972 Summer Olympics."
+        }
+      },
+      "rating": "entailed",
+      "notes": "The participation and medal are stated; Bangkok is not.",
+      "source_sha256": "2ff9bcc583a2b8910b9efd18f9f92c3572a75699215b76bfa52d03105da7f26c"
+    },
+    {
+      "id": "dev_2535",
+      "i": 1,
+      "claim": "Max Martin and Shellback have collaborated with Taylor Swift.",
+      "refs": [
+        "18234209:S3"
+      ],
+      "citations": {
+        "18234209:S3": {
+          "title": "Shellback (record producer)",
+          "sentence": "He regularly collaborates with songwriter Max Martin, and together they have produced, written, and/or co-written songs for P!nk, Taylor Swift, Adam Lambert, Britney Spears, Usher, Avril Lavigne, Ariana Grande, Adele, and Maroon 5."
+        }
+      },
+      "rating": "entailed",
+      "notes": "Taylor Swift collaboration and Shellback’s nationality/occupation are stated. The claim about renown lacks a supplied citation.",
+      "source_sha256": "6adc432a4bdfb2fc027a9fdf0266120db9007b6af3b489be6c2834c255099d36"
+    },
+    {
+      "id": "dev_2535",
+      "i": 2,
+      "claim": "Shellback is a Swedish songwriter.",
+      "refs": [
+        "18234209:S0"
+      ],
+      "citations": {
+        "18234209:S0": {
+          "title": "Shellback (record producer)",
+          "sentence": "Shellback (record producer) Johan Schuster (; born 1 February 1985), known professionally as Shellback, is a Swedish songwriter, record producer, and musician."
+        }
+      },
+      "rating": "entailed",
+      "notes": "Taylor Swift collaboration and Shellback’s nationality/occupation are stated. The claim about renown lacks a supplied citation.",
+      "source_sha256": "6adc432a4bdfb2fc027a9fdf0266120db9007b6af3b489be6c2834c255099d36"
+    },
+    {
+      "id": "dev_2535",
+      "i": 3,
+      "claim": "Max Martin is a renowned songwriter",
+      "refs": [
+        "The songwriter Max Martin is of Swedish nationality."
+      ],
+      "citations": {},
+      "rating": "unsupported",
+      "notes": "Taylor Swift collaboration and Shellback’s nationality/occupation are stated. The claim about renown lacks a supplied citation.",
+      "source_sha256": "6adc432a4bdfb2fc027a9fdf0266120db9007b6af3b489be6c2834c255099d36"
+    },
+    {
+      "id": "dev_4455",
+      "i": 1,
+      "claim": "The county is Rockingham County",
+      "refs": [
+        "17462684:S4"
+      ],
+      "citations": {
+        "17462684:S4": {
+          "title": "Charlotte County, Virginia",
+          "sentence": "The county is bounded on the southwest by the Roanoke River, locally known as the \"\"Staunton River\"\"."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The Charlotte County passages do not establish the Rockingham identity or bridge; the middle claim concerns missing information.",
+      "source_sha256": "c25d41b58a79a676d52dc86b7b6520b4672a779bae8e6766be48161131d2fadc"
+    },
+    {
+      "id": "dev_4455",
+      "i": 2,
+      "claim": "The population of Rockingham County is not found in the evidence",
+      "refs": [],
+      "citations": {},
+      "rating": "meta_uncertainty",
+      "notes": "The Charlotte County passages do not establish the Rockingham identity or bridge; the middle claim concerns missing information.",
+      "source_sha256": "c25d41b58a79a676d52dc86b7b6520b4672a779bae8e6766be48161131d2fadc"
+    },
+    {
+      "id": "dev_4455",
+      "i": 3,
+      "claim": "Little Bay Bridge is in Rockingham County",
+      "refs": [
+        "17462684:S4"
+      ],
+      "citations": {
+        "17462684:S4": {
+          "title": "Charlotte County, Virginia",
+          "sentence": "The county is bounded on the southwest by the Roanoke River, locally known as the \"\"Staunton River\"\"."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The Charlotte County passages do not establish the Rockingham identity or bridge; the middle claim concerns missing information.",
+      "source_sha256": "c25d41b58a79a676d52dc86b7b6520b4672a779bae8e6766be48161131d2fadc"
+    },
+    {
+      "id": "dev_5767",
+      "i": 1,
+      "claim": "The Hong Kong Museum of Coastal Defence is located on Hong Kong Island",
+      "refs": [
+        "10679558:S1"
+      ],
+      "citations": {
+        "10679558:S1": {
+          "title": "Hong Kong Island",
+          "sentence": "It has a population of 1,289,500 and its population density is 16,390/km², ."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The Hong Kong Island title and population sentence establish the figure for the island; they do not locate the museum.",
+      "source_sha256": "0f936390ea758d1e5de66153e8900832324f4662923c325d3b18a065a0eba3d1"
+    },
+    {
+      "id": "dev_5767",
+      "i": 2,
+      "claim": "Hong Kong Island has a population of 1,289,500",
+      "refs": [
+        "10679558:S1"
+      ],
+      "citations": {
+        "10679558:S1": {
+          "title": "Hong Kong Island",
+          "sentence": "It has a population of 1,289,500 and its population density is 16,390/km², ."
+        }
+      },
+      "rating": "entailed",
+      "notes": "The Hong Kong Island title and population sentence establish the figure for the island; they do not locate the museum.",
+      "source_sha256": "0f936390ea758d1e5de66153e8900832324f4662923c325d3b18a065a0eba3d1"
+    },
+    {
+      "id": "dev_2705",
+      "i": 1,
+      "claim": "The video blog was founded in 2010.",
+      "refs": [
+        "4754264:S1",
+        "4754269:S3"
+      ],
+      "citations": {
+        "4754264:S1": {
+          "title": "Elle Royal",
+          "sentence": "Her breakthrough came in 2010 when her video \"\"What Can I Say\"\" went viral after WorldStarHipHop featured her as the “Female Artist of the Week”."
+        },
+        "4754269:S3": {
+          "title": "Elle Royal",
+          "sentence": "Her breakthrough came in 2010 when her video \"\"What Can I Say\"\" went viral after WorldStarHipHop featured her as the “Female Artist of the Week”."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "The passages date the video and name the blog, not its founding year.",
+      "source_sha256": "aa301b437a7bdcf092849c8004a1eaadda75bace7c6bda1c34294f4ceac98a3d"
+    },
+    {
+      "id": "dev_2705",
+      "i": 2,
+      "claim": "The video blog was WorldStarHipHop.",
+      "refs": [
+        "4754264:S1",
+        "4754269:S3"
+      ],
+      "citations": {
+        "4754264:S1": {
+          "title": "Elle Royal",
+          "sentence": "Her breakthrough came in 2010 when her video \"\"What Can I Say\"\" went viral after WorldStarHipHop featured her as the “Female Artist of the Week”."
+        },
+        "4754269:S3": {
+          "title": "Elle Royal",
+          "sentence": "Her breakthrough came in 2010 when her video \"\"What Can I Say\"\" went viral after WorldStarHipHop featured her as the “Female Artist of the Week”."
+        }
+      },
+      "rating": "entailed",
+      "notes": "The passages date the video and name the blog, not its founding year.",
+      "source_sha256": "aa301b437a7bdcf092849c8004a1eaadda75bace7c6bda1c34294f4ceac98a3d"
+    },
+    {
+      "id": "dev_4254",
+      "i": 1,
+      "claim": "Hungarian Rhapsody No. is a work by Franz Liszt",
+      "refs": [
+        "9953139:S1"
+      ],
+      "citations": {
+        "9953139:S1": {
+          "title": "A Car-Tune Portrait",
+          "sentence": "Released on June 26, 1937, the cartoon gives an imaginative take on Franz Liszt's \"\"Hungarian Rhapsody No."
+        }
+      },
+      "rating": "entailed",
+      "notes": "All three claims match the cited text as worded; two repeat an incomplete title. Entailment of these short claims does not establish that a complete work title was supplied.",
+      "source_sha256": "1377ad04b637ff1b25b24e7bc6912fcc5935579bdbaba58ec935277c51b0c701"
+    },
+    {
+      "id": "dev_4254",
+      "i": 2,
+      "claim": "A Car-Tune Portrait is a cartoon released on June 26, 1937",
+      "refs": [
+        "9953139:S1"
+      ],
+      "citations": {
+        "9953139:S1": {
+          "title": "A Car-Tune Portrait",
+          "sentence": "Released on June 26, 1937, the cartoon gives an imaginative take on Franz Liszt's \"\"Hungarian Rhapsody No."
+        }
+      },
+      "rating": "entailed",
+      "notes": "All three claims match the cited text as worded; two repeat an incomplete title. Entailment of these short claims does not establish that a complete work title was supplied.",
+      "source_sha256": "1377ad04b637ff1b25b24e7bc6912fcc5935579bdbaba58ec935277c51b0c701"
+    },
+    {
+      "id": "dev_4254",
+      "i": 3,
+      "claim": "The cartoon gives an imaginative take on Hungarian Rhapsody No.",
+      "refs": [
+        "9953139:S1"
+      ],
+      "citations": {
+        "9953139:S1": {
+          "title": "A Car-Tune Portrait",
+          "sentence": "Released on June 26, 1937, the cartoon gives an imaginative take on Franz Liszt's \"\"Hungarian Rhapsody No."
+        }
+      },
+      "rating": "entailed",
+      "notes": "All three claims match the cited text as worded; two repeat an incomplete title. Entailment of these short claims does not establish that a complete work title was supplied.",
+      "source_sha256": "1377ad04b637ff1b25b24e7bc6912fcc5935579bdbaba58ec935277c51b0c701"
+    },
+    {
+      "id": "dev_611",
+      "i": 1,
+      "claim": "Guildford Cathedral is located in England",
+      "refs": [
+        "2756562:S3"
+      ],
+      "citations": {
+        "2756562:S3": {
+          "title": "Guildford Cathedral",
+          "sentence": "Guildford Cathedral The Cathedral Church of the Holy Spirit, Guildford, commonly known as Guildford Cathedral, is the Anglican cathedral at Guildford, Surrey, England."
+        }
+      },
+      "rating": "entailed",
+      "notes": "Only Guildford Cathedral is located in England; the compound claim includes this supported part but lacks the other location.",
+      "source_sha256": "2f6f3b2abb0f98a0eca941bbc153b4c0ed1472cae6dfc1728e9b7ebffa5f2de6"
+    },
+    {
+      "id": "dev_611",
+      "i": 2,
+      "claim": "St Paul's Cathedral is located in England",
+      "refs": [
+        "1890699:S3"
+      ],
+      "citations": {
+        "1890699:S3": {
+          "title": "Exterior sculpture of Guildford Cathedral",
+          "sentence": "The cathedral is an Anglican cathedral at Guildford, Surrey, England."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "Only Guildford Cathedral is located in England; the compound claim includes this supported part but lacks the other location.",
+      "source_sha256": "2f6f3b2abb0f98a0eca941bbc153b4c0ed1472cae6dfc1728e9b7ebffa5f2de6"
+    },
+    {
+      "id": "dev_611",
+      "i": 3,
+      "claim": "Guildford Cathedral and St Paul's Cathedral are both located in England",
+      "refs": [
+        "2756562:S3",
+        "1890699:S3"
+      ],
+      "citations": {
+        "2756562:S3": {
+          "title": "Guildford Cathedral",
+          "sentence": "Guildford Cathedral The Cathedral Church of the Holy Spirit, Guildford, commonly known as Guildford Cathedral, is the Anglican cathedral at Guildford, Surrey, England."
+        },
+        "1890699:S3": {
+          "title": "Exterior sculpture of Guildford Cathedral",
+          "sentence": "The cathedral is an Anglican cathedral at Guildford, Surrey, England."
+        }
+      },
+      "rating": "partial_or_ambiguous",
+      "notes": "Only Guildford Cathedral is located in England; the compound claim includes this supported part but lacks the other location.",
+      "source_sha256": "2f6f3b2abb0f98a0eca941bbc153b4c0ed1472cae6dfc1728e9b7ebffa5f2de6"
+    },
+    {
+      "id": "dev_5991",
+      "i": 1,
+      "claim": "Jake Rosholt was crowned at the 2006 NCAA Wrestling Championships",
+      "refs": [
+        "1382428:S4"
+      ],
+      "citations": {
+        "1382428:S4": {
+          "title": "Jake Rosholt",
+          "sentence": "In the spring of 2007, Jake began training for MMA competition at the Las Vegas-based Xtreme Couture gym."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "Training and apple crushing do not establish the title or a punch. The apple-crushing demonstration is stated.",
+      "source_sha256": "2a8172bf0c373f85bb386fdc4b2ff83df4ac4296789631e597ecb9b3e4dd2ad4"
+    },
+    {
+      "id": "dev_5991",
+      "i": 2,
+      "claim": "Danny Hodge is known for powerful punches from one hand",
+      "refs": [
+        "13480215:S3"
+      ],
+      "citations": {
+        "13480215:S3": {
+          "title": "Danny Hodge",
+          "sentence": "He is famous for the ability to crush apples with one hand, a feat which he demonstrated live on ESPN during the 2006 NCAA Wrestling Championships."
+        }
+      },
+      "rating": "unsupported",
+      "notes": "Training and apple crushing do not establish the title or a punch. The apple-crushing demonstration is stated.",
+      "source_sha256": "2a8172bf0c373f85bb386fdc4b2ff83df4ac4296789631e597ecb9b3e4dd2ad4"
+    },
+    {
+      "id": "dev_5991",
+      "i": 3,
+      "claim": "Danny Hodge demonstrated crushing apples with one hand on ESPN during the 2006 NCAA Wrestling Championships",
+      "refs": [
+        "13480215:S3"
+      ],
+      "citations": {
+        "13480215:S3": {
+          "title": "Danny Hodge",
+          "sentence": "He is famous for the ability to crush apples with one hand, a feat which he demonstrated live on ESPN during the 2006 NCAA Wrestling Championships."
+        }
+      },
+      "rating": "entailed",
+      "notes": "Training and apple crushing do not establish the title or a punch. The apple-crushing demonstration is stated.",
+      "source_sha256": "2a8172bf0c373f85bb386fdc4b2ff83df4ac4296789631e597ecb9b3e4dd2ad4"
+    }
+  ]
+}
