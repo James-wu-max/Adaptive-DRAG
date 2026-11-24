@@ -1,0 +1,158 @@
+{
+  "run": {
+    "run": "ecad_Original_DRAG_hotpot_dev4_20261124_043827Z",
+    "commit": "cdca57b880da6b6c99d876f2eb9f1ec63d187f34",
+    "variant": "Original_DRAG",
+    "n": 4,
+    "averages": {
+      "em": 0.25,
+      "f1": 0.25,
+      "llm_calls": 16.5,
+      "retriever_calls": 3,
+      "prompt_tokens": 12298.25,
+      "completion_tokens": 1490.5,
+      "total_tokens": 13788.75,
+      "first_title_precision_at_3": 0.25,
+      "first_title_recall_at_3": 0.375,
+      "final_verbatim_support_recall": 0.0,
+      "query_rounds": 2.5,
+      "answer_rounds": 3,
+      "repeated_searches": 0.5,
+      "final_queries": 1,
+      "question_seconds": 91.40992656885646
+    },
+    "p95_question_seconds": 112.51230456726626,
+    "rows": [
+      {
+        "id": "dev_3850",
+        "prediction": "Larry Kramer",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 18,
+        "retriever_calls": 3,
+        "prompt_tokens": 13206,
+        "completion_tokens": 1658,
+        "total_tokens": 14864,
+        "first_title_precision_at_3": 0.0,
+        "first_title_recall_at_3": 0.0,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 3,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 89.92259507114068,
+        "record_sha256": "5592c0f41ee7e21f03a4b25f2981932efa9d6651ddcd892cecd0cc7901775ce7"
+      },
+      {
+        "id": "dev_1488",
+        "prediction": "There is no notable work or appearance by David Bowie in a film called \"The Lodge\"",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 18,
+        "retriever_calls": 4,
+        "prompt_tokens": 12738,
+        "completion_tokens": 1424,
+        "total_tokens": 14162,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 3,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 112.51230456726626,
+        "record_sha256": "b31130e2036c7876fc124779768fc053f34425cf6761c9ebdaf93940f7ac9f72"
+      },
+      {
+        "id": "dev_5965",
+        "prediction": "10 miles",
+        "em": 0.0,
+        "f1": 0.0,
+        "llm_calls": 18,
+        "retriever_calls": 4,
+        "prompt_tokens": 13192,
+        "completion_tokens": 1777,
+        "total_tokens": 14969,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 3,
+        "answer_rounds": 3,
+        "repeated_searches": 2,
+        "final_queries": 1,
+        "question_seconds": 76.67167282709852,
+        "record_sha256": "df705f224cbd315d223e20b120874087c8e3f8a1c54432732eb81c35c2e7ffb8"
+      },
+      {
+        "id": "dev_4737",
+        "prediction": "1974",
+        "em": 1.0,
+        "f1": 1.0,
+        "llm_calls": 12,
+        "retriever_calls": 1,
+        "prompt_tokens": 10057,
+        "completion_tokens": 1103,
+        "total_tokens": 11160,
+        "first_title_precision_at_3": 0.3333333333333333,
+        "first_title_recall_at_3": 0.5,
+        "final_verbatim_support_recall": 0.0,
+        "query_rounds": 1,
+        "answer_rounds": 3,
+        "repeated_searches": 0,
+        "final_queries": 1,
+        "question_seconds": 86.5331338099204,
+        "record_sha256": "a13fdca52ffb700c7de5c6b19213b7561d2bd8ef31eb7b7d0b5c339060e393c1"
+      }
+    ]
+  },
+  "historical_check": {
+    "runs": [
+      "ecad_Original_DRAG_hotpot_dev4_20261124_043827Z",
+      "matched_e2e_all14_100x2_20261017_060706Z"
+    ],
+    "n": 4,
+    "equal_counts": {
+      "same_prediction": 4,
+      "same_scores": 4,
+      "same_queries": 4,
+      "same_final_passages": 4,
+      "same_cost": 1
+    },
+    "pairs": [
+      {
+        "id": "dev_3850",
+        "same_prediction": true,
+        "same_scores": true,
+        "same_queries": true,
+        "same_final_passages": true,
+        "same_cost": false
+      },
+      {
+        "id": "dev_1488",
+        "same_prediction": true,
+        "same_scores": true,
+        "same_queries": true,
+        "same_final_passages": true,
+        "same_cost": false
+      },
+      {
+        "id": "dev_5965",
+        "same_prediction": true,
+        "same_scores": true,
+        "same_queries": true,
+        "same_final_passages": true,
+        "same_cost": true
+      },
+      {
+        "id": "dev_4737",
+        "same_prediction": true,
+        "same_scores": true,
+        "same_queries": true,
+        "same_final_passages": true,
+        "same_cost": false
+      }
+    ]
+  },
+  "scope": "Development smoke only; prior run used multiple workers. Fresh B1 recurrence is evaluated separately.",
+  "excluded_attempt": "ecad_Original_DRAG_hotpot_dev4_20261124_043755Z: base conda interpreter, terminated before inference"
+}
