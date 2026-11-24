@@ -54,5 +54,5 @@ def run(ds,n):
     if not any(r["parsed_response_rounds"] for r in reports["ECAD_B4"]["rows"]):raise RuntimeError("No valid structured debates")
 
 if __name__=="__main__":
-    p=argparse.ArgumentParser();p.add_argument("dataset",choices=["2wiki","NQ"]);p.add_argument("size",type=int,choices=[4,32])
+    p=argparse.ArgumentParser();p.add_argument("dataset",choices=["2wiki","NQ","MuSiQue"]);p.add_argument("size",type=int,choices=[4,32])
     a=p.parse_args();run(a.dataset,a.size)

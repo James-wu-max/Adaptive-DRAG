@@ -33,6 +33,20 @@
       },
       "n": 32,
       "facts": 0
+    },
+    {
+      "dataset": "MuSiQue",
+      "source": "tmp/ecad_datasets/musique_dev.jsonl",
+      "source_sha256": "d1cc08bcc91b060ba67c1e12881789e1315fb9f85d46f03a3413dd5e0f2ed02c",
+      "population": 2417,
+      "frozen_files": {
+        "MuSiQue_dev32.jsonl": "5d791d5af7c80ff5af8e03c76c2fcd489d438514d9bb244622ce5d242f7c5077",
+        "MuSiQue_offline32.jsonl": "677a43446b3b471a24c327fa272b0c7f58caa1c66234fdc162e8587e29512ca7"
+      },
+      "n": 32,
+      "facts": 0,
+      "pinned_release": "https://huggingface.co/datasets/RUC-NLPIR/FlashRAG_datasets/resolve/bcafb8dd07d453be3cbeeeb3f78be1841bddf92c/musique/dev.jsonl",
+      "support_note": "The released split contains hop decompositions, not original supporting sentence text. Report QA and hop strata; do not infer sentence recall."
     }
   ]
 }

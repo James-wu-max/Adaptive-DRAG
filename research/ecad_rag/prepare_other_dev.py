@@ -9,7 +9,9 @@ def file_hash(p):
     return hashlib.sha256(p.read_bytes()).hexdigest()
 
 def prepare(ds, n=32):
-    source=Path("dataset",ds,"dev.jsonl")
+    source=Path("tmp/ecad_datasets/musique_dev.jsonl") if ds=="MuSiQue" else Path("dataset",ds,"dev.jsonl")
+    if ds=="MuSiQue":
+        assert file_hash(source)=="d1cc08bcc91b060ba67c1e12881789e1315fb9f85d46f03a3413dd5e0f2ed02c"
     rows=list(map(json.loads,source.open()))
     ids=[r["id"] for r in rows]
     assert len(ids)==len(set(ids))
@@ -27,7 +29,7 @@ def prepare(ds, n=32):
                 if t not in titles or not 0<=i<len(titles[t]):
                     raise ValueError(f"Invalid annotated sentence for {ds}/{r['id']}")
                 facts.append({"title":t,"sentence_id":i,"text":titles[t][i]})
-        labels.append({"id":r["id"],"facts":facts,"type":m.get("type"),"distinct_support_titles":len({f["title"] for f in facts}) if facts else None})
+        labels.append({"id":r["id"],"facts":facts,"type":(f'hops_{len(m["question_decomposition"])}' if ds=="MuSiQue" else m.get("type")),"distinct_support_titles":len({f["title"] for f in facts}) if facts else None})
     paths=[]
     for name,data in ((f"{ds}_dev{n}.jsonl",samples),(f"{ds}_offline{n}.jsonl",labels)):
         p=BASE/name
@@ -41,6 +43,6 @@ if __name__=="__main__":
     config={"sampling":"Ascending SHA256 of ECAD-dev:2024:{dataset}:{id}, drawn from development; first four for smoke.",
             "methods":["Original_DRAG","ECAD_B2","ECAD_B3","ECAD_B4"],"workers":8,"seed":2024,
             "comparison":"Within-dataset paired greedy inference; logical token and call totals include shared requests. Do not compare batched wall latency with the HotpotQA single-worker runs.",
-            "datasets":[prepare(ds) for ds in ("2wiki","NQ")]}
+            "datasets":[prepare(ds) for ds in ("2wiki","NQ","MuSiQue")]}
     with (BASE/"other_development.json").open("x") as f: json.dump(config,f,indent=2);f.write("\n")
     print([(d["dataset"],d["n"],d["facts"]) for d in config["datasets"]])
