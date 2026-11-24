@@ -93,7 +93,16 @@ def infer(n,out):
     for r in tagged:
         truth=r["condition"] in {"INTER_EVIDENCE_CONTRADICTION","TEMPORAL_CONFLICT"}
         tp+=bool(r["cited_conflict"] and truth);fp+=bool(r["cited_conflict"] and not truth);fn+=bool(not r["cited_conflict"] and truth)
+    sufficiency={}
+    for m in ("Original_DRAG","ECAD_B4"):
+        clean=groups[m,"NONE"];missing=groups[m,"EVIDENCE_INSUFFICIENCY"]
+        tp=sum(r["retrieval_pass"] for r in clean);fp=sum(r["retrieval_pass"] for r in missing)
+        sufficiency[m]={"clean_n":len(clean),"missing_n":len(missing),"clean_pass":tp,"missing_pass":fp,
+                        "clean_pass_rate":tp/len(clean),"false_pass_on_missing":fp/len(missing),
+                        "controlled_accuracy":(tp+len(missing)-fp)/(len(clean)+len(missing)),
+                        "false_discovery_among_clean_or_missing_pass":fp/(tp+fp) if tp+fp else None}
     write_json(out/"results.json",{"run":out.name,"n_cases":n,"condition_metrics":summary,"rows":details,
+        "controlled_sufficiency":sufficiency,
         "controlled_conflict":{"tp":tp,"fp":fp,"fn":fn,"f1":2*tp/(2*tp+fp+fn) if 2*tp+fp+fn else None},
         "scope":"Coverage-screened, naturally returned clean development packets plus controlled perturbations; no retrieval by gold titles. Not natural-distribution QA accuracy. Gate pass on missing/conflict conditions is a stress proxy. Original_DRAG reports its published judge-stop event."})
 
