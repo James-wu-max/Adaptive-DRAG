@@ -4,6 +4,7 @@ import json
 import subprocess
 from pathlib import Path
 from compare_repeats import compare
+from results_table import render
 from score_baseline import audit
 from extraction_audit import diagnose
 from scripts.analyze_relation_validation import paired_test
@@ -24,8 +25,10 @@ def record(name, data):
     with path.open("x") as out:
         json.dump(data, out, ensure_ascii=False, indent=2)
         out.write("\n")
-    subprocess.run(["git","add","--",str(path)], check=True)
-    subprocess.run(["git","commit","--only","-m",f"Record checked ECAD {name} experiment","--",str(path)], check=True)
+    table = HERE/"RESULTS.md"
+    table.write_text(render())
+    subprocess.run(["git","add","--",str(path),str(table)], check=True)
+    subprocess.run(["git","commit","--only","-m",f"Record checked ECAD {name} experiment","--",str(path),str(table)], check=True)
 
 
 def paired(baseline, candidate):
