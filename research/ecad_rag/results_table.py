@@ -1,8 +1,15 @@
 """Render the research branch's audited results. Missing stages stay explicitly pending."""
 import json
 from pathlib import Path
+from decimal import Decimal, ROUND_HALF_UP
 
 HERE=Path(__file__).resolve().parent
+
+def pct(value):
+    return (100*Decimal(str(value))).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+
+def tokens(value):
+    return int(Decimal(str(value)).quantize(Decimal("1"),rounding=ROUND_HALF_UP))
 
 def get(key):
     p=HERE/(key+".json")
@@ -19,7 +26,7 @@ def render():
             if not x:continue
             r=x.get("result") or x["run"];a=r["averages"]
             ref="B4" if arm.startswith("A") else {"B0":"—","B1":"论文基线","B2":"B1","B3":"B2","B4":"B3"}[arm]
-            lines.append(f'| {arm} | {r["n"]} | {100*a["em"]:.2f} | {100*a["f1"]:.2f} | {a["llm_calls"]:.2f} | {a["total_tokens"]:,.0f} | {a["answer_rounds"]:.2f} | {ref} |')
+            lines.append(f'| {arm} | {r["n"]} | {pct(a["em"])} | {pct(a["f1"])} | {a["llm_calls"]:.2f} | {tokens(a["total_tokens"]):,} | {a["answer_rounds"]:.2f} | {ref} |')
     lines+=["","B0、B1 使用同一论文实现。B2–B4 逐项加入选句与缺口、检索证据状态、回答控制器。B4 与回答访问消融使用已核验的检索回放；逻辑 token 含复用请求，回放墙钟不代表独立部署速度。"]
     for ds in ("2wiki","NQ"):
         for n in (4,32):
@@ -27,13 +34,13 @@ def render():
             if not x:continue
             lines+=["",f"## {ds} · {n} 道开发题","","| 方法 | EM | F1 | 调用 | Token |","|---|---:|---:|---:|---:|"]
             for m,r in x["methods"].items():
-                a=r["averages"];lines.append(f'| {m} | {100*a["em"]:.2f} | {100*a["f1"]:.2f} | {a["llm_calls"]:.2f} | {a["total_tokens"]:,.0f} |')
+                a=r["averages"];lines.append(f'| {m} | {pct(a["em"])} | {pct(a["f1"])} | {a["llm_calls"]:.2f} | {tokens(a["total_tokens"]):,} |')
     for n in (7,35):
         x=get(f"stress{n}_result")
         if not x:continue
         lines+=["",f"## 受控压力集 · {n} 个情境","","| 证据条件 | 系统 | EM | F1 | 检索通过率 |","|---|---|---:|---:|---:|"]
         for m,conds in x["condition_metrics"].items():
-            for c,v in conds.items():lines.append(f'| {c} | {m} | {100*v["em"]:.2f} | {100*v["f1"]:.2f} | {100*v["retrieval_pass"]:.2f}% |')
+            for c,v in conds.items():lines.append(f'| {c} | {m} | {pct(v["em"])} | {pct(v["f1"])} | {pct(v["retrieval_pass"])}% |')
     return "\n".join(lines)+"\n"
 
 if __name__=="__main__":
