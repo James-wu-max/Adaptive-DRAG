@@ -1,0 +1,1558 @@
+{
+  "fixed_run": "ecad_A3_hotpot_dev32_20261124_091415Z",
+  "b4_run": "ecad_B4_hotpot_dev32_20261124_082730Z",
+  "split": {
+    "calibration": [
+      "dev_6656",
+      "dev_2535",
+      "dev_5961",
+      "dev_1640",
+      "dev_6214",
+      "dev_7268",
+      "dev_4319",
+      "dev_3850",
+      "dev_2488",
+      "dev_1786",
+      "dev_2705",
+      "dev_3359",
+      "dev_5211",
+      "dev_4455",
+      "dev_6203",
+      "dev_5870"
+    ],
+    "verification": [
+      "dev_1488",
+      "dev_611",
+      "dev_4254",
+      "dev_5927",
+      "dev_5043",
+      "dev_3406",
+      "dev_5767",
+      "dev_2008",
+      "dev_6023",
+      "dev_2901",
+      "dev_5991",
+      "dev_4082",
+      "dev_4737",
+      "dev_4367",
+      "dev_5965",
+      "dev_2172"
+    ]
+  },
+  "metrics": {
+    "calibration": {
+      "fixed1": {
+        "em": 0.25,
+        "f1": 0.39166666666666666,
+        "rounds": 1,
+        "tokens": 9906
+      },
+      "fixed3": {
+        "em": 0.25,
+        "f1": 0.34901960784313724,
+        "rounds": 3,
+        "tokens": 14209.5625
+      },
+      "guarded2": {
+        "em": 0.25,
+        "f1": 0.34901960784313724,
+        "rounds": 2.9375,
+        "tokens": 14078.875
+      },
+      "guarded3": {
+        "em": 0.25,
+        "f1": 0.34901960784313724,
+        "rounds": 3,
+        "tokens": 14209.5625
+      },
+      "supported_only": {
+        "em": 0.25,
+        "f1": 0.34901960784313724,
+        "rounds": 3,
+        "tokens": 14209.5625
+      }
+    },
+    "verification": {
+      "fixed1": {
+        "em": 0.3125,
+        "f1": 0.3756868131868132,
+        "rounds": 1,
+        "tokens": 10327
+      },
+      "fixed3": {
+        "em": 0.1875,
+        "f1": 0.2732562576312576,
+        "rounds": 3,
+        "tokens": 14528.6875
+      },
+      "guarded2": {
+        "em": 0.1875,
+        "f1": 0.2732562576312576,
+        "rounds": 2.9375,
+        "tokens": 14407.625
+      },
+      "guarded3": {
+        "em": 0.1875,
+        "f1": 0.2732562576312576,
+        "rounds": 3,
+        "tokens": 14528.6875
+      },
+      "supported_only": {
+        "em": 0.1875,
+        "f1": 0.2732562576312576,
+        "rounds": 3,
+        "tokens": 14528.6875
+      }
+    }
+  },
+  "selected_on_calibration": "guarded2",
+  "selected_verification": {
+    "em": 0.1875,
+    "f1": 0.2732562576312576,
+    "rounds": 2.9375,
+    "tokens": 14407.625
+  },
+  "rows": [
+    {
+      "id": "dev_6656",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "The lyrics to the 2016/2017 Australian production of 'Singin' in the Rain' were written by Betty Comden and Adolph Green",
+      "tokens": 7359,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_6656",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "The lyrics to the 2016/2017 Australian production of 'Singin' in the Rain' are not specified in the provided evidence",
+      "tokens": 12987,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_6656",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "The lyrics to the 2016/2017 Australian production of 'Singin' in the Rain' are not specified in the provided evidence",
+      "tokens": 12987,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_6656",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "The lyrics to the 2016/2017 Australian production of 'Singin' in the Rain' are not specified in the provided evidence",
+      "tokens": 12987,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_6656",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "The lyrics to the 2016/2017 Australian production of 'Singin' in the Rain' are not specified in the provided evidence",
+      "tokens": 12987,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_2535",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "Max Martin and Shellback",
+      "tokens": 6703,
+      "em": 0.0,
+      "f1": 0.4
+    },
+    {
+      "id": "dev_2535",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Max Martin and Shellback",
+      "tokens": 10448,
+      "em": 0.0,
+      "f1": 0.4
+    },
+    {
+      "id": "dev_2535",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Max Martin and Shellback",
+      "tokens": 10448,
+      "em": 0.0,
+      "f1": 0.4
+    },
+    {
+      "id": "dev_2535",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Max Martin and Shellback",
+      "tokens": 10448,
+      "em": 0.0,
+      "f1": 0.4
+    },
+    {
+      "id": "dev_2535",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Max Martin and Shellback",
+      "tokens": 10448,
+      "em": 0.0,
+      "f1": 0.4
+    },
+    {
+      "id": "dev_5961",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "Northwestern State University",
+      "tokens": 9673,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5961",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Northwestern State University in Natchitoches, Louisiana",
+      "tokens": 13668,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5961",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Northwestern State University in Natchitoches, Louisiana",
+      "tokens": 13668,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5961",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Northwestern State University in Natchitoches, Louisiana",
+      "tokens": 13668,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5961",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Northwestern State University in Natchitoches, Louisiana",
+      "tokens": 13668,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_1640",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "Yes",
+      "tokens": 9802,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_1640",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Yes",
+      "tokens": 14718,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_1640",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Yes",
+      "tokens": 14718,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_1640",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Yes",
+      "tokens": 14718,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_1640",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Yes",
+      "tokens": 14718,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_6214",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "Nasim Pedrad",
+      "tokens": 11053,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_6214",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Nasim Pedrad",
+      "tokens": 15283,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_6214",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Nasim Pedrad",
+      "tokens": 15283,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_6214",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Nasim Pedrad",
+      "tokens": 15283,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_6214",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Nasim Pedrad",
+      "tokens": 15283,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_7268",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "The Burial",
+      "tokens": 14213,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_7268",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "The Burial",
+      "tokens": 18533,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_7268",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "The Burial",
+      "tokens": 18533,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_7268",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "The Burial",
+      "tokens": 18533,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_7268",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "The Burial",
+      "tokens": 18533,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_4319",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "Lucretius",
+      "tokens": 13885,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_4319",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Lucretius",
+      "tokens": 18779,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_4319",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Lucretius",
+      "tokens": 18779,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_4319",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Lucretius",
+      "tokens": 18779,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_4319",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Lucretius",
+      "tokens": 18779,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_3850",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "Marty Krofft",
+      "tokens": 10873,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_3850",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Dennis Cooper",
+      "tokens": 14460,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_3850",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Dennis Cooper",
+      "tokens": 14460,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_3850",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Dennis Cooper",
+      "tokens": 14460,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_3850",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Dennis Cooper",
+      "tokens": 14460,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_2488",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "George Albert Smith",
+      "tokens": 10551,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_2488",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "George Albert Smith",
+      "tokens": 14470,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_2488",
+      "policy": "guarded2",
+      "rounds": 2,
+      "prediction": "George Albert Smith",
+      "tokens": 12379,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_2488",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "George Albert Smith",
+      "tokens": 14470,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_2488",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "George Albert Smith",
+      "tokens": 14470,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_1786",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "Bangkok",
+      "tokens": 8476,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_1786",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Bangkok",
+      "tokens": 12416,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_1786",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Bangkok",
+      "tokens": 12416,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_1786",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Bangkok",
+      "tokens": 12416,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_1786",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Bangkok",
+      "tokens": 12416,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_2705",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "2010",
+      "tokens": 9492,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_2705",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Elle Royal's video \"What Can I Say\" went viral after she was featured as “Female Artist of the Week” by a video blog founded in 2010",
+      "tokens": 14593,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_2705",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Elle Royal's video \"What Can I Say\" went viral after she was featured as “Female Artist of the Week” by a video blog founded in 2010",
+      "tokens": 14593,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_2705",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Elle Royal's video \"What Can I Say\" went viral after she was featured as “Female Artist of the Week” by a video blog founded in 2010",
+      "tokens": 14593,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_2705",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Elle Royal's video \"What Can I Say\" went viral after she was featured as “Female Artist of the Week” by a video blog founded in 2010",
+      "tokens": 14593,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_3359",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "No",
+      "tokens": 9710,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_3359",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "No",
+      "tokens": 13636,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_3359",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "No",
+      "tokens": 13636,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_3359",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "No",
+      "tokens": 13636,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_3359",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "No",
+      "tokens": 13636,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_5211",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "Marcel Duchamp",
+      "tokens": 11902,
+      "em": 0.0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "id": "dev_5211",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Marcel Duchamp",
+      "tokens": 15358,
+      "em": 0.0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "id": "dev_5211",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Marcel Duchamp",
+      "tokens": 15358,
+      "em": 0.0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "id": "dev_5211",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Marcel Duchamp",
+      "tokens": 15358,
+      "em": 0.0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "id": "dev_5211",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Marcel Duchamp",
+      "tokens": 15358,
+      "em": 0.0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "id": "dev_4455",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "The population of Rockingham County is not known, but it is not 12,472",
+      "tokens": 11054,
+      "em": 0.0,
+      "f1": 0.13333333333333333
+    },
+    {
+      "id": "dev_4455",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "The county is Rockingham County, but the population of Rockingham County is not found in the evidence",
+      "tokens": 14952,
+      "em": 0.0,
+      "f1": 0.11764705882352941
+    },
+    {
+      "id": "dev_4455",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "The county is Rockingham County, but the population of Rockingham County is not found in the evidence",
+      "tokens": 14952,
+      "em": 0.0,
+      "f1": 0.11764705882352941
+    },
+    {
+      "id": "dev_4455",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "The county is Rockingham County, but the population of Rockingham County is not found in the evidence",
+      "tokens": 14952,
+      "em": 0.0,
+      "f1": 0.11764705882352941
+    },
+    {
+      "id": "dev_4455",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "The county is Rockingham County, but the population of Rockingham County is not found in the evidence",
+      "tokens": 14952,
+      "em": 0.0,
+      "f1": 0.11764705882352941
+    },
+    {
+      "id": "dev_6203",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "over 10 million",
+      "tokens": 8563,
+      "em": 0.0,
+      "f1": 0.4
+    },
+    {
+      "id": "dev_6203",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "over 10 million",
+      "tokens": 12906,
+      "em": 0.0,
+      "f1": 0.4
+    },
+    {
+      "id": "dev_6203",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "over 10 million",
+      "tokens": 12906,
+      "em": 0.0,
+      "f1": 0.4
+    },
+    {
+      "id": "dev_6203",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "over 10 million",
+      "tokens": 12906,
+      "em": 0.0,
+      "f1": 0.4
+    },
+    {
+      "id": "dev_6203",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "over 10 million",
+      "tokens": 12906,
+      "em": 0.0,
+      "f1": 0.4
+    },
+    {
+      "id": "dev_5870",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "The Dalmatian parliamentary election, 1861 was held in the Kingdom of Dalmatia",
+      "tokens": 5187,
+      "em": 0.0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "id": "dev_5870",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Croatia-Slavonia",
+      "tokens": 10146,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5870",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Croatia-Slavonia",
+      "tokens": 10146,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5870",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Croatia-Slavonia",
+      "tokens": 10146,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5870",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Croatia-Slavonia",
+      "tokens": 10146,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_1488",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "David Bowie released the album Lodger and appeared in the 2019 film The Lodge",
+      "tokens": 5488,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_1488",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "David Bowie appeared in the 2019 film The Lodge",
+      "tokens": 10107,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_1488",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "David Bowie appeared in the 2019 film The Lodge",
+      "tokens": 10107,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_1488",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "David Bowie appeared in the 2019 film The Lodge",
+      "tokens": 10107,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_1488",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "David Bowie appeared in the 2019 film The Lodge",
+      "tokens": 10107,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_611",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "Yes",
+      "tokens": 7995,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_611",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Yes",
+      "tokens": 11596,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_611",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Yes",
+      "tokens": 11596,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_611",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Yes",
+      "tokens": 11596,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_611",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Yes",
+      "tokens": 11596,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_4254",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "Hungarian Rhapsody No",
+      "tokens": 7643,
+      "em": 0.0,
+      "f1": 0.8571428571428571
+    },
+    {
+      "id": "dev_4254",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Hungarian Rhapsody No",
+      "tokens": 11813,
+      "em": 0.0,
+      "f1": 0.8571428571428571
+    },
+    {
+      "id": "dev_4254",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Hungarian Rhapsody No",
+      "tokens": 11813,
+      "em": 0.0,
+      "f1": 0.8571428571428571
+    },
+    {
+      "id": "dev_4254",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Hungarian Rhapsody No",
+      "tokens": 11813,
+      "em": 0.0,
+      "f1": 0.8571428571428571
+    },
+    {
+      "id": "dev_4254",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Hungarian Rhapsody No",
+      "tokens": 11813,
+      "em": 0.0,
+      "f1": 0.8571428571428571
+    },
+    {
+      "id": "dev_5927",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "The writer for the music of The Road to Hong Kong has won no Academy Awards",
+      "tokens": 15200,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5927",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "The writer for the music of The Road to Hong Kong has won no Academy Awards",
+      "tokens": 20106,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5927",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "The writer for the music of The Road to Hong Kong has won no Academy Awards",
+      "tokens": 20106,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5927",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "The writer for the music of The Road to Hong Kong has won no Academy Awards",
+      "tokens": 20106,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5927",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "The writer for the music of The Road to Hong Kong has won no Academy Awards",
+      "tokens": 20106,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5043",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "Lauren Lane",
+      "tokens": 11656,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5043",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Lauren Lane played alongside the actor who portrayed Punk #1 in \"Interface\" on \"The Nanny\"",
+      "tokens": 16102,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5043",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Lauren Lane played alongside the actor who portrayed Punk #1 in \"Interface\" on \"The Nanny\"",
+      "tokens": 16102,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5043",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Lauren Lane played alongside the actor who portrayed Punk #1 in \"Interface\" on \"The Nanny\"",
+      "tokens": 16102,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5043",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Lauren Lane played alongside the actor who portrayed Punk #1 in \"Interface\" on \"The Nanny\"",
+      "tokens": 16102,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_3406",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "Joachim Trier",
+      "tokens": 9275,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_3406",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Joachim Trier",
+      "tokens": 13900,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_3406",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Joachim Trier",
+      "tokens": 13900,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_3406",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Joachim Trier",
+      "tokens": 13900,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_3406",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Joachim Trier",
+      "tokens": 13900,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5767",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "1,289,500",
+      "tokens": 6232,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_5767",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "The Hong Kong Museum of Coastal Defence is located on Hong Kong Island, which has a population of 1,289,500",
+      "tokens": 9756,
+      "em": 0.0,
+      "f1": 0.1111111111111111
+    },
+    {
+      "id": "dev_5767",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "The Hong Kong Museum of Coastal Defence is located on Hong Kong Island, which has a population of 1,289,500",
+      "tokens": 9756,
+      "em": 0.0,
+      "f1": 0.1111111111111111
+    },
+    {
+      "id": "dev_5767",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "The Hong Kong Museum of Coastal Defence is located on Hong Kong Island, which has a population of 1,289,500",
+      "tokens": 9756,
+      "em": 0.0,
+      "f1": 0.1111111111111111
+    },
+    {
+      "id": "dev_5767",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "The Hong Kong Museum of Coastal Defence is located on Hong Kong Island, which has a population of 1,289,500",
+      "tokens": 9756,
+      "em": 0.0,
+      "f1": 0.1111111111111111
+    },
+    {
+      "id": "dev_2008",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "bestselling author",
+      "tokens": 9615,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_2008",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "bestselling author",
+      "tokens": 13528,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_2008",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "bestselling author",
+      "tokens": 13528,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_2008",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "bestselling author",
+      "tokens": 13528,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_2008",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "bestselling author",
+      "tokens": 13528,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_6023",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "Square Enix",
+      "tokens": 11207,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_6023",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Square Enix is based in Shinjuku, Tokyo",
+      "tokens": 14908,
+      "em": 0.0,
+      "f1": 0.25
+    },
+    {
+      "id": "dev_6023",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Square Enix is based in Shinjuku, Tokyo",
+      "tokens": 14908,
+      "em": 0.0,
+      "f1": 0.25
+    },
+    {
+      "id": "dev_6023",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Square Enix is based in Shinjuku, Tokyo",
+      "tokens": 14908,
+      "em": 0.0,
+      "f1": 0.25
+    },
+    {
+      "id": "dev_6023",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Square Enix is based in Shinjuku, Tokyo",
+      "tokens": 14908,
+      "em": 0.0,
+      "f1": 0.25
+    },
+    {
+      "id": "dev_2901",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "The Saimaa Gesture",
+      "tokens": 13150,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_2901",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Eclipse of Reason",
+      "tokens": 17655,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_2901",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Eclipse of Reason",
+      "tokens": 17655,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_2901",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Eclipse of Reason",
+      "tokens": 17655,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_2901",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Eclipse of Reason",
+      "tokens": 17655,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5991",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "Jake Rosholt and Danny Hodge",
+      "tokens": 12089,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5991",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Jake Rosholt and Danny Hodge",
+      "tokens": 16792,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5991",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Jake Rosholt and Danny Hodge",
+      "tokens": 16792,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5991",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Jake Rosholt and Danny Hodge",
+      "tokens": 16792,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5991",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Jake Rosholt and Danny Hodge",
+      "tokens": 16792,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_4082",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "Eric Liddell",
+      "tokens": 8171,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_4082",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Eric Liddell",
+      "tokens": 12049,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_4082",
+      "policy": "guarded2",
+      "rounds": 2,
+      "prediction": "Eric Liddell",
+      "tokens": 10112,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_4082",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Eric Liddell",
+      "tokens": 12049,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_4082",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Eric Liddell",
+      "tokens": 12049,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_4737",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "Galina Vishnevskaya left Russia in 1974 with her cellist husband and daughter",
+      "tokens": 13440,
+      "em": 0.0,
+      "f1": 0.15384615384615385
+    },
+    {
+      "id": "dev_4737",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Galina Vishnevskaya left Russia in 1974 with her cellist husband and daughter",
+      "tokens": 18090,
+      "em": 0.0,
+      "f1": 0.15384615384615385
+    },
+    {
+      "id": "dev_4737",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Galina Vishnevskaya left Russia in 1974 with her cellist husband and daughter",
+      "tokens": 18090,
+      "em": 0.0,
+      "f1": 0.15384615384615385
+    },
+    {
+      "id": "dev_4737",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Galina Vishnevskaya left Russia in 1974 with her cellist husband and daughter",
+      "tokens": 18090,
+      "em": 0.0,
+      "f1": 0.15384615384615385
+    },
+    {
+      "id": "dev_4737",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Galina Vishnevskaya left Russia in 1974 with her cellist husband and daughter",
+      "tokens": 18090,
+      "em": 0.0,
+      "f1": 0.15384615384615385
+    },
+    {
+      "id": "dev_4367",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "Viacom International Media Networks",
+      "tokens": 10368,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_4367",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Viacom International Media Networks",
+      "tokens": 14148,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_4367",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Viacom International Media Networks",
+      "tokens": 14148,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_4367",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Viacom International Media Networks",
+      "tokens": 14148,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_4367",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Viacom International Media Networks",
+      "tokens": 14148,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5965",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "approximately 30 miles",
+      "tokens": 13469,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5965",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "approximately 30 miles",
+      "tokens": 17728,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5965",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "approximately 30 miles",
+      "tokens": 17728,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5965",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "approximately 30 miles",
+      "tokens": 17728,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_5965",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "approximately 30 miles",
+      "tokens": 17728,
+      "em": 0.0,
+      "f1": 0.0
+    },
+    {
+      "id": "dev_2172",
+      "policy": "fixed1",
+      "rounds": 1,
+      "prediction": "Genesee River",
+      "tokens": 10234,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_2172",
+      "policy": "fixed3",
+      "rounds": 3,
+      "prediction": "Genesee River",
+      "tokens": 14181,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_2172",
+      "policy": "guarded2",
+      "rounds": 3,
+      "prediction": "Genesee River",
+      "tokens": 14181,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_2172",
+      "policy": "guarded3",
+      "rounds": 3,
+      "prediction": "Genesee River",
+      "tokens": 14181,
+      "em": 1.0,
+      "f1": 1.0
+    },
+    {
+      "id": "dev_2172",
+      "policy": "supported_only",
+      "rounds": 3,
+      "prediction": "Genesee River",
+      "tokens": 14181,
+      "em": 1.0,
+      "f1": 1.0
+    }
+  ],
+  "scope": "Exploratory development replay. All 32 fixed3 and guarded2 predictions and token totals must reproduce their saved arms exactly. The 16 verification rows are from the same development cohort and are not an independent benchmark. No policy change to B4 or test-set tuning."
+}
