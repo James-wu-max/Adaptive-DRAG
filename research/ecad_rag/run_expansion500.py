@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import io
+from importlib.metadata import version
 import json
 import os
 from pathlib import Path
@@ -63,6 +64,20 @@ def load_protocol(ds):
     assert file_hash(q)==d["sample_sha256"] and file_hash(labels)==d["offline_sha256"]
     return protocol,list(map(json.loads,q.open())),labels
 
+def check_assets():
+    import faiss
+    baseline=json.loads((HERE/"baseline.json").read_text())
+    manifest=Path("research/20261030/relation_validation/assets_sha256.json")
+    assert file_hash(manifest)==baseline["source_sha256"][str(manifest)]
+    for name,info in json.loads(manifest.read_text())["files"].items():
+        if "/.cache/" in name:continue
+        st=Path(name).stat()
+        if (st.st_size,st.st_mtime_ns)!=(info["bytes"],info["mtime_ns"]):raise ValueError("Asset changed: "+name)
+    for name,expected in baseline["packages"].items():
+        actual=faiss.__version__ if name=="faiss" else version(name)
+        if actual!=expected:raise ValueError(f"Package changed: {name} {actual} != {expected}")
+
+
 def block(ds,number,arms,resume_cache=None):
     check_branch()
     protocol,all_rows,labels=load_protocol(ds)
@@ -78,6 +93,7 @@ def block(ds,number,arms,resume_cache=None):
     else:
         dev=get(ds+"_comparison32")
         if not dev or dev["n"]!=32 or not all(METHODS[a] in dev["methods"] for a in arms):raise ValueError("Missing 32-pair gate")
+    check_assets()
     checkout=snapshot(protocol["inference_revision"])
     sample=all_rows[(number-1)*100:number*100];assert len(sample)==100
     work=ROOT/"tmp"/"ecad500_samples";work.mkdir(exist_ok=True)
@@ -97,7 +113,11 @@ def block(ds,number,arms,resume_cache=None):
     folder=Path(json.loads(receipt.strip().splitlines()[-1])["run_dir"]);questions={r["id"]:r["question"] for r in sample}
     methods={a:audit(folder,labels,METHODS[a],ds,questions) for a in arms}
     for rep in methods.values():assert list(questions)==[r["id"] for r in rep["rows"]] and rep["n"]==100
-    record(key,{"dataset":ds,"block":number,"n":100,"run":folder.name,"inference_revision":protocol["inference_revision"],
+    contract=json.loads((folder/"comparison_contract.json").read_text())
+    runtime={k:v for k,v in contract["runtime"].items() if k!="samples"}
+    controls={"runtime":runtime,"sources":contract["source_sha256"],"workers":protocol["workers"],"threads":contract["execution_environment"]}
+    controls_hash=hashlib.sha256(json.dumps(controls,sort_keys=True).encode()).hexdigest()
+    record(key,{"common_runtime_sha256":controls_hash,"dataset":ds,"block":number,"n":100,"run":folder.name,"inference_revision":protocol["inference_revision"],
                 "methods":methods,"paired_to_B1":comparisons(ds,{a:r["rows"] for a,r in methods.items()}),
                 "scope":"One predetermined 100-question block from the 500 study. Logical tokens include shared requests."})
 
@@ -105,6 +125,7 @@ def pool(ds):
     check_branch();protocol,samples,labels=load_protocol(ds)
     batches=[get(f"{ds}_500_block{i:02d}") for i in range(1,6)]
     if any(b is None for b in batches):raise ValueError("All five committed blocks are required")
+    assert len({b["common_runtime_sha256"] for b in batches})==1
     arms=batches[0]["methods"].keys()
     assert all(b["methods"].keys()==arms and b["inference_revision"]==protocol["inference_revision"] for b in batches)
     rows={m:[r for b in batches for r in b["methods"][m]["rows"]] for m in arms}
