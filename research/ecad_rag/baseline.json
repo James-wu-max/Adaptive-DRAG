@@ -1,0 +1,52 @@
+{
+  "base_commit": "3548d03f337d5617a48eb33d9a748485a39f8f71",
+  "official_drag_commit": "c035ee1b7e6bc9fa67d5a104df1c2175a8300666",
+  "B0": "Original_DRAG",
+  "B0_equivalence_audit": "research/20261016/matched_e2e/ORIGINAL_SOURCE_AUDIT.json",
+  "official_method_AST_equal": {
+    "3548d03f337d5617a48eb33d9a748485a39f8f71": {
+      "_query_stage_system_message": true,
+      "_query_stage_moderator_message": true,
+      "maintain_query_pool": false
+    },
+    "494b9ba92ed2b0357fa0c9d04dc1d7f44658cc0e": {
+      "_query_stage_system_message": true,
+      "_query_stage_moderator_message": true,
+      "maintain_query_pool": false
+    }
+  },
+  "B1": "unresolved: current baseline uses official retrieval prompts and a different parser",
+  "model": "models/Llama-3.1-8B-Instruct",
+  "encoder": "models/e5-base-v2",
+  "index": "wiki_corpus/e5_flat_inner.index",
+  "corpus": "wiki_corpus/wiki18_100w.jsonl",
+  "top_k": 3,
+  "reranker": null,
+  "max_query_rounds": 3,
+  "response_rounds": 3,
+  "seed": 2024,
+  "temperature": 0,
+  "top_p": 1,
+  "max_input_tokens": 4096,
+  "max_output_tokens": 256,
+  "source_sha256": {
+    "research/20261016/matched_e2e/original_drag.py": "7cb46d008bd440f858c09df9e5fa7cc33817960dc47552295e2aa885f5ef74be",
+    "scripts/run_matched_end_to_end.py": "ed393e77b948b212e33a01845aa82ac73a740353d2f5caa0e231e692781ace02",
+    "scripts/matched_e2e_runtime.py": "44cd407361bfded668a56bf25dfa5fa184476f848fd3cdeee6e21ce7d6fabfb8",
+    "scripts/run_cached_response_ablation.py": "e20a5452c3ba9e12c0b7fb99a71afe723acced6ac90ec8eb4ef497ee6c97e88b",
+    "research/20261030/relation_validation/assets_sha256.json": "ad835a0f68df05f59eb547d19f101d41ae935f805a9bc45faded6c7beb6f70ad",
+    "dataset/HotpotQA/dev.jsonl": "434ec155867019396312f3d466ce3406c71fe8a2917f49f63bb646ec5ad2ff52",
+    "research/ecad_rag/hotpot_dev32.jsonl": "367187addc79da813983b6a7cc6f713176cbab4e3f0a8ff9e45ddd8e8c5f84bb"
+  },
+  "packages": {
+    "torch": "2.5.1+cu121",
+    "vllm": "0.6.6.post1",
+    "transformers": "4.57.6",
+    "flashrag-dev": "0.1.4.dev20250111",
+    "sentence-transformers": "3.3.1",
+    "faiss": "1.8.0"
+  },
+  "pilot": "first 4 of 32 frozen HotpotQA development IDs; repeat in a separate fresh run",
+  "dev_comparison": "32 archived development IDs in original order; historical overlap, no held-out claim",
+  "inference_input": "question only; retrieved Wiki18 passages; answers used only by scorer, supporting facts only used offline"
+}
