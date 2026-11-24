@@ -4,12 +4,12 @@ import json
 import os
 import subprocess
 import sys
-from collections import defaultdict
 from pathlib import Path
 
 from finish_stage2 import HERE, audit, check_branch, paired, paired_test, record
 from prepare_other_dev import file_hash
 from select500 import gate
+from run_expansion500 import stratify
 
 def run(ds,n):
     key=f"{ds}_comparison{n}"
@@ -45,12 +45,8 @@ def run(ds,n):
             c["bootstrap_95"]=paired_test(scored(a["rows"]),scored(b["rows"]),seed=2024)["ci95_unadjusted_stratified_bootstrap"]
         comparisons[now]=c
     metadata={r["id"]:r for r in map(json.loads,labels.open())}
-    strata=defaultdict(list)
-    for r in reports["ECAD_B4"]["rows"]:
-        l=metadata[r["id"]];strata[l["type"] or "unlabelled"].append(r)
     record(key,{"run":folder.name,"dataset":ds,"n":n,"methods":reports,"paired":comparisons,
-           "B4_difficulty":{k:{"n":len(v),"em":sum(r["em"] for r in v)/len(v),"f1":sum(r["f1"] for r in v)/len(v),
-                               "answer_rounds":sum(r["answer_rounds"] for r in v)/len(v)} for k,v in strata.items()},
+           "strata":stratify({m:r["rows"] for m,r in reports.items()},labels),
            "support_annotations_available":any(r["facts"] for r in metadata.values())})
     if n==4 and not any(r["parsed_response_rounds"] for r in reports["ECAD_B4"]["rows"]):raise RuntimeError("No valid structured debates in the four-question preflight")
     if n==32:gate(ds)

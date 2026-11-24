@@ -57,7 +57,7 @@ def stratify(groups, labels):
             for row in rows:
                 lab=meta[row["id"]]
                 value=lab.get("type") if category=="question_type" else (
-                    len({f["title"] for f in lab["facts"]}) if lab.get("annotation_status")=="available" else None)
+                    len({f["title"] for f in lab["facts"]}) if lab.get("annotation_status","available" if lab.get("facts") else None)=="available" else None)
                 if value is not None:
                     by.setdefault(str(value),{}).setdefault(arm,[]).append(row)
         if by:
