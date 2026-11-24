@@ -1,5 +1,7 @@
 """Run an audited 100-question block or pool five blocks of the same frozen 500-question study."""
 import argparse
+from collections import Counter
+import math
 import hashlib
 import io
 from importlib.metadata import version
@@ -45,8 +47,16 @@ def snapshot(rev):
 def summary(rows):
     keys={k for row in rows for k,v in row.items() if isinstance(v,(int,float))}
     values={k:[row[k] for row in rows if isinstance(row.get(k),(int,float))] for k in sorted(keys)}
-    return {"n":len(rows),"averages":{k:statistics.mean(v) for k,v in values.items()},
-            "metric_n":{k:len(v) for k,v in values.items()}}
+    out={"n":len(rows),"averages":{k:statistics.mean(v) for k,v in values.items()},
+         "metric_n":{k:len(v) for k,v in values.items()},
+         "totals":{k:sum(values[k]) for k in ("llm_calls","retriever_calls","prompt_tokens","completion_tokens","total_tokens") if k in values}}
+    if "question_seconds" in values:
+        durations=sorted(values["question_seconds"])
+        out["p95_question_seconds"]=durations[math.ceil(.95*len(durations))-1]
+    for field in ("stop_reason","response_reason"):
+        counts=Counter(row[field] for row in rows if field in row)
+        if counts:out[field+"_counts"]=dict(counts)
+    return out
 
 def stratify(groups, labels):
     meta={r["id"]:r for r in map(json.loads,labels.open())}
