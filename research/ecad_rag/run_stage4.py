@@ -5,6 +5,7 @@ import subprocess
 from collections import Counter
 from pathlib import Path
 from finish_stage2 import HERE, LABELS, audit, check_branch, paired, paired_test, record
+from model.response_control import parse_json_object
 
 def load(name):
     return json.loads((HERE/f"{name}.json").read_text())["result"]
@@ -25,13 +26,20 @@ def run(stage, size, seed_report, baseline_report):
     same_retrieval = stage in {"B4","A3","A4","A5"}
     if stage=="A2":
         counts=Counter()
+        refpath=Path("experiments")/baseline["run"]/"records"/baseline["variant"]
         for row in result["rows"]:
-            path=folder/"records/ECAD_A2"/("HotpotQA_"+row["id"]+".json")
-            trace=json.loads(path.read_text())["output"]["ECAD_Ledger_Rounds"]
-            for t in trace:
-                counts["rounds"]+=1
-                counts["unknown_operation"]+=t["error"]=="unknown_operation"
-                counts["actual_changes"]+=t["before"]!=t["after"]
+            name="HotpotQA_"+row["id"]+".json"
+            for label,path in (("candidate",folder/"records/ECAD_A2"/name),("B4",refpath/name)):
+                trace=json.loads(path.read_text())["output"]["ECAD_Ledger_Rounds"]
+                for t in trace:
+                    counts[label+"_rounds"]+=1
+                    action=parse_json_object(t["challenger"]);op=action.get("op")
+                    syntax=(op=="KEEP" or (op in ("ADD","REWRITE","DELETE") and isinstance(action.get("why"),str)
+                            and (op not in ("ADD","REWRITE") or isinstance(action.get("query"),str))
+                            and (op not in ("REWRITE","DELETE") or isinstance(action.get("old"),str))))
+                    counts[label+"_parseable_proposals"]+=int(syntax)
+                    counts[label+"_unknown_operation"]+=t["error"]=="unknown_operation"
+                    counts[label+"_actual_changes"]+=t["before"]!=t["after"]
         result["proposal_format_audit"]=dict(counts)
     for r in result["rows"] if same_retrieval else []:
         name="HotpotQA_"+r["id"]+".json"
@@ -56,6 +64,8 @@ def run(stage, size, seed_report, baseline_report):
             "retrieval_verified_against":b3["run"] if same_retrieval else None,"seed_run":seed.parent.name,
             "scope":"Development data; links to a supported ledger claim are a citation proxy. Seeded wall latency excludes reused work."}
     record(key,{"result":result,"paired":comparison,"response":detail})
+    if stage=="A2" and not result["proposal_format_audit"].get("candidate_parseable_proposals"):
+        raise RuntimeError("No parseable challenger proposal in A2; inspect "+key)
     if not detail["judges_with_answer_and_claims"] or not any(r["parsed_response_rounds"] for r in rows):
         raise RuntimeError("Check response formatting before scaling "+key)
     return key
