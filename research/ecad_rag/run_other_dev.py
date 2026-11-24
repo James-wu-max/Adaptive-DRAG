@@ -9,6 +9,7 @@ from pathlib import Path
 
 from finish_stage2 import HERE, audit, check_branch, paired, paired_test, record
 from prepare_other_dev import file_hash
+from select500 import gate
 
 def run(ds,n):
     key=f"{ds}_comparison{n}"
@@ -52,6 +53,7 @@ def run(ds,n):
                                "answer_rounds":sum(r["answer_rounds"] for r in v)/len(v)} for k,v in strata.items()},
            "support_annotations_available":any(r["facts"] for r in metadata.values())})
     if not any(r["parsed_response_rounds"] for r in reports["ECAD_B4"]["rows"]):raise RuntimeError("No valid structured debates")
+    if n==32:gate(ds)
 
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("dataset",choices=["2wiki","NQ","MuSiQue"]);p.add_argument("size",type=int,choices=[4,32])

@@ -66,6 +66,10 @@ def load_protocol(ds):
 def block(ds,number,arms,resume_cache=None):
     check_branch()
     protocol,all_rows,labels=load_protocol(ds)
+    selected=get(ds+"_gate500")
+    if selected is None:raise ValueError("A committed 32-question performance selection is required")
+    if arms is None:arms=selected["selected"]
+    if list(arms)!=selected["selected"]:raise ValueError("Requested arms differ from the scored performance gate")
     if "B1" not in arms or len(set(arms))!=len(arms):raise ValueError("Unique arms including the paper reference B1 are required")
     key=f"{ds}_500_block{number:02d}"
     if get(key):raise FileExistsError(key)
@@ -115,6 +119,6 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("dataset",choices=["HotpotQA","2wiki","NQ","MuSiQue"])
     parser.add_argument("step",choices=["1","2","3","4","5","pool"])
-    parser.add_argument("--arms",nargs="+",choices=list(METHODS),default=list(METHODS))
+    parser.add_argument("--arms",nargs="+",choices=list(METHODS),default=None)
     parser.add_argument("--resume-cache",type=Path)
     a=parser.parse_args();pool(a.dataset) if a.step=="pool" else block(a.dataset,int(a.step),a.arms,a.resume_cache)
