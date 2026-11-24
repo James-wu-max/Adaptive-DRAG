@@ -65,27 +65,29 @@ def score_extraction(record, facts, first_hits, cache):
             "selected_unique_sentences": sum(s is not None for _,s in selected),
             "selected_unique_documents": len({doc for doc, _ in selected}),
             "selector_fallbacks": sum(v["parse_fallback"] for k,v in output.items() if k.startswith("Gap_Selector_Turn")),
-            "response_context_support_recall": evidence_metrics(facts, first_hits, context)["final_verbatim_support_recall"],
+            "response_context_support_recall": evidence_metrics(facts, first_hits, context)["final_verbatim_support_recall"] if facts else None,
             "evidence_processing_tokens": sum(e["total_tokens"] for e in record["generation_events"]
                                               if e["phase"] in {"gap_evidence_extractor","evidence_sufficiency"})}
 
 
-def audit(run, dataset):
+def audit(run, dataset, variant=None, dataset_name="HotpotQA", questions=None):
     manifest = read(run / "manifest.json")
     if manifest["status"] != "completed":
         raise ValueError(f"Incomplete run: {run}")
     contract = read(run / "comparison_contract.json")
-    variant, = contract["variants"]
-    ids = contract["ordered_ids"]["HotpotQA"]
+    if variant is None:
+        variant, = contract["variants"]
+    assert variant in contract["variants"]
+    ids = contract["ordered_ids"][dataset_name]
     wanted = set(ids)
     labels = {r["id"]: r for r in map(json.loads, dataset.open()) if r["id"] in wanted}
     rows = []
     with sqlite3.connect((run / "requests.sqlite").resolve().as_uri() + "?mode=ro", uri=True) as cache:
         for sample_id in ids:
-            path = run / "records" / variant / f"HotpotQA_{sample_id}.json"
+            path = run / "records" / variant / f"{dataset_name}_{sample_id}.json"
             r = read(path)
             label = labels[sample_id]
-            if r["status"] != "completed" or r["id"] != sample_id or r["question"] != label["question"]:
+            if r["status"] != "completed" or r["id"] != sample_id or r["question"] != (questions[sample_id] if questions is not None else label["question"]):
                 raise ValueError(f"Incomplete or mismatched record: {path}")
             events = r["generation_events"]
             if any(e["prompt_tokens"] + e["completion_tokens"] != e["total_tokens"] for e in events):
@@ -115,7 +117,7 @@ def audit(run, dataset):
                            pool_changes=sum(k["before"]!=k["after"] for k in rounds),
                            blocked_actions=sum(bool(k["error"]) for k in rounds),
                            insufficient_keep_overrides=sum(k["insufficiency_override"] for k in rounds),
-                           pass_missing_literal_chain=int(passed and row["response_context_support_recall"]<1),
+                           pass_missing_literal_chain=int(passed and row["response_context_support_recall"]<1) if label["facts"] else None,
                            stop_reason=stop["reason"])
             if "ECAD_Response_Rounds" in r["output"]:
                 turns = r["output"]["ECAD_Response_Rounds"]
@@ -132,7 +134,8 @@ def audit(run, dataset):
             row.update(response_tokens=sum(e["total_tokens"] for e in reads),response_calls=len(reads),
                        logical_generation_seconds=sum(e["latency_seconds"] for e in events))
             queries = [s["query"] for s in r["search_events"]]
-            row.update(evidence_metrics(label["facts"], first_hits, docs))
+            if label["facts"]:
+                row.update(evidence_metrics(label["facts"], first_hits, docs))
             row.update(query_rounds=sum(k.startswith("QueryStage_Moderator_Round") and k.endswith("_Output")
                                         for k in r["output"]),
                        answer_rounds=sum(k.startswith("AnswerStage_Moderator_Round") and k.endswith("_Output")
