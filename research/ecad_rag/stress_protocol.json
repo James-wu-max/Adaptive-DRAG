@@ -1,13 +1,10 @@
 {
-  "corpus": "dataset/retrieval_issue_stress/wiki18_hotpot_dev30.json",
-  "sha256": "3ccaae65dbbd3fb82b96439cabf6922e9c2769177520f02dc6459c05b14ae6c5",
-  "bases": [
-    "dev_3850",
-    "dev_5927",
-    "dev_6656",
-    "dev_6023",
-    "dev_2901"
-  ],
+  "corpus": "experiment_archive/original_drag_500_20260720_200013/runs/HotpotQA_2026_07_20_00_01_DRAG/intermediate_data.json",
+  "archive_sha256": "a6df11fb4192697c0bd666eb4db4d3a1982c38fa7e04f50837c19baabc198866",
+  "screened_open_retrieval_cases": 500,
+  "all_reference_sentences_matched": 15,
+  "removable_witness_eligible": 15,
+  "selection": "First 5 eligible IDs by SHA256(ECAD-natural-stress:2024:id). Public dev references used offline only to check naturally occurring full coverage and identify a removable existing witness; no document fetched by gold title and no reference answer or labels in the inference input.",
   "conditions": [
     "NONE",
     "ENTITY_AMBIGUITY",
@@ -17,15 +14,80 @@
     "SEMANTIC_DRIFT",
     "IRRELEVANT_ADDITION"
   ],
+  "bases": [
+    "dev_7372",
+    "dev_6331",
+    "dev_5334",
+    "dev_2048",
+    "dev_3819"
+  ],
+  "sources": [
+    {
+      "base": "dev_7372",
+      "original_document_ids": [
+        3966732008582027,
+        2797515921461028,
+        1723254920275605
+      ],
+      "witness_title": "Wapping",
+      "witness_quote_from_retrieved_text": "Wapping's proximity to the river has given it a strong maritime character, which it retains through its riverside public houses and steps, such as the Prospect of Whitby and Wapping Stairs."
+    },
+    {
+      "base": "dev_6331",
+      "original_document_ids": [
+        2299842985698823,
+        2612792999388591,
+        767712045380252,
+        3128553196898824,
+        4291288179385895,
+        1507790448545900
+      ],
+      "witness_title": "Nick Grinde",
+      "witness_quote_from_retrieved_text": "Nick Grinde Nick Grindé (January 12, 1893 – June 19, 1979) was an American film director and screenwriter."
+    },
+    {
+      "base": "dev_5334",
+      "original_document_ids": [
+        4246476756234654,
+        1631928991563621,
+        3454466123958430
+      ],
+      "witness_title": "Ip Man 3",
+      "witness_quote_from_retrieved_text": "It is the third in the \"\"Ip Man\"\" film series based on the life of the Wing Chun grandmaster Ip Man and features Donnie Yen reprising the title role."
+    },
+    {
+      "base": "dev_2048",
+      "original_document_ids": [
+        2871229327576118,
+        728848868774258,
+        3342634125650226
+      ],
+      "witness_title": "The URL with Phred Show",
+      "witness_quote_from_retrieved_text": "It acts as a spin-off series to \"\"Phred on Your Head Show\"\" and aired from September 10, 2001 until March 31, 2002."
+    },
+    {
+      "base": "dev_3819",
+      "original_document_ids": [
+        1427417895022622,
+        973210569312485,
+        4224989318630230,
+        1836277770143891,
+        2744512595501786,
+        4152331123107140
+      ],
+      "witness_title": "Shihad",
+      "witness_quote_from_retrieved_text": "During their recording career, Shihad have produced five number-one studio albums, holding the title for most number one records for any New Zealand artist, alongside Hayley Westenra, and three top-ten singles in New Zealand."
+    }
+  ],
   "pilot_ids": [
-    "d93306337b7c",
-    "3fcba89c64d5",
-    "897b0c7e00da",
-    "82d11cc35a85",
-    "d86557efc419",
-    "faf86a718d37",
-    "28111432f63b"
+    "207beb43ee27",
+    "3ef7df70e128",
+    "31d48bc0a4b1",
+    "0e3eb66bef9e",
+    "a27a48e1a753",
+    "707f2901e71a",
+    "de6751cf7882"
   ],
   "n": 35,
-  "scope": "Controlled evidence packets, identical for both methods and returned on each search. Pre-existing enriched development cases, synthetic counterevidence, and an added unrelated passage. Condition names and answer keys excluded from inference."
+  "scope": "Deliberately evidence-sufficient selected development controls; not natural-distribution QA. Perturbed documents are controlled stimuli; contradiction variants explicitly dispute a statement already in the retrieved packet. A fixed packet is returned to every query."
 }
