@@ -55,8 +55,9 @@ def main(b0, b1):
             raise ValueError(f"Unmatched B2 samples: {run}")
         comparison = paired(baseline,result)
         record(f"b2_{'smoke4' if size == 4 else 'dev32'}", {"result":result, "paired":comparison})
-        if not any(r["selected_unique_sentences"] for r in result["rows"]):
-            raise RuntimeError(f"No evidence was selected in {run}")
+        for metric in ("parsed_selectors","parsed_judges","selected_unique_sentences"):
+            if not any(r[metric] for r in result["rows"]):
+                raise RuntimeError(f"B2 component check failed: {metric}; see {run}")
 
 
 if __name__ == "__main__":

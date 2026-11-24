@@ -35,8 +35,20 @@ def score_extraction(record, facts, first_hits, cache):
     output = record["output"]
     trace = output["ECAD_Evidence_Trace"]
     selected = set()
+    parsed_selectors = 0
+    parsed_judges = 0
     for turn, search in zip(trace, record["search_events"], strict=True):
         hits = json.loads(cache.execute("SELECT value FROM requests WHERE key=?", (search["key"],)).fetchone()[0])
+        turn_id = turn["turn"]
+        selector = output.get(f"Gap_Selector_Turn{turn_id}", {})
+        parsed_selectors += selector.get("parse_fallback") is False
+        raw_judge = output[f"S2G_Judge_Turn{turn_id}_Output"]
+        match = re.search(r"\{.*\}", raw_judge, flags=re.DOTALL)
+        try:
+            judge = json.loads(match.group()) if match else {}
+        except ValueError:
+            judge = {}
+        parsed_judges += isinstance(judge, dict) and type(judge.get("sufficient")) is bool and isinstance(judge.get("gap items"), list)
         by_id = {hit["corpus_index"]: hit for hit in hits}
         if turn["query"] != search["query"]:
             raise ValueError("Selected evidence and retrieval query differ")
@@ -48,7 +60,8 @@ def score_extraction(record, facts, first_hits, cache):
                 raise ValueError(f"Invalid source pointer: {e['evidence_id']}")
             selected.add((e["doc_id"], e["sentence_id"]))
     context = [d for hits in output["ECAD_Response_Context"].values() for d in hits]
-    return {"selected_unique_sentences": len(selected),
+    return {"parsed_selectors": parsed_selectors, "parsed_judges": parsed_judges,
+            "selected_unique_sentences": len(selected),
             "selected_unique_documents": len({doc for doc, _ in selected}),
             "selector_fallbacks": sum(v["parse_fallback"] for k,v in output.items() if k.startswith("Gap_Selector_Turn")),
             "response_context_support_recall": evidence_metrics(facts, first_hits, context)["final_verbatim_support_recall"],
