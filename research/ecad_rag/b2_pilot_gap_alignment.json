@@ -1,0 +1,473 @@
+{
+  "run": "ecad_B2_hotpot_dev4_20261124_053605Z",
+  "scope": "Exploratory AI-assisted semantic annotation of 12 observed B2 smoke rounds on 4 questions; not independent human gold. Question-level targets derive from pilot_gap_review.md; exact per-gap alignment and sensitivity rules were added after viewing the predictions. One-to-one matching within each round; repeated searches count as repeated decisions. No test-set tuning.",
+  "strict": {
+    "rounds": 12,
+    "predicted": 30,
+    "reference": 23,
+    "tp": 8,
+    "precision": 0.26666666666666666,
+    "recall": 0.34782608695652173,
+    "f1": 0.3018867924528302
+  },
+  "lenient_sensitivity": {
+    "rounds": 12,
+    "predicted": 30,
+    "reference": 23,
+    "tp": 11,
+    "precision": 0.36666666666666664,
+    "recall": 0.4782608695652174,
+    "f1": 0.41509433962264153
+  },
+  "rows": [
+    {
+      "id": "dev_1488",
+      "turn": 1,
+      "missing_reference_subgoals": [
+        "entity_identity",
+        "Bowie_action"
+      ],
+      "gaps": [
+        {
+          "category": "relation",
+          "target": "David Bowie",
+          "slot": "action",
+          "description": "What action or actions David Bowie performed in The Lodge",
+          "subgoal": "What action or actions David Bowie performed in The Lodge"
+        }
+      ],
+      "strict_matches": [
+        "Bowie_action"
+      ],
+      "loose_matches": [
+        "Bowie_action"
+      ],
+      "reason": "Relation/action must concern the correct Lodge. A film role is wrong. Missing title can count as an entity cue under a looser rule."
+    },
+    {
+      "id": "dev_1488",
+      "turn": 2,
+      "missing_reference_subgoals": [
+        "entity_identity",
+        "Bowie_action"
+      ],
+      "gaps": [
+        {
+          "category": "relation",
+          "target": "David Bowie",
+          "slot": "created",
+          "description": "relation to The Lodge",
+          "subgoal": "relation to The Lodge"
+        },
+        {
+          "category": "evidence_span",
+          "target": "The Lodge",
+          "slot": "content",
+          "description": "specific actions or contributions",
+          "subgoal": "specific actions or contributions"
+        }
+      ],
+      "strict_matches": [
+        null,
+        "Bowie_action"
+      ],
+      "loose_matches": [
+        null,
+        "Bowie_action"
+      ],
+      "reason": "Relation/action must concern the correct Lodge. A film role is wrong. Missing title can count as an entity cue under a looser rule."
+    },
+    {
+      "id": "dev_1488",
+      "turn": 3,
+      "missing_reference_subgoals": [
+        "entity_identity",
+        "Bowie_action"
+      ],
+      "gaps": [
+        {
+          "category": "relation",
+          "target": "David Bowie",
+          "slot": "acted_in",
+          "description": "The title of the film David Bowie acted in is missing",
+          "subgoal": "The title of the film David Bowie acted in is missing"
+        },
+        {
+          "category": "evidence_span",
+          "target": "The Lodge",
+          "slot": "title",
+          "description": "The evidence does not mention The Lodge",
+          "subgoal": "The evidence does not mention The Lodge"
+        }
+      ],
+      "strict_matches": [
+        null,
+        null
+      ],
+      "loose_matches": [
+        null,
+        "entity_identity"
+      ],
+      "reason": "Relation/action must concern the correct Lodge. A film role is wrong. Missing title can count as an entity cue under a looser rule."
+    },
+    {
+      "id": "dev_1488",
+      "turn": 4,
+      "missing_reference_subgoals": [
+        "entity_identity",
+        "Bowie_action"
+      ],
+      "gaps": [
+        {
+          "category": "relation",
+          "target": "David Bowie",
+          "slot": "worked on",
+          "description": "The relationship between David Bowie and The Lodge is unclear",
+          "subgoal": "The relationship between David Bowie and The Lodge is unclear"
+        }
+      ],
+      "strict_matches": [
+        "Bowie_action"
+      ],
+      "loose_matches": [
+        "Bowie_action"
+      ],
+      "reason": "Relation/action must concern the correct Lodge. A film role is wrong. Missing title can count as an entity cue under a looser rule."
+    },
+    {
+      "id": "dev_3850",
+      "turn": 1,
+      "missing_reference_subgoals": [
+        "play_authorship_2006",
+        "book_authorship_1977"
+      ],
+      "gaps": [
+        {
+          "category": "relation",
+          "target": "E20038306",
+          "slot": "year",
+          "description": "The year the play was written or performed",
+          "subgoal": "The year the play was written or performed"
+        },
+        {
+          "category": "relation",
+          "target": "E13470728",
+          "slot": "year",
+          "description": "The year the book was written",
+          "subgoal": "The year the book was written"
+        },
+        {
+          "category": "relation",
+          "target": "E20038306",
+          "slot": "author",
+          "description": "The author of the play",
+          "subgoal": "The author of the play"
+        }
+      ],
+      "strict_matches": [
+        null,
+        null,
+        null
+      ],
+      "loose_matches": [
+        null,
+        null,
+        null
+      ],
+      "reason": "Turns 1-2 bind to distractor works. Turn 3 asks for years already specified or for an unbound author; a loose component-level rule credits both year slots."
+    },
+    {
+      "id": "dev_3850",
+      "turn": 2,
+      "missing_reference_subgoals": [
+        "play_authorship_2006",
+        "book_authorship_1977"
+      ],
+      "gaps": [
+        {
+          "category": "relation",
+          "target": "The Seven Year Itch",
+          "slot": "year",
+          "description": "Year the play was written",
+          "subgoal": "Year the play was written"
+        },
+        {
+          "category": "relation",
+          "target": "The Last Pad",
+          "slot": "year",
+          "description": "Year the book was written",
+          "subgoal": "Year the book was written"
+        },
+        {
+          "category": "relation",
+          "target": "The Last Pad",
+          "slot": "genre",
+          "description": "Genre of the book (to confirm it's a book)",
+          "subgoal": "Genre of the book (to confirm it's a book)"
+        }
+      ],
+      "strict_matches": [
+        null,
+        null,
+        null
+      ],
+      "loose_matches": [
+        null,
+        null,
+        null
+      ],
+      "reason": "Turns 1-2 bind to distractor works. Turn 3 asks for years already specified or for an unbound author; a loose component-level rule credits both year slots."
+    },
+    {
+      "id": "dev_3850",
+      "turn": 3,
+      "missing_reference_subgoals": [
+        "play_authorship_2006",
+        "book_authorship_1977"
+      ],
+      "gaps": [
+        {
+          "category": "relation",
+          "target": "book",
+          "slot": "publication_year",
+          "description": "Publication year of the book",
+          "subgoal": "Publication year of the book"
+        },
+        {
+          "category": "relation",
+          "target": "play",
+          "slot": "publication_year",
+          "description": "Publication year of the play",
+          "subgoal": "Publication year of the play"
+        },
+        {
+          "category": "attribute",
+          "target": "author",
+          "slot": "name",
+          "description": "Author's name",
+          "subgoal": "Author's name"
+        }
+      ],
+      "strict_matches": [
+        null,
+        null,
+        null
+      ],
+      "loose_matches": [
+        "book_authorship_1977",
+        "play_authorship_2006",
+        null
+      ],
+      "reason": "Turns 1-2 bind to distractor works. Turn 3 asks for years already specified or for an unbound author; a loose component-level rule credits both year slots."
+    },
+    {
+      "id": "dev_5965",
+      "turn": 1,
+      "missing_reference_subgoals": [
+        "unit_to_base",
+        "base_to_city_distance"
+      ],
+      "gaps": [
+        {
+          "category": "relation",
+          "target": "Phoenix, Arizona",
+          "slot": "location_of",
+          "description": "Location of Phoenix, Arizona",
+          "subgoal": "Location of Phoenix, Arizona"
+        },
+        {
+          "category": "relation",
+          "target": "63d Fighter Squadron",
+          "slot": "base_of",
+          "description": "Base of the 63d Fighter Squadron",
+          "subgoal": "Base of the 63d Fighter Squadron"
+        },
+        {
+          "category": "relation",
+          "target": "miles",
+          "slot": "distance_unit",
+          "description": "Unit of distance",
+          "subgoal": "Unit of distance"
+        }
+      ],
+      "strict_matches": [
+        null,
+        "unit_to_base",
+        null
+      ],
+      "loose_matches": [
+        null,
+        "unit_to_base",
+        null
+      ],
+      "reason": "The assigned base is a real missing subgoal. Distances to an unrelated base, units and the location of the city alone do not fill the second subgoal."
+    },
+    {
+      "id": "dev_5965",
+      "turn": 2,
+      "missing_reference_subgoals": [
+        "unit_to_base",
+        "base_to_city_distance"
+      ],
+      "gaps": [
+        {
+          "category": "relation",
+          "target": "63d Fighter Squadron",
+          "slot": "assigned base",
+          "description": "Location of the 63d Fighter Squadron",
+          "subgoal": "Location of the 63d Fighter Squadron"
+        },
+        {
+          "category": "relation",
+          "target": "Goldwater Air National Guard Base",
+          "slot": "location",
+          "description": "Distance of Goldwater Air National Guard Base from Phoenix, Arizona",
+          "subgoal": "Distance of Goldwater Air National Guard Base from Phoenix, Arizona"
+        },
+        {
+          "category": "relation",
+          "target": "Phoenix, Arizona",
+          "slot": "location",
+          "description": "Direction (west) from Phoenix, Arizona",
+          "subgoal": "Direction (west) from Phoenix, Arizona"
+        }
+      ],
+      "strict_matches": [
+        "unit_to_base",
+        null,
+        null
+      ],
+      "loose_matches": [
+        "unit_to_base",
+        null,
+        null
+      ],
+      "reason": "The assigned base is a real missing subgoal. Distances to an unrelated base, units and the location of the city alone do not fill the second subgoal."
+    },
+    {
+      "id": "dev_5965",
+      "turn": 3,
+      "missing_reference_subgoals": [
+        "unit_to_base",
+        "base_to_city_distance"
+      ],
+      "gaps": [
+        {
+          "category": "relation",
+          "target": "63d Fighter Squadron",
+          "slot": "assigned base",
+          "description": "Location of the 63d Fighter Squadron",
+          "subgoal": "Location of the 63d Fighter Squadron"
+        },
+        {
+          "category": "relation",
+          "target": "Goldwater Air National Guard Base",
+          "slot": "location",
+          "description": "Distance of Goldwater Air National Guard Base from Phoenix, Arizona",
+          "subgoal": "Distance of Goldwater Air National Guard Base from Phoenix, Arizona"
+        },
+        {
+          "category": "relation",
+          "target": "Phoenix, Arizona",
+          "slot": "location",
+          "description": "Direction (west) from Phoenix, Arizona",
+          "subgoal": "Direction (west) from Phoenix, Arizona"
+        }
+      ],
+      "strict_matches": [
+        "unit_to_base",
+        null,
+        null
+      ],
+      "loose_matches": [
+        "unit_to_base",
+        null,
+        null
+      ],
+      "reason": "The assigned base is a real missing subgoal. Distances to an unrelated base, units and the location of the city alone do not fill the second subgoal."
+    },
+    {
+      "id": "dev_5965",
+      "turn": 4,
+      "missing_reference_subgoals": [
+        "unit_to_base",
+        "base_to_city_distance"
+      ],
+      "gaps": [
+        {
+          "category": "relation",
+          "target": "63d Fighter Squadron",
+          "slot": "assigned base",
+          "description": "Location of the 63d Fighter Squadron",
+          "subgoal": "Location of the 63d Fighter Squadron"
+        },
+        {
+          "category": "relation",
+          "target": "Goldwater Air National Guard Base",
+          "slot": "location",
+          "description": "Distance of Goldwater Air National Guard Base from Phoenix, Arizona",
+          "subgoal": "Distance of Goldwater Air National Guard Base from Phoenix, Arizona"
+        },
+        {
+          "category": "relation",
+          "target": "Phoenix, Arizona",
+          "slot": "location",
+          "description": "Direction (west) from Phoenix, Arizona",
+          "subgoal": "Direction (west) from Phoenix, Arizona"
+        }
+      ],
+      "strict_matches": [
+        "unit_to_base",
+        null,
+        null
+      ],
+      "loose_matches": [
+        "unit_to_base",
+        null,
+        null
+      ],
+      "reason": "The assigned base is a real missing subgoal. Distances to an unrelated base, units and the location of the city alone do not fill the second subgoal."
+    },
+    {
+      "id": "dev_4737",
+      "turn": 1,
+      "missing_reference_subgoals": [
+        "departure_year"
+      ],
+      "gaps": [
+        {
+          "category": "attribute",
+          "target": "Galina Vishnevskaya",
+          "slot": "year of leaving Russia",
+          "description": "The year Galina Vishnevskaya left Russia with her cellist husband and daughter is not specified.",
+          "subgoal": "The year Galina Vishnevskaya left Russia with her cellist husband and daughter is not specified."
+        },
+        {
+          "category": "relation",
+          "target": "Galina Vishnevskaya",
+          "slot": "husband",
+          "description": "The profession of Galina Vishnevskaya's husband is specified, but not his name or the fact that he is a cellist.",
+          "subgoal": "The profession of Galina Vishnevskaya's husband is specified, but not his name or the fact that he is a cellist."
+        },
+        {
+          "category": "relation",
+          "target": "Galina Vishnevskaya",
+          "slot": "daughter",
+          "description": "The fact that Galina Vishnevskaya had a daughter is mentioned, but not her name.",
+          "subgoal": "The fact that Galina Vishnevskaya had a daughter is mentioned, but not her name."
+        }
+      ],
+      "strict_matches": [
+        "departure_year",
+        null,
+        null
+      ],
+      "loose_matches": [
+        "departure_year",
+        null,
+        null
+      ],
+      "reason": "Identity is supported in the selected text; the departure year is absent. The question does not require the names of husband or daughter."
+    }
+  ]
+}
