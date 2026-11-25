@@ -1,0 +1,538 @@
+{
+  "branch": "codex/ecad-rag",
+  "expansion_model_verification": [
+    {
+      "run": "ecad_HotpotQA_500_block01_20261124_113403Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    },
+    {
+      "run": "ecad_HotpotQA_500_block02_20261124_184700Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    },
+    {
+      "run": "ecad_HotpotQA_500_block03_20261124_212024Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    },
+    {
+      "run": "ecad_HotpotQA_500_block04_20261124_235322Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    },
+    {
+      "run": "ecad_HotpotQA_500_block05_20261125_023410Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    },
+    {
+      "run": "ecad_2wiki_500_block01_20261124_170218Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    },
+    {
+      "run": "ecad_2wiki_500_block02_20261124_193158Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    },
+    {
+      "run": "ecad_2wiki_500_block03_20261124_220539Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    },
+    {
+      "run": "ecad_2wiki_500_block04_20261125_004908Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    },
+    {
+      "run": "ecad_2wiki_500_block05_20261125_032414Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    },
+    {
+      "run": "ecad_NQ_500_block01_20261124_174241Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    },
+    {
+      "run": "ecad_NQ_500_block02_20261124_201225Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    },
+    {
+      "run": "ecad_NQ_500_block03_20261124_224508Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    },
+    {
+      "run": "ecad_NQ_500_block04_20261125_013001Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    },
+    {
+      "run": "ecad_NQ_500_block05_20261125_041217Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    },
+    {
+      "run": "ecad_MuSiQue_500_block01_20261124_182327Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    },
+    {
+      "run": "ecad_MuSiQue_500_block02_20261124_205440Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    },
+    {
+      "run": "ecad_MuSiQue_500_block03_20261124_232557Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    },
+    {
+      "run": "ecad_MuSiQue_500_block04_20261125_021012Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    },
+    {
+      "run": "ecad_MuSiQue_500_block05_20261125_045236Z",
+      "generator": "Llama-3.1-8B-Instruct",
+      "retriever_encoder": "e5-base-v2",
+      "backend": "vllm0.6.6"
+    }
+  ],
+  "results": [
+    {
+      "stage": "b0_smoke4",
+      "result_commit": "40e99fb380e9eb2ae77f221575c0dfe6eb1ae4f6",
+      "sha256": "1adac1ae60089e48635c803d719adb469f51e439900da9e70770ff771783bc9e"
+    },
+    {
+      "stage": "b1_dev32",
+      "result_commit": "596aa8608d5d0946eb4d2a6525d2d75618958e60",
+      "sha256": "d015ed2fc6f0951594f6a2a1764c66719533ef02288ceae8d49d3a6a483c9089"
+    },
+    {
+      "stage": "b2_smoke4",
+      "result_commit": "35c854b1a2480ede27efc8f7aa005cb3ca8e0ca7",
+      "sha256": "962b61924a6ab4f641df7e8a6a182eea0ea63e4252321b086a91fdd7264dd6bd"
+    },
+    {
+      "stage": "b2_dev32",
+      "result_commit": "92dd52d13dc60309163dec37467104c61554168a",
+      "sha256": "58a0d7a341217cd2e7ac7ad9d14d5e27ea3d886e5e01ce6b52e64dcf363883d6"
+    },
+    {
+      "stage": "b3_smoke4",
+      "result_commit": "8b7b92fd392d73b144b2ff5024f61c506e44f3d8",
+      "sha256": "cde8afb45d9f651a4bde62e8d48d6acfb1e4554dc219384bf5d5cf7b0218f94a"
+    },
+    {
+      "stage": "b3_dev32",
+      "result_commit": "24d43733dc990bc376b4474dae50827c45e2205c",
+      "sha256": "cdf0042c7d4b2052a60b06fde864f84c988d3ab4e424389837d4454cf5cd4a02"
+    },
+    {
+      "stage": "b4_smoke4",
+      "result_commit": "ab21e6a289d77ce4d4ee55e7ec4873f72e4df12c",
+      "sha256": "ed1b670b2bddc52920239f087065caa2fc5400a5827914a53a4ce727d739ce97"
+    },
+    {
+      "stage": "b4_dev32",
+      "result_commit": "3a201ad048d052f7ae66355e32609c545f3ff3d1",
+      "sha256": "516281aa505b70b204701fa2d4a8dd01c391faa5611e733c8199328ad25f375a"
+    },
+    {
+      "stage": "a1_smoke4",
+      "result_commit": "c562254afd076a504303009734b4df9a9f27f8b6",
+      "sha256": "578634842147e8e72eed2e7087ed937bf93202bf7321eaa03f2385fd7ae6e32d"
+    },
+    {
+      "stage": "a1_dev32",
+      "result_commit": "33955aa8cbe72a53b9062541f65c486baf8f2fe5",
+      "sha256": "b90575a68eee98644a7de0f5a091450156ad72c09bddbf63d0351cb03635972f"
+    },
+    {
+      "stage": "a2_smoke4",
+      "result_commit": "4a16427fedac48843be27930ffa088febc10060c",
+      "sha256": "255bf4818d6257e00d78c107cb20a3e5bb123db44f7f0b0adf35ebff2b191f84"
+    },
+    {
+      "stage": "a2_dev32",
+      "result_commit": "5febc2fd636d46d7bdbf5c4da26c65e26af802e8",
+      "sha256": "080a62dd18fe08790271950c4906f91ecd47f1ea2d617365e04d512ab7eb8656"
+    },
+    {
+      "stage": "a3_smoke4",
+      "result_commit": "5dc4922e9970cb812bd880da4691a07bab04e107",
+      "sha256": "f881d0ecfb34c9a64114b62b4b33d955160c7041933e98015d118b3277976486"
+    },
+    {
+      "stage": "a3_dev32",
+      "result_commit": "2ea5e4b21e899e5a756039be4df00a627f8ddf82",
+      "sha256": "4068f7497e2f51b33a2a765e727db7c8ec46c6255e31317c2020563084d9657e"
+    },
+    {
+      "stage": "a4_smoke4",
+      "result_commit": "bc30817d70d037b7c32b334fe2d6fee6a5014c0f",
+      "sha256": "735fe7fdeff21ac531bec40e2720abaa621dfef71e549fdcfa06657f8e8ddfee"
+    },
+    {
+      "stage": "a4_dev32",
+      "result_commit": "49a360297d5eb686036c82d0515e85b025bc8c8e",
+      "sha256": "0cd582c144c86682e5858fb7e17fb8a181c6a1429e0abe5350ae9d371de126e0"
+    },
+    {
+      "stage": "a5_smoke4",
+      "result_commit": "07696425acd29204ac98c4e813c4516f11af00a9",
+      "sha256": "1093b7447d8da95c84115e267c1fc0a07ec1841b0de161a22a1045b35566bc7f"
+    },
+    {
+      "stage": "a5_dev32",
+      "result_commit": "1b66772d5ed9bd46110e6a300cf5e955fc115c4a",
+      "sha256": "0c20eb38d2c8b03529a731467c37ebb65682b12293bfd3e9d93e3a91eed203d5"
+    },
+    {
+      "stage": "a6_smoke4",
+      "result_commit": "8b1cf0024c170fe9085261419a556c0b42160600",
+      "sha256": "2bc7af913183cc4062d7c46a3807c25594591e3945e0f8cd6195143c21b45263"
+    },
+    {
+      "stage": "a6_dev32",
+      "result_commit": "a973d0a6a8e0f23a49fa145cfa01663b8b89b01f",
+      "sha256": "928f5cbc33f9fa94c19327b13ae0b3547287be11c9d3365ae0d44d10c0e2f4c2"
+    },
+    {
+      "stage": "a7_smoke4",
+      "result_commit": "a604d8a99ca5e2a6487db6cbb8a5bb5c1249b824",
+      "sha256": "edc4a115caa2274548bb89baf9d7be20d991c50b8651a9f7170b6e4221112c0d"
+    },
+    {
+      "stage": "a7_dev32",
+      "result_commit": "598604d0312d829cf1780ddf761b72a5c46213ca",
+      "sha256": "44838bd442cf2a42dfb3996ac28d9749e51ec6720f53056d410f7e8a83e7e7be"
+    },
+    {
+      "stage": "2wiki_comparison4",
+      "result_commit": "79daf3b1d38e66820ffb3fcf79d5ab24a6cdf966",
+      "sha256": "e439520164639d1f248ea5e7b953e90ce8a9e5316caee64b5e598939eaea54d5"
+    },
+    {
+      "stage": "2wiki_comparison32",
+      "result_commit": "b73588d101d3e29f498536983fdd6c0424e79f99",
+      "sha256": "3df52d9c18d9635ea464341a9fd1543d9707011fbfe8354f928a560d3991e05d"
+    },
+    {
+      "stage": "NQ_comparison4",
+      "result_commit": "b638e7883bf76b937906b9f18dd82a66c1add238",
+      "sha256": "7cccd38ae9e0d220b04b48976e556982412df8223b2635c265689cd03b6dbcfd"
+    },
+    {
+      "stage": "NQ_comparison32",
+      "result_commit": "69c7289ca967796e5ff8274c546678659bd93968",
+      "sha256": "c99a3ffbd160cfc01b441a51dfd294f6519ff5dc6cc4b710391082e50d199e7b"
+    },
+    {
+      "stage": "MuSiQue_comparison4",
+      "result_commit": "0d706357e8c0ecff1c1fa7b613259386e0e5360b",
+      "sha256": "6260fdd0948be16f57ddc9e198ae99972de482f4715cf010766c1cb98e7dcfd5"
+    },
+    {
+      "stage": "MuSiQue_comparison32",
+      "result_commit": "187e4ad39f5b5666d2919684aa9164ed2cfd0249",
+      "sha256": "65c0e4087c5ea15cca2612269f3a962cd9a735a73dd1e5a68e80255801349b12"
+    },
+    {
+      "stage": "stress7_result",
+      "result_commit": "9c58856094a0b986fb81009f451f8806bc36fc36",
+      "sha256": "2f891be52e0322551272436f2047aff5689e0d74ffd708ac0a070f9b54cdd49e"
+    },
+    {
+      "stage": "stress35_result",
+      "result_commit": "9c58856094a0b986fb81009f451f8806bc36fc36",
+      "sha256": "217cd80cbd9ceec6c2a66f0dc4cdd7410749bff4cb49321f6558a4ec769c75ed"
+    },
+    {
+      "stage": "HotpotQA_gate500",
+      "result_commit": "d27ab3ee68bd9a9707424c719ca332403b41aa9a",
+      "sha256": "7fe7182aa8eef56d1de32d5f3a848067a3bbb62848a448e3a261fd4aa729187c"
+    },
+    {
+      "stage": "HotpotQA_500_block01",
+      "result_commit": "07d6cfdb6b31347e68472771315f0c0a6a65cfe5",
+      "sha256": "73ce642931ff7a7e42c1388628403cf1ffdc9fec367bb60325b1f137ff8f32ea"
+    },
+    {
+      "stage": "HotpotQA_500_block02",
+      "result_commit": "211f6ab6421818fe7c4ff901684b2c09bb29f5ca",
+      "sha256": "36eb3b275bfb0ae49087c757bb58ba69343d5d3c9e86fee45706cf9923cf4f66"
+    },
+    {
+      "stage": "HotpotQA_500_block03",
+      "result_commit": "dd4d589353a3fbc1d9d0a71a076ef284b2589d5d",
+      "sha256": "8eb844baa9d29a1c5ae65384f881dfbe5b0cdce48be4a7e5581d0e5267f7b50f"
+    },
+    {
+      "stage": "HotpotQA_500_block04",
+      "result_commit": "062ab863c1c9a16d6c95e1377c66b9f8e8de16ff",
+      "sha256": "d094ef67c4ebbaf187b8b6a8622663e4aebd57452309de46d52b71f8a3531acb"
+    },
+    {
+      "stage": "HotpotQA_500_block05",
+      "result_commit": "d9cf9860b0c3f1a08391fbe0a227bbf25382c9af",
+      "sha256": "af4cc495da918f1ee4f50442ab34f6df790fc2817d43c7063c8ca57b0726a4a2"
+    },
+    {
+      "stage": "HotpotQA_500_result",
+      "result_commit": "560d40810330478d9e589055496b9058a482bdc0",
+      "sha256": "3fd512cbc95763c17e100c40563e36c729441bd25bc0c359385c2d3b710573fe"
+    },
+    {
+      "stage": "2wiki_gate500",
+      "result_commit": "6d1199a130f4096fe6c7849267278dd326b14ac6",
+      "sha256": "00388875aa9059437311344948970fadf2da961f1e258de666d2914ec0ed0648"
+    },
+    {
+      "stage": "2wiki_500_block01",
+      "result_commit": "16cf37e5e17b7f279198367cc3fade0f21ad08e5",
+      "sha256": "b589b9e7cd67d57998f2f037ef49f96d9d5c15710d29e1f53d627dfe2f03d28d"
+    },
+    {
+      "stage": "2wiki_500_block02",
+      "result_commit": "038b9e92040cdb3984883dc9f1e405bdcf8c9242",
+      "sha256": "ccc184563ce3516f4840d23fcec6b7d3a1033c678053c5e1d1f94931a6b89b77"
+    },
+    {
+      "stage": "2wiki_500_block03",
+      "result_commit": "cb77211a307f709878e7ded0de13f80dc0eabe31",
+      "sha256": "31ad28313e0311dac6c78917d348505334968c5e59f44d3126b7e8cc65bfc477"
+    },
+    {
+      "stage": "2wiki_500_block04",
+      "result_commit": "59b57a35e9f8966fde2a117662c5dcbed64df236",
+      "sha256": "9a9a38f0082725ced903d730ea1cd49056cd3380dd4f8ac4094696942cb09f54"
+    },
+    {
+      "stage": "2wiki_500_block05",
+      "result_commit": "3a63d72715ec63d2c0bc50d2380d91e226288517",
+      "sha256": "ca597149a33eed3ec6e07e82c27f774235f19e56d707764b867ac33f8fed3e43"
+    },
+    {
+      "stage": "2wiki_500_result",
+      "result_commit": "eac7ea4df0bad29fc7def96be6e2cb09d49b756c",
+      "sha256": "f4b0435210b05538af81b6afaf2c46abbf0bb5466aebd8512e53973660a703e2"
+    },
+    {
+      "stage": "NQ_gate500",
+      "result_commit": "affe6c7da0741b623572c52108547854e4a107b3",
+      "sha256": "327839fc7fc9ee5241c829820331c82051700a6bb26b338412978abfc24fa56a"
+    },
+    {
+      "stage": "NQ_500_block01",
+      "result_commit": "cae8cde51f006bd7686e13519cf441780357848e",
+      "sha256": "8b5342fb6257e8602a66fab19ac0c093600177e865d1a34ff93ea24f7333565f"
+    },
+    {
+      "stage": "NQ_500_block02",
+      "result_commit": "b088933764ea5b2fca8547d0b185f8070b5810a8",
+      "sha256": "be90db0e9695cd297531427b2b753b9c0193bc8244ee4f6fbe0db161518acdbd"
+    },
+    {
+      "stage": "NQ_500_block03",
+      "result_commit": "514826861e194a0ffa15774ed0ee2e61a1aabffe",
+      "sha256": "c202facf7b9bd2bdae4aff91d4e2843d8a6cae465572e79b1ff4c085212563d1"
+    },
+    {
+      "stage": "NQ_500_block04",
+      "result_commit": "d0b545298d4fbee6f6bba3881a5c2f503afd3408",
+      "sha256": "4d3bd5b4453ae261b7267f6a3a41680bfa589bb54dc8d470fbe0e106eb81c19b"
+    },
+    {
+      "stage": "NQ_500_block05",
+      "result_commit": "40ed1d532af94475a3de66d374a7bbf886d225d0",
+      "sha256": "a23515ef8a5b6be2dbba46bb8e075dd29f90abef36244b50a4bc7fa161f8c292"
+    },
+    {
+      "stage": "NQ_500_result",
+      "result_commit": "7f11cc8678bfcab6585be4db2e663bf14db08725",
+      "sha256": "593c20fe3a3cfdd72df028cdd570c33a4bf569bb19f7bbb2536be4d3feb5dfb2"
+    },
+    {
+      "stage": "MuSiQue_gate500",
+      "result_commit": "8624d1a814d4b4eb7d8146a08b9260793eb6f95b",
+      "sha256": "5de91f2e2ba19f804cc258bce0e25d25f1ec048da42f5a8a02a896ef7dac746f"
+    },
+    {
+      "stage": "MuSiQue_500_block01",
+      "result_commit": "5d829477e2ba0c2a8d8c6d6f37175ff864620942",
+      "sha256": "ab47c10065902b79f87f1cc0ca089806db9ee7190bd91180bd513028906481d8"
+    },
+    {
+      "stage": "MuSiQue_500_block02",
+      "result_commit": "85485595401936433fcea0ddadc74015465ed9ca",
+      "sha256": "37d7d66fa10fbe31aabee009d9955debc61b7d5026d34cc218a5ea775bc0ab31"
+    },
+    {
+      "stage": "MuSiQue_500_block03",
+      "result_commit": "e1fab4f6583c2ad6b63e25452746a3d87a6ff176",
+      "sha256": "0c1eb1418c8e9286a2668be3c9cbc17e0161cf5ac2a2739c2d1151b397022d7e"
+    },
+    {
+      "stage": "MuSiQue_500_block04",
+      "result_commit": "66803283d9b640d8e2187acd39d2879d1c423cab",
+      "sha256": "54ba3c71276ad3dca18dbed1befc3d704bf17e2fcb5585d9c1d6ea4fe2bbccc6"
+    },
+    {
+      "stage": "MuSiQue_500_block05",
+      "result_commit": "df862823d495f3de11b3d07526130409a96a19cb",
+      "sha256": "db0e647d6b51e7584fa175262b20cc645fa0ddf0a0485d54aa70c31a4a34b19d"
+    },
+    {
+      "stage": "MuSiQue_500_result",
+      "result_commit": "b3c452bc38620f219215ecd6844df0bb4d1c2b37",
+      "sha256": "9ea7e0ffc6bf606ef976bea7dec092fb67b8c307d7bea8aeb921ce547278380a"
+    },
+    {
+      "stage": "b2_pilot_gap_alignment",
+      "result_commit": "82055060afc67d6468d6bfb5d29babf85bd8e9b0",
+      "sha256": "a673f556eda75bdc0a4d60357f3870baad74ab45406593e5ece6743b49cac420"
+    },
+    {
+      "stage": "b3_sufficiency32_review",
+      "result_commit": "651110f3cf2b1df518b33a31e7a1cdfbd634ae63",
+      "sha256": "fb46ca03cb2bfb4536fbfb49cd72cd86e9643c83694bf6b906cafedf7a505d5f"
+    },
+    {
+      "stage": "b4_claims32_review",
+      "result_commit": "259644aa45e0b8f06364939cc7159a78e2b9dc0c",
+      "sha256": "c7e710fcc34142bd16831042ff4ee852529a1cc90ea8b8236b0f04e4b5a26b9c"
+    },
+    {
+      "stage": "dev_stop_prefix32",
+      "result_commit": "e4decc84f20e88a7fbb0ac4fb21063e5882747ec",
+      "sha256": "c70b0a3f3dff363626451a59673341ef9e1ee9a04c55856f570fe43184dfa7d4"
+    },
+    {
+      "stage": "MuSiQue_paragraph_metrics32",
+      "result_commit": "d7efb55204d18ddfeae59a8df7f3f69129af671c",
+      "sha256": "5e2839b1fabccf9e6afa5588492031a91ac70a39c57f7542f6ac63c89e606399"
+    },
+    {
+      "stage": "MuSiQue_paragraph_metrics500",
+      "result_commit": "95384c108951b6e9317a504cdc96972ee2d1ec22",
+      "sha256": "0648b3f69af18bbda78f4cdf24aeca6d6358aa6a075a82ad3344c849f879ed54"
+    },
+    {
+      "stage": "history_dev32",
+      "result_commit": "b2d49804f7199f16dd7e2c0f43585e3648a0ed63",
+      "sha256": "5b4c6101f9a903f9913548132c0436d2364fc3247ad43352ee36b06ff4637957"
+    },
+    {
+      "stage": "history_paired_stats32",
+      "result_commit": "486a0beae35032a7a425401df3bbd6431c191652",
+      "sha256": "9602cc580e749e554f9df59ddf49e0049c13cf84494b2e52db07afdd21b95352"
+    },
+    {
+      "stage": "candidate_supply32",
+      "result_commit": "4ac0149c670dd838c4abfa91edc28798a070ce33",
+      "sha256": "adfe1283707a08ee6caf6594cb4428377aeb4af774931d5acff6f02015030d30"
+    },
+    {
+      "stage": "b1_evidence_recheck",
+      "result_commit": "5668be93a5fa06bb931b798e2048a90710337602",
+      "sha256": "be11e91e8f5a938167287a004c0e53538f3cdea6e16420086eb5a3dbc1b79621"
+    },
+    {
+      "stage": "ambiguous_judge18",
+      "result_commit": "814488ff8dacfc3d712767048fb883a050294898",
+      "sha256": "2d497afde427536af48d02bf1fa9c6acf2613ea88ddb07104497054745289d68"
+    },
+    {
+      "stage": "b1_b2_b3_em_flips",
+      "result_commit": "9777a5ff2ac276fbd61a6b985c1e90980a763b1c",
+      "sha256": "2f323751192f790354c1c90e32a4e67ef748dd019c1b14ee3708efa29719dc19"
+    },
+    {
+      "stage": "b3_pass8_review",
+      "result_commit": "feb1bf2db276275bdc90b4feac7c9d62ef61ae90",
+      "sha256": "8d4893cfa65e6729f629a3a771ab12db4ad4d483b951feedfc9c008b132d002d"
+    },
+    {
+      "stage": "b4_smoke4_claim_review",
+      "result_commit": "f980c15457d9553f3d6d84a8874b8e1d80dc537a",
+      "sha256": "660c9afa374797d2d8f87f550f4ee5b3f19b5f7f3a5ab74544779dc84ff70f5c"
+    },
+    {
+      "stage": "answer_surface32",
+      "result_commit": "3209141a8636b09e21946fc616c5c2b7eed9c7e2",
+      "sha256": "88597f8cb42e99a7fc951cea4db5adf9a569fe9ad41d633bdb088e40586d4d11"
+    },
+    {
+      "stage": "response_access_audit32",
+      "result_commit": "c690b7b3973ef3dc22f60bf2421ee1391a3fee58",
+      "sha256": "bd4c89dd2d9370b568f4e7f51ff7a0b9bd2cd32669f0c7c3c4dfae6f4d1e7423"
+    },
+    {
+      "stage": "response_agreement32",
+      "result_commit": "acfb3ff0c58df8f9bbb82c11c12eeb059cc276f2",
+      "sha256": "2ba6a9f74baa2fc919509d158ffe80fa97465af952a14034b7fc95b7a306e999"
+    },
+    {
+      "stage": "development_macro128",
+      "result_commit": "87355f277c1e31336aa90e299531bd1a21288577",
+      "sha256": "84d339737ffda7086145532612453826fb2af576bde81cfee8538f4b87b88081"
+    },
+    {
+      "stage": "MuSiQue_public_paragraph_alignment",
+      "result_commit": "878f3e07d9aa59247105624f7beaa0cc4abd9aa8",
+      "sha256": "d3911a5da0d3f3c29d9ac8a5d62741caa3550671ede2e28dc3c1d11a1c855f95"
+    },
+    {
+      "stage": "MuSiQue_paragraph_metrics4",
+      "result_commit": "c7a55ea8197f7366a472311a705bbecec899b70a",
+      "sha256": "069a8087c12a9190748ed4dd5b9e621d4db37d465b1e444c64f07e0278cfb538"
+    },
+    {
+      "stage": "formal_prefix_recheck",
+      "result_commit": "03af3427ec5c1dca9bda06ef8f81a802ab8b48b2",
+      "sha256": "40b87eb6847f46b30f82dc5b436efe47368e9e3d26a7dada0d657581162c3a0a"
+    },
+    {
+      "stage": "HotpotQA_block01_strata",
+      "result_commit": "a0727c7520c29d7907700889524932f96d9aaa50",
+      "sha256": "cf81ff550ae19eb625276f1d7b5ee3d91492e42f48fdd63fd553c2b8023355ae"
+    },
+    {
+      "stage": "a2_formatcheck_v1_smoke4",
+      "result_commit": "0ce84d7fcc06099676d4e2ab90550418b4de98cf",
+      "sha256": "2287ebc1525b11d3279c3afb00c1f23a49d9f760c54eac645da4827af2a3c369"
+    },
+    {
+      "stage": "a2_formatcheck_v1_partial",
+      "result_commit": "0ce84d7fcc06099676d4e2ab90550418b4de98cf",
+      "sha256": "2d16c0fe853d5838a44cf9625bbe21cc3edfb1499acf3a8004e53581e54b6ba4"
+    }
+  ],
+  "scope": "All expected result files verified against HEAD, all four approved 500-question cohorts and reserved 468-question subsets complete."
+}
