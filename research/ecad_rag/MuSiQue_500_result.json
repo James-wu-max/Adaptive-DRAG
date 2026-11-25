@@ -1,0 +1,242 @@
+{
+  "dataset": "MuSiQue",
+  "inference_revision": "594d3e6c1308d8810f566259149b8892e379aac0",
+  "blocks": [
+    "ecad_MuSiQue_500_block01_20261124_182327Z",
+    "ecad_MuSiQue_500_block02_20261124_205440Z",
+    "ecad_MuSiQue_500_block03_20261124_232557Z",
+    "ecad_MuSiQue_500_block04_20261125_021012Z",
+    "ecad_MuSiQue_500_block05_20261125_045236Z"
+  ],
+  "all500": {
+    "methods": {
+      "B1": {
+        "n": 500,
+        "averages": {
+          "answer_rounds": 3,
+          "completion_tokens": 1484.34,
+          "em": 0.098,
+          "f1": 0.1807913854287997,
+          "final_queries": 1.124,
+          "llm_calls": 13.452,
+          "logical_generation_seconds": 88.14207946209609,
+          "prompt_tokens": 10998.122,
+          "query_rounds": 1.484,
+          "question_seconds": 104.10815364526584,
+          "repeated_searches": 0.01,
+          "response_calls": 9,
+          "response_tokens": 8516.068,
+          "retriever_calls": 1.552,
+          "total_tokens": 12482.462
+        },
+        "metric_n": {
+          "answer_rounds": 500,
+          "completion_tokens": 500,
+          "em": 500,
+          "f1": 500,
+          "final_queries": 500,
+          "llm_calls": 500,
+          "logical_generation_seconds": 500,
+          "prompt_tokens": 500,
+          "query_rounds": 500,
+          "question_seconds": 500,
+          "repeated_searches": 500,
+          "response_calls": 500,
+          "response_tokens": 500,
+          "retriever_calls": 500,
+          "total_tokens": 500
+        },
+        "totals": {
+          "llm_calls": 6726,
+          "retriever_calls": 776,
+          "prompt_tokens": 5499061,
+          "completion_tokens": 742170,
+          "total_tokens": 6241231
+        },
+        "p95_question_seconds": 166.29867364792153
+      }
+    },
+    "paired_to_B1": {},
+    "strata": {
+      "question_type": {
+        "hops_2": {
+          "n": 256,
+          "methods": {
+            "B1": {
+              "em": 0.14453125,
+              "f1": 0.22301689022806503,
+              "total_tokens": 11347.58984375,
+              "query_rounds": 1.37890625,
+              "answer_rounds": 3
+            }
+          }
+        },
+        "hops_3": {
+          "n": 161,
+          "methods": {
+            "B1": {
+              "em": 0.055900621118012424,
+              "f1": 0.1495632269806356,
+              "total_tokens": 13394.254658385093,
+              "query_rounds": 1.5714285714285714,
+              "answer_rounds": 3
+            }
+          }
+        },
+        "hops_4": {
+          "n": 83,
+          "methods": {
+            "B1": {
+              "em": 0.03614457831325301,
+              "f1": 0.11112878641123941,
+              "total_tokens": 14214.132530120482,
+              "query_rounds": 1.6385542168674698,
+              "answer_rounds": 3
+            }
+          }
+        }
+      }
+    }
+  },
+  "new468": {
+    "methods": {
+      "B1": {
+        "n": 468,
+        "averages": {
+          "answer_rounds": 3,
+          "completion_tokens": 1488.1538461538462,
+          "em": 0.09615384615384616,
+          "f1": 0.18393844597093986,
+          "final_queries": 1.126068376068376,
+          "llm_calls": 13.5,
+          "logical_generation_seconds": 88.61198720629984,
+          "prompt_tokens": 11040.247863247863,
+          "query_rounds": 1.5,
+          "question_seconds": 104.71645239198533,
+          "repeated_searches": 0.010683760683760684,
+          "response_calls": 9,
+          "response_tokens": 8518.149572649572,
+          "retriever_calls": 1.5705128205128205,
+          "total_tokens": 12528.401709401709
+        },
+        "metric_n": {
+          "answer_rounds": 468,
+          "completion_tokens": 468,
+          "em": 468,
+          "f1": 468,
+          "final_queries": 468,
+          "llm_calls": 468,
+          "logical_generation_seconds": 468,
+          "prompt_tokens": 468,
+          "query_rounds": 468,
+          "question_seconds": 468,
+          "repeated_searches": 468,
+          "response_calls": 468,
+          "response_tokens": 468,
+          "retriever_calls": 468,
+          "total_tokens": 468
+        },
+        "totals": {
+          "llm_calls": 6318,
+          "retriever_calls": 735,
+          "prompt_tokens": 5166836,
+          "completion_tokens": 696456,
+          "total_tokens": 5863292
+        },
+        "p95_question_seconds": 166.71330337692052
+      }
+    },
+    "paired_to_B1": {},
+    "strata": {
+      "question_type": {
+        "hops_2": {
+          "n": 243,
+          "methods": {
+            "B1": {
+              "em": 0.13991769547325103,
+              "f1": 0.2215733493760685,
+              "total_tokens": 11349.415637860082,
+              "query_rounds": 1.3868312757201646,
+              "answer_rounds": 3
+            }
+          }
+        },
+        "hops_3": {
+          "n": 149,
+          "methods": {
+            "B1": {
+              "em": 0.053691275167785234,
+              "f1": 0.15489717814686127,
+              "total_tokens": 13539.557046979866,
+              "query_rounds": 1.604026845637584,
+              "answer_rounds": 3
+            }
+          }
+        },
+        "hops_4": {
+          "n": 76,
+          "methods": {
+            "B1": {
+              "em": 0.039473684210526314,
+              "f1": 0.12054196410701147,
+              "total_tokens": 14315.657894736842,
+              "query_rounds": 1.6578947368421053,
+              "answer_rounds": 3
+            }
+          }
+        }
+      }
+    }
+  },
+  "prefix32": {
+    "methods": {
+      "B1": {
+        "n": 32,
+        "averages": {
+          "answer_rounds": 3,
+          "completion_tokens": 1428.5625,
+          "em": 0.125,
+          "f1": 0.134765625,
+          "final_queries": 1.09375,
+          "llm_calls": 12.75,
+          "logical_generation_seconds": 81.26967870311637,
+          "prompt_tokens": 10382.03125,
+          "query_rounds": 1.25,
+          "question_seconds": 95.21178447449347,
+          "repeated_searches": 0,
+          "response_calls": 9,
+          "response_tokens": 8485.625,
+          "retriever_calls": 1.28125,
+          "total_tokens": 11810.59375
+        },
+        "metric_n": {
+          "answer_rounds": 32,
+          "completion_tokens": 32,
+          "em": 32,
+          "f1": 32,
+          "final_queries": 32,
+          "llm_calls": 32,
+          "logical_generation_seconds": 32,
+          "prompt_tokens": 32,
+          "query_rounds": 32,
+          "question_seconds": 32,
+          "repeated_searches": 32,
+          "response_calls": 32,
+          "response_tokens": 32,
+          "retriever_calls": 32,
+          "total_tokens": 32
+        },
+        "totals": {
+          "llm_calls": 408,
+          "retriever_calls": 41,
+          "prompt_tokens": 332225,
+          "completion_tokens": 45714,
+          "total_tokens": 377939
+        },
+        "p95_question_seconds": 153.51821179827675
+      }
+    },
+    "paired_to_B1": {},
+    "strata": {}
+  }
+}
