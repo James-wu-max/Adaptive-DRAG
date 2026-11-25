@@ -14,7 +14,20 @@ def checked(key):
     commit=subprocess.check_output(["git","log","-1","--format=%H","--",str(path)],text=True).strip()
     return json.loads(current),commit,hashlib.sha256(current).hexdigest()
 
+def checked_runtime(run):
+    folder=Path("experiments")/run
+    manifest=json.loads((folder/"manifest.json").read_text())
+    runtime=json.loads((folder/"comparison_contract.json").read_text())["runtime"]
+    command=manifest["command"]
+    model=Path(command[command.index("--model")+1])
+    encoder=Path(command[command.index("--encoder")+1])
+    assert manifest["status"]=="completed" and manifest["return_code"]==0
+    assert model.resolve()==Path("models/Llama-3.1-8B-Instruct").resolve()==Path(runtime["model"]["path"]).parent
+    assert encoder.resolve()==Path("models/e5-base-v2").resolve()==Path(runtime["encoder_files"]["config.json"]["path"]).parent
+    return {"run":run,"generator":model.name,"retriever_encoder":encoder.name,"backend":runtime["backend"]}
+
 def main():
+    inference=[]
     stages=[("B0 原始实现小样","b0_smoke4"),("B1 论文基线","b1_dev32")]
     for arm in ("B2","B3","B4","A1","A2","A3","A4","A5","A6","A7"):
         stages.extend([(arm+" 4 题",arm.lower()+"_smoke4"),(arm+" 32 题",arm.lower()+"_dev32")])
@@ -27,6 +40,8 @@ def main():
         assert set(final["all500"]["methods"])==chosen and "B1" in chosen
         for group,n in (("all500",500),("new468",468),("prefix32",32)):
             assert all(r["n"]==n for r in final[group]["methods"].values())
+        for i in range(1,6):
+            block,_,_=checked(f"{ds}_500_block{i:02d}");inference.append(checked_runtime(block["run"]))
         stages.append((ds+" 入选决定",ds+"_gate500"))
         stages.extend([(f"{ds} 第 {i} 批 100 题",f"{ds}_500_block{i:02d}") for i in range(1,6)])
         stages.append((ds+" 完整 500 题",ds+"_500_result"))
@@ -49,8 +64,9 @@ def main():
         _,commit,digest=checked(k)
         lines.append(f"| {title} | [{k}.json]({k}.json) | `{commit[:10]}` |")
         receipt.append({"stage":k,"result_commit":commit,"sha256":digest})
+    assert len({r["run"] for r in inference})==20
     (HERE/"MILESTONES.md").write_text("\n".join(lines)+"\n")
-    (HERE/"final_verification.json").write_text(json.dumps({"branch":"codex/ecad-rag","results":receipt,"scope":"All expected result files verified against HEAD, all four approved 500-question cohorts and reserved 468-question subsets complete."},indent=2)+"\n")
+    (HERE/"final_verification.json").write_text(json.dumps({"branch":"codex/ecad-rag","expansion_model_verification":inference,"results":receipt,"scope":"All expected result files verified against HEAD, all four approved 500-question cohorts and reserved 468-question subsets complete."},indent=2)+"\n")
     print("Verified result stages:",len(stages))
 
 if __name__=="__main__":main()
