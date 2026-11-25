@@ -1,0 +1,14 @@
+{
+  "file": "ECAD-RAG-verified-results.zip",
+  "sha256": "a187e664d7d0dabd0c012f2b167de5c74b14eaefa936a967e5f0c27deecf93a8",
+  "bytes": 1004157,
+  "archive_entries": 97,
+  "verified_stage_results": 82,
+  "formal_batches": 20,
+  "distinct_dataset_questions": 2000,
+  "method_question_records": 3500,
+  "generator": "local Llama-3.1-8B-Instruct",
+  "encoder": "e5-base-v2",
+  "inference_backend": "vLLM",
+  "scope": "Checked result files, index and figures; raw inference logs remain on the experiment server."
+}
