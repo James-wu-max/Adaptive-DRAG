@@ -1,0 +1,4185 @@
+{
+  "run": "ecad_reader_review26_n500_20261126_054341Z",
+  "source_blocks": {
+    "HotpotQA_500_block01.json": "73ce642931ff7a7e42c1388628403cf1ffdc9fec367bb60325b1f137ff8f32ea",
+    "HotpotQA_500_block02.json": "36eb3b275bfb0ae49087c757bb58ba69343d5d3c9e86fee45706cf9923cf4f66",
+    "HotpotQA_500_block03.json": "8eb844baa9d29a1c5ae65384f881dfbe5b0cdce48be4a7e5581d0e5267f7b50f",
+    "HotpotQA_500_block04.json": "d094ef67c4ebbaf187b8b6a8622663e4aebd57452309de46d52b71f8a3531acb",
+    "HotpotQA_500_block05.json": "af4cc495da918f1ee4f50442ab34f6df790fc2817d43c7063c8ca57b0726a4a2",
+    "2wiki_500_block01.json": "b589b9e7cd67d57998f2f037ef49f96d9d5c15710d29e1f53d627dfe2f03d28d",
+    "2wiki_500_block02.json": "ccc184563ce3516f4840d23fcec6b7d3a1033c678053c5e1d1f94931a6b89b77",
+    "2wiki_500_block03.json": "31ad28313e0311dac6c78917d348505334968c5e59f44d3126b7e8cc65bfc477",
+    "2wiki_500_block04.json": "9a9a38f0082725ced903d730ea1cd49056cd3380dd4f8ac4094696942cb09f54",
+    "2wiki_500_block05.json": "ca597149a33eed3ec6e07e82c27f774235f19e56d707764b867ac33f8fed3e43",
+    "NQ_500_block01.json": "8b5342fb6257e8602a66fab19ac0c093600177e865d1a34ff93ea24f7333565f",
+    "NQ_500_block02.json": "be90db0e9695cd297531427b2b753b9c0193bc8244ee4f6fbe0db161518acdbd",
+    "NQ_500_block03.json": "c202facf7b9bd2bdae4aff91d4e2843d8a6cae465572e79b1ff4c085212563d1",
+    "NQ_500_block04.json": "4d3bd5b4453ae261b7267f6a3a41680bfa589bb54dc8d470fbe0e106eb81c19b",
+    "NQ_500_block05.json": "a23515ef8a5b6be2dbba46bb8e075dd29f90abef36244b50a4bc7fa161f8c292",
+    "MuSiQue_500_block01.json": "ab47c10065902b79f87f1cc0ca089806db9ee7190bd91180bd513028906481d8",
+    "MuSiQue_500_block02.json": "37d7d66fa10fbe31aabee009d9955debc61b7d5026d34cc218a5ea775bc0ab31",
+    "MuSiQue_500_block03.json": "0c1eb1418c8e9286a2668be3c9cbc17e0161cf5ac2a2739c2d1151b397022d7e",
+    "MuSiQue_500_block04.json": "54ba3c71276ad3dca18dbed1befc3d704bf17e2fcb5585d9c1d6ea4fe2bbccc6",
+    "MuSiQue_500_block05.json": "db0e647d6b51e7584fa175262b20cc645fa0ddf0a0485d54aa70c31a4a34b19d"
+  },
+  "protocol_sha256": "590000cab55b83f0b62c90c34a81e852a94ae18acbef6658671f64b7791708dc",
+  "metrics": {
+    "new468": {
+      "macro": {
+        "C": {
+          "em": 0.12980769230769232,
+          "f1": 0.20556794241574905,
+          "llm_calls": 1,
+          "retriever_calls": 0,
+          "total_tokens": 89.00267094017094
+        },
+        "R": {
+          "em": 0.23183760683760685,
+          "f1": 0.3161833687541173,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 574.9695512820513
+        },
+        "D": {
+          "em": 0.23130341880341881,
+          "f1": 0.3235427312295614,
+          "llm_calls": 5.309294871794871,
+          "retriever_calls": 1.5074786324786325,
+          "total_tokens": 4409.736111111111
+        },
+        "T1": {
+          "em": 0.266025641025641,
+          "f1": 0.36456878107713914,
+          "llm_calls": 7.309294871794871,
+          "retriever_calls": 1.5074786324786325,
+          "total_tokens": 5569.220085470086
+        },
+        "B1": {
+          "em": 0.27724358974358976,
+          "f1": 0.38384944306708846,
+          "llm_calls": 13.309294871794872,
+          "retriever_calls": 1.5074786324786325,
+          "total_tokens": 11663.95673076923
+        }
+      },
+      "by_dataset": {
+        "HotpotQA": {
+          "C": {
+            "em": 0.14743589743589744,
+            "f1": 0.21814841108414645,
+            "llm_calls": 1,
+            "retriever_calls": 0,
+            "total_tokens": 88.19871794871794
+          },
+          "R": {
+            "em": 0.25427350427350426,
+            "f1": 0.3569663393722348,
+            "llm_calls": 1,
+            "retriever_calls": 1,
+            "total_tokens": 581.3012820512821
+          },
+          "D": {
+            "em": 0.26282051282051283,
+            "f1": 0.3818941893000848,
+            "llm_calls": 5.032051282051282,
+            "retriever_calls": 1.3952991452991452,
+            "total_tokens": 4189.51282051282
+          },
+          "T1": {
+            "em": 0.30982905982905984,
+            "f1": 0.43143522479207025,
+            "llm_calls": 7.032051282051282,
+            "retriever_calls": 1.3952991452991452,
+            "total_tokens": 5289.995726495727
+          },
+          "B1": {
+            "em": 0.32264957264957267,
+            "f1": 0.4545072201571089,
+            "llm_calls": 13.032051282051283,
+            "retriever_calls": 1.3952991452991452,
+            "total_tokens": 11191.023504273504
+          }
+        },
+        "2wiki": {
+          "C": {
+            "em": 0.14957264957264957,
+            "f1": 0.24266493052637028,
+            "llm_calls": 1,
+            "retriever_calls": 0,
+            "total_tokens": 88.4957264957265
+          },
+          "R": {
+            "em": 0.22008547008547008,
+            "f1": 0.287635967877288,
+            "llm_calls": 1,
+            "retriever_calls": 1,
+            "total_tokens": 597.0192307692307
+          },
+          "D": {
+            "em": 0.20085470085470086,
+            "f1": 0.27970137394619643,
+            "llm_calls": 5.82051282051282,
+            "retriever_calls": 1.7200854700854702,
+            "total_tokens": 5021.957264957265
+          },
+          "T1": {
+            "em": 0.2948717948717949,
+            "f1": 0.3645471920567829,
+            "llm_calls": 7.82051282051282,
+            "retriever_calls": 1.7200854700854702,
+            "total_tokens": 6226.822649572649
+          },
+          "B1": {
+            "em": 0.33974358974358976,
+            "f1": 0.40981923552178373,
+            "llm_calls": 13.820512820512821,
+            "retriever_calls": 1.7200854700854702,
+            "total_tokens": 12491.75641025641
+          }
+        },
+        "NQ": {
+          "C": {
+            "em": 0.1987179487179487,
+            "f1": 0.28778732256892037,
+            "llm_calls": 1,
+            "retriever_calls": 0,
+            "total_tokens": 83.84188034188034
+          },
+          "R": {
+            "em": 0.3888888888888889,
+            "f1": 0.5085211168651568,
+            "llm_calls": 1,
+            "retriever_calls": 1,
+            "total_tokens": 547.1452991452992
+          },
+          "D": {
+            "em": 0.38675213675213677,
+            "f1": 0.5084526857710846,
+            "llm_calls": 4.884615384615385,
+            "retriever_calls": 1.3440170940170941,
+            "total_tokens": 3783.1581196581196
+          },
+          "T1": {
+            "em": 0.3717948717948718,
+            "f1": 0.4918867674581637,
+            "llm_calls": 6.884615384615385,
+            "retriever_calls": 1.3440170940170941,
+            "total_tokens": 4829.647435897436
+          },
+          "B1": {
+            "em": 0.3504273504273504,
+            "f1": 0.4871328706185213,
+            "llm_calls": 12.884615384615385,
+            "retriever_calls": 1.3440170940170941,
+            "total_tokens": 10444.645299145299
+          }
+        },
+        "MuSiQue": {
+          "C": {
+            "em": 0.023504273504273504,
+            "f1": 0.07367110548355907,
+            "llm_calls": 1,
+            "retriever_calls": 0,
+            "total_tokens": 95.47435897435898
+          },
+          "R": {
+            "em": 0.0641025641025641,
+            "f1": 0.11161005090178962,
+            "llm_calls": 1,
+            "retriever_calls": 1,
+            "total_tokens": 574.4123931623932
+          },
+          "D": {
+            "em": 0.07478632478632478,
+            "f1": 0.1241226759008797,
+            "llm_calls": 5.5,
+            "retriever_calls": 1.5705128205128205,
+            "total_tokens": 4644.316239316239
+          },
+          "T1": {
+            "em": 0.0876068376068376,
+            "f1": 0.17040594000153983,
+            "llm_calls": 7.5,
+            "retriever_calls": 1.5705128205128205,
+            "total_tokens": 5930.41452991453
+          },
+          "B1": {
+            "em": 0.09615384615384616,
+            "f1": 0.18393844597093986,
+            "llm_calls": 13.5,
+            "retriever_calls": 1.5705128205128205,
+            "total_tokens": 12528.401709401709
+          }
+        }
+      }
+    },
+    "all500": {
+      "macro": {
+        "C": {
+          "em": 0.1295,
+          "f1": 0.20371311973838654,
+          "llm_calls": 1,
+          "retriever_calls": 0,
+          "total_tokens": 88.9095
+        },
+        "R": {
+          "em": 0.2355,
+          "f1": 0.31945035681907746,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 574.587
+        },
+        "D": {
+          "em": 0.2345,
+          "f1": 0.32598053087303547,
+          "llm_calls": 5.3155,
+          "retriever_calls": 1.5115,
+          "total_tokens": 4421.541
+        },
+        "T1": {
+          "em": 0.269,
+          "f1": 0.3658909245427477,
+          "llm_calls": 7.3155,
+          "retriever_calls": 1.5115,
+          "total_tokens": 5582.102
+        },
+        "B1": {
+          "em": 0.28,
+          "f1": 0.3836661264299838,
+          "llm_calls": 13.3155,
+          "retriever_calls": 1.5115,
+          "total_tokens": 11679.3215
+        }
+      },
+      "by_dataset": {
+        "HotpotQA": {
+          "C": {
+            "em": 0.15,
+            "f1": 0.2199202461080944,
+            "llm_calls": 1,
+            "retriever_calls": 0,
+            "total_tokens": 88.292
+          },
+          "R": {
+            "em": 0.26,
+            "f1": 0.3605538269857451,
+            "llm_calls": 1,
+            "retriever_calls": 1,
+            "total_tokens": 581.408
+          },
+          "D": {
+            "em": 0.27,
+            "f1": 0.38588629451821266,
+            "llm_calls": 5.092,
+            "retriever_calls": 1.424,
+            "total_tokens": 4259.578
+          },
+          "T1": {
+            "em": 0.314,
+            "f1": 0.43439003707204443,
+            "llm_calls": 7.092,
+            "retriever_calls": 1.424,
+            "total_tokens": 5363.5
+          },
+          "B1": {
+            "em": 0.326,
+            "f1": 0.4554076469559429,
+            "llm_calls": 13.092,
+            "retriever_calls": 1.424,
+            "total_tokens": 11272.67
+          }
+        },
+        "2wiki": {
+          "C": {
+            "em": 0.152,
+            "f1": 0.24186984505815265,
+            "llm_calls": 1,
+            "retriever_calls": 0,
+            "total_tokens": 88.47
+          },
+          "R": {
+            "em": 0.23,
+            "f1": 0.2978313784872541,
+            "llm_calls": 1,
+            "retriever_calls": 1,
+            "total_tokens": 595.842
+          },
+          "D": {
+            "em": 0.208,
+            "f1": 0.28705184167552183,
+            "llm_calls": 5.83,
+            "retriever_calls": 1.724,
+            "total_tokens": 5048.468
+          },
+          "T1": {
+            "em": 0.298,
+            "f1": 0.36681617176514875,
+            "llm_calls": 7.83,
+            "retriever_calls": 1.724,
+            "total_tokens": 6258.002
+          },
+          "B1": {
+            "em": 0.346,
+            "f1": 0.4139980508252012,
+            "llm_calls": 13.83,
+            "retriever_calls": 1.724,
+            "total_tokens": 12534.98
+          }
+        },
+        "NQ": {
+          "C": {
+            "em": 0.194,
+            "f1": 0.28190623305468787,
+            "llm_calls": 1,
+            "retriever_calls": 0,
+            "total_tokens": 83.628
+          },
+          "R": {
+            "em": 0.39,
+            "f1": 0.5090000078100291,
+            "llm_calls": 1,
+            "retriever_calls": 1,
+            "total_tokens": 547.026
+          },
+          "D": {
+            "em": 0.388,
+            "f1": 0.5088559563059776,
+            "llm_calls": 4.888,
+            "retriever_calls": 1.346,
+            "total_tokens": 3778.876
+          },
+          "T1": {
+            "em": 0.372,
+            "f1": 0.489924196159023,
+            "llm_calls": 6.888,
+            "retriever_calls": 1.346,
+            "total_tokens": 4822.744
+          },
+          "B1": {
+            "em": 0.35,
+            "f1": 0.48446742250999153,
+            "llm_calls": 12.888,
+            "retriever_calls": 1.346,
+            "total_tokens": 10427.174
+          }
+        },
+        "MuSiQue": {
+          "C": {
+            "em": 0.022,
+            "f1": 0.07115615473261129,
+            "llm_calls": 1,
+            "retriever_calls": 0,
+            "total_tokens": 95.248
+          },
+          "R": {
+            "em": 0.062,
+            "f1": 0.11041621399328143,
+            "llm_calls": 1,
+            "retriever_calls": 1,
+            "total_tokens": 574.072
+          },
+          "D": {
+            "em": 0.072,
+            "f1": 0.12212803099242976,
+            "llm_calls": 5.452,
+            "retriever_calls": 1.552,
+            "total_tokens": 4599.242
+          },
+          "T1": {
+            "em": 0.092,
+            "f1": 0.1724332931747746,
+            "llm_calls": 7.452,
+            "retriever_calls": 1.552,
+            "total_tokens": 5884.162
+          },
+          "B1": {
+            "em": 0.098,
+            "f1": 0.1807913854287997,
+            "llm_calls": 13.452,
+            "retriever_calls": 1.552,
+            "total_tokens": 12482.462
+          }
+        }
+      }
+    },
+    "prefix32": {
+      "macro": {
+        "C": {
+          "em": 0.125,
+          "f1": 0.17658633808196017,
+          "llm_calls": 1,
+          "retriever_calls": 0,
+          "total_tokens": 87.546875
+        },
+        "R": {
+          "em": 0.2890625,
+          "f1": 0.3672300572691198,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 568.9921875
+        },
+        "D": {
+          "em": 0.28125,
+          "f1": 0.36163335065884405,
+          "llm_calls": 5.40625,
+          "retriever_calls": 1.5703125,
+          "total_tokens": 4594.1875
+        },
+        "T1": {
+          "em": 0.3125,
+          "f1": 0.38522727272727275,
+          "llm_calls": 7.40625,
+          "retriever_calls": 1.5703125,
+          "total_tokens": 5770.5
+        },
+        "B1": {
+          "em": 0.3203125,
+          "f1": 0.3809851206123285,
+          "llm_calls": 13.40625,
+          "retriever_calls": 1.5703125,
+          "total_tokens": 11904.03125
+        }
+      },
+      "by_dataset": {
+        "HotpotQA": {
+          "C": {
+            "em": 0.1875,
+            "f1": 0.24583333333333335,
+            "llm_calls": 1,
+            "retriever_calls": 0,
+            "total_tokens": 89.65625
+          },
+          "R": {
+            "em": 0.34375,
+            "f1": 0.41302083333333334,
+            "llm_calls": 1,
+            "retriever_calls": 1,
+            "total_tokens": 582.96875
+          },
+          "D": {
+            "em": 0.375,
+            "f1": 0.44427083333333334,
+            "llm_calls": 5.96875,
+            "retriever_calls": 1.84375,
+            "total_tokens": 5284.28125
+          },
+          "T1": {
+            "em": 0.375,
+            "f1": 0.47760416666666666,
+            "llm_calls": 7.96875,
+            "retriever_calls": 1.84375,
+            "total_tokens": 6438.5
+          },
+          "B1": {
+            "em": 0.375,
+            "f1": 0.46857638888888886,
+            "llm_calls": 13.96875,
+            "retriever_calls": 1.84375,
+            "total_tokens": 12466.75
+          }
+        },
+        "2wiki": {
+          "C": {
+            "em": 0.1875,
+            "f1": 0.2302417200854701,
+            "llm_calls": 1,
+            "retriever_calls": 0,
+            "total_tokens": 88.09375
+          },
+          "R": {
+            "em": 0.375,
+            "f1": 0.44693925865800865,
+            "llm_calls": 1,
+            "retriever_calls": 1,
+            "total_tokens": 578.625
+          },
+          "D": {
+            "em": 0.3125,
+            "f1": 0.3945524322169059,
+            "llm_calls": 5.96875,
+            "retriever_calls": 1.78125,
+            "total_tokens": 5436.1875
+          },
+          "T1": {
+            "em": 0.34375,
+            "f1": 0.4,
+            "llm_calls": 7.96875,
+            "retriever_calls": 1.78125,
+            "total_tokens": 6714
+          },
+          "B1": {
+            "em": 0.4375,
+            "f1": 0.4751132246376812,
+            "llm_calls": 13.96875,
+            "retriever_calls": 1.78125,
+            "total_tokens": 13167.125
+          }
+        },
+        "NQ": {
+          "C": {
+            "em": 0.125,
+            "f1": 0.19589529890903729,
+            "llm_calls": 1,
+            "retriever_calls": 0,
+            "total_tokens": 80.5
+          },
+          "R": {
+            "em": 0.40625,
+            "f1": 0.5160037878787879,
+            "llm_calls": 1,
+            "retriever_calls": 1,
+            "total_tokens": 545.28125
+          },
+          "D": {
+            "em": 0.40625,
+            "f1": 0.5147537878787879,
+            "llm_calls": 4.9375,
+            "retriever_calls": 1.375,
+            "total_tokens": 3716.25
+          },
+          "T1": {
+            "em": 0.375,
+            "f1": 0.46122159090909093,
+            "llm_calls": 6.9375,
+            "retriever_calls": 1.375,
+            "total_tokens": 4721.78125
+          },
+          "B1": {
+            "em": 0.34375,
+            "f1": 0.4454852439227439,
+            "llm_calls": 12.9375,
+            "retriever_calls": 1.375,
+            "total_tokens": 10171.65625
+          }
+        },
+        "MuSiQue": {
+          "C": {
+            "em": 0.0,
+            "f1": 0.034375,
+            "llm_calls": 1,
+            "retriever_calls": 0,
+            "total_tokens": 91.9375
+          },
+          "R": {
+            "em": 0.03125,
+            "f1": 0.09295634920634921,
+            "llm_calls": 1,
+            "retriever_calls": 1,
+            "total_tokens": 569.09375
+          },
+          "D": {
+            "em": 0.03125,
+            "f1": 0.09295634920634921,
+            "llm_calls": 4.75,
+            "retriever_calls": 1.28125,
+            "total_tokens": 3940.03125
+          },
+          "T1": {
+            "em": 0.15625,
+            "f1": 0.20208333333333334,
+            "llm_calls": 6.75,
+            "retriever_calls": 1.28125,
+            "total_tokens": 5207.71875
+          },
+          "B1": {
+            "em": 0.125,
+            "f1": 0.134765625,
+            "llm_calls": 12.75,
+            "retriever_calls": 1.28125,
+            "total_tokens": 11810.59375
+          }
+        }
+      }
+    }
+  },
+  "paired_new468": {
+    "macro": {
+      "R-C": {
+        "n_pairs": 1872,
+        "delta_macro_em": 0.10202991452991453,
+        "delta_macro_f1": 0.11061542633836824,
+        "total_token_ratio": 6.460138164488965,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            0.08226495726495726,
+            0.12126068376068376
+          ],
+          "f1_delta": [
+            0.09090493480267624,
+            0.12950136661878586
+          ],
+          "token_ratio": [
+            6.380973368801212,
+            6.5336515942731985
+          ]
+        },
+        "datasets": {
+          "HotpotQA": {
+            "n": 468,
+            "gained_correct": 71,
+            "lost_correct": 21,
+            "delta_em": 0.10683760683760683,
+            "delta_f1": 0.1388179282880884,
+            "token_ratio": 6.590813285849262
+          },
+          "2wiki": {
+            "n": 468,
+            "gained_correct": 77,
+            "lost_correct": 44,
+            "delta_em": 0.07051282051282051,
+            "delta_f1": 0.04497103735091772,
+            "token_ratio": 6.746305775545683
+          },
+          "NQ": {
+            "n": 468,
+            "gained_correct": 104,
+            "lost_correct": 15,
+            "delta_em": 0.19017094017094016,
+            "delta_f1": 0.2207337942962363,
+            "token_ratio": 6.525918752229981
+          },
+          "MuSiQue": {
+            "n": 468,
+            "gained_correct": 28,
+            "lost_correct": 9,
+            "delta_em": 0.0405982905982906,
+            "delta_f1": 0.03793894541823054,
+            "token_ratio": 6.016404816257106
+          }
+        }
+      },
+      "D-R": {
+        "n_pairs": 1872,
+        "delta_macro_em": -0.000534188034188034,
+        "delta_macro_f1": 0.00735936247544409,
+        "total_token_ratio": 7.669512413793744,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.010697115384615376,
+            0.010149572649572648
+          ],
+          "f1_delta": [
+            -0.002758497746260252,
+            0.01760243177145579
+          ],
+          "token_ratio": [
+            7.4889496043016175,
+            7.849322293009442
+          ]
+        },
+        "datasets": {
+          "HotpotQA": {
+            "n": 468,
+            "gained_correct": 11,
+            "lost_correct": 7,
+            "delta_em": 0.008547008547008548,
+            "delta_f1": 0.024927849927849927,
+            "token_ratio": 7.207128127653474
+          },
+          "2wiki": {
+            "n": 468,
+            "gained_correct": 19,
+            "lost_correct": 28,
+            "delta_em": -0.019230769230769232,
+            "delta_f1": -0.007934593931091544,
+            "token_ratio": 8.411717757377284
+          },
+          "NQ": {
+            "n": 468,
+            "gained_correct": 11,
+            "lost_correct": 12,
+            "delta_em": -0.002136752136752137,
+            "delta_f1": -6.843109407212126e-05,
+            "token_ratio": 6.91435734816296
+          },
+          "MuSiQue": {
+            "n": 468,
+            "gained_correct": 8,
+            "lost_correct": 3,
+            "delta_em": 0.010683760683760684,
+            "delta_f1": 0.0125126249990901,
+            "token_ratio": 8.085334325304567
+          }
+        }
+      },
+      "B1-D": {
+        "n_pairs": 1872,
+        "delta_macro_em": 0.045940170940170943,
+        "delta_macro_f1": 0.06030671183752709,
+        "total_token_ratio": 2.6450464238392466,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            0.028846153846153848,
+            0.06356837606837606
+          ],
+          "f1_delta": [
+            0.04411529544549742,
+            0.07654812190157347
+          ],
+          "token_ratio": [
+            2.6117843875290276,
+            2.680383878897801
+          ]
+        },
+        "datasets": {
+          "HotpotQA": {
+            "n": 468,
+            "gained_correct": 48,
+            "lost_correct": 20,
+            "delta_em": 0.05982905982905983,
+            "delta_f1": 0.07261303085702418,
+            "token_ratio": 2.6711992500606927
+          },
+          "2wiki": {
+            "n": 468,
+            "gained_correct": 85,
+            "lost_correct": 20,
+            "delta_em": 0.1388888888888889,
+            "delta_f1": 0.1301178615755873,
+            "token_ratio": 2.487427859536497
+          },
+          "NQ": {
+            "n": 468,
+            "gained_correct": 26,
+            "lost_correct": 43,
+            "delta_em": -0.03632478632478633,
+            "delta_f1": -0.021319815152563298,
+            "token_ratio": 2.7608270573922433
+          },
+          "MuSiQue": {
+            "n": 468,
+            "gained_correct": 23,
+            "lost_correct": 13,
+            "delta_em": 0.021367521367521368,
+            "delta_f1": 0.05981577007006014,
+            "token_ratio": 2.6975772242516816
+          }
+        }
+      },
+      "B1-R": {
+        "n_pairs": 1872,
+        "delta_macro_em": 0.045405982905982904,
+        "delta_macro_f1": 0.06766607431297117,
+        "total_token_ratio": 20.28621638269585,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            0.02777777777777778,
+            0.06356837606837606
+          ],
+          "f1_delta": [
+            0.050473086371349354,
+            0.08535380953554053
+          ],
+          "token_ratio": [
+            20.035779353355114,
+            20.543024328469922
+          ]
+        },
+        "datasets": {
+          "HotpotQA": {
+            "n": 468,
+            "gained_correct": 53,
+            "lost_correct": 21,
+            "delta_em": 0.06837606837606838,
+            "delta_f1": 0.09754088078487412,
+            "token_ratio": 19.251675249679284
+          },
+          "2wiki": {
+            "n": 468,
+            "gained_correct": 83,
+            "lost_correct": 27,
+            "delta_em": 0.11965811965811966,
+            "delta_f1": 0.12218326764449575,
+            "token_ratio": 20.92354109625812
+          },
+          "NQ": {
+            "n": 468,
+            "gained_correct": 29,
+            "lost_correct": 47,
+            "delta_em": -0.038461538461538464,
+            "delta_f1": -0.021388246246635413,
+            "token_ratio": 19.08934485128718
+          },
+          "MuSiQue": {
+            "n": 468,
+            "gained_correct": 28,
+            "lost_correct": 13,
+            "delta_em": 0.03205128205128205,
+            "delta_f1": 0.07232839506915023,
+            "token_ratio": 21.810813726401935
+          }
+        }
+      },
+      "R-B1": {
+        "n_pairs": 1872,
+        "delta_macro_em": -0.045405982905982904,
+        "delta_macro_f1": -0.06766607431297117,
+        "total_token_ratio": 0.049294554545568206,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.06356837606837606,
+            -0.02777777777777778
+          ],
+          "f1_delta": [
+            -0.08535380953554053,
+            -0.05047308637134936
+          ],
+          "token_ratio": [
+            0.04867832428494016,
+            0.049910711351415754
+          ]
+        },
+        "datasets": {
+          "HotpotQA": {
+            "n": 468,
+            "gained_correct": 21,
+            "lost_correct": 53,
+            "delta_em": -0.06837606837606838,
+            "delta_f1": -0.09754088078487412,
+            "token_ratio": 0.051943531512493125
+          },
+          "2wiki": {
+            "n": 468,
+            "gained_correct": 27,
+            "lost_correct": 83,
+            "delta_em": -0.11965811965811966,
+            "delta_f1": -0.12218326764449575,
+            "token_ratio": 0.04779305737014257
+          },
+          "NQ": {
+            "n": 468,
+            "gained_correct": 47,
+            "lost_correct": 29,
+            "delta_em": 0.038461538461538464,
+            "delta_f1": 0.021388246246635413,
+            "token_ratio": 0.0523852446372758
+          },
+          "MuSiQue": {
+            "n": 468,
+            "gained_correct": 13,
+            "lost_correct": 28,
+            "delta_em": -0.03205128205128205,
+            "delta_f1": -0.07232839506915023,
+            "token_ratio": 0.04584881667158995
+          }
+        }
+      },
+      "D-B1": {
+        "n_pairs": 1872,
+        "delta_macro_em": -0.045940170940170943,
+        "delta_macro_f1": -0.06030671183752709,
+        "total_token_ratio": 0.3780651980196682,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.06356837606837606,
+            -0.028846153846153848
+          ],
+          "f1_delta": [
+            -0.07654812190157348,
+            -0.04411529544549742
+          ],
+          "token_ratio": [
+            0.373080888854469,
+            0.3828799975903247
+          ]
+        },
+        "datasets": {
+          "HotpotQA": {
+            "n": 468,
+            "gained_correct": 20,
+            "lost_correct": 48,
+            "delta_em": -0.05982905982905983,
+            "delta_f1": -0.07261303085702418,
+            "token_ratio": 0.3743636870133438
+          },
+          "2wiki": {
+            "n": 468,
+            "gained_correct": 20,
+            "lost_correct": 85,
+            "delta_em": -0.1388888888888889,
+            "delta_f1": -0.1301178615755873,
+            "token_ratio": 0.4020217093597795
+          },
+          "NQ": {
+            "n": 468,
+            "gained_correct": 43,
+            "lost_correct": 26,
+            "delta_em": 0.03632478632478633,
+            "delta_f1": 0.021319815152563298,
+            "token_ratio": 0.3622103011930622
+          },
+          "MuSiQue": {
+            "n": 468,
+            "gained_correct": 13,
+            "lost_correct": 23,
+            "delta_em": -0.021367521367521368,
+            "delta_f1": -0.05981577007006014,
+            "token_ratio": 0.3707030112094025
+          }
+        }
+      },
+      "C-B1": {
+        "n_pairs": 1872,
+        "delta_macro_em": -0.1474358974358974,
+        "delta_macro_f1": -0.1782815006513394,
+        "total_token_ratio": 0.007630572797426801,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.16826923076923075,
+            -0.1260683760683761
+          ],
+          "f1_delta": [
+            -0.19815049421965136,
+            -0.1573764643942801
+          ],
+          "token_ratio": [
+            0.00750643812755699,
+            0.007758018701206645
+          ]
+        },
+        "datasets": {
+          "HotpotQA": {
+            "n": 468,
+            "gained_correct": 17,
+            "lost_correct": 99,
+            "delta_em": -0.1752136752136752,
+            "delta_f1": -0.2363588090729625,
+            "token_ratio": 0.007881202100508286
+          },
+          "2wiki": {
+            "n": 468,
+            "gained_correct": 32,
+            "lost_correct": 121,
+            "delta_em": -0.19017094017094016,
+            "delta_f1": -0.16715430499541348,
+            "token_ratio": 0.007084330144563714
+          },
+          "NQ": {
+            "n": 468,
+            "gained_correct": 28,
+            "lost_correct": 99,
+            "delta_em": -0.1517094017094017,
+            "delta_f1": -0.19934554804960092,
+            "token_ratio": 0.008027259704907475
+          },
+          "MuSiQue": {
+            "n": 468,
+            "gained_correct": 6,
+            "lost_correct": 40,
+            "delta_em": -0.07264957264957266,
+            "delta_f1": -0.11026734048738078,
+            "token_ratio": 0.007620633596280042
+          }
+        }
+      },
+      "T1-B1": {
+        "n_pairs": 1872,
+        "delta_macro_em": -0.01121794871794872,
+        "delta_macro_f1": -0.01928066198994932,
+        "total_token_ratio": 0.47747262905893845,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.025106837606837608,
+            0.002670940170940172
+          ],
+          "f1_delta": [
+            -0.0327281735485624,
+            -0.005483771353545119
+          ],
+          "token_ratio": [
+            0.47325635372840114,
+            0.48156940485362465
+          ]
+        },
+        "datasets": {
+          "HotpotQA": {
+            "n": 468,
+            "gained_correct": 13,
+            "lost_correct": 19,
+            "delta_em": -0.01282051282051282,
+            "delta_f1": -0.023071995365038706,
+            "token_ratio": 0.4726999031389436
+          },
+          "2wiki": {
+            "n": 468,
+            "gained_correct": 31,
+            "lost_correct": 52,
+            "delta_em": -0.04487179487179487,
+            "delta_f1": -0.0452720434650009,
+            "token_ratio": 0.4984745495405346
+          },
+          "NQ": {
+            "n": 468,
+            "gained_correct": 28,
+            "lost_correct": 18,
+            "delta_em": 0.021367521367521368,
+            "delta_f1": 0.004753896839642345,
+            "token_ratio": 0.46240415998546675
+          },
+          "MuSiQue": {
+            "n": 468,
+            "gained_correct": 8,
+            "lost_correct": 12,
+            "delta_em": -0.008547008547008548,
+            "delta_f1": -0.013532505969400036,
+            "token_ratio": 0.4733576291271184
+          }
+        }
+      }
+    },
+    "HotpotQA": {
+      "R-C": {
+        "n_pairs": 468,
+        "delta_macro_em": 0.10683760683760683,
+        "delta_macro_f1": 0.1388179282880884,
+        "total_token_ratio": 6.590813285849262,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            0.06837606837606838,
+            0.1452991452991453
+          ],
+          "f1_delta": [
+            0.0991275447730733,
+            0.17821109751086248
+          ],
+          "token_ratio": [
+            6.469632439343945,
+            6.693442721195523
+          ]
+        },
+        "datasets": {
+          "HotpotQA": {
+            "n": 468,
+            "gained_correct": 71,
+            "lost_correct": 21,
+            "delta_em": 0.10683760683760683,
+            "delta_f1": 0.1388179282880884,
+            "token_ratio": 6.590813285849262
+          }
+        }
+      },
+      "D-R": {
+        "n_pairs": 468,
+        "delta_macro_em": 0.008547008547008548,
+        "delta_macro_f1": 0.024927849927849927,
+        "total_token_ratio": 7.207128127653474,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.010683760683760684,
+            0.02564102564102564
+          ],
+          "f1_delta": [
+            0.0064122335997336,
+            0.043677079093745755
+          ],
+          "token_ratio": [
+            6.8640330553615225,
+            7.572096302479887
+          ]
+        },
+        "datasets": {
+          "HotpotQA": {
+            "n": 468,
+            "gained_correct": 11,
+            "lost_correct": 7,
+            "delta_em": 0.008547008547008548,
+            "delta_f1": 0.024927849927849927,
+            "token_ratio": 7.207128127653474
+          }
+        }
+      },
+      "B1-D": {
+        "n_pairs": 468,
+        "delta_macro_em": 0.05982905982905983,
+        "delta_macro_f1": 0.07261303085702418,
+        "total_token_ratio": 2.6711992500606927,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            0.02564102564102564,
+            0.09401709401709402
+          ],
+          "f1_delta": [
+            0.039415195757054954,
+            0.10556874538962903
+          ],
+          "token_ratio": [
+            2.6028950214725857,
+            2.742699910764958
+          ]
+        },
+        "datasets": {
+          "HotpotQA": {
+            "n": 468,
+            "gained_correct": 48,
+            "lost_correct": 20,
+            "delta_em": 0.05982905982905983,
+            "delta_f1": 0.07261303085702418,
+            "token_ratio": 2.6711992500606927
+          }
+        }
+      },
+      "B1-R": {
+        "n_pairs": 468,
+        "delta_macro_em": 0.06837606837606838,
+        "delta_macro_f1": 0.09754088078487412,
+        "total_token_ratio": 19.251675249679284,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            0.03205128205128205,
+            0.1047008547008547
+          ],
+          "f1_delta": [
+            0.06305284823642353,
+            0.1331039042569136
+          ],
+          "token_ratio": [
+            18.760887397610535,
+            19.770468874433252
+          ]
+        },
+        "datasets": {
+          "HotpotQA": {
+            "n": 468,
+            "gained_correct": 53,
+            "lost_correct": 21,
+            "delta_em": 0.06837606837606838,
+            "delta_f1": 0.09754088078487412,
+            "token_ratio": 19.251675249679284
+          }
+        }
+      },
+      "R-B1": {
+        "n_pairs": 468,
+        "delta_macro_em": -0.06837606837606838,
+        "delta_macro_f1": -0.09754088078487412,
+        "total_token_ratio": 0.051943531512493125,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.1047008547008547,
+            -0.03205128205128205
+          ],
+          "f1_delta": [
+            -0.1331039042569136,
+            -0.06305284823642356
+          ],
+          "token_ratio": [
+            0.05058048984476565,
+            0.05330238270937895
+          ]
+        },
+        "datasets": {
+          "HotpotQA": {
+            "n": 468,
+            "gained_correct": 21,
+            "lost_correct": 53,
+            "delta_em": -0.06837606837606838,
+            "delta_f1": -0.09754088078487412,
+            "token_ratio": 0.051943531512493125
+          }
+        }
+      },
+      "D-B1": {
+        "n_pairs": 468,
+        "delta_macro_em": -0.05982905982905983,
+        "delta_macro_f1": -0.07261303085702418,
+        "total_token_ratio": 0.3743636870133438,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.09401709401709402,
+            -0.02564102564102564
+          ],
+          "f1_delta": [
+            -0.10556874538962903,
+            -0.039415195757054954
+          ],
+          "token_ratio": [
+            0.3646042339855137,
+            0.3841876033246679
+          ]
+        },
+        "datasets": {
+          "HotpotQA": {
+            "n": 468,
+            "gained_correct": 20,
+            "lost_correct": 48,
+            "delta_em": -0.05982905982905983,
+            "delta_f1": -0.07261303085702418,
+            "token_ratio": 0.3743636870133438
+          }
+        }
+      },
+      "C-B1": {
+        "n_pairs": 468,
+        "delta_macro_em": -0.1752136752136752,
+        "delta_macro_f1": -0.2363588090729625,
+        "total_token_ratio": 0.007881202100508286,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.21581196581196582,
+            -0.13247863247863248
+          ],
+          "f1_delta": [
+            -0.27600633802544433,
+            -0.19539963716518535
+          ],
+          "token_ratio": [
+            0.007638502736542388,
+            0.008130927424660745
+          ]
+        },
+        "datasets": {
+          "HotpotQA": {
+            "n": 468,
+            "gained_correct": 17,
+            "lost_correct": 99,
+            "delta_em": -0.1752136752136752,
+            "delta_f1": -0.2363588090729625,
+            "token_ratio": 0.007881202100508286
+          }
+        }
+      },
+      "T1-B1": {
+        "n_pairs": 468,
+        "delta_macro_em": -0.01282051282051282,
+        "delta_macro_f1": -0.023071995365038706,
+        "total_token_ratio": 0.4726999031389436,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.03632478632478633,
+            0.010683760683760684
+          ],
+          "f1_delta": [
+            -0.046235850065697116,
+            -0.00020790315815897065
+          ],
+          "token_ratio": [
+            0.46435017987278326,
+            0.4810945844486123
+          ]
+        },
+        "datasets": {
+          "HotpotQA": {
+            "n": 468,
+            "gained_correct": 13,
+            "lost_correct": 19,
+            "delta_em": -0.01282051282051282,
+            "delta_f1": -0.023071995365038706,
+            "token_ratio": 0.4726999031389436
+          }
+        }
+      }
+    },
+    "2wiki": {
+      "R-C": {
+        "n_pairs": 468,
+        "delta_macro_em": 0.07051282051282051,
+        "delta_macro_f1": 0.04497103735091772,
+        "total_token_ratio": 6.746305775545683,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            0.02564102564102564,
+            0.11752136752136752
+          ],
+          "f1_delta": [
+            0.0011175806829409963,
+            0.08877844756411653
+          ],
+          "token_ratio": [
+            6.62907972665812,
+            6.844892640098998
+          ]
+        },
+        "datasets": {
+          "2wiki": {
+            "n": 468,
+            "gained_correct": 77,
+            "lost_correct": 44,
+            "delta_em": 0.07051282051282051,
+            "delta_f1": 0.04497103735091772,
+            "token_ratio": 6.746305775545683
+          }
+        }
+      },
+      "D-R": {
+        "n_pairs": 468,
+        "delta_macro_em": -0.019230769230769232,
+        "delta_macro_f1": -0.007934593931091544,
+        "total_token_ratio": 8.411717757377284,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.04700854700854701,
+            0.008547008547008548
+          ],
+          "f1_delta": [
+            -0.03550400063683452,
+            0.01954464565431279
+          ],
+          "token_ratio": [
+            8.005931899637252,
+            8.829747589277485
+          ]
+        },
+        "datasets": {
+          "2wiki": {
+            "n": 468,
+            "gained_correct": 19,
+            "lost_correct": 28,
+            "delta_em": -0.019230769230769232,
+            "delta_f1": -0.007934593931091544,
+            "token_ratio": 8.411717757377284
+          }
+        }
+      },
+      "B1-D": {
+        "n_pairs": 468,
+        "delta_macro_em": 0.1388888888888889,
+        "delta_macro_f1": 0.1301178615755873,
+        "total_token_ratio": 2.487427859536497,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            0.09829059829059829,
+            0.1794871794871795
+          ],
+          "f1_delta": [
+            0.09098954004389521,
+            0.16963969376028154
+          ],
+          "token_ratio": [
+            2.4291191956088567,
+            2.55006732191668
+          ]
+        },
+        "datasets": {
+          "2wiki": {
+            "n": 468,
+            "gained_correct": 85,
+            "lost_correct": 20,
+            "delta_em": 0.1388888888888889,
+            "delta_f1": 0.1301178615755873,
+            "token_ratio": 2.487427859536497
+          }
+        }
+      },
+      "B1-R": {
+        "n_pairs": 468,
+        "delta_macro_em": 0.11965811965811966,
+        "delta_macro_f1": 0.12218326764449575,
+        "total_token_ratio": 20.92354109625812,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            0.07692307692307693,
+            0.1623931623931624
+          ],
+          "f1_delta": [
+            0.08021116740271123,
+            0.16431741552307574
+          ],
+          "token_ratio": [
+            20.35270620914944,
+            21.521091611053908
+          ]
+        },
+        "datasets": {
+          "2wiki": {
+            "n": 468,
+            "gained_correct": 83,
+            "lost_correct": 27,
+            "delta_em": 0.11965811965811966,
+            "delta_f1": 0.12218326764449575,
+            "token_ratio": 20.92354109625812
+          }
+        }
+      },
+      "R-B1": {
+        "n_pairs": 468,
+        "delta_macro_em": -0.11965811965811966,
+        "delta_macro_f1": -0.12218326764449575,
+        "total_token_ratio": 0.04779305737014257,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.1623931623931624,
+            -0.07692307692307693
+          ],
+          "f1_delta": [
+            -0.16431741552307577,
+            -0.08021116740271124
+          ],
+          "token_ratio": [
+            0.04646604449206255,
+            0.04913351520548577
+          ]
+        },
+        "datasets": {
+          "2wiki": {
+            "n": 468,
+            "gained_correct": 27,
+            "lost_correct": 83,
+            "delta_em": -0.11965811965811966,
+            "delta_f1": -0.12218326764449575,
+            "token_ratio": 0.04779305737014257
+          }
+        }
+      },
+      "D-B1": {
+        "n_pairs": 468,
+        "delta_macro_em": -0.1388888888888889,
+        "delta_macro_f1": -0.1301178615755873,
+        "total_token_ratio": 0.4020217093597795,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.1794871794871795,
+            -0.09829059829059829
+          ],
+          "f1_delta": [
+            -0.16963969376028154,
+            -0.09098954004389523
+          ],
+          "token_ratio": [
+            0.3921465098019932,
+            0.411671852833841
+          ]
+        },
+        "datasets": {
+          "2wiki": {
+            "n": 468,
+            "gained_correct": 20,
+            "lost_correct": 85,
+            "delta_em": -0.1388888888888889,
+            "delta_f1": -0.1301178615755873,
+            "token_ratio": 0.4020217093597795
+          }
+        }
+      },
+      "C-B1": {
+        "n_pairs": 468,
+        "delta_macro_em": -0.19017094017094016,
+        "delta_macro_f1": -0.16715430499541348,
+        "total_token_ratio": 0.007084330144563714,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.24145299145299146,
+            -0.14102564102564102
+          ],
+          "f1_delta": [
+            -0.21483647951844242,
+            -0.12047456354578079
+          ],
+          "token_ratio": [
+            0.006874492102091691,
+            0.007301344577222536
+          ]
+        },
+        "datasets": {
+          "2wiki": {
+            "n": 468,
+            "gained_correct": 32,
+            "lost_correct": 121,
+            "delta_em": -0.19017094017094016,
+            "delta_f1": -0.16715430499541348,
+            "token_ratio": 0.007084330144563714
+          }
+        }
+      },
+      "T1-B1": {
+        "n_pairs": 468,
+        "delta_macro_em": -0.04487179487179487,
+        "delta_macro_f1": -0.0452720434650009,
+        "total_token_ratio": 0.4984745495405346,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.08333333333333333,
+            -0.00641025641025641
+          ],
+          "f1_delta": [
+            -0.08249762102211552,
+            -0.008253076846008223
+          ],
+          "token_ratio": [
+            0.4900681231499721,
+            0.5066706187781356
+          ]
+        },
+        "datasets": {
+          "2wiki": {
+            "n": 468,
+            "gained_correct": 31,
+            "lost_correct": 52,
+            "delta_em": -0.04487179487179487,
+            "delta_f1": -0.0452720434650009,
+            "token_ratio": 0.4984745495405346
+          }
+        }
+      }
+    },
+    "NQ": {
+      "R-C": {
+        "n_pairs": 468,
+        "delta_macro_em": 0.19017094017094016,
+        "delta_macro_f1": 0.2207337942962363,
+        "total_token_ratio": 6.525918752229981,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            0.14743589743589744,
+            0.2329059829059829
+          ],
+          "f1_delta": [
+            0.17941415705285518,
+            0.2632755044277414
+          ],
+          "token_ratio": [
+            6.279171768879615,
+            6.766297470769037
+          ]
+        },
+        "datasets": {
+          "NQ": {
+            "n": 468,
+            "gained_correct": 104,
+            "lost_correct": 15,
+            "delta_em": 0.19017094017094016,
+            "delta_f1": 0.2207337942962363,
+            "token_ratio": 6.525918752229981
+          }
+        }
+      },
+      "D-R": {
+        "n_pairs": 468,
+        "delta_macro_em": -0.002136752136752137,
+        "delta_macro_f1": -6.843109407212126e-05,
+        "total_token_ratio": 6.91435734816296,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.021367521367521368,
+            0.017094017094017096
+          ],
+          "f1_delta": [
+            -0.018332870654986042,
+            0.018287499241024883
+          ],
+          "token_ratio": [
+            6.6343615304756005,
+            7.2124548619691975
+          ]
+        },
+        "datasets": {
+          "NQ": {
+            "n": 468,
+            "gained_correct": 11,
+            "lost_correct": 12,
+            "delta_em": -0.002136752136752137,
+            "delta_f1": -6.843109407212126e-05,
+            "token_ratio": 6.91435734816296
+          }
+        }
+      },
+      "B1-D": {
+        "n_pairs": 468,
+        "delta_macro_em": -0.03632478632478633,
+        "delta_macro_f1": -0.021319815152563298,
+        "total_token_ratio": 2.7608270573922433,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.07051282051282051,
+            -0.002136752136752137
+          ],
+          "f1_delta": [
+            -0.05159109269789592,
+            0.008101208364786226
+          ],
+          "token_ratio": [
+            2.6942893655251656,
+            2.8295107994757234
+          ]
+        },
+        "datasets": {
+          "NQ": {
+            "n": 468,
+            "gained_correct": 26,
+            "lost_correct": 43,
+            "delta_em": -0.03632478632478633,
+            "delta_f1": -0.021319815152563298,
+            "token_ratio": 2.7608270573922433
+          }
+        }
+      },
+      "B1-R": {
+        "n_pairs": 468,
+        "delta_macro_em": -0.038461538461538464,
+        "delta_macro_f1": -0.021388246246635413,
+        "total_token_ratio": 19.08934485128718,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.07478632478632478,
+            -0.002136752136752137
+          ],
+          "f1_delta": [
+            -0.05400976144311691,
+            0.010305649604562673
+          ],
+          "token_ratio": [
+            18.677529090816382,
+            19.522164364507596
+          ]
+        },
+        "datasets": {
+          "NQ": {
+            "n": 468,
+            "gained_correct": 29,
+            "lost_correct": 47,
+            "delta_em": -0.038461538461538464,
+            "delta_f1": -0.021388246246635413,
+            "token_ratio": 19.08934485128718
+          }
+        }
+      },
+      "R-B1": {
+        "n_pairs": 468,
+        "delta_macro_em": 0.038461538461538464,
+        "delta_macro_f1": 0.021388246246635413,
+        "total_token_ratio": 0.0523852446372758,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            0.002136752136752137,
+            0.07478632478632478
+          ],
+          "f1_delta": [
+            -0.010305649604562683,
+            0.05400976144311691
+          ],
+          "token_ratio": [
+            0.051223828538389096,
+            0.053540272652826966
+          ]
+        },
+        "datasets": {
+          "NQ": {
+            "n": 468,
+            "gained_correct": 47,
+            "lost_correct": 29,
+            "delta_em": 0.038461538461538464,
+            "delta_f1": 0.021388246246635413,
+            "token_ratio": 0.0523852446372758
+          }
+        }
+      },
+      "D-B1": {
+        "n_pairs": 468,
+        "delta_macro_em": 0.03632478632478633,
+        "delta_macro_f1": 0.021319815152563298,
+        "total_token_ratio": 0.3622103011930622,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            0.002136752136752137,
+            0.07051282051282051
+          ],
+          "f1_delta": [
+            -0.008101208364786252,
+            0.05159109269789591
+          ],
+          "token_ratio": [
+            0.35341798313251016,
+            0.37115538249011515
+          ]
+        },
+        "datasets": {
+          "NQ": {
+            "n": 468,
+            "gained_correct": 43,
+            "lost_correct": 26,
+            "delta_em": 0.03632478632478633,
+            "delta_f1": 0.021319815152563298,
+            "token_ratio": 0.3622103011930622
+          }
+        }
+      },
+      "C-B1": {
+        "n_pairs": 468,
+        "delta_macro_em": -0.1517094017094017,
+        "delta_macro_f1": -0.19934554804960092,
+        "total_token_ratio": 0.008027259704907475,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.19658119658119658,
+            -0.10683760683760683
+          ],
+          "f1_delta": [
+            -0.24224128652365015,
+            -0.1563722452489832
+          ],
+          "token_ratio": [
+            0.007705904207058206,
+            0.008381815296492262
+          ]
+        },
+        "datasets": {
+          "NQ": {
+            "n": 468,
+            "gained_correct": 28,
+            "lost_correct": 99,
+            "delta_em": -0.1517094017094017,
+            "delta_f1": -0.19934554804960092,
+            "token_ratio": 0.008027259704907475
+          }
+        }
+      },
+      "T1-B1": {
+        "n_pairs": 468,
+        "delta_macro_em": 0.021367521367521368,
+        "delta_macro_f1": 0.004753896839642345,
+        "total_token_ratio": 0.46240415998546675,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.00641025641025641,
+            0.05128205128205128
+          ],
+          "f1_delta": [
+            -0.02080466187302167,
+            0.031040487674664656
+          ],
+          "token_ratio": [
+            0.4550023463596672,
+            0.46995065783986084
+          ]
+        },
+        "datasets": {
+          "NQ": {
+            "n": 468,
+            "gained_correct": 28,
+            "lost_correct": 18,
+            "delta_em": 0.021367521367521368,
+            "delta_f1": 0.004753896839642345,
+            "token_ratio": 0.46240415998546675
+          }
+        }
+      }
+    },
+    "MuSiQue": {
+      "R-C": {
+        "n_pairs": 468,
+        "delta_macro_em": 0.0405982905982906,
+        "delta_macro_f1": 0.03793894541823054,
+        "total_token_ratio": 6.016404816257106,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            0.014957264957264958,
+            0.06623931623931624
+          ],
+          "f1_delta": [
+            0.010779059522950126,
+            0.06570766062022414
+          ],
+          "token_ratio": [
+            5.89288046007642,
+            6.129699193516344
+          ]
+        },
+        "datasets": {
+          "MuSiQue": {
+            "n": 468,
+            "gained_correct": 28,
+            "lost_correct": 9,
+            "delta_em": 0.0405982905982906,
+            "delta_f1": 0.03793894541823054,
+            "token_ratio": 6.016404816257106
+          }
+        }
+      },
+      "D-R": {
+        "n_pairs": 468,
+        "delta_macro_em": 0.010683760683760684,
+        "delta_macro_f1": 0.0125126249990901,
+        "total_token_ratio": 8.085334325304567,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.002136752136752137,
+            0.02564102564102564
+          ],
+          "f1_delta": [
+            -0.001330539055473915,
+            0.02696573838252685
+          ],
+          "token_ratio": [
+            7.722103595758502,
+            8.461488836907604
+          ]
+        },
+        "datasets": {
+          "MuSiQue": {
+            "n": 468,
+            "gained_correct": 8,
+            "lost_correct": 3,
+            "delta_em": 0.010683760683760684,
+            "delta_f1": 0.0125126249990901,
+            "token_ratio": 8.085334325304567
+          }
+        }
+      },
+      "B1-D": {
+        "n_pairs": 468,
+        "delta_macro_em": 0.021367521367521368,
+        "delta_macro_f1": 0.05981577007006014,
+        "total_token_ratio": 2.6975772242516816,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.002136752136752137,
+            0.04700854700854701
+          ],
+          "f1_delta": [
+            0.0341452457240032,
+            0.08673347730461124
+          ],
+          "token_ratio": [
+            2.6287955251681625,
+            2.7715295516502834
+          ]
+        },
+        "datasets": {
+          "MuSiQue": {
+            "n": 468,
+            "gained_correct": 23,
+            "lost_correct": 13,
+            "delta_em": 0.021367521367521368,
+            "delta_f1": 0.05981577007006014,
+            "token_ratio": 2.6975772242516816
+          }
+        }
+      },
+      "B1-R": {
+        "n_pairs": 468,
+        "delta_macro_em": 0.03205128205128205,
+        "delta_macro_f1": 0.07232839506915023,
+        "total_token_ratio": 21.810813726401935,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            0.00641025641025641,
+            0.05982905982905983
+          ],
+          "f1_delta": [
+            0.04383402120714312,
+            0.10207219350418016
+          ],
+          "token_ratio": [
+            21.30553211594331,
+            22.329059130530883
+          ]
+        },
+        "datasets": {
+          "MuSiQue": {
+            "n": 468,
+            "gained_correct": 28,
+            "lost_correct": 13,
+            "delta_em": 0.03205128205128205,
+            "delta_f1": 0.07232839506915023,
+            "token_ratio": 21.810813726401935
+          }
+        }
+      },
+      "R-B1": {
+        "n_pairs": 468,
+        "delta_macro_em": -0.03205128205128205,
+        "delta_macro_f1": -0.07232839506915023,
+        "total_token_ratio": 0.04584881667158995,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.05982905982905983,
+            -0.00641025641025641
+          ],
+          "f1_delta": [
+            -0.10207219350418018,
+            -0.04383402120714313
+          ],
+          "token_ratio": [
+            0.04478469039756425,
+            0.04693616637033689
+          ]
+        },
+        "datasets": {
+          "MuSiQue": {
+            "n": 468,
+            "gained_correct": 13,
+            "lost_correct": 28,
+            "delta_em": -0.03205128205128205,
+            "delta_f1": -0.07232839506915023,
+            "token_ratio": 0.04584881667158995
+          }
+        }
+      },
+      "D-B1": {
+        "n_pairs": 468,
+        "delta_macro_em": -0.021367521367521368,
+        "delta_macro_f1": -0.05981577007006014,
+        "total_token_ratio": 0.3707030112094025,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.04700854700854701,
+            0.002136752136752137
+          ],
+          "f1_delta": [
+            -0.08673347730461124,
+            -0.03414524572400321
+          ],
+          "token_ratio": [
+            0.3608115956791389,
+            0.3804023517395144
+          ]
+        },
+        "datasets": {
+          "MuSiQue": {
+            "n": 468,
+            "gained_correct": 13,
+            "lost_correct": 23,
+            "delta_em": -0.021367521367521368,
+            "delta_f1": -0.05981577007006014,
+            "token_ratio": 0.3707030112094025
+          }
+        }
+      },
+      "C-B1": {
+        "n_pairs": 468,
+        "delta_macro_em": -0.07264957264957266,
+        "delta_macro_f1": -0.11026734048738078,
+        "total_token_ratio": 0.007620633596280042,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.10042735042735043,
+            -0.04700854700854701
+          ],
+          "f1_delta": [
+            -0.14129993840449276,
+            -0.08044224327278018
+          ],
+          "token_ratio": [
+            0.007405548302995457,
+            0.007850269245322236
+          ]
+        },
+        "datasets": {
+          "MuSiQue": {
+            "n": 468,
+            "gained_correct": 6,
+            "lost_correct": 40,
+            "delta_em": -0.07264957264957266,
+            "delta_f1": -0.11026734048738078,
+            "token_ratio": 0.007620633596280042
+          }
+        }
+      },
+      "T1-B1": {
+        "n_pairs": 468,
+        "delta_macro_em": -0.008547008547008548,
+        "delta_macro_f1": -0.013532505969400036,
+        "total_token_ratio": 0.4733576291271184,
+        "ci95_unadjusted_stratified_bootstrap": {
+          "em_delta": [
+            -0.027777777777777776,
+            0.010683760683760684
+          ],
+          "f1_delta": [
+            -0.03451100563392013,
+            0.007076434512038761
+          ],
+          "token_ratio": [
+            0.46509833401100925,
+            0.48146657068884047
+          ]
+        },
+        "datasets": {
+          "MuSiQue": {
+            "n": 468,
+            "gained_correct": 8,
+            "lost_correct": 12,
+            "delta_em": -0.008547008547008548,
+            "delta_f1": -0.013532505969400036,
+            "token_ratio": 0.4733576291271184
+          }
+        }
+      }
+    }
+  },
+  "material_full_DRAG": true,
+  "simplification_qualified": {
+    "C": false,
+    "R": false,
+    "D": false,
+    "T1": false
+  },
+  "replay64": {
+    "all": {
+      "n": 64,
+      "same_prediction": 54,
+      "same_em": 63,
+      "old_f1": 0.4067057942057942,
+      "fresh_f1": 0.40794879140467377,
+      "old_em": 0.3125,
+      "fresh_em": 0.328125,
+      "R_f1": 0.34654761904761905,
+      "D_f1": 0.3072505915244886
+    },
+    "HotpotQA": {
+      "n": 16,
+      "same_prediction": 14,
+      "same_em": 16,
+      "old_f1": 0.37997835497835497,
+      "fresh_f1": 0.35914502164502166,
+      "old_em": 0.1875,
+      "fresh_em": 0.1875,
+      "R_f1": 0.24702380952380953,
+      "D_f1": 0.2032828282828283
+    },
+    "2wiki": {
+      "n": 16,
+      "same_prediction": 14,
+      "same_em": 16,
+      "old_f1": 0.234375,
+      "fresh_f1": 0.234375,
+      "old_em": 0.1875,
+      "fresh_em": 0.1875,
+      "R_f1": 0.203125,
+      "D_f1": 0.2147671568627451
+    },
+    "NQ": {
+      "n": 16,
+      "same_prediction": 14,
+      "same_em": 15,
+      "old_f1": 0.7216044372294372,
+      "fresh_f1": 0.7713068181818181,
+      "old_em": 0.625,
+      "fresh_em": 0.6875,
+      "R_f1": 0.7485416666666667,
+      "D_f1": 0.623452380952381
+    },
+    "MuSiQue": {
+      "n": 16,
+      "same_prediction": 12,
+      "same_em": 16,
+      "old_f1": 0.29086538461538464,
+      "fresh_f1": 0.2669683257918552,
+      "old_em": 0.25,
+      "fresh_em": 0.25,
+      "R_f1": 0.1875,
+      "D_f1": 0.1875
+    },
+    "rows": [
+      {
+        "dataset": "HotpotQA",
+        "id": "dev_5845",
+        "original": {
+          "prediction": "A German Type UB II submarine or U-boat",
+          "em": 0.0,
+          "f1": 0.36363636363636365,
+          "llm_calls": 18,
+          "retriever_calls": 4,
+          "prompt_tokens": 21351,
+          "completion_tokens": 2051,
+          "total_tokens": 23402
+        },
+        "R": {
+          "prediction": "Type 212A submarine",
+          "em": 0.0,
+          "f1": 0.28571428571428575,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 617
+        },
+        "D": {
+          "prediction": "U-27 class U-boat or submarine for the Austro-Hungarian Navy, German Type UB II submarine or U-boat, German Type UC II minelaying submarine or U-boat",
+          "em": 0.0,
+          "f1": 0.22222222222222218,
+          "llm_calls": 10,
+          "retriever_calls": 4,
+          "total_tokens": 11005
+        },
+        "prediction": "A German Type UB II submarine or U-boat",
+        "em": 0.0,
+        "f1": 0.36363636363636365
+      },
+      {
+        "dataset": "HotpotQA",
+        "id": "dev_4299",
+        "original": {
+          "prediction": "John Locke",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 7565,
+          "completion_tokens": 736,
+          "total_tokens": 8301
+        },
+        "R": {
+          "prediction": "John Locke",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 574
+        },
+        "D": {
+          "prediction": "John Locke",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3088
+        },
+        "prediction": "John Locke",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "HotpotQA",
+        "id": "dev_4644",
+        "original": {
+          "prediction": "Adult Contemporary radio stations",
+          "em": 0.0,
+          "f1": 0.28571428571428575,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 9187,
+          "completion_tokens": 1275,
+          "total_tokens": 10462
+        },
+        "R": {
+          "prediction": "Adult Contemporary",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 536
+        },
+        "D": {
+          "prediction": "Adult Contemporary",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 2856
+        },
+        "prediction": "Adult Contemporary radio stations",
+        "em": 0.0,
+        "f1": 0.28571428571428575
+      },
+      {
+        "dataset": "HotpotQA",
+        "id": "dev_1711",
+        "original": {
+          "prediction": "2010, 2011, 2012",
+          "em": 0.0,
+          "f1": 0.6666666666666666,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 9580,
+          "completion_tokens": 1270,
+          "total_tokens": 10850
+        },
+        "R": {
+          "prediction": "2015",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 562
+        },
+        "D": {
+          "prediction": "2015",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 2868
+        },
+        "prediction": "2010, 2011, 2012",
+        "em": 0.0,
+        "f1": 0.6666666666666666
+      },
+      {
+        "dataset": "HotpotQA",
+        "id": "dev_1986",
+        "original": {
+          "prediction": "Johnson & Johnson",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 18,
+          "retriever_calls": 4,
+          "prompt_tokens": 16405,
+          "completion_tokens": 1448,
+          "total_tokens": 17853
+        },
+        "R": {
+          "prediction": "Johnson & Johnson",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 543
+        },
+        "D": {
+          "prediction": "Van Horn",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 10,
+          "retriever_calls": 4,
+          "total_tokens": 9510
+        },
+        "prediction": "Johnson & Johnson",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "HotpotQA",
+        "id": "dev_4654",
+        "original": {
+          "prediction": "Aemilia",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 9873,
+          "completion_tokens": 1359,
+          "total_tokens": 11232
+        },
+        "R": {
+          "prediction": "Aemilius",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 681
+        },
+        "D": {
+          "prediction": "Aemilius",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3719
+        },
+        "prediction": "Aemilia",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "HotpotQA",
+        "id": "dev_1982",
+        "original": {
+          "prediction": "Pakistani folk music",
+          "em": 0.0,
+          "f1": 0.3333333333333333,
+          "llm_calls": 18,
+          "retriever_calls": 3,
+          "prompt_tokens": 19026,
+          "completion_tokens": 2107,
+          "total_tokens": 21133
+        },
+        "R": {
+          "prediction": "There is no information available about Adnan Sami playing a piano created through a trapezoid-shaped hammered dulcimer",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 587
+        },
+        "D": {
+          "prediction": "There is no information in the provided documents that Adnan Sami plays on a trapezoid-shaped hammered dulcimer",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 10,
+          "retriever_calls": 3,
+          "total_tokens": 10295
+        },
+        "prediction": "S",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "HotpotQA",
+        "id": "dev_6391",
+        "original": {
+          "prediction": "The Perth Ice Arena",
+          "em": 0.0,
+          "f1": 0.4,
+          "llm_calls": 15,
+          "retriever_calls": 2,
+          "prompt_tokens": 14974,
+          "completion_tokens": 1432,
+          "total_tokens": 16406
+        },
+        "R": {
+          "prediction": "Perth Ice Arena",
+          "em": 0.0,
+          "f1": 0.4,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 531
+        },
+        "D": {
+          "prediction": "Perth Ice Arena",
+          "em": 0.0,
+          "f1": 0.4,
+          "llm_calls": 7,
+          "retriever_calls": 2,
+          "total_tokens": 7148
+        },
+        "prediction": "The Perth Ice Arena",
+        "em": 0.0,
+        "f1": 0.4
+      },
+      {
+        "dataset": "HotpotQA",
+        "id": "dev_3938",
+        "original": {
+          "prediction": "Inc. Magazine",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 7878,
+          "completion_tokens": 945,
+          "total_tokens": 8823
+        },
+        "R": {
+          "prediction": "Inc. Magazine",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 549
+        },
+        "D": {
+          "prediction": "Inc. Magazine",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 2996
+        },
+        "prediction": "Inc. Magazine",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "HotpotQA",
+        "id": "dev_2024",
+        "original": {
+          "prediction": "Beverly Hills, California",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 18,
+          "retriever_calls": 3,
+          "prompt_tokens": 12652,
+          "completion_tokens": 1514,
+          "total_tokens": 14166
+        },
+        "R": {
+          "prediction": "I can't answer that question because there is no information about a film called \"And There's More\" in the provided documents",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 598
+        },
+        "D": {
+          "prediction": "I can't answer that question as it is not present in the given documents",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 10,
+          "retriever_calls": 3,
+          "total_tokens": 7853
+        },
+        "prediction": "Beverly Hills, California",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "HotpotQA",
+        "id": "dev_3237",
+        "original": {
+          "prediction": "They both specialize in Chicago-style pizza",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 9868,
+          "completion_tokens": 1291,
+          "total_tokens": 11159
+        },
+        "R": {
+          "prediction": "There is not enough information to determine the common action between Mark's Pizzeria and Patxi's Chicago Pizza as Mark's Pizzeria is not mentioned in the given documents",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 635
+        },
+        "D": {
+          "prediction": "There is not enough information to determine the common action between Mark's Pizzeria and Patxi's Chicago Pizza as Mark's Pizzeria is not mentioned in the given documents",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3170
+        },
+        "prediction": "They both serve Chicago-style deep-dish pizza",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "HotpotQA",
+        "id": "dev_3059",
+        "original": {
+          "prediction": "Argentine Mesopotamia",
+          "em": 0.0,
+          "f1": 0.6666666666666666,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 8275,
+          "completion_tokens": 914,
+          "total_tokens": 9189
+        },
+        "R": {
+          "prediction": "Argentine Mesopotamia",
+          "em": 0.0,
+          "f1": 0.6666666666666666,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 598
+        },
+        "D": {
+          "prediction": "Argentine Mesopotamia",
+          "em": 0.0,
+          "f1": 0.6666666666666666,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3171
+        },
+        "prediction": "Argentine Mesopotamia",
+        "em": 0.0,
+        "f1": 0.6666666666666666
+      },
+      {
+        "dataset": "HotpotQA",
+        "id": "dev_3937",
+        "original": {
+          "prediction": "The upper Missouri River in what is now North Dakota",
+          "em": 0.0,
+          "f1": 0.3636363636363636,
+          "llm_calls": 15,
+          "retriever_calls": 2,
+          "prompt_tokens": 10546,
+          "completion_tokens": 1224,
+          "total_tokens": 11770
+        },
+        "R": {
+          "prediction": "Mitutanka",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 554
+        },
+        "D": {
+          "prediction": "The upper Missouri River in what is now North Dakota",
+          "em": 0.0,
+          "f1": 0.3636363636363636,
+          "llm_calls": 7,
+          "retriever_calls": 2,
+          "total_tokens": 5414
+        },
+        "prediction": "The upper Missouri River in what is now North Dakota",
+        "em": 0.0,
+        "f1": 0.3636363636363636
+      },
+      {
+        "dataset": "HotpotQA",
+        "id": "dev_1104",
+        "original": {
+          "prediction": "Poet",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 8171,
+          "completion_tokens": 952,
+          "total_tokens": 9123
+        },
+        "R": {
+          "prediction": "Poet",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 551
+        },
+        "D": {
+          "prediction": "Poet",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 2800
+        },
+        "prediction": "Poet",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "HotpotQA",
+        "id": "dev_37",
+        "original": {
+          "prediction": "World War II",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 15,
+          "retriever_calls": 2,
+          "prompt_tokens": 9803,
+          "completion_tokens": 1115,
+          "total_tokens": 10918
+        },
+        "R": {
+          "prediction": "World War I and World War II",
+          "em": 0.0,
+          "f1": 0.6,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 537
+        },
+        "D": {
+          "prediction": "World War I and World War II",
+          "em": 0.0,
+          "f1": 0.6,
+          "llm_calls": 7,
+          "retriever_calls": 2,
+          "total_tokens": 4997
+        },
+        "prediction": "World War II",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "HotpotQA",
+        "id": "dev_2490",
+        "original": {
+          "prediction": "North Robinson Avenue",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 8123,
+          "completion_tokens": 962,
+          "total_tokens": 9085
+        },
+        "R": {
+          "prediction": "Robinson Avenue",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 556
+        },
+        "D": {
+          "prediction": "Robinson Avenue",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 2944
+        },
+        "prediction": "North Robinson Avenue",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "2wiki",
+        "id": "dev_7339",
+        "original": {
+          "prediction": "A Sangre Fría",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 9262,
+          "completion_tokens": 1279,
+          "total_tokens": 10541
+        },
+        "R": {
+          "prediction": "A Sangre Fría",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 568
+        },
+        "D": {
+          "prediction": "A Sangre Fría",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3089
+        },
+        "prediction": "A Sangre Fría",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "2wiki",
+        "id": "dev_9661",
+        "original": {
+          "prediction": "No, we cannot determine the country of origin for both movies with certainty",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 9921,
+          "completion_tokens": 1484,
+          "total_tokens": 11405
+        },
+        "R": {
+          "prediction": "No",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 574
+        },
+        "D": {
+          "prediction": "No",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3311
+        },
+        "prediction": "No, we cannot determine the country of origin for both movies with certainty",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "2wiki",
+        "id": "dev_7926",
+        "original": {
+          "prediction": "Hollywood, California",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 18,
+          "retriever_calls": 4,
+          "prompt_tokens": 13319,
+          "completion_tokens": 1795,
+          "total_tokens": 15114
+        },
+        "R": {
+          "prediction": "Yalta",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 590
+        },
+        "D": {
+          "prediction": "There is no information available about the director of the 1914 film \"The Lion And The Mouse\"",
+          "em": 0.0,
+          "f1": 0.11764705882352941,
+          "llm_calls": 10,
+          "retriever_calls": 4,
+          "total_tokens": 8308
+        },
+        "prediction": "Hollywood, California",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "2wiki",
+        "id": "dev_11077",
+        "original": {
+          "prediction": "Baldwin II, Count of Hainaut",
+          "em": 0.0,
+          "f1": 0.25,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 10875,
+          "completion_tokens": 1663,
+          "total_tokens": 12538
+        },
+        "R": {
+          "prediction": "Baldwin II, Count of Hainaut",
+          "em": 0.0,
+          "f1": 0.25,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 622
+        },
+        "D": {
+          "prediction": "Baldwin II, Count of Hainaut",
+          "em": 0.0,
+          "f1": 0.25,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3126
+        },
+        "prediction": "Baldwin II, Count of Boulogne",
+        "em": 0.0,
+        "f1": 0.25
+      },
+      {
+        "dataset": "2wiki",
+        "id": "dev_12148",
+        "original": {
+          "prediction": "R. Kanagasuntheram",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 15,
+          "retriever_calls": 2,
+          "prompt_tokens": 12270,
+          "completion_tokens": 1620,
+          "total_tokens": 13890
+        },
+        "R": {
+          "prediction": "Kanam E. J",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 604
+        },
+        "D": {
+          "prediction": "I can't answer that as there is no information about André Libik in the given documents",
+          "em": 0.0,
+          "f1": 0.23529411764705882,
+          "llm_calls": 7,
+          "retriever_calls": 2,
+          "total_tokens": 5888
+        },
+        "prediction": "R. Kanagasuntheram",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "2wiki",
+        "id": "dev_3495",
+        "original": {
+          "prediction": "Waldeck",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 10984,
+          "completion_tokens": 1636,
+          "total_tokens": 12620
+        },
+        "R": {
+          "prediction": "Arolsen, Germany",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 668
+        },
+        "D": {
+          "prediction": "Arolsen, Germany",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3483
+        },
+        "prediction": "Waldeck",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "2wiki",
+        "id": "dev_6360",
+        "original": {
+          "prediction": "Helen Morris",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 18,
+          "retriever_calls": 3,
+          "prompt_tokens": 13823,
+          "completion_tokens": 1787,
+          "total_tokens": 15610
+        },
+        "R": {
+          "prediction": "There is no information about a film called \"You Talkin' To Me?\" in the given documents",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 619
+        },
+        "D": {
+          "prediction": "There is no information about the spouse of the director of the film \"You Talkin' To Me?\" in the given documents",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 10,
+          "retriever_calls": 3,
+          "total_tokens": 8485
+        },
+        "prediction": "Julia Cameron",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "2wiki",
+        "id": "dev_8379",
+        "original": {
+          "prediction": "Ilsa, The Tigress Of Siberia",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 8917,
+          "completion_tokens": 1039,
+          "total_tokens": 9956
+        },
+        "R": {
+          "prediction": "Ilsa, The Tigress Of Siberia",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 609
+        },
+        "D": {
+          "prediction": "Ilsa, The Tigress Of Siberia",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3157
+        },
+        "prediction": "Ilsa, The Tigress Of Siberia",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "2wiki",
+        "id": "dev_1563",
+        "original": {
+          "prediction": "Legends Of The Fall",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 18,
+          "retriever_calls": 4,
+          "prompt_tokens": 23311,
+          "completion_tokens": 2404,
+          "total_tokens": 25715
+        },
+        "R": {
+          "prediction": "I couldn't find any information about \"Cuando En El Cielo Pasen Lista\"",
+          "em": 0.0,
+          "f1": 0.6666666666666666,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 565
+        },
+        "D": {
+          "prediction": "Edward Zwick",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 10,
+          "retriever_calls": 4,
+          "total_tokens": 11375
+        },
+        "prediction": "Legends Of The Fall",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "2wiki",
+        "id": "dev_1435",
+        "original": {
+          "prediction": "No",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 18,
+          "retriever_calls": 4,
+          "prompt_tokens": 22268,
+          "completion_tokens": 1852,
+          "total_tokens": 24120
+        },
+        "R": {
+          "prediction": "No",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 547
+        },
+        "D": {
+          "prediction": "No",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 10,
+          "retriever_calls": 4,
+          "total_tokens": 12146
+        },
+        "prediction": "No",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "2wiki",
+        "id": "dev_1378",
+        "original": {
+          "prediction": "John Meade'S Woman",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 10714,
+          "completion_tokens": 1526,
+          "total_tokens": 12240
+        },
+        "R": {
+          "prediction": "There is no information about the directors Poslíček Lásky or John Meade'S Woman in the given documents",
+          "em": 0.0,
+          "f1": 0.33333333333333337,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 682
+        },
+        "D": {
+          "prediction": "There is no information about the directors Poslíček Lásky or John Meade'S Woman in the given documents",
+          "em": 0.0,
+          "f1": 0.33333333333333337,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3610
+        },
+        "prediction": "John Meade'S Woman",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "2wiki",
+        "id": "dev_10390",
+        "original": {
+          "prediction": "Tepetitlán, Jalisco, Mexico",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 8475,
+          "completion_tokens": 883,
+          "total_tokens": 9358
+        },
+        "R": {
+          "prediction": "Mexico City",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 602
+        },
+        "D": {
+          "prediction": "Mexico City",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3028
+        },
+        "prediction": "Tepetitlán, Jalisco, Mexico",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "2wiki",
+        "id": "dev_12433",
+        "original": {
+          "prediction": "31 January 1865",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 18,
+          "retriever_calls": 3,
+          "prompt_tokens": 19587,
+          "completion_tokens": 2125,
+          "total_tokens": 21712
+        },
+        "R": {
+          "prediction": "Not mentioned in the given documents",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 648
+        },
+        "D": {
+          "prediction": "1893",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 10,
+          "retriever_calls": 3,
+          "total_tokens": 10752
+        },
+        "prediction": "31 January 1865",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "2wiki",
+        "id": "dev_3311",
+        "original": {
+          "prediction": "Sigrid Storråda",
+          "em": 0.0,
+          "f1": 0.5,
+          "llm_calls": 18,
+          "retriever_calls": 4,
+          "prompt_tokens": 17244,
+          "completion_tokens": 1810,
+          "total_tokens": 19054
+        },
+        "R": {
+          "prediction": "There is not enough information in the given documents to determine Estrid Of The Obotrites's mother-in-law",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 631
+        },
+        "D": {
+          "prediction": "Sigrid Storråda",
+          "em": 0.0,
+          "f1": 0.5,
+          "llm_calls": 10,
+          "retriever_calls": 4,
+          "total_tokens": 9311
+        },
+        "prediction": "Sigrid Storråda",
+        "em": 0.0,
+        "f1": 0.5
+      },
+      {
+        "dataset": "2wiki",
+        "id": "dev_7509",
+        "original": {
+          "prediction": "Yes",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 9570,
+          "completion_tokens": 1382,
+          "total_tokens": 10952
+        },
+        "R": {
+          "prediction": "Yes",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 573
+        },
+        "D": {
+          "prediction": "Yes",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3161
+        },
+        "prediction": "Yes",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "2wiki",
+        "id": "dev_8989",
+        "original": {
+          "prediction": "Unfortunately, I couldn't find any information about the burial place of the director of the film \"Station West\"",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 8401,
+          "completion_tokens": 833,
+          "total_tokens": 9234
+        },
+        "R": {
+          "prediction": "There is no information about a film called \"Station West\" in the given documents",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 625
+        },
+        "D": {
+          "prediction": "There is no information about a film called \"Station West\" in the given documents",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3110
+        },
+        "prediction": "Unfortunately, I couldn't find any information about the burial place of the director of the film \"Station West\"",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "NQ",
+        "id": "dev_5213",
+        "original": {
+          "prediction": "The Sacramento Kings",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 15,
+          "retriever_calls": 2,
+          "prompt_tokens": 9270,
+          "completion_tokens": 846,
+          "total_tokens": 10116
+        },
+        "R": {
+          "prediction": "Sacramento Kings",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 508
+        },
+        "D": {
+          "prediction": "Marvin Bagley III",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 7,
+          "retriever_calls": 2,
+          "total_tokens": 5048
+        },
+        "prediction": "The Sacramento Kings",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "NQ",
+        "id": "dev_8294",
+        "original": {
+          "prediction": "Gareth",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 7109,
+          "completion_tokens": 683,
+          "total_tokens": 7792
+        },
+        "R": {
+          "prediction": "Gareth",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 512
+        },
+        "D": {
+          "prediction": "Gareth",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 2656
+        },
+        "prediction": "Gareth",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "NQ",
+        "id": "dev_7405",
+        "original": {
+          "prediction": "cutting through bone, crushing food, chopping through thin or soft bones and sinew, preparing hard vegetables and other meats, and chopping through thicker, tougher bones and meat",
+          "em": 0.0,
+          "f1": 0.13333333333333333,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 7399,
+          "completion_tokens": 1035,
+          "total_tokens": 8434
+        },
+        "R": {
+          "prediction": "Cutting through bone, crushing food, chopping through thin or soft bones and sinew, separating ribs, cutting through hard vegetables and other meats",
+          "em": 0.0,
+          "f1": 0.16,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 510
+        },
+        "D": {
+          "prediction": "Cutting through bone, crushing food, chopping through thin or soft bones and sinew, separating ribs, cutting through hard vegetables and other meats",
+          "em": 0.0,
+          "f1": 0.16,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 2822
+        },
+        "prediction": "cutting through bone and meat",
+        "em": 0.0,
+        "f1": 0.5
+      },
+      {
+        "dataset": "NQ",
+        "id": "dev_1093",
+        "original": {
+          "prediction": "blood",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 7452,
+          "completion_tokens": 910,
+          "total_tokens": 8362
+        },
+        "R": {
+          "prediction": "blood",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 507
+        },
+        "D": {
+          "prediction": "blood",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 2817
+        },
+        "prediction": "blood",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "NQ",
+        "id": "dev_8377",
+        "original": {
+          "prediction": "beak of rooster",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 8088,
+          "completion_tokens": 1009,
+          "total_tokens": 9097
+        },
+        "R": {
+          "prediction": "Rooster's beak",
+          "em": 0.0,
+          "f1": 0.4,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 554
+        },
+        "D": {
+          "prediction": "Rooster's beak",
+          "em": 0.0,
+          "f1": 0.4,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3110
+        },
+        "prediction": "beak of rooster",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "NQ",
+        "id": "dev_311",
+        "original": {
+          "prediction": "March 3, 1931",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 15,
+          "retriever_calls": 2,
+          "prompt_tokens": 15482,
+          "completion_tokens": 1359,
+          "total_tokens": 16841
+        },
+        "R": {
+          "prediction": "March 3, 1931",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 570
+        },
+        "D": {
+          "prediction": "March 4, 1931",
+          "em": 0.0,
+          "f1": 0.6666666666666666,
+          "llm_calls": 7,
+          "retriever_calls": 2,
+          "total_tokens": 7734
+        },
+        "prediction": "March 3, 1931",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "NQ",
+        "id": "dev_3810",
+        "original": {
+          "prediction": "Karl Landsteiner and Jan Janský",
+          "em": 0.0,
+          "f1": 0.5714285714285715,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 8108,
+          "completion_tokens": 1156,
+          "total_tokens": 9264
+        },
+        "R": {
+          "prediction": "Karl Landsteiner",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 548
+        },
+        "D": {
+          "prediction": "Karl Landsteiner",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3127
+        },
+        "prediction": "Karl Landsteiner",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "NQ",
+        "id": "dev_435",
+        "original": {
+          "prediction": "October 21, 2003",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 9780,
+          "completion_tokens": 1596,
+          "total_tokens": 11376
+        },
+        "R": {
+          "prediction": "November 8, 2018",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 517
+        },
+        "D": {
+          "prediction": "November 8, 2018",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 2712
+        },
+        "prediction": "October 21, 2003",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "NQ",
+        "id": "dev_3809",
+        "original": {
+          "prediction": "Indira Gandhi",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 7418,
+          "completion_tokens": 789,
+          "total_tokens": 8207
+        },
+        "R": {
+          "prediction": "Indira Gandhi",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 549
+        },
+        "D": {
+          "prediction": "Indira Gandhi",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 2790
+        },
+        "prediction": "Indira Gandhi",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "NQ",
+        "id": "dev_3442",
+        "original": {
+          "prediction": "Major General Louis-Joseph de Montcalm",
+          "em": 0.0,
+          "f1": 0.7499999999999999,
+          "llm_calls": 15,
+          "retriever_calls": 2,
+          "prompt_tokens": 14848,
+          "completion_tokens": 1557,
+          "total_tokens": 16405
+        },
+        "R": {
+          "prediction": "Major General Louis-Joseph de Montcalm",
+          "em": 0.0,
+          "f1": 0.7499999999999999,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 535
+        },
+        "D": {
+          "prediction": "Baron Dieskau, Major General Louis-Joseph de Montcalm, and the Chevalier de Lévis",
+          "em": 0.0,
+          "f1": 0.42857142857142855,
+          "llm_calls": 7,
+          "retriever_calls": 2,
+          "total_tokens": 7352
+        },
+        "prediction": "Major General Louis-Joseph de Montcalm",
+        "em": 0.0,
+        "f1": 0.7499999999999999
+      },
+      {
+        "dataset": "NQ",
+        "id": "dev_8603",
+        "original": {
+          "prediction": "Mary Jo Catlett",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 7047,
+          "completion_tokens": 611,
+          "total_tokens": 7658
+        },
+        "R": {
+          "prediction": "Mary Jo Catlett",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 542
+        },
+        "D": {
+          "prediction": "Mary Jo Catlett",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 2770
+        },
+        "prediction": "Mary Jo Catlett",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "NQ",
+        "id": "dev_6226",
+        "original": {
+          "prediction": "Adam Driver",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 8721,
+          "completion_tokens": 1049,
+          "total_tokens": 9770
+        },
+        "R": {
+          "prediction": "Adam Driver",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 557
+        },
+        "D": {
+          "prediction": "Adam Driver",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 2884
+        },
+        "prediction": "Adam Driver",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "NQ",
+        "id": "dev_5274",
+        "original": {
+          "prediction": "Wilt Chamberlain",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 7709,
+          "completion_tokens": 803,
+          "total_tokens": 8512
+        },
+        "R": {
+          "prediction": "Wilt Chamberlain",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 565
+        },
+        "D": {
+          "prediction": "Wilt Chamberlain",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 2920
+        },
+        "prediction": "Wilt Chamberlain",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "NQ",
+        "id": "dev_798",
+        "original": {
+          "prediction": "The One World Trade Center was funded by a combination of sources, including $1 billion of insurance money received by Silverstein for his losses in the September 11 attacks, the Port Authority through the sale of bonds (with a total contribution of around $2.2 billion), and other sources",
+          "em": 0.0,
+          "f1": 0.0909090909090909,
+          "llm_calls": 18,
+          "retriever_calls": 4,
+          "prompt_tokens": 16976,
+          "completion_tokens": 2441,
+          "total_tokens": 19417
+        },
+        "R": {
+          "prediction": "Silverstein, the State of New York, and the Port Authority",
+          "em": 0.0,
+          "f1": 0.6666666666666666,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 541
+        },
+        "D": {
+          "prediction": "Insurance money ($1 billion), State of New York ($250 million), Port Authority ($1 billion through bonds), and other sources (not specified)",
+          "em": 0.0,
+          "f1": 0.32,
+          "llm_calls": 10,
+          "retriever_calls": 4,
+          "total_tokens": 8611
+        },
+        "prediction": "The One World Trade Center was funded by a combination of sources, including $1 billion of insurance money received by Silverstein for his losses in the September 11 attacks, the Port Authority through the sale of bonds (with a total contribution of around $2.2 billion), and other sources",
+        "em": 0.0,
+        "f1": 0.0909090909090909
+      },
+      {
+        "dataset": "NQ",
+        "id": "dev_5192",
+        "original": {
+          "prediction": "18 feet (5.5 meters) above sea level, near the intersection of Collier-Seminole State Park and the Fakahatchee Strand Preserve State Park",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 9223,
+          "completion_tokens": 1492,
+          "total_tokens": 10715
+        },
+        "R": {
+          "prediction": "Sugarloaf Mountain",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 524
+        },
+        "D": {
+          "prediction": "Sugarloaf Mountain",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 2821
+        },
+        "prediction": "18 feet (5.5 meters) above sea level, near the intersection of Collier-Seminole State Park and the Fakahatchee Strand Preserve State Park",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "NQ",
+        "id": "dev_3036",
+        "original": {
+          "prediction": "Mexico",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 7947,
+          "completion_tokens": 951,
+          "total_tokens": 8898
+        },
+        "R": {
+          "prediction": "Mexico",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 565
+        },
+        "D": {
+          "prediction": "Mexico",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 2939
+        },
+        "prediction": "Mexico",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "MuSiQue",
+        "id": "dev_1568",
+        "original": {
+          "prediction": "a fleur-de-lis",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 18,
+          "retriever_calls": 3,
+          "prompt_tokens": 12791,
+          "completion_tokens": 1796,
+          "total_tokens": 14587
+        },
+        "R": {
+          "prediction": "I couldn't find any information about the symbol of the Saints from the city where the headquarters of the manufacturer of McAfee's Benchmark is located",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 591
+        },
+        "D": {
+          "prediction": "I can't verify the manufacturer of McAfee's Benchmark",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 10,
+          "retriever_calls": 3,
+          "total_tokens": 7980
+        },
+        "prediction": "a fleur-de-lis",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "MuSiQue",
+        "id": "dev_968",
+        "original": {
+          "prediction": "Governor-General of India",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 9669,
+          "completion_tokens": 1612,
+          "total_tokens": 11281
+        },
+        "R": {
+          "prediction": "Governor-General of India",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 548
+        },
+        "D": {
+          "prediction": "Governor-General of India",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3163
+        },
+        "prediction": "Governor-General of India",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "MuSiQue",
+        "id": "dev_697",
+        "original": {
+          "prediction": "Jennifer Connelly",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 10115,
+          "completion_tokens": 1294,
+          "total_tokens": 11409
+        },
+        "R": {
+          "prediction": "Rosalind Ayres",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 619
+        },
+        "D": {
+          "prediction": "Rosalind Ayres",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3239
+        },
+        "prediction": "Jennifer Connelly",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "MuSiQue",
+        "id": "dev_2078",
+        "original": {
+          "prediction": "Scott Dixon",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 18,
+          "retriever_calls": 4,
+          "prompt_tokens": 18486,
+          "completion_tokens": 2445,
+          "total_tokens": 20931
+        },
+        "R": {
+          "prediction": "Ryan Hunter-Reay",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 560
+        },
+        "D": {
+          "prediction": "The artist behind the song \"East Coasting\" is ASAP Ferg. ASAP Ferg is from New York. The largest city in New York is New York City. \n\nThe Indy Car Race winner in New York City is not specified in the given documents",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 10,
+          "retriever_calls": 4,
+          "total_tokens": 9127
+        },
+        "prediction": "New York City",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "MuSiQue",
+        "id": "dev_72",
+        "original": {
+          "prediction": "Nina Sky",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 7835,
+          "completion_tokens": 828,
+          "total_tokens": 8663
+        },
+        "R": {
+          "prediction": "Nina Sky",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 564
+        },
+        "D": {
+          "prediction": "Nina Sky",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 2897
+        },
+        "prediction": "Nina Sky",
+        "em": 1.0,
+        "f1": 1.0
+      },
+      {
+        "dataset": "MuSiQue",
+        "id": "dev_1221",
+        "original": {
+          "prediction": "Xanana Gusmão",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 15,
+          "retriever_calls": 2,
+          "prompt_tokens": 17499,
+          "completion_tokens": 2000,
+          "total_tokens": 19499
+        },
+        "R": {
+          "prediction": "There is no information about a country called Solor",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 622
+        },
+        "D": {
+          "prediction": "Susilo Bambang Yudhoyono",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 7,
+          "retriever_calls": 2,
+          "total_tokens": 8173
+        },
+        "prediction": "Xanana Gusmão",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "MuSiQue",
+        "id": "dev_648",
+        "original": {
+          "prediction": "King Arthur, played by Liam Garrigan",
+          "em": 0.0,
+          "f1": 0.5,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 9357,
+          "completion_tokens": 1369,
+          "total_tokens": 10726
+        },
+        "R": {
+          "prediction": "Liam Garrigan",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 535
+        },
+        "D": {
+          "prediction": "Liam Garrigan",
+          "em": 1.0,
+          "f1": 1.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 2886
+        },
+        "prediction": "King Arthur",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "MuSiQue",
+        "id": "dev_1050",
+        "original": {
+          "prediction": "The Orange or Gariep River",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 18,
+          "retriever_calls": 3,
+          "prompt_tokens": 11994,
+          "completion_tokens": 1226,
+          "total_tokens": 13220
+        },
+        "R": {
+          "prediction": "The Orange or Gariep River",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 559
+        },
+        "D": {
+          "prediction": "The Orange or Gariep River",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 10,
+          "retriever_calls": 3,
+          "total_tokens": 7585
+        },
+        "prediction": "The Orange or Gariep River",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "MuSiQue",
+        "id": "dev_2390",
+        "original": {
+          "prediction": "The Gulf of Mexico where it is bounded by the U.S. state of Florida",
+          "em": 0.0,
+          "f1": 0.15384615384615385,
+          "llm_calls": 15,
+          "retriever_calls": 2,
+          "prompt_tokens": 11482,
+          "completion_tokens": 1796,
+          "total_tokens": 13278
+        },
+        "R": {
+          "prediction": "The Gulf of Mexico",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 509
+        },
+        "D": {
+          "prediction": "The Gulf of Mexico",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 7,
+          "retriever_calls": 2,
+          "total_tokens": 5425
+        },
+        "prediction": "The Gulf of Mexico where it is bounded by the U.S. state of Florida",
+        "em": 0.0,
+        "f1": 0.15384615384615385
+      },
+      {
+        "dataset": "MuSiQue",
+        "id": "dev_2032",
+        "original": {
+          "prediction": "Unfortunately, it is unclear when the region north of Israel and the location of Shamal was created",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 10809,
+          "completion_tokens": 1698,
+          "total_tokens": 12507
+        },
+        "R": {
+          "prediction": "There is not enough information in the given documents to answer the question",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 604
+        },
+        "D": {
+          "prediction": "There is not enough information in the given documents to answer the question",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3243
+        },
+        "prediction": "Unfortunately, it is unclear when the region north of Israel and the location of Shamal was created",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "MuSiQue",
+        "id": "dev_1364",
+        "original": {
+          "prediction": "Hibbing, Minnesota",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 10567,
+          "completion_tokens": 1869,
+          "total_tokens": 12436
+        },
+        "R": {
+          "prediction": "Hibbing, Minnesota",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 535
+        },
+        "D": {
+          "prediction": "Hibbing, Minnesota",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3175
+        },
+        "prediction": "Hibbing, Minnesota",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "MuSiQue",
+        "id": "dev_2283",
+        "original": {
+          "prediction": "We cannot determine the series of wins for the team that won the first match in the 1943 Copa del Generalissimo in 2009",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 15,
+          "retriever_calls": 2,
+          "prompt_tokens": 18516,
+          "completion_tokens": 2111,
+          "total_tokens": 20627
+        },
+        "R": {
+          "prediction": "No answer is available in the given documents",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 690
+        },
+        "D": {
+          "prediction": "No answer is available in the given documents for the question",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 7,
+          "retriever_calls": 2,
+          "total_tokens": 8697
+        },
+        "prediction": "We cannot determine the series of wins for the team that won the first match in the 1943 Copa del Generalissimo in 2009",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "MuSiQue",
+        "id": "dev_404",
+        "original": {
+          "prediction": "There is no information about the president of the Confederate States of America ending his fight in the Mexican-American war, as the Confederate States of America did not exist until after the Mexican-American War",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 18,
+          "retriever_calls": 3,
+          "prompt_tokens": 14030,
+          "completion_tokens": 2293,
+          "total_tokens": 16323
+        },
+        "R": {
+          "prediction": "There is no information about the Mexican-American war in the given documents",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 555
+        },
+        "D": {
+          "prediction": "There is no president of the Confederate States of America mentioned in the given documents",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 10,
+          "retriever_calls": 3,
+          "total_tokens": 8264
+        },
+        "prediction": "There is no information about the president of the Confederate States of America ending his fight in the Mexican-American war, as the Confederate States of America did not exist until after the Mexican-American War",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "MuSiQue",
+        "id": "dev_1730",
+        "original": {
+          "prediction": "The United States",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 18,
+          "retriever_calls": 3,
+          "prompt_tokens": 17925,
+          "completion_tokens": 1909,
+          "total_tokens": 19834
+        },
+        "R": {
+          "prediction": "There is no information in the provided documents about Vadim Spiridonov or the arguer declaring that his country of citizenship had become an imperialist power and where he would intervene in the Korean conflict",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 598
+        },
+        "D": {
+          "prediction": "There is no information about Vadim Spiridonov in the provided documents",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 10,
+          "retriever_calls": 3,
+          "total_tokens": 9696
+        },
+        "prediction": "There is no information in the given documents about an arguer declaring that Vadim Spiridonov's country of citizenship had become an imperialist power and then stating they would intervene in the Korean conflict",
+        "em": 0.0,
+        "f1": 0.0
+      },
+      {
+        "dataset": "MuSiQue",
+        "id": "dev_1978",
+        "original": {
+          "prediction": "1975",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 12,
+          "retriever_calls": 1,
+          "prompt_tokens": 11633,
+          "completion_tokens": 1891,
+          "total_tokens": 13524
+        },
+        "R": {
+          "prediction": "Not available in the given documents",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 602
+        },
+        "D": {
+          "prediction": "Not available in the given documents",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 4,
+          "retriever_calls": 1,
+          "total_tokens": 3286
+        },
+        "prediction": "There is not enough information in the given documents to determine how the Portuguese were expelled from the natural boundary between the country that hosted the Lusophony Games and the country where A Don is located",
+        "em": 0.0,
+        "f1": 0.1176470588235294
+      },
+      {
+        "dataset": "MuSiQue",
+        "id": "dev_671",
+        "original": {
+          "prediction": "The Bible",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 15,
+          "retriever_calls": 2,
+          "prompt_tokens": 11327,
+          "completion_tokens": 1697,
+          "total_tokens": 13024
+        },
+        "R": {
+          "prediction": "There is no specific part of the document that is the highest authority in Protestantism for morals reference Mary",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 1,
+          "retriever_calls": 1,
+          "total_tokens": 542
+        },
+        "D": {
+          "prediction": "The Bible (referenced as \"sola scriptura\")",
+          "em": 0.0,
+          "f1": 0.0,
+          "llm_calls": 7,
+          "retriever_calls": 2,
+          "total_tokens": 5410
+        },
+        "prediction": "The Bible",
+        "em": 0.0,
+        "f1": 0.0
+      }
+    ]
+  },
+  "identical_first_final_prompts": 1306,
+  "progress": {
+    "completed": 2000,
+    "expected": 2000,
+    "physical_calls": 5181,
+    "physical_tokens": 2336765
+  },
+  "reader_scores_sha256": "372d825c25c91f2ae65dbde90a9fb40b5ecb06a3fb72c2efdef79f2815e345a8"
+}
