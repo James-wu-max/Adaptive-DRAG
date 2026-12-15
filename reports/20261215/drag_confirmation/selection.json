@@ -1,0 +1,64 @@
+{
+  "counts": {
+    "HotpotQA": {
+      "n": 500,
+      "pool": 7405,
+      "blocked": 3958,
+      "rejections": {
+        "prior": 549
+      }
+    },
+    "2wiki": {
+      "n": 500,
+      "pool": 12576,
+      "blocked": 4885,
+      "rejections": {
+        "prior": 352
+      }
+    }
+  },
+  "scanned": {
+    "filenames": 33315,
+    "metadata": 2695,
+    "intermediate": 43
+  },
+  "sources": [
+    [
+      "research/20261104/retrieval_holdout_validation/data/holdout1600_questions.jsonl",
+      "6cc639721b865ff8ebff8cede726393fc02f6be7d81f4e17670d7d8a58b4a93f"
+    ],
+    [
+      "research/20261105/llama_sampled_validation/data/sampled_questions.jsonl",
+      "dff1789abe87fd91a9f43e461cf3d38daf9c7e222f5dd7d1f45957e6ec306c3c"
+    ],
+    [
+      "research/ecad_rag/expansion500/HotpotQA_samples.jsonl",
+      "ae2cd99b61a5cd39ded167cb8c33d41d0e350ef56c4f9356d438018ae50eb64b"
+    ],
+    [
+      "research/ecad_rag/expansion500/2wiki_samples.jsonl",
+      "b4d78c27360763c2363bb88ab863b8f53f15f2289af143611871620361e88f68"
+    ],
+    [
+      "reports/20261201/drag_complexity_fresh_pilot/formal.jsonl",
+      "997631ae618856ce0d81d04ba0d98a6a71d7d04e0854662395bb1e1511a763c3"
+    ],
+    [
+      "reports/20261201/drag_complexity_fresh_replication/formal.jsonl",
+      "b3e93a7858c794a5751b29d2d9a790a112d45dafd7e282a3263c34e07ab7d924"
+    ],
+    [
+      "reports/20261215/drag_paper_transfer/sample.json",
+      "992125cd4cd1a92ba0eb4e9ab8cf0c68712ae11dad13b852bd9844ee3a3c51b0"
+    ],
+    [
+      "reports/20261215/drag_target_factorial/records.json",
+      "13fbe44de220aed6d800197db81cf2d7ba98f8ce2e8068ee6d6ae229aa9109ff"
+    ]
+  ],
+  "canon_exposure_plus_selected": 11338,
+  "source_sha": {
+    "HotpotQA": "434ec155867019396312f3d466ce3406c71fe8a2917f49f63bb646ec5ad2ff52",
+    "2wiki": "b4d74d73d1cb3c0632c665a85e1e5060e3411968b807721618cfd2464fc905e3"
+  }
+}

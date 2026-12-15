@@ -1,0 +1,2691 @@
+[
+ {
+  "key": "HotpotQA/dev_6307",
+  "question": "Daniel Walcott was selected by the New York Rangers in the 5th round of a NHL draft that was held in what city?",
+  "reference": [
+   "Philadelphia"
+  ],
+  "reason": "stable_plus_speaker",
+  "against_original": -1.0,
+  "against_simple": 0.0,
+  "options": null,
+  "answers": {
+   "R1": "Vancouver",
+   "R2": "Vancouver",
+   "R3": "Philadelphia",
+   "T": "Philadelphia",
+   "G": "Vancouver",
+   "AgreeT": "Vancouver",
+   "TG": "Vancouver",
+   "RevG": "Vancouver"
+  },
+  "original_trace_keys": [
+   "b2517175209a1c66556bd9e7bb1a1c565fd6dd8e41c14c1f35571d4b1a8608ca",
+   "eb1b3489f6b0bcdd637c7f4b36ec13867b8de9bcb4ec313aeb95aec29ccaccd2",
+   "3d6315be8c289f703b179e793a06f23beb096da919a85f1c0d13fba3efb5a190",
+   "649ba6b24b59f32239bde28853a602af1c0a3fff62335514296699d81b05d6cf",
+   "71af959f08775b5cdf9e422287de72857b5e94404ea16ffdb77a58432d811833",
+   "8ec33bcf92adf4b685e674ec64272420f488815f4c3eebb7dc7e9fafc39314c8",
+   "0057b0f8a99547bf6ff9b35ed655f2347de830ca7c375fd9b4a7ed8a80808673",
+   "21e47e7cd596a52b149bf17d229653b4c0e60815acb05f0ec4e4cf842b150a4d",
+   "17e9d1743d71c87f965caa21c57c29443396fe6d23cda326283ad80d34e082ac"
+  ],
+  "prefix_sha256": "8a94cb790f6f651f2729543113af4ab694aed71cb2708b130298a0877f5cae84"
+ },
+ {
+  "key": "2wiki/dev_6880",
+  "question": "Are both The Pledge (Film) and Mother Of George from the same country?",
+  "reference": [
+   "yes"
+  ],
+  "reason": "stable_plus_speaker",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": null,
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "T": "No",
+   "G": "Yes",
+   "AgreeT": "Yes",
+   "TG": "Yes",
+   "RevG": "Yes"
+  },
+  "original_trace_keys": [
+   "0d845e3a24078e6aecf2767e6d8e6e190c8d005c7cd98edbbc7dde1dfdda0f5b",
+   "b70e27a0cc4ccbb8b011df401c91f883f009453799204a782edb40db41061cf8",
+   "9458f6ade9867394c889030cb7c3882f6d91ce5805057ef8e91c34186b9a65d5",
+   "72c7595d93a65747695ec4f494f08378f8d7ed57615ccdbc6a2700936936faef",
+   "d7a7a213e96184a1a32d0b1eb8fc732fc2ff4825fb66e759d1fc80f107c0ec5c",
+   "43c4104b29013fe36c95b5a61b2b319aa458d8ab9f77ef196680c3a93e4970ed",
+   "7c4a9c87f4ea54251ca6cdd0abafea592b7b5b7fac779a5862484e5180a7c5ba",
+   "9f80f71aea6fd2675f03fd4442c0e049df4c4be1866b8ec0394b27d97ec25f01",
+   "63acc77f57787547fb0e227a36bbeab63e7f5acee856923338e21afe48c0ef08"
+  ],
+  "prefix_sha256": "420a502132d96293dcfb5a6fc2ee43090f1ec5a7f41a5910cf3ac693dca53602"
+ },
+ {
+  "key": "HotpotQA/dev_2217",
+  "question": "Jayaprakash Narayan was posthumously awarded what highest Indian civilian award?",
+  "reference": [
+   "The Bharat Ratna"
+  ],
+  "reason": "stable_plus_speaker",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": null,
+  "answers": {
+   "R1": "Bharat Ratna",
+   "R2": "Bharat Ratna",
+   "R3": "Padma Vibhushan",
+   "T": "Padma Vibhushan",
+   "G": "Bharat Ratna",
+   "AgreeT": "Bharat Ratna",
+   "TG": "Bharat Ratna",
+   "RevG": "Bharat Ratna"
+  },
+  "original_trace_keys": [
+   "a125a3127a1ff0c1db9410736ab51885534663344d9dc0c6c13240b839ad6910",
+   "b01dcc4c5398138c35a0a89681164a9486b41a9fcaf6b3330bc66725675792f5",
+   "8503dff463d8c04df40a19adf4eb6f2cf347cfd6fce5d8d285057d19282dd973",
+   "54169358e1daca86287c26470e1db2b344173624a06e537b8225f08ad094b8f0",
+   "b3f69df03415fbeb2ca27f63020737cf2f340f6bbf6a3c47847b3fc6ff8c1e29",
+   "8c30bb677bf805d6ecfbf8a82a2ded7b4cdb603fb934e46aaf586261148f75ae",
+   "a2de9a804babcb74a3b2aa493c71cd6dbc17d3c271934f8eed5cb9c0352f5ae0",
+   "d6f69f1d7febbd6de040f7c2abbe04787ac56e5b952f4b351cd2f7985aff6cd0",
+   "1435ca4d61447a9f12a2667f9855a1da7e04165adc52a9ee533a3d299065f8fa"
+  ],
+  "prefix_sha256": "d1b504ba325f0fb85583830219afb7d43d3185b69a554cd88324f1ae11e068be"
+ },
+ {
+  "key": "2wiki/dev_9216",
+  "question": "When did John Annesley, 4Th Earl Of Anglesey's father die?",
+  "reference": [
+   "1 April 1690"
+  ],
+  "reason": "plain",
+  "against_original": 0.0,
+  "against_simple": 1.0,
+  "options": null,
+  "answers": {
+   "R1": "1690",
+   "R2": "1690",
+   "R3": "1 April 1690",
+   "T": "1 April 1690",
+   "G": "1 April 1690",
+   "AgreeT": "1690",
+   "TG": "1 April 1690",
+   "RevG": "1 April 1690"
+  },
+  "original_trace_keys": [
+   "04b4f43002c1738c81d298358b3044712df9cfe0dd54966918c9e6d83e32ef4c",
+   "12dd0118dbd73339e4a0eb43ac6d826cb7cbf75e527df1fd85a002f364804d85",
+   "4ece2303a8de5c42d08f2e11db513cfaac9a101c52ce78acb70a8084dd66c87a",
+   "3d33ee38ade4dda752ab0d9c7f98e0e34c4f6b4768e622b02cd8b805e061fd60",
+   "a9d07cdb1f349440a8354179d0db6f223a5c348930cd5adb740ddd4de3eaa677",
+   "026e7f10cfc52f477cceec7b802180c643bef765b94764a7061154cadc83e238",
+   "0e2fad2fc2014440df1e7f6cfec205dc80aec3cd4330f19de595656b2ed4946c",
+   "2ca8fee775ab7167d0b093fa67ac402bca4a8647586afdd9db42875fd5bef9bb",
+   "086e3a5b92ee81b48b872fcc2f7107689dfc2c7359a8b2ce08dd5c88379d6ed3"
+  ],
+  "prefix_sha256": "23b4bc444bcc12eaa4e8c519c3bc88f7f897bea37227e5d69d557d14301bca07"
+ },
+ {
+  "key": "2wiki/dev_2825",
+  "question": "Which film came out first, I Don Giovanni Della Costa Azzurra or Aagadu?",
+  "reference": [
+   "I Don Giovanni della Costa Azzurra",
+   "I Don Giovanni Della Costa Azzurra"
+  ],
+  "reason": "stable_plus_speaker",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": [
+   "I Don Giovanni Della Costa Azzurra",
+   "Aagadu"
+  ],
+  "answers": {
+   "R1": "I Don Giovanni Della Costa Azzurra",
+   "R2": "I Don Giovanni Della Costa Azzurra",
+   "R3": "Aagadu",
+   "T": "I Don Giovanni Della Costa Azzurra",
+   "G": "I Don Giovanni Della Costa Azzurra",
+   "AgreeT": "I Don Giovanni Della Costa Azzurra",
+   "TG": "I Don Giovanni Della Costa Azzurra",
+   "RevG": "I Don Giovanni Della Costa Azzurra"
+  },
+  "original_trace_keys": [
+   "3dee1c71ad8780f4adf056dc522df63b2bc5ef44afd58dcf6a41aaaf71d1d452",
+   "374606483dd8e66e80386b5a8aad6b0f867bc68ae4f6111daa1af3e6e0972319",
+   "35d4f9fbbbec02f39c0a284d967cc327b7d9ce8afa75e58e1e3ab9592cd9a35a",
+   "2df3309e83e4b05ebd1135bb5d44ed084a3a4eb30435bdf2ef293fddba3f8149",
+   "973dfe80fe9f9dd58270ecabf7d4fa9bcae2cb6b1422282d9473991c748d3e45",
+   "e7c92c70d8fade4fb13b3ba49b49cf43b95450c622fc15c07b572c51737ae994",
+   "36457e9e2b28c57c6e9da9929f93539170a1bfb9129c284426bb67ed261a79ed",
+   "3cf132af7db1df03da7862dff6c8587642556cdf375a571de0398d6c2529061b",
+   "3d9867ab16c3bc324513a6e474bb8d8ae0d80661ef2067a36612ab8600e68da2"
+  ],
+  "prefix_sha256": "22341eee738151ee8184cdeba5b06b1932a7fe3697315eac640e894640a1c374"
+ },
+ {
+  "key": "2wiki/dev_511",
+  "question": "Which film has the director who was born first, En Kvinde Er Overflødig or Aakrosh (2010 Film)?",
+  "reference": [
+   "En Kvinde Er Overflødig",
+   "En kvinde er overflødig"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": [
+   "En Kvinde Er Overflødig",
+   "Aakrosh (2010 Film)"
+  ],
+  "answers": {
+   "R1": "En Kvinde Er Overflødighed (A Woman's Decision)",
+   "R2": "En Kvinde Er Overflødighed",
+   "R3": "En Kvinde Er Overflødighed",
+   "T": "En Kvinde Er Overflødig",
+   "G": "En Kvinde Er Overflødighed",
+   "AgreeT": "En Kvinde Er Overflødig",
+   "TG": "En Kvinde Er Overflødig",
+   "RevG": "En Kvinde Er Overflødig"
+  },
+  "original_trace_keys": [
+   "c1d7e63c81c8b70039d14c1df77dba263ecfa376e10390069752d301d90d3d53",
+   "f56602781161808b2bf0d4c0b77422d62a75553302150db20c43dac4847c3dd4",
+   "c80af450df93c8efe9f84973ad6109626a32326b07857b15a5ed785176cb5936",
+   "4d4c456230c7f9a30a2899a71859adb58724474ceb45a5c7521d5e3d9c712bf2",
+   "8e58b7af841a81d995340c1d828b5ab0333a28022edb46a796d3b7b160f644e9",
+   "1f9092c2f27e17722f09f62242638aa5e51dab4b1bb10215ed48e5d91944c68a",
+   "af5df05765d039f559be8877b2a54a67d7302f88b28590a7760900545d2de561",
+   "77ff8fe19197b8f266a6c183fabb6930ca554311fdc5d069638a6c8e447d8306",
+   "12031b5dba5dc8b13ae4bbe030bae899e63032570c703943abdacbd2f003fb10"
+  ],
+  "prefix_sha256": "10f149a138cfdbe3d6131cc0e61205fae699da8069af54b5a7bc13cab7ff994c"
+ },
+ {
+  "key": "HotpotQA/dev_911",
+  "question": "Which genus has more species, Apium or Elodea?",
+  "reference": [
+   "Apium"
+  ],
+  "reason": "grounded_agreement",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": [
+   "Apium",
+   "Elodea"
+  ],
+  "answers": {
+   "R1": "Apium",
+   "R2": "Proponent Agent 1: I agree with Proponent Agent 0 and Opponent Agent 0 that the number of species in both genera is not conclusively determined by the provided documents. However, I would like to point out that the question asks for the genus with more species. Since we have two different numbers for Elodea (6 species) and a range for Apium (20-30 species), we can safely assume that Apium has more species than Elodea",
+   "R3": "Agent 2: I agree with Proponent Agent 0 that the information about Elodea is consistent across multiple documents, stating that it has 6 species. However, I disagree with Proponent Agent 0's conclusion that Apium has around 20 species. While one document does mention that Apium has about 20 species, another document does not mention the number of species at all. \n\nGiven that the information about Elodea is consistent, and considering that the question is asking for a comparison between Apium and Elodea, I believe we should rely on the information that is available for both genera. Since Elodea has 6 species and there is no information about the number of species for Apium in one of the documents, we cannot conclusively determine that Apium has more species. However, we can conclude that Elodea has 6 species",
+   "T": "Apium",
+   "G": "Apium",
+   "AgreeT": "Apium",
+   "TG": "Apium",
+   "RevG": "Apium"
+  },
+  "original_trace_keys": [
+   "e5f84cdaccceac28e866ff84e19e21b48d12948efe6eda2e3d806d93b6c2639e",
+   "cffa0866543b0417096cf9ea9246d52263053a70866607563138ae764dcb01f5",
+   "07a0e4a4b83da5d917310c6aa1c86316affb3d13e44f0cab2987378e064a2391",
+   "87e2e745286fe7a9c36b6cf3af5777294c508a7dfa1c38a679407f4596a591e0",
+   "de99eff4e651a94d672b2ff74c7b152613c0198d93c8fb1e2e9dfdde267ced3c",
+   "9c3b08135ed66dd12270647dea06ff3aa90c077b3fc351600e6a548e2e5dad33",
+   "575a4fcd590e40437a567bbdcb4da418df2dad177d1326209853ca98b3ac72c7",
+   "e67abd8ae73e98fad56943ed2f1a6320931c33a031e23ae4bf43709074cd9b20",
+   "a3bd10fe5c16b637a79e28199593d07c615d818aa7cfe5511fa6d8c8fac9f15b"
+  ],
+  "prefix_sha256": "caac24acc9d094bba02656829cf2c6df192f15ebdb61579bc0a25bc1a7fa2f8d"
+ },
+ {
+  "key": "HotpotQA/dev_5621",
+  "question": "Which university has more schools, Ateneo de Davao University or University of Rochester?",
+  "reference": [
+   "Ateneo de Davao University"
+  ],
+  "reason": "choice",
+  "against_original": -1.0,
+  "against_simple": 0.0,
+  "options": [
+   "Ateneo de Davao University",
+   "University of Rochester"
+  ],
+  "answers": {
+   "R1": "University of Rochester",
+   "R2": "Ateneo de Davao University",
+   "R3": "Ateneo de Davao University",
+   "T": "University of Rochester",
+   "G": "Ateneo de Davao University",
+   "AgreeT": "University of Rochester",
+   "TG": "University of Rochester",
+   "RevG": "University of Rochester"
+  },
+  "original_trace_keys": [
+   "ac09fa1d2691b687bdefef94d504e2c31e767b6925b013cc7f95e438e8896bfb",
+   "43b69743e63aeb0904189867e795c947006f7bcd99788c606ede681eb693cff9",
+   "2f582d8a202ea68d7980fa2d564b92df04545d2f7570645299e155da50b1a885",
+   "bd7e1054bd290e70f671f5a203a33598ae69fd911aed133c56b14ba2c8b468f3",
+   "a2c7d45764089dab90eeabb9430fbdf356424ca5b75985cc41f6b19d076569f5",
+   "689c82b757c6f21d12b72044d2c765228838cb119c3c261afb9f3768f2f6126c",
+   "956dbd2b5a9bc4ce37044d9860171a2005b00fc2dd0a93e2f223311ef5fffe64",
+   "c7791117f9f0ed6e63a3b38178c8e6ed4e7471f53661a0ce103b76cdd52f6fbc",
+   "5bcab1ddff215f6f4d060bfb0d37fdf8a773fa2c57aba3d832cd41b786b5d490"
+  ],
+  "prefix_sha256": "de795231dad7ab42e096ff3f3592771511bba737415dbc81776c6bae2291d37e"
+ },
+ {
+  "key": "2wiki/dev_6324",
+  "question": "Which film has the director who was born first, The Butterfly Lifts The Cat Up or Turn On To Love?",
+  "reference": [
+   "Turn on to Love",
+   "Turn On To Love"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": [
+   "The Butterfly Lifts The Cat Up",
+   "Turn On To Love"
+  ],
+  "answers": {
+   "R1": "Laurent Tirard",
+   "R2": "We cannot determine which film has the director who was born first, as we do not have enough information about the directors of the films \"The Butterfly Lifts The Cat Up\" and \"Turn On To Love\"",
+   "R3": "We can't determine which film has the director who was born first, as we don't have enough information on the directors of both films",
+   "T": "Turn On To Love",
+   "G": "We can't determine which film has the director who was born first, as we don't have enough information on the directors of both films",
+   "AgreeT": "Turn On To Love",
+   "TG": "Turn On To Love",
+   "RevG": "Turn On To Love"
+  },
+  "original_trace_keys": [
+   "ba097b8473724b56a97797149e82331ccbddadfa1384b855493c84addf22d141",
+   "c653af57a595dae01fbfb9c4177d0436159f4761fd0306dc2f767f434830445e",
+   "a82383cda4c4b4360e720b0a8ae39fb6c402dc2bc98c82a88cc6111f96dd7d45",
+   "e5a4ef541c89d18176281565cd0bda606631474f3d6cd7978a038c508702bb5d",
+   "114452990412d4946512430bf0b7c78e9af954765a70bfb570f0cd4bb8135d75",
+   "06f0404bfa197bd210d3711182f2e529d0a2de55c055e63d2c115f7f3af4d491",
+   "391cb9a75e505571de568c775d4f532ac67e1c4e0efe9272adf5008b365f34e4",
+   "4716b9cd5a59e37a2c8a6e1f497e2eb154857e30dd62a7e769cd3cfe5038e6af",
+   "4a7b96dc68786ec098d481972a2868e6cebebcc3ea56b3e2f55df37ac4c006db"
+  ],
+  "prefix_sha256": "348023057931aa6d7f415c11e58a46eeb939eaa46d88ceadbaff5fcf94a6c561"
+ },
+ {
+  "key": "2wiki/dev_1924",
+  "question": "Which film came out first, Una Prostituta Al Servizio Del Pubblico E In Regola Con Le Leggi Dello Stato or The Bag Man?",
+  "reference": [
+   "Una Prostituta Al Servizio Del Pubblico E In Regola Con Le Leggi Dello Stato",
+   "Una prostituta al servizio del pubblico e in regola con le leggi dello stato"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": [
+   "Una Prostituta Al Servizio Del Pubblico E In Regola Con Le Leggi Dello Stato",
+   "The Bag Man"
+  ],
+  "answers": {
+   "R1": "1976",
+   "R2": "Una Prostituta Al Servizio Del Pubblico E In Regola Con Le Leggi Dello Stato",
+   "R3": "1976",
+   "T": "Una Prostituta Al Servizio Del Pubblico E In Regola Con Le Leggi Dello Stato",
+   "G": "1976",
+   "AgreeT": "Una Prostituta Al Servizio Del Pubblico E In Regola Con Le Leggi Dello Stato",
+   "TG": "Una Prostituta Al Servizio Del Pubblico E In Regola Con Le Leggi Dello Stato",
+   "RevG": "Una Prostituta Al Servizio Del Pubblico E In Regola Con Le Leggi Dello Stato"
+  },
+  "original_trace_keys": [
+   "5ed31eef2e16ed4b362c78bf3288c912c9fd67528963fed925783391a147faea",
+   "b68a7ed561f32b96ec028f9ac7e971a7a2ce744a4802b2413cafb6c3d7654ce9",
+   "28304e7b30cf11647a3cc74b832d4403e0ef217799e47dabf7be934829a5ac77",
+   "fbbdb78729c47811c6ef4afda6fc1a3a833645f3200bfa765505e73b483712ab",
+   "0c3d920d7f12dd1ac565d3cd260dc91522c99c2019113f6fbdf675ed9f41001f",
+   "252cf7b8e682ee40cd7288989f528b762eecad04c13f60efcfffdfedf15f66cd",
+   "4382eed89f167c92797cc007d68b35d886f02d9a26048d75a457869ebfb65eb3",
+   "e53bd3c34cd97aea1d1be8e47cbdda1560535d495258dc998e9994c1118b47c3",
+   "80b5583d78c11c90b4b8eed3b558b291b22a80702cca270528c716710222084f"
+  ],
+  "prefix_sha256": "e50c674109e0604be63bd9846e7c803a8af610d638afb9112b73b45251b45d6c"
+ },
+ {
+  "key": "2wiki/dev_3506",
+  "question": "Which film has the director who died first, Sons Of Bitches or Di Che Segno Sei??",
+  "reference": [
+   "Di che segno sei?",
+   "Di Che Segno Sei?"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": 0.0,
+  "options": [
+   "Sons Of Bitches",
+   "Di Che Segno Sei"
+  ],
+  "answers": {
+   "R1": "Sergio Corbucci",
+   "R2": "Sergio Corbucci",
+   "R3": "Sergio Corbucci",
+   "T": "Sons Of Bitches",
+   "G": "Sergio Corbucci",
+   "AgreeT": "Sergio Corbucci",
+   "TG": "Sons Of Bitches",
+   "RevG": "Di Che Segno Sei"
+  },
+  "original_trace_keys": [
+   "b6d622e9a4ab604279e374bbe56f2db84e54e90139add68614e3e48e3f7a7b61",
+   "5fcac58029ade53f4e7af4231827196e1292a4abc60e9d5af4800115942af4c9",
+   "1dc3986eb48e3fc8158c444329d524bda2f8b281f26f11ae36e9bafd2f644acc",
+   "2b953f7e825bf7fbfd0d338d71041becca22a8eb1888ed557a9c23a344b878f1",
+   "7afd0ca293940a24c5f71da5c2ea5db8b77f55f962be3daf2b11f8756da9d453",
+   "3e571406630673be39178871d9701f7e3530a88c7244ff6fb4ec3b77c7d5b04c",
+   "390a20a61760d55b9c815965db2ba962d356c4b41524c35d32e33ca4c080a43b",
+   "97a3e46b3c3c56b26fb5a3dc4f8e2156e2f0f51fd1b057193b301d720878d4aa",
+   "4290d16b8a9ab5110de2fdfd7630bc087fbf995cb13aa6176e69e869a5599f34"
+  ],
+  "prefix_sha256": "9a74ac0993f67acd5ed068dcea0c8115c8c67de79ab5082d3e21c9cc77804668"
+ },
+ {
+  "key": "2wiki/dev_8583",
+  "question": "Which film has the director born later, Colour Blossoms or Kai Rabe Gegen Die Vatikankiller?",
+  "reference": [
+   "Kai Rabe gegen die Vatikankiller",
+   "Kai Rabe Gegen Die Vatikankiller"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": [
+   "Colour Blossoms",
+   "Kai Rabe Gegen Die Vatikankiller"
+  ],
+  "answers": {
+   "R1": "Kai Rabe gegen die Vatikankiller",
+   "R2": "Colour Blossoms",
+   "R3": "Ariane Riecker",
+   "T": "Kai Rabe Gegen Die Vatikankiller",
+   "G": "Ariane Riecker",
+   "AgreeT": "Kai Rabe Gegen Die Vatikankiller",
+   "TG": "Kai Rabe Gegen Die Vatikankiller",
+   "RevG": "Kai Rabe Gegen Die Vatikankiller"
+  },
+  "original_trace_keys": [
+   "0828933f3d83cfbbe835f54d17d9db99a26b6849cfc18345210851a0f7c7e49d",
+   "48d4d311b4bbb6fd3d5e60cfb61f75fe11328e53853f3e958849ff09275a29ce",
+   "f97631761bb5ae8e38bee60fa48e0ed6eb68e27bf29777f9bf0f7143594db6ba",
+   "50e5b11fcdb423d0c798b54228378f2228fc91f8436c42b22f604cbdf38c9712",
+   "33047a75257570fa623b0a288a908540adff45a1d4e5e557f81f5f19e224a4d1",
+   "3093c69e5669ee199bafaddef187e8caedaf58e76fcac68c7a1041e98c9cd693",
+   "bc522c912e6298035fa1ce10740a9b915dca74801e3deeb052c5cf2780cd263a",
+   "1c3e085d530d4d0faf6fc8c48d2139a204c7a8822e67e2fd71e9a2c1adc1b66c",
+   "aafdb908cda21c72d5261138e88c30a64c1846fe0916fa1b9fbf716631173623"
+  ],
+  "prefix_sha256": "87a5574a1ca413abefa4a6282c0fa061ff54682f76d88c8223b45f41011e797b"
+ },
+ {
+  "key": "2wiki/dev_2576",
+  "question": "Who was born earlier, Olga Fedori or Caleb Q. Dyer?",
+  "reference": [
+   "Olga Fedori"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": 0.0,
+  "options": [
+   "Olga Fedori",
+   "Caleb Q. Dyer"
+  ],
+  "answers": {
+   "R1": "Anne Elizabeth Rector",
+   "R2": "Anne Elizabeth Rector",
+   "R3": "We cannot determine who was born earlier between Olga Fedori and Caleb Q. Dyer due to the lack of information on Olga Fedori's birth date",
+   "T": "Caleb Q. Dyer",
+   "G": "We cannot determine who was born earlier between Olga Fedori and Caleb Q. Dyer due to the lack of information on Olga Fedori's birth date",
+   "AgreeT": "Anne Elizabeth Rector",
+   "TG": "Caleb Q. Dyer",
+   "RevG": "Olga Fedori"
+  },
+  "original_trace_keys": [
+   "37436ffac7db927ce90cb481fd49b3ecb3ae943f2e7f44372adf6904a81cc25c",
+   "77f6d5c31877b82b42768376c497d69adaa532c1276bde571830134652f729e5",
+   "cb3c884a8f027cb0d133e2ea2f3f20b8a173a53bd2a10027c62dfd5f9ff9571a",
+   "6b475ad4de0c2d5ce6536baaeb09f16ccf3f835a40dad2edd81b6f4413f523d3",
+   "85953662127513db25ecdd9f9d564a74c992ead4d0e9bd9e28e1fd4c2ff0dda6",
+   "6c63d7e717354fd4a42d59af06b421fb6bf65f439d57e39a596d7591d94ae837",
+   "e0c4d0da147998cdbc59691e3e90c92c1e9ffc730fa382919ee6269f65f1c874",
+   "c334d89ac75aca3b90ca607e52b457771e25e9a08617e669b4186ff309933aec",
+   "118c65bb82a200d894dffb0589cef1415b2c72efa3dbd95c2870b870b4c6ba56"
+  ],
+  "prefix_sha256": "3f2af922b32b142b46e6c7e3d340d04ae0e0b45b4928d9a291945ea5d05ee9e5"
+ },
+ {
+  "key": "HotpotQA/dev_4887",
+  "question": "Does Jimmy Barnes have more hits, both solo and in a group, than Yang Seung-ho has with his group?",
+  "reference": [
+   "yes"
+  ],
+  "reason": "stable_plus_speaker",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": null,
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "T": "No",
+   "G": "Yes",
+   "AgreeT": "Yes",
+   "TG": "Yes",
+   "RevG": "Yes"
+  },
+  "original_trace_keys": [
+   "c0946414e66c55695b99c93e726029b2b38c300604b20b738299f37f80c0e0ef",
+   "6833c6ff79b91c8e926568bffd4414d97fe30a03da3bbcbe2618607bfe0a95bb",
+   "14a02ac435f4f88f72be988a9af83ca5b70344feb05641c7b65b2bde65e9b597",
+   "43ca5e3cb5452be718dc13be477d26c543333576b9334c65870d33db1c3de1ff",
+   "51690394eb77501ed8ffd694da1b6182ab1b48769c9dae2a354b63bd7a0b1f8d",
+   "cd07a90dde74744b693b78a7ba431340b31319c90375726dadb6fcb5033fb6a9",
+   "95a59a6112a5087fba7f5edb0c6f8591e43bba2ede609324dbc2cbef7a9f376a",
+   "0597a92b40c67f7fbd2d841f96d5e6d2cbe35e70fb134c49621134a33386677b",
+   "34b740547cdbc933db4d4e788ab505b89bd3bac5c36ca2e99c15d6326fe6835a"
+  ],
+  "prefix_sha256": "16f524a65ec2c423a96661bf662a85582d8ce733bc4abc8811a8a2957dd3028d"
+ },
+ {
+  "key": "2wiki/dev_5115",
+  "question": "Which film was released more recently, Walking A Tightrope or Convicted Woman?",
+  "reference": [
+   "Walking A Tightrope",
+   "Les Équilibristes",
+   "Walking a Tightrope"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 1.0,
+  "options": [
+   "Walking A Tightrope",
+   "Convicted Woman"
+  ],
+  "answers": {
+   "R1": "Conviction",
+   "R2": "Conviction",
+   "R3": "Conviction",
+   "T": "Walking A Tightrope",
+   "G": "Conviction",
+   "AgreeT": "Conviction",
+   "TG": "Walking A Tightrope",
+   "RevG": "Walking A Tightrope"
+  },
+  "original_trace_keys": [
+   "822d23bbd11de5c1ef3bd5035b769bd2eb33e265f038b0866c000b69df44bb65",
+   "560260165d9639bf7d3dc85add7614accfeea6720045a4a6e32bd5b192213a7e",
+   "0e8eaed0bcdc61219afe167d53bdb892b7e509c08e92447f6a86a7640fb03143",
+   "91a5bb03bd4ab44e9fac17e9b3380fcccc7caef0a65cf1618770c9ddc90321f5",
+   "060005b6c14de7d7a8d26fc271f3b2c7f1322a43ae58051a89ceee937b90e753",
+   "060faa4583ea96506b3bb11a61250d867172f33b6376ba9c4455bd245266e349",
+   "914c28b8776123d869d3ee461eb7881ff34c49f29b97dc11e4b0e5e0160bfe84",
+   "d96035591d764d865b47cfb0290f5b5096758c6bfeb2f908a8453ee03fb93c8c",
+   "f4ec89d04b48e65238b7a2b02f87515c8d7355ce572a97896e386f84f4c38e17"
+  ],
+  "prefix_sha256": "e0dc5c27208ce64d3815da52f980f28c53af26b7d601b06659dd74349c171fdc"
+ },
+ {
+  "key": "2wiki/dev_3363",
+  "question": "Which film has the director who died first, Big Happiness or Border Romance?",
+  "reference": [
+   "Big Happiness"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": 0.0,
+  "options": [
+   "Big Happiness",
+   "Border Romance"
+  ],
+  "answers": {
+   "R1": "David Miller",
+   "R2": "Honeymoon",
+   "R3": "Honeymoon",
+   "T": "Border Romance",
+   "G": "Honeymoon",
+   "AgreeT": "Border Romance",
+   "TG": "Border Romance",
+   "RevG": "Big Happiness"
+  },
+  "original_trace_keys": [
+   "473557cae2c081749b95f283548c344ca4379b408c3432224b969ea193c11a92",
+   "cc4ddb7a3523d3f608fbbb97936b98a855691228be4dd291d5794a7a68d01fd2",
+   "1675ab8536a77ebc2aafb89c23c9be4a021bb83402a3c910d471ba73f4f68467",
+   "7b0e8b9885031b6366c9cb784db694cf78aa66e364c086cfa30ba5ae167e94a5",
+   "0c946757824f6451c2bb1b5ad99d209a57b6fc58b47f368d7187f536c46c1db5",
+   "7bd3552a908e034f4808c54299d569eb9ae4ab273997c082972367158c7b3d6d",
+   "653497507b6022cf5217c4de7d80c1039dc578479e76f6d819a15b2cc5c4352b",
+   "be6894ee9a1e2a51bc2dfcbfa0b6b4cb1fab2a682f50a480bb6dbff3072cbce6",
+   "aefe6720669460ff9d4ce5c0705b0ae2b57757f9135a8d25956a0f90ba41e4eb"
+  ],
+  "prefix_sha256": "7d6fe62656368d3e920fdd526402dd5e11dd86859ea4f26cbba60e1ebd3a2877"
+ },
+ {
+  "key": "2wiki/dev_4853",
+  "question": "Which film has the director died later, Make Me An Offer or The Island Of Dreams?",
+  "reference": [
+   "Make Me an Offer",
+   "Make Me An Offer"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 1.0,
+  "options": [
+   "Make Me An Offer",
+   "The Island Of Dreams"
+  ],
+  "answers": {
+   "R1": "Cyril Frankel",
+   "R2": "Cyril Frankel",
+   "R3": "Cyril Frankel",
+   "T": "Make Me An Offer",
+   "G": "Cyril Frankel",
+   "AgreeT": "Cyril Frankel",
+   "TG": "Make Me An Offer",
+   "RevG": "Make Me An Offer"
+  },
+  "original_trace_keys": [
+   "140371d084fa5d950c17f94de8c6ddcd8b1089952d7654477c5c836a8d6c0496",
+   "570694e41bd7999ae81c3fa9540facd947ad8533ea5b6997a782c8fa365c346f",
+   "1828ddf679842b80d3fff801c127949913a0290eadd564a4a037bdcb5e99437c",
+   "c82f38d331eea631096c68996bd9675b69233e6ace95c95bd43723ecdfc92dce",
+   "659a264856a60f1fe4414e9ec5bb80f153c3bf4a50cec6b0d32920ffed958052",
+   "cf0286222853c83582f56067f29554181084a23d450f27c2cf42de8563088767",
+   "8a84ce3672b1d20afbc5c9403ee6e95cb641bc180e6c5da223600c57e1f0a7c6",
+   "7c3d213b89da1607cac017572a40398a14fbf2acae270e74bff9ecb9ac74f535",
+   "fcddfcbb324a115e1f5e17e5293b0e4f0ce471953421965bdeb1d1e65dd3be47"
+  ],
+  "prefix_sha256": "4725207bc0e9c849da0c2f7cc1044067e8552ffb7e41c4bd9b02da6fa97c4938"
+ },
+ {
+  "key": "2wiki/dev_3766",
+  "question": "Who is older, Nihat Nikerel or Ralph Duff?",
+  "reference": [
+   "Ralph Duff"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": [
+   "Nihat Nikerel",
+   "Ralph Duff"
+  ],
+  "answers": {
+   "R1": "Ralph Duff",
+   "R2": "Unable to determine",
+   "R3": "Unable to determine",
+   "T": "Ralph Duff",
+   "G": "Unable to determine",
+   "AgreeT": "Ralph Duff",
+   "TG": "Ralph Duff",
+   "RevG": "Ralph Duff"
+  },
+  "original_trace_keys": [
+   "8ce0eeaf9755313448adcc782bf2eefc97bd73f8f2a4354db1d7b9dc13ff5104",
+   "3d132218c7ab28acba1b50dc64d4b8b4b5e38e51b28889dfb258fffeae7b16c5",
+   "2eeba8ac92cab565e0872dd4de531668b2fc6cbff72889a021b9006963ec87fd",
+   "7eac7a928c5763615d543513361c69a4104f0b0b6b6180c158a0daf3c26a1a86",
+   "fda51be700e5c93b3d3d13cfdbceae310ba1520052a257fbf64a0a289726cba5",
+   "6355eaae13f49313f4d54cb513e427c17fbcb70c1df09c44cf2334dbe721edfd",
+   "e17e856071e4071ee68bd489950b55ac06ef11c5790860b935d71803919dc24c",
+   "8d51340f25c22e36d8b30d917df9724008c73d83800fbc9ded507231804e2226",
+   "36b5e3b1dd55335156ed27c209447b55c40dd0b8ca7165593bbc4eb8c98d3375"
+  ],
+  "prefix_sha256": "7cbe9f85e1c57de5abd8e515b0eb436b63dfb152bf3b6db9389e5a3fd9a43903"
+ },
+ {
+  "key": "2wiki/dev_10926",
+  "question": "Which film was released earlier, Ontari (Film) or A Private'S Affair?",
+  "reference": [
+   "A Private'S Affair",
+   "A Private's Affair",
+   "Private's Affair"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": 0.0,
+  "options": [
+   "Ontari (Film)",
+   "A Private'S Affair"
+  ],
+  "answers": {
+   "R1": "A Private's Affair",
+   "R2": "On the Waterfront",
+   "R3": "On the Waterfront",
+   "T": "Ontari (Film)",
+   "G": "On the Waterfront",
+   "AgreeT": "Ontari (Film)",
+   "TG": "Ontari (Film)",
+   "RevG": "A Private'S Affair"
+  },
+  "original_trace_keys": [
+   "6bfb631382ff7e72220204e202a8e7c99f07d7afbb60a2e826366f9953ddcc34",
+   "f46b1ccd4d6b0f81a89fcce55aec1f0a318a016424e5e273afc350da200d2925",
+   "4c61290b8889561de0e17c7ae6015089e67fab75a20f20aa73db3415e3d006c6",
+   "e64a2c7ed0f611c8598b229ea53d3db926524933a89589bed71a61fae650f4f3",
+   "493c1d604ca1e3b6bdb5cd34c3e09570d0eb4417720db06e235acb169e6552f8",
+   "e8c210fc9e6002db4f6c56e57132e66461f62f8d6612454aa686c55b22479730",
+   "8de392b04c5a7624945b5a6de413de80af15d1a0bea3047578b677eaee762110",
+   "89480c75c8395aa6e4a5d0ba5beb2296551bd70750c2cc00ec032bcb88accdd8",
+   "2ca2469bd69e50c6cac0b780826e1ed38d11fc3749c9f6593004d13f8d7afb51"
+  ],
+  "prefix_sha256": "a4d3fbc1b28ff1fad1518ae0ee5bcf66f95da84175a9c99a99794ba4cc27c837"
+ },
+ {
+  "key": "2wiki/dev_7454",
+  "question": "Which film has the director who was born first, Buffalo Bill In Tomahawk Territory or Lady From Lisbon?",
+  "reference": [
+   "Lady from Lisbon",
+   "Lady From Lisbon"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": 0.0,
+  "options": [
+   "Buffalo Bill In Tomahawk Territory",
+   "Lady From Lisbon"
+  ],
+  "answers": {
+   "R1": "Buffalo Bill (1944)",
+   "R2": "Lady From Lisbon",
+   "R3": "Buffalo Bill and the Indians, or Sitting Bull's History Lesson",
+   "T": "Buffalo Bill In Tomahawk Territory",
+   "G": "Buffalo Bill and the Indians, or Sitting Bull's History Lesson",
+   "AgreeT": "Buffalo Bill In Tomahawk Territory",
+   "TG": "Buffalo Bill In Tomahawk Territory",
+   "RevG": "Lady From Lisbon"
+  },
+  "original_trace_keys": [
+   "81bc778e302223cc0f7525c935cfe84cffd3bc7ab095d1439b05e19289f21096",
+   "72c794b500f7339a98e41d258f69f1d9b8290091494a5c9d0c3d1ba5ca2236a3",
+   "75d9468f632e5ab98a19e727405450d2acae1b979b61b9a1bbb6a6132765b0f4",
+   "def8ddd797f3fde3e312e26207394065f7a818bf09fdeaea895dc2127a65861c",
+   "2a4a737427b90975be148fd01d4fb413303e0752eb66643fd09664cfed493a69",
+   "2523a77d5dcbb80cc3080160952a262471d92f7d43a774692ba4c1dc091295bc",
+   "fb89a3ca43f8dcbcee693ec3ead72719c491e247ace3c53a919939b05f0f8631",
+   "dd76adf8bcb28e70d620e6567d621f22e74ad1b746c3c79b5d2491fda1ad62bc",
+   "9b6dcc7acee29095ffb25d4ac1e169d127bf2f8c4786f94b0c2d9df79ec4fec0"
+  ],
+  "prefix_sha256": "769bd28cc71fc048f6684f7ef1d101fc7a746de5bc95f25254796231ef24b2ce"
+ },
+ {
+  "key": "2wiki/dev_3269",
+  "question": "Who was born later, Edward Alexander Newell Arber or Atieli Pakalani?",
+  "reference": [
+   "Atieli Pakalani"
+  ],
+  "reason": "grounded_agreement",
+  "against_original": -1.0,
+  "against_simple": 0.0,
+  "options": [
+   "Edward Alexander Newell Arber",
+   "Atieli Pakalani"
+  ],
+  "answers": {
+   "R1": "Edward Alexander Newell Arber",
+   "R2": "Edward Alexander Newell Arber",
+   "R3": "Atieli Pakalani",
+   "T": "Edward Alexander Newell Arber",
+   "G": "Edward Alexander Newell Arber",
+   "AgreeT": "Edward Alexander Newell Arber",
+   "TG": "Edward Alexander Newell Arber",
+   "RevG": "Edward Alexander Newell Arber"
+  },
+  "original_trace_keys": [
+   "a820bea3678d3b066e86833f3e4a5a57302c4ab79a62219df622867c226ae096",
+   "109679c8ea5f0964c22d09e1bbc5f5464367499affcadd27fc28fd02da12e5cf",
+   "0d7d1211831a239449ad5fa76d265729a949820a3c9c95c6c41d3c7369ae34c7",
+   "90ecb67c423eb36a52504bd010a75005010c632af822def372dc834b3b77e7ca",
+   "5e60cc0bcb3f300b8d1a6549cbba864a0419f446339908e07737761fbe79e44c",
+   "5cfe38ccaf9d9aa71de4b368ebb5bc4c97a94777b537a5ab51ad284631325e33",
+   "9bde6c2ee82521bb3a89226c051f1257bd4c889406b4be9869118865e8e65651",
+   "3900012ebe748f0d4eff6a1a40389bd2ca43b8066535a82d3753002b24fc264c",
+   "85310e98f35daee53443b406bed71024974630f3cfd688b846b1ba5035bfdc5d"
+  ],
+  "prefix_sha256": "11d850deb76e321842d35f661e7fa2a6ad4feeefb5db56acb79beb42407698e0"
+ },
+ {
+  "key": "2wiki/dev_11485",
+  "question": "Which film whose director was born first, That Sinking Feeling or W La Foca?",
+  "reference": [
+   "W La Foca",
+   "W la foca"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": 0.0,
+  "options": [
+   "That Sinking Feeling",
+   "W La Foca"
+  ],
+  "answers": {
+   "R1": "Nando Cicero",
+   "R2": "Nando Cicero",
+   "R3": "Nando Cicero",
+   "T": "That Sinking Feeling",
+   "G": "Nando Cicero",
+   "AgreeT": "Nando Cicero",
+   "TG": "That Sinking Feeling",
+   "RevG": "W La Foca"
+  },
+  "original_trace_keys": [
+   "e1cfb9d5957ee31adbc63945a03d9454a8b3fb83c1cdde4c6257814ef276d711",
+   "427c797ad879d5ce4fb662dcc355bc20ff09df5563f439a90c9193776d765dd3",
+   "91f101c7fd111dd75b50657b52dad529d039b0ec97aa296cee69d3f849de73f5",
+   "5bcba6689f96c5cdda094fd191dfc5df851a196531120ee7403eda8b69963a13",
+   "622d3536260984caec96c0b39aec95e6f48df3b53e4dcdb0f87ea3afd5406d56",
+   "8f22271a520e824e11800a3ca1d49f6357bdbc303b06b53d7bfccc77d2a398a5",
+   "28876805fc1bb03e0cdf11d3c8057c8eab4fcef562ecbf3d38f8c42e2c11d380",
+   "53bb55ae7450a03ce977554e17fa9ace526cf06d2893b2b2a1cdc6aceea9fe7c",
+   "8683670eb6827d1848b0373501dc64603e5ce824f45ba6e608adada2931dc617"
+  ],
+  "prefix_sha256": "f8b122f6b6ae7adde5f4fcdca4da6ca84a662536ff31acc58f498eb3fe2fc59f"
+ },
+ {
+  "key": "2wiki/dev_9817",
+  "question": "Which film whose director was born first, His Wife'S Friend or The Empty Saddle?",
+  "reference": [
+   "His Wife's Friend",
+   "His Wife'S Friend"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": [
+   "His Wife'S Friend",
+   "The Empty Saddle"
+  ],
+  "answers": {
+   "R1": "Robert N. Bradbury",
+   "R2": "Joseph De Grasse",
+   "R3": "Joseph De Grasse",
+   "T": "His Wife'S Friend",
+   "G": "Joseph De Grasse",
+   "AgreeT": "His Wife'S Friend",
+   "TG": "His Wife'S Friend",
+   "RevG": "His Wife'S Friend"
+  },
+  "original_trace_keys": [
+   "6b1333c53aaf7fe5d26a3c24b61bf7a9a8fa4ed8bb307a4bd212f3ca68b68874",
+   "494015f3a5e9a363989d64aed54f1ad37210b0ff0b003717502543af01441d60",
+   "f9cf7aadc703fcfb78b979664ca5eb140916c9093798fecf48dff3ab6cf66eb4",
+   "a3f530d8d6317261a9b5d24ad32f5d569c43b9272a7013b8d07556e644a355dd",
+   "98f11cfe02d1938768f0c7766676507b1eb5dccdfa03f7ef23e043cb3e8db4ae",
+   "5db066427b6377b548fdf8e78a62f4b6472f66e51274eaaecc7b4a1ba2b26f44",
+   "4edc0b45413a317893bd6b2273284997778ca1b1d4c026095d6fb1b11a67351c",
+   "45007e96dea094f4162b2209f53e8b56b09ad908cff3e564d6df1f4182448599",
+   "91afedf64729401ec8389e00aff1fe03522c189d18b05d6affd3dbcabef2492b"
+  ],
+  "prefix_sha256": "a928238f99ce0071a05403370be0469fc3f77fae5c9dec4c0c0a368496817f47"
+ },
+ {
+  "key": "2wiki/dev_416",
+  "question": "Which film has the director born later, Christ Walking On The Water or 45 Fathers?",
+  "reference": [
+   "45 Fathers"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": 0.0,
+  "options": [
+   "Christ Walking On The Water",
+   "45 Fathers"
+  ],
+  "answers": {
+   "R1": "We cannot determine the final answer",
+   "R2": "We cannot determine which film has the director born later",
+   "R3": "Unable to determine",
+   "T": "Christ Walking On The Water",
+   "G": "Unable to determine",
+   "AgreeT": "Christ Walking On The Water",
+   "TG": "Christ Walking On The Water",
+   "RevG": "45 Fathers"
+  },
+  "original_trace_keys": [
+   "3a863818503844d36246bb9eda09fde352890e3ad758f531cae567bea184e948",
+   "ab35fa19945e205197aa4f37fe7661795ce1ee69023110c6cb226636b4859f41",
+   "c76d3f533abc35c25cc50f408800814bcd7df52fa2175b3edadc1672fe34758b",
+   "0fc0ed4dbb1e65759f86b4731962b06f0bca8613c678d7ae4be8e62a2b26140a",
+   "2893730db1235b8897963d8b916a0e73692bcb2d590ea58dbe4fdf3f1affed26",
+   "0ccb7199d9e48cfe09b4b28b616d6fe92c40a413f5ada80aea5b361f4a53b19d",
+   "84f03bc8afe00749ea62cc890f93a77e0253b2c3797f1800193ef689090323f5",
+   "212cbe649c4aef208e9cca53b073529c7d80803764132079651be5cd2de315c1",
+   "e8282e1b513517f29a9e405e119f65185975e8d51ff7924a702bd79136f27124"
+  ],
+  "prefix_sha256": "e12fc2971d5bd423e61075f40f6b8220a4435795759515515e4b5ce9df045480"
+ },
+ {
+  "key": "2wiki/dev_4590",
+  "question": "Who died later, Sigfrid Jacobsson or Annanias Mathe?",
+  "reference": [
+   "Annanias Mathe"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": [
+   "Sigfrid Jacobsson",
+   "Annanias Mathe"
+  ],
+  "answers": {
+   "R1": "No answer can be determined based on the provided information",
+   "R2": "Annanias Mathe",
+   "R3": "We cannot determine who died later, Sigfrid Jacobsson or Annanias Mathe, due to the lack of information and conflicting responses",
+   "T": "Annanias Mathe",
+   "G": "We cannot determine who died later, Sigfrid Jacobsson or Annanias Mathe, due to the lack of information and conflicting responses",
+   "AgreeT": "Annanias Mathe",
+   "TG": "Annanias Mathe",
+   "RevG": "Annanias Mathe"
+  },
+  "original_trace_keys": [
+   "f62ff16f4115b3cedfd62d7931685741be6f210d99fe6ae74bebdeae18095cfe",
+   "e51eeb9bd5f8c9f6c3c92d09cb44145936ca301480206e50c28228eb1c653797",
+   "13324aba4cf05986944ceb887bf7a313e7ca531c86241559f8107412eca3979b",
+   "466002bff8f2dc2f11c1d31e4e5a3e46bb0661d36710b0e37dd66ed97449a785",
+   "22f86e2b16e9dc6776c3ff6f76291b92b5d84be7842312bb35396c0f9ee37aca",
+   "6f86636f3a614fd47fccf1344bc107bcc0cf36a3ca869c87bef0be1e8c949e60",
+   "a9be4e3d671bf2a73e43967d0d61bdd54bcb16c67805f86d5dcf6b6784b0f7ef",
+   "792f0a5c6799de089e6e4e6dc3141c98a9ca5eafed4f62c8258a30178779ba2b",
+   "bfa13b08a9f25521937b3ad3268f8c240fbc0467f48877c1d41c0234ea8e4fdc"
+  ],
+  "prefix_sha256": "7180bec12473aebbd23a4fb13d659b16f5b858fc733a405f3c24e7af226b672d"
+ },
+ {
+  "key": "HotpotQA/dev_4447",
+  "question": "Which restaurant chain is based further south, Pizza Fusion or Imo's Pizza?",
+  "reference": [
+   "Pizza Fusion"
+  ],
+  "reason": "grounded_agreement",
+  "against_original": 1.0,
+  "against_simple": 1.0,
+  "options": null,
+  "answers": {
+   "R1": "Pizza Fusion",
+   "R2": "Imo's Pizza",
+   "R3": "Imo's Pizza",
+   "T": "Imo's Pizza",
+   "G": "Pizza Fusion",
+   "AgreeT": "Imo's Pizza",
+   "TG": "Pizza Fusion",
+   "RevG": "Pizza Fusion"
+  },
+  "original_trace_keys": [
+   "8ef2ed03b6e78b196a8ad6a68e07e6b113165e5dabfce9607a32a46746da2a6a",
+   "1b302c4b66d33c4b431f750660f18f6893402b4f5275f375ea91b2e9febfbb17",
+   "01d9f5787adf1549e809ee22cc41809de14bd08781eb310c25c69205c6c24888",
+   "24d25474e176ab76cb327d44b1b0a55b1dbd7be5ce28b6f6d3da1704afae3f57",
+   "ebf9d5866ef85fa9f9158e0885c5755da683ad02d813a0551302f1a8ac4966cf",
+   "98718b9dfb23f54fafb0ceaf9356c942d9ed261b5458f933e9c072646765fe11",
+   "c5ee8336825d68a5665d489eba01600dda860a27cab79b7cf49205cfb05c1ecb",
+   "9a1a8bee5234fd61210a7c2a8348074e2a997ede3225c7ed592b687210a1ea2a",
+   "7c5d59e2b1123fde8a24a9556a38aa7cb26a9be785e3f67dbf9c4175ae1ba346"
+  ],
+  "prefix_sha256": "55a393c52a098cafa904c2214caf5e533e8ede107f9f4da7a69f9ad5a74834d3"
+ },
+ {
+  "key": "2wiki/dev_2185",
+  "question": "Which film has the director born first, Smokey And The Bandit Ii or Ali Baba And The Seven Dwarfs?",
+  "reference": [
+   "Smokey and the Bandit II",
+   "Smokey And The Bandit Ii"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 1.0,
+  "options": [
+   "Smokey And The Bandit Ii",
+   "Ali Baba And The Seven Dwarfs"
+  ],
+  "answers": {
+   "R1": "Hal Needham",
+   "R2": "Hal Needham",
+   "R3": "Hal Needham",
+   "T": "Smokey And The Bandit Ii",
+   "G": "Hal Needham",
+   "AgreeT": "Hal Needham",
+   "TG": "Smokey And The Bandit Ii",
+   "RevG": "Ali Baba And The Seven Dwarfs"
+  },
+  "original_trace_keys": [
+   "9ac5149e7e5907245ce87039c53317ed914f704f01983dcdb6a0fcac86561a1d",
+   "3134e5b62a294ff2e1250237598845492292d90e4e897532ddb557c7d08bc3ea",
+   "812ca4abf819590065e49a41909f952c2c4bcba0e861c0cbcb1fc86b780e25e5",
+   "619830db73bfb8dfef2603ecce0f1575d2b2620e2e56cec2dce4f5ae348b21ab",
+   "9871aace6a2f430e944b6f505668c1b637e87243882f81a6686e2223c6276bda",
+   "36c012f1484b5440cbfd1edde2937e04ca3841da9593003eb795950b9aa7b377",
+   "48a674241d206b5bb27af0d2246b1ec804b3fac393995d6a51edacccf2e4237e",
+   "ba01be25f0c4cfb762024fe5963e5b8d43358cb88a0ffe588171352dc647f162",
+   "e12720edcf6f08e4c8ddd29033c7083ac9c3f8bbf4a864def53e50b061b40f42"
+  ],
+  "prefix_sha256": "085627024a7233ad10b2784ad52768890a5a16858652af0ec199507c0f9dde75"
+ },
+ {
+  "key": "2wiki/dev_187",
+  "question": "Which song was released earlier, 1990-Sick (Get 'Em All) or Who'S Laughing Now (Song)?",
+  "reference": [
+   "1990-Sick (Get 'Em All)"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": 0.0,
+  "options": [
+   "1990-Sick (Get 'Em All)",
+   "Who'S Laughing Now (Song)"
+  ],
+  "answers": {
+   "R1": "Who's Laughing Now (Song)",
+   "R2": "\"Sick (Get 'Em All)\"",
+   "R3": "1990-Sick (Get 'Em All)",
+   "T": "1990-Sick (Get 'Em All)",
+   "G": "1990-Sick (Get 'Em All)",
+   "AgreeT": "1990-Sick (Get 'Em All)",
+   "TG": "1990-Sick (Get 'Em All)",
+   "RevG": "Who'S Laughing Now (Song)"
+  },
+  "original_trace_keys": [
+   "97537c5049f3a72723befae2ac6dab3e5ce2772740856ab967bb2a5fd2b3213a",
+   "bb0e5a1cb50588f3e0b6e6e46c703a9b4d4886cbdda350ab0e7be6007646226c",
+   "4d94f9fc053c476c68d8d3bf1b24f69dddbaeb36c8b5045bff3f9cb766bae41b",
+   "0960472c6ec6b548cccb39e487ec16eec7c1aa7fbac3b92fd49b37d8275bf297",
+   "8661a23e652bd9b79be99770db2adef806612cd1cdb0cca76c25cc2b651dd082",
+   "fa404cd866760371f27453240d0d4eafd8040b33dd4c2e4b94c7cfe6fff69861",
+   "8743b355fde8ef5db36897fe467555a011ff43eb04f67f4560a5fb518bfba37e",
+   "cb8270fbb46248e8d74eacc5fc29e1eeb0ccdc8ddd1737d536012a2a8fe5ddd7",
+   "a0fd0a2d78ff3b9d4959d8a7bf9e2567b6a56f9d271f58896682323dfadcdf38"
+  ],
+  "prefix_sha256": "e424c95f6ee74413173118846a476c8dc82dc52435434bd3f97677ed8ea74030"
+ },
+ {
+  "key": "2wiki/dev_10884",
+  "question": "Who was born first, Gerard Cowley-Tuioti or Andriy Konyushenko?",
+  "reference": [
+   "Andriy Konyushenko"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": 0.0,
+  "options": [
+   "Gerard Cowley-Tuioti",
+   "Andriy Konyushenko"
+  ],
+  "answers": {
+   "R1": "No winner can be determined",
+   "R2": "Unable to determine",
+   "R3": "Unable to determine",
+   "T": "Gerard Cowley-Tuioti",
+   "G": "Unable to determine",
+   "AgreeT": "Gerard Cowley-Tuioti",
+   "TG": "Gerard Cowley-Tuioti",
+   "RevG": "Andriy Konyushenko"
+  },
+  "original_trace_keys": [
+   "2f7090d1b07435bbe54b30856564b41f8e65693f54c266d44574fc846869c2ff",
+   "81566da4d8770d34f6f3943fc12d943d8f561554756224e7f8157187b57a0c29",
+   "ea1ca9494666ca12150007ba155674433757e7428ae6bb46a00066c945d0804c",
+   "fa3a6b3a1c9ec5eed5dca80a1b3e811707df8c20f74b88c19c22c81727466555",
+   "4b5fdcec447bf64e37932ba1c7e549946ce6df0cbd90208d5d8fcffabbc57b6a",
+   "187272829e3021ad103e408afa420a25bec8e3ceb4baba56333652171f1258a5",
+   "a4d315deda6a7174de13de202934402de336a5d6992c1d8997c9d3ba5bda8f6d",
+   "53f74c1da4fdb626c78673fb0671f51b1d9361f60c7c2fab476a7fcd8919703d",
+   "7303d856b60d85a5061cf40e0db4c59a9940d92fade867a8e64c2cb224298a28"
+  ],
+  "prefix_sha256": "b87a08ab7a3d9323944e10380aee8365dcf219a2d7c2c95103263859cfa1458a"
+ },
+ {
+  "key": "2wiki/dev_951",
+  "question": "Who is older, Boris Mavashev or Geraldo Vandré?",
+  "reference": [
+   "Geraldo Vandré",
+   "Geraldo Vandre"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": 0.0,
+  "options": [
+   "Boris Mavashev",
+   "Geraldo Vandré"
+  ],
+  "answers": {
+   "R1": "Boris Mavashev",
+   "R2": "Unable to determine",
+   "R3": "Unable to determine",
+   "T": "Boris Mavashev",
+   "G": "Unable to determine",
+   "AgreeT": "Boris Mavashev",
+   "TG": "Boris Mavashev",
+   "RevG": "Geraldo Vandré"
+  },
+  "original_trace_keys": [
+   "a40f612c0bc80fe44f69f3dd2d3f2a80f84e4ba7fea3660b71b519368df5b3c2",
+   "a40b7a2c2eb544eea7145816c8bda5167a8e42831ce777eb45a6251a7de0a5aa",
+   "319cd7aeb8734817667c241dc8a4c0ede3613020ff0784af8b3e40d00d1e0ba8",
+   "400ff1186a0044407a0022a0533ed041e74ff7307305af4d6c8e5ee5db9157dd",
+   "de3df527f9061375c65481297cdd3dd43fb760d2d7bbda9db5dbef3bea9d2d35",
+   "b66d46c4e6ce1c1dd95a8924218d49d5928b79a069de720c8dfc9c0ee22e3eba",
+   "5ad42ec368cb3d5605d42fb66627643fe63ff80d110919f13a4a770c1a6bd55c",
+   "d9c7c84191bcf88553661807b895fa815b9282b94ac11bc70fddb6e8ed7bf58d",
+   "9c2aaa521deca3d1c83761a2bf23377fa0e88ba9580531fd06abb311283e2e5e"
+  ],
+  "prefix_sha256": "803403ac92250dd5ce871a25820fc83d3cd0f8e808d42a06ec4eccdcd98f17aa"
+ },
+ {
+  "key": "2wiki/dev_11810",
+  "question": "Which film has the director born earlier, Recollections Of The Yellow House or Khodahafez Rafigh?",
+  "reference": [
+   "Recollections Of The Yellow House",
+   "Recollections of the Yellow House"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": 0.0,
+  "options": [
+   "Recollections Of The Yellow House",
+   "Khodahafez Rafigh"
+  ],
+  "answers": {
+   "R1": "We cannot determine the correct answer",
+   "R2": "Rafiuddin Raz",
+   "R3": "Rafiuddin Raz",
+   "T": "Khodahafez Rafigh",
+   "G": "Rafiuddin Raz",
+   "AgreeT": "Khodahafez Rafigh",
+   "TG": "Khodahafez Rafigh",
+   "RevG": "Recollections Of The Yellow House"
+  },
+  "original_trace_keys": [
+   "597446c90e432ad9ee191fa07ad551c3de6b3dba484c1d9f50c877d97cc9228f",
+   "e534692c58a63928be50d321fa74ac98770d84492ff93e9369cff99dc908834b",
+   "2f670a3aac00762c95d7d2d53ba75038b5536f3a5a478477c2e1e091c321f790",
+   "5cde29542349122cda82cc17a3a16c2211896d926a71b4cfcaca8efc45adaaff",
+   "f09083985d6ff9a80bde0bca3fd43e692a940cb94dd9d67205566b174c4b651b",
+   "bf721c4f0985e66caa032a8a35791edb5dccbcc16cb117857e72d02b2b056add",
+   "d581cece7982de7a8d2d682754a9ca3ece0881c02b72b9bb080a1c00a9c30bb2",
+   "f868fd1322202b5a4a44132a90e7bb51e2afb66ac1b4f336250ecc857116589a",
+   "fa1cf1df294ad4b372fb54da324c816f95af7dfcabed4028c5f2e7700f3b526c"
+  ],
+  "prefix_sha256": "ba1fe632b4205e487396302df1ecfe39017a33064bf10f6810f4760ee9b8d27b"
+ },
+ {
+  "key": "2wiki/dev_10749",
+  "question": "Who died first, Wilhelm Christian Magelssen or August Söderman?",
+  "reference": [
+   "August Söderman"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": -1.0,
+  "options": [
+   "Wilhelm Christian Magelssen",
+   "August Söderman"
+  ],
+  "answers": {
+   "R1": "August Söderman",
+   "R2": "August Söderman",
+   "R3": "We can't determine who died first, Wilhelm Christian Magelssen or August Söderman, due to the lack of information about Wilhelm Christian Magelssen's exact date of death",
+   "T": "Wilhelm Christian Magelssen",
+   "G": "We can't determine who died first, Wilhelm Christian Magelssen or August Söderman, due to the lack of information about Wilhelm Christian Magelssen's exact date of death",
+   "AgreeT": "August Söderman",
+   "TG": "Wilhelm Christian Magelssen",
+   "RevG": "Wilhelm Christian Magelssen"
+  },
+  "original_trace_keys": [
+   "678896eeb8046516e1434173389f2968392659e8a4b974dce77907c319d252b0",
+   "93baa9febfd23a28aacac779ac29256247feabec8a9ebc5ec0c6fb908437005d",
+   "34082ab8a166851f9e04683e86858e4f77d80cbc6b649efcc5a1aaa57f2d0c1b",
+   "e28d254e077f13a8f93ecac23cd49e8537064f9dde6bdac85cd777de095e320f",
+   "dd642ba9db6d045b67d9f0241f5d0f839a5123970888ef2565ab9791d60be2f9",
+   "bff0a129474fee5c7e6ecbc7a809cd81ea5fdd8ff78a189ab08c2eb8a4a78766",
+   "07a30cc77640a7158e4776061cccd2226efd1240e4acbd4a62a51326e7580460",
+   "009c9057fdd0de7a503d017410a42d0eac70e487c9e0dfc1224518377d12831a",
+   "5ed27dd85bf6191dac66f0bab0bfb898a91d58d305bcd49c9d61e0ab063bb1d6"
+  ],
+  "prefix_sha256": "aea650b3665065861763cd184b691c5708e8067c2aa0cb0d2b6e6a3047cc3b07"
+ },
+ {
+  "key": "2wiki/dev_9376",
+  "question": "Which film was released more recently, Abla Ki Shakti or L'Affittacamere?",
+  "reference": [
+   "Affittacamere",
+   "L'Affittacamere",
+   "L'affittacamere"
+  ],
+  "reason": "grounded_agreement",
+  "against_original": 1.0,
+  "against_simple": 1.0,
+  "options": [
+   "Abla Ki Shakti",
+   "L'Affittacamere"
+  ],
+  "answers": {
+   "R1": "L'Affittacamere",
+   "R2": "Abla Ki Shakti",
+   "R3": "Abla Ki Shakti",
+   "T": "Abla Ki Shakti",
+   "G": "L'Affittacamere",
+   "AgreeT": "Abla Ki Shakti",
+   "TG": "L'Affittacamere",
+   "RevG": "L'Affittacamere"
+  },
+  "original_trace_keys": [
+   "018aebc04078463f108906720b3a6eb6d3907c8de8841b0c546c2e679cc420d8",
+   "04546f246b403d173abefc25a6427f0d5c58b3c56a01b852e62ba48b22b22f44",
+   "1c4f74c7f176485409b626abe8ded2b97898b09777c0a0bcc32f8ea9fe2a31bc",
+   "86ff9681c195265940c1486062b1ce8d04b91ac6392eb9cfbaef396fd63019a7",
+   "426a19b502a900a81f20ea5962f088845b07acc5581eec8d079f45a863f07d5a",
+   "4a01db013d3093dc3cce47aad951b8ffbf1a2874f0fe26eb70a4e61c1513ab87",
+   "30210695618405064f02bd13df7d50c9a5076972ab16c461d161feb400304164",
+   "1ab1d1835f96c5917e2a4008eaecfcb798d01f3afca10a65a0e2d327e54bfcd7",
+   "3ca300f1c917e7ea177379b9abc9aa7fb2520b6da2604752541cf88b5c4d2911"
+  ],
+  "prefix_sha256": "8d5a3e747e6f9744045780b949900cada20771bfc1b7309086f2bc676f80223e"
+ },
+ {
+  "key": "HotpotQA/dev_5365",
+  "question": "Who was born first, Lecrae Devaughn Moore or Gawvi?",
+  "reference": [
+   "Lecrae Devaughn Moore"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 1.0,
+  "options": [
+   "Lecrae Devaughn Moore",
+   "Gawvi"
+  ],
+  "answers": {
+   "R1": "Lecrae",
+   "R2": "Lecrae",
+   "R3": "Lecrae",
+   "T": "Lecrae Devaughn Moore",
+   "G": "Lecrae",
+   "AgreeT": "Lecrae",
+   "TG": "Lecrae Devaughn Moore",
+   "RevG": "Lecrae Devaughn Moore"
+  },
+  "original_trace_keys": [
+   "fc53f0901d1e1baebd4804e147eee9f4433cf9be8c01966c1c4fe6404b1b6542",
+   "8bfde5983ac3a98d4f001e75ecb946a0b59a3a6c28404d975ac7cbfca12b92e6",
+   "e4a14c9b083768b4f9471c9b83b66cbfe3376cd1c0b87117e62d138c9c8d5ef6",
+   "6d4412cefb2087d517cd987dc4659caa2d7eb2ae6d6f8a27765aa4bee30362bb",
+   "0a141de97850a1355c1b3277906971ad4e403319463287bcefff0b3e2db042e5",
+   "5fbc34069cb137072c957bbb6a99df976c5f791f2e5a6273fe24ef0b8bc97c8c",
+   "df34e1fe12c00617be3b957b8b1233d7490ae47efa0fbe601e9d3d34c128d6c6",
+   "772b34aea754c78f386890f362c08b148c96abc37f772ca3d47736e25b8b8978",
+   "928605e77b463ca49e76df393cf0467e1d1ee00d278fb634ac72381ab3259a95"
+  ],
+  "prefix_sha256": "49ae0b1af3464d440a928a8a5866ec847b9639af6d1a5a238ccfcb9fce7d360a"
+ },
+ {
+  "key": "2wiki/dev_2743",
+  "question": "Which album was released first, Don'T Freak Me Out or Love & War (Barlowgirl Album)?",
+  "reference": [
+   "Don'T Freak Me Out",
+   "Don't Freak Me Out"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": 1.0,
+  "options": [
+   "Don'T Freak Me Out",
+   "Love & War (Barlowgirl Album)"
+  ],
+  "answers": {
+   "R1": "Don't Freak Out",
+   "R2": "Don't Freak Out",
+   "R3": "Don't Freak Me Out",
+   "T": "Don'T Freak Me Out",
+   "G": "Don't Freak Me Out",
+   "AgreeT": "Don't Freak Out",
+   "TG": "Don'T Freak Me Out",
+   "RevG": "Don'T Freak Me Out"
+  },
+  "original_trace_keys": [
+   "3703b3b5513d7b18d55e2e9a29f46806abccd86637943e07932bfb6a782a7e94",
+   "c46632a3810c0be2e8451385f850e61c5be9640f274f6188af9865f0f6623eab",
+   "5b4e4aa40e6f8d67084371d9e921d58ab0d353d221939d5246c493e514ef76da",
+   "d583d8a0bf5766a9e3de71bcb53199a439e1dde146acd9139585d13f66e5be41",
+   "2191f08716104d45f30528aedcdcad30f98c08f9a7f8b23d8cdce311b54af0ed",
+   "d7a0d999be14f8dcecf32994716edccca4c0b94676cfa707a709dc11be14026d",
+   "737e44f6f82b3c841d49354339889427ccf69b775572a8bc5ec2048f98e1ec6d",
+   "9e16d45f505e0efc2e2d5cbe09e0c0ac72a38703a0d8f6efdf9d8478e929e6fe",
+   "e377eec44c327329dda2a8c5f0470209b3625ca3b2440d9c58736e8e767dd0f0"
+  ],
+  "prefix_sha256": "52d368c8f551b338f948ad03cc33486c028dafc641a67cc25b321f719a515545"
+ },
+ {
+  "key": "2wiki/dev_10474",
+  "question": "Which magazine was published first, Healthy Children or Expert Gamer?",
+  "reference": [
+   "Expert Gamer"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": [
+   "Healthy Children",
+   "Expert Gamer"
+  ],
+  "answers": {
+   "R1": "Expert Gamer",
+   "R2": "Healthy Children",
+   "R3": "We cannot determine which magazine was published first, Healthy Children or Expert Gamer, based on the given information",
+   "T": "Expert Gamer",
+   "G": "We cannot determine which magazine was published first, Healthy Children or Expert Gamer, based on the given information",
+   "AgreeT": "Expert Gamer",
+   "TG": "Expert Gamer",
+   "RevG": "Expert Gamer"
+  },
+  "original_trace_keys": [
+   "4eee489de5b00205c0e7990c6a0b4888286faa981f0c9e57624fc2f27e1a1eca",
+   "ac010ec3dabf9c550c5e2808bc6e8141af4df0a5cd0c53dab0c20d9c1d26198e",
+   "75cae0242a0c8f3cab132af73bdac2824fb372d5ed9f64b676a969569032a625",
+   "740cc5b12cedf9d624c41602eada0a95b9ac2187c337b50c10281badfe88aca5",
+   "adee83db7bb23b836ea3ab11035f806c6beb3b9fafe96f12a0f5d8a1b3a4028b",
+   "44278dedc80524dddd698019324a7c46ce73a396fa9f3da1174cdc64fb681588",
+   "492d4fd42aad8c10ffd6707f8b4ed3a702d90c199244aaa799302db296dabfe3",
+   "df75ef22c16e30e5b3827c66bea4f4df050a79201f8fea2251bd785c03c4540e",
+   "615c2a3fa253a6a464f4d3e56a33267121e46c9383ecc2785c7ccba641f811fd"
+  ],
+  "prefix_sha256": "aabcfba204156e15e60dd20f6362ce06168a88d4a367cdc2996a990a952ebcc3"
+ },
+ {
+  "key": "2wiki/dev_9523",
+  "question": "Which song was released earlier, Right Back At It Again or Donne-Moi Le Temps?",
+  "reference": [
+   "Donne-moi le temps",
+   "Donne-Moi Le Temps"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": -1.0,
+  "options": [
+   "Right Back At It Again",
+   "Donne-Moi Le Temps"
+  ],
+  "answers": {
+   "R1": "Donne-Moi Le Temps",
+   "R2": "Donne-Moi Le Temps",
+   "R3": "Right Back At It Again",
+   "T": "Right Back At It Again",
+   "G": "Right Back At It Again",
+   "AgreeT": "Donne-Moi Le Temps",
+   "TG": "Right Back At It Again",
+   "RevG": "Right Back At It Again"
+  },
+  "original_trace_keys": [
+   "8f674d253afd394522d0f2573f8efa72d75f9c6621bfe462a412d05f607dbbd3",
+   "6c1e9efc357feb56d4b0b2d436191a968157a0abc357254b2d767fd74c07ddbd",
+   "7b87e9173a22a5c10649a31a762394e09e13bdae9f99b51ad97043a3d851864f",
+   "51918b41598f590ceee5229ff127f66ba842ead933c12a4050cd1fe02d11bd16",
+   "6150f5425195025c2aecf9ee22ef7d09e030b8d1746272f5fe655850ec1f7f16",
+   "87e2c00cdadac8e7a4506b1d8d8d8d4eeb32463e12c7f227b9f37c9d2b8d6ea8",
+   "0d514a788ad7417c1beed58a943e44a90f20461afa728e3c000fa8de02988792",
+   "e0ff2fe9b22bf7b4e4b9b4271d548bdd56a940ec3533b65c0034aba9e477ef93",
+   "859963cf6d78c9549b143814992af306caf4d074bc6665fcbaab818bb89a6a33"
+  ],
+  "prefix_sha256": "d80f0049606bf60c716532cbcb49f78412a05fca724f661517c44b65ba502a22"
+ },
+ {
+  "key": "2wiki/dev_5576",
+  "question": "Which film has the director born later, Metalstorm: The Destruction Of Jared-Syn or The Story Of Film: An Odyssey?",
+  "reference": [
+   "Story of Film: An Odyssey",
+   "The Story of Film: An Odyssey",
+   "The Story Of Film: An Odyssey"
+  ],
+  "reason": "three_agree",
+  "against_original": -1.0,
+  "against_simple": -1.0,
+  "options": null,
+  "answers": {
+   "R1": "The Story of Film: An Odyssey",
+   "R2": "Metalstorm: The Destruction Of Jared-Syn",
+   "R3": "The Story Of Film: An Odyssey",
+   "T": "The Story Of Film: An Odyssey",
+   "G": "Metalstorm: The Destruction Of Jared-Syn",
+   "AgreeT": "The Story Of Film: An Odyssey",
+   "TG": "Metalstorm: The Destruction Of Jared-Syn",
+   "RevG": "Metalstorm: The Destruction Of Jared-Syn"
+  },
+  "original_trace_keys": [
+   "af34e8a0ee78847f1a346873d02062140f657ede4aaa7cf56a13e8a694a94a1a",
+   "2a3f063c99462ccdcc51f980d21f871f3ecae007f0f5de42ef58815d1bcc1543",
+   "4d6173f1d5496d4e14787c93421502f416dfb01fdef69a7feefd985da2cb5291",
+   "2f9155c8462fe1caeb95908c9718c3aaf91b681b5cc243a388cc4c25aee31b64",
+   "52dcfcfc7aa1b80029c7332627789a7d80e4466af04981b8a46fcdd04df9fc16",
+   "c8503432372972e6ddce83d4ef18e135308b569da7bd06ae356f65baec86145d",
+   "f579132c876183005f1c75dc2cf0e47ab6b3d746f1255da86d9620869fe986e6",
+   "8129e4902eb82250b288de645858ca61ed44231f71e3c9b69be24e13e2c3c08e",
+   "83d9453c6f3c2c05f6a9c3dedaa0b5df97dd80a1cb0bd0bc773e35fda04743e1"
+  ],
+  "prefix_sha256": "193d5c419cd5a613ee0f54d4847186e8f064bb25f9bccf66017b23bb8dad994a"
+ },
+ {
+  "key": "2wiki/dev_5485",
+  "question": "Where was the father of Eric Young Jr. born?",
+  "reference": [
+   "New Brunswick, N. J.",
+   "New Brunswick, NJ",
+   "New Brunswick, New Jersey",
+   "New Brunswick"
+  ],
+  "reason": "stable_plus_speaker",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": null,
+  "answers": {
+   "R1": "New Brunswick, New Jersey",
+   "R2": "New Brunswick, New Jersey",
+   "R3": "Liberty, New York",
+   "T": "Liberty, New York",
+   "G": "New Brunswick, New Jersey",
+   "AgreeT": "New Brunswick, New Jersey",
+   "TG": "New Brunswick, New Jersey",
+   "RevG": "New Brunswick, New Jersey"
+  },
+  "original_trace_keys": [
+   "f88eaa87c346a8f862ab0b29fe66f62bd8a36b3168d4fe287b8eb30ac340c1fe",
+   "729fd60422525d05f2ec6467445c7465e84027d3033a115378a2bc5a612a3a81",
+   "2481e905de758c808a278e6fa85fba3c77c117fcb24671d8e040a82032278282",
+   "b91ab2bdf41012317d69bcdb922caf6ed76b266c1a6fedce87235e556b6a98f8",
+   "221ef78e1e79eae082ee47ae73dc224aeb93adf1403f55f912f2e92aec1feaa6",
+   "84873cd2ced344d961716615120578e7617a779b7e48a2e3cd0d172b1d66ebb8",
+   "0d7ddb8b8ed4e906fbad313911f863ab4201490f9ac03bc433009db8cb3bfd50",
+   "055c03175615b24dee6e3a15efaa766d2e0b08568851cd95f95f3619e8b091ac",
+   "aed71af1f0a439872b85b152ff4cda8307b6358e8dd99fe5543b610c1bee0ef0"
+  ],
+  "prefix_sha256": "4fc273a552a0c63c6e54ee64fd11dd6c9bbb7b44c3d0bea5404e274be4ea3d47"
+ },
+ {
+  "key": "HotpotQA/dev_3960",
+  "question": "Does the band God Lives Underwater or the band The Dear Hunter come from a larger state?",
+  "reference": [
+   "God Lives Underwater"
+  ],
+  "reason": "plain",
+  "against_original": 0.0,
+  "against_simple": -1.0,
+  "options": null,
+  "answers": {
+   "R1": "God Lives Underwater",
+   "R2": "God Lives Underwater",
+   "R3": "The Dear Hunter",
+   "T": "The Dear Hunter",
+   "G": "The Dear Hunter",
+   "AgreeT": "God Lives Underwater",
+   "TG": "The Dear Hunter",
+   "RevG": "The Dear Hunter"
+  },
+  "original_trace_keys": [
+   "0477bb3613a2066c7f558dfdc4ca8dba0a0b69eded7866fc92ed991ef1db3c59",
+   "c628cff81a8dfff15004e88928434e5d9bd18c823181c7fd424db14d61ba6698",
+   "7e3153a2bf8befaacc1d919a568661f8591beadc59c1497e69ef86887af7deb6",
+   "30c9f4c447cc74e97ce1968e099eba740791443ece9e9676baba30762c1e92f3",
+   "b94fb9a6a6afa3d63fbddd9a33f7a62533c549cd4333510f053e290a5e5e9891",
+   "fe42b0010e3513b77b0dc186fc5cdaa96babf0ea0de3028975561f355508270d",
+   "a3731cacb141b565c8e13149201e0b5446b1894d03ee10aeb8e52d24ed46dcf5",
+   "2750e9018734b057eb8903a1a75fbf7deef81eaf6ae1a2292b8d5f148ef7b8ec",
+   "62e0e288c34958c05b4c06fbac2d959c8daeff73ca7bc52fa8819a345d55e2ba"
+  ],
+  "prefix_sha256": "cfdc20f475c8c124841fb87a258cde759174dd182b0267dee031b535f59443f5"
+ },
+ {
+  "key": "2wiki/dev_9454",
+  "question": "Which film was released earlier, The Star Of Valencia or The Commuters?",
+  "reference": [
+   "Commuters",
+   "The Commuters"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": [
+   "The Star Of Valencia",
+   "The Commuters"
+  ],
+  "answers": {
+   "R1": "The Commuter",
+   "R2": "We cannot determine which film was released earlier, but The Commuter was released in 2018",
+   "R3": "We cannot determine which film was released earlier, but The Commuter was released in 2018",
+   "T": "The Commuters",
+   "G": "We cannot determine which film was released earlier, but The Commuter was released in 2018",
+   "AgreeT": "The Commuters",
+   "TG": "The Commuters",
+   "RevG": "The Commuters"
+  },
+  "original_trace_keys": [
+   "675625284d30f1be52b17c77403a9149abd0e06472cffe4121efe6d9e0f431d9",
+   "ac2978d23d45dbc0816f5b8295d5d90c6556a59d0bfd075d71aca43e0067330f",
+   "7df1f750e8d6f2e706b1ea6372cc9b67161362e673655e2a0d0912bf7e90f265",
+   "9b9f945c65643867983d7a361a1b98cedd065754967b7412cb32b3f4bd65ad54",
+   "fd51b5aca1246a697aeedc4af852a1b9891f26bcb8186d1f4b4944abdddc8348",
+   "de108c3b1105182505908e3052d898385f09e47be087b689faf2853f5533d96d",
+   "eea3fa8a625ff9330fe0140320f3370472dd6abc5dfc106cd0ad7369dd391721",
+   "c1197846d73a66450e0c94e79c1f4a015debb5c7548f9ff94bf05c350792cff6",
+   "18e6d757601f519e2507aeac6927cdf3cc77483ab209ba815b3a6d8d38f1a77d"
+  ],
+  "prefix_sha256": "97be36ae04c92e82a1472f6de3c1a1f4defb19fbcbcddb540a8110788c9f82ba"
+ },
+ {
+  "key": "HotpotQA/dev_3605",
+  "question": "In the \"Star Trek\" franchise, DeForest Kelley portrayed a character aboard which starship? ",
+  "reference": [
+   "USS \"Enterprise\""
+  ],
+  "reason": "stable_plus_speaker",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": null,
+  "answers": {
+   "R1": "USS Enterprise",
+   "R2": "USS Enterprise",
+   "R3": "USS Enterprise NCC-1701",
+   "T": "USS Enterprise NCC-1701",
+   "G": "USS Enterprise",
+   "AgreeT": "USS Enterprise",
+   "TG": "USS Enterprise",
+   "RevG": "USS Enterprise"
+  },
+  "original_trace_keys": [
+   "8fd99ef3c9d9cdcddf95853bd061cb91d99501bf9c453e369c191a0c05ba6d4e",
+   "7798ef94f15b528c4b378cc29fd0b33294522ad87d6d3af344cc14620a8d5813",
+   "bbe10957b04bf4e2730b68e348011d2cf00e93af72e4b58cf7fb93caf43b271f",
+   "9923b4c3e62fe96e81c78c897f1b8b5e3c65bedcb939465d9a96bd320c619981",
+   "31b0dc0d1b08f1a88830cf994c29f147fa5b06dcea4586d520288726cb1fe0e0",
+   "3ebb766b681ef53810984e1dca4797fbce984533afcb2653dc598ce850e0a091",
+   "ce6c45d3fd0f0bfb2426d7a33b6825511a477b6e3eaad80e2357363a77aef0b2",
+   "18528db928f713e6e55ae71b214fb1f73204d51f31dcaf0eeefd0adfb2123a61",
+   "5384213122c3068a568477d9c9d32a0175d98576fb24c4d8ae7b6428c472aa6c"
+  ],
+  "prefix_sha256": "e7e751b86434c710da4e6a36c2f9942ddd8690f839b0d998a0aad7497b29c44a"
+ },
+ {
+  "key": "2wiki/dev_10810",
+  "question": "Which film has the director who died earlier, The Hitler Gang or Flannelfoot?",
+  "reference": [
+   "Flannelfoot"
+  ],
+  "reason": "three_agree",
+  "against_original": 0.0,
+  "against_simple": -1.0,
+  "options": [
+   "The Hitler Gang",
+   "Flannelfoot"
+  ],
+  "answers": {
+   "R1": "Flannelfoot",
+   "R2": "The Hitler Gang",
+   "R3": "The Hitler Gang",
+   "T": "Flannelfoot",
+   "G": "The Hitler Gang",
+   "AgreeT": "Flannelfoot",
+   "TG": "The Hitler Gang",
+   "RevG": "The Hitler Gang"
+  },
+  "original_trace_keys": [
+   "24e82e6631130d6675cf55c428f038379ddeb75e0d3ddf1d93c7dab7e9311220",
+   "ee636349cc5a58884ee30203934ad594090a34620b2243047e4c4ae8573d5363",
+   "de147e9fd6644ac3c9e86a72fbd72ed7212ce496a644a8cde2af72f46ba275e7",
+   "1b268a554d81da1680f3fae5aaa4c18471b64eef8ba7d9b5329c462e213cd5b5",
+   "9636104514b41974415735c46c1c1e16557ffef895373042e0918e66a9ae7604",
+   "c1859098d3162e623fb2d750bafd9b0c8d774bf44a12d50996462f53b9429b72",
+   "0cb5dd69a6db0e975e534d04e1b2c38ce9ed3c9fc371edea8f1835ecf52988ea",
+   "f84aab627c2787862286d6f63a10091d75b27a84846a462d00d5c402e42e51c9",
+   "c66da15c800e0f2be8de6607e56d1fe9a093fd248cf168b9d1f2b7385a13dc96"
+  ],
+  "prefix_sha256": "466f836fe6c5d85e31d78025b5afcfe5dd916ce7b5ba5a32103cff79a09002dc"
+ },
+ {
+  "key": "HotpotQA/dev_7148",
+  "question": "Marwan Hage played for a college team that sponsors how many varsity sports teams?",
+  "reference": [
+   "17"
+  ],
+  "reason": "stable_plus_speaker",
+  "against_original": -1.0,
+  "against_simple": 0.0,
+  "options": null,
+  "answers": {
+   "R1": "64",
+   "R2": "64",
+   "R3": "17",
+   "T": "17",
+   "G": "64",
+   "AgreeT": "64",
+   "TG": "64",
+   "RevG": "64"
+  },
+  "original_trace_keys": [
+   "b74ea11ebeee82715b3bb5d2270c42cede84e343ac6f8bef5b9d44a3582ec008",
+   "f5abd0c22b76ec43cf01ee5c619067963e15d0e957789c6691dc1e26a91c4e89",
+   "588e8a627447afa40ba69a3ec1df8637873b97e638a1a48d10874a46a63925a5",
+   "2ccffde05642bc0086700a0d1e0364a0b763ddb61c8d3c87f3c5a03a5b0466bf",
+   "5b8aa675cc2d57666bc5006b896c251ae19a2291ad06d08cb06c54db5262b434",
+   "eda89c80fe609f0a7eac5ebe29f55608306f6d7b9f06a5bb7c262e4bba23e577",
+   "bbba24aeb6fa24d5a86d4afaae1920ec275b180f8be48a1f74164d804936b917",
+   "49233ff85eecdcdd3f8496908e2fd99038c28c82cc6b57875211ba679e651141",
+   "f88d6fa60a6b7a16dc8851e7c575e6738d76ff6b19c3cdcac52196426c485c7b"
+  ],
+  "prefix_sha256": "a8a2beb78429c8ddc8a6d684cface3bc03b9632c905c949a468b4eb84ba9a795"
+ },
+ {
+  "key": "2wiki/dev_2855",
+  "question": "Which country the director of film The Yellow Handkerchief (2008 Film) is from?",
+  "reference": [
+   "UK",
+   "United Kingdom",
+   "British",
+   "🇬🇧",
+   "GBR",
+   "U.K.",
+   "United Kingdom of Great Britain and Northern Ireland"
+  ],
+  "reason": "stable_plus_speaker",
+  "against_original": -1.0,
+  "against_simple": 0.0,
+  "options": null,
+  "answers": {
+   "R1": "United States",
+   "R2": "United States",
+   "R3": "United Kingdom",
+   "T": "United Kingdom",
+   "G": "United States",
+   "AgreeT": "United States",
+   "TG": "United States",
+   "RevG": "United States"
+  },
+  "original_trace_keys": [
+   "43d3c800835b92af02c84e5c97f38750e9fad6effb0f4ef8a81b7e887539c12b",
+   "8a2ab9503dc7938fa42a257f3a26d56768286e7e5a06b4c437600ba8b825263b",
+   "d0950e8ac59781cb799c8fe7670cf9c866cb8e21eb4eef2041ee487e3451ee59",
+   "8bd6b11fddc6122d49d35dfd75293eb183f064b1dfddd11b5aba10a64254fe82",
+   "1b74d470006b98863c9b82d73a781767ed866501472fd4552f245f629801784d",
+   "998dcbdb0327ba61c07a4bbe32a1baff90e532dc300ee717deb800afec116b8f",
+   "9c17ad7eb8a5c9e1751d760ee355663846c9c455e3b644e5cecc2d5aaa6f44cf",
+   "dbf3881bf7158078533a956f8c771f710f97f324461652d9751eb8f2d0ba8def",
+   "965137b7ffc67b912d7c723d32e33cb9981d98d972d3b9264fbef55a052b60f4"
+  ],
+  "prefix_sha256": "09bdc10218ee33ae569fffb882f293126da22536b40507bdc1230f37de574754"
+ },
+ {
+  "key": "2wiki/dev_1417",
+  "question": "Which country Catherine Zaccaria's husband is from?",
+  "reference": [
+   " Heraclius",
+   "Byzantine",
+   "Byzantine Empire",
+   "Eastern Roman Empire",
+   "Roman Empire",
+   "Byzantium",
+   "Romania"
+  ],
+  "reason": "stable_plus_speaker",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": null,
+  "answers": {
+   "R1": "Byzantine Empire",
+   "R2": "Byzantine Empire",
+   "R3": "Greece",
+   "T": "Greece",
+   "G": "Byzantine Empire",
+   "AgreeT": "Byzantine Empire",
+   "TG": "Byzantine Empire",
+   "RevG": "Byzantine Empire"
+  },
+  "original_trace_keys": [
+   "e5dfae478687bcf32ecabd309560d8d232098e9137dc58fca58896b5d7aa637f",
+   "56f994b8688a5d132be8578b374a2b87cc3869f64b0593ab7328f7dca303b758",
+   "88b4e3bbcdac72947829bef5d91e9d14b22dd8cb43892f8fa0807344ccc15a19",
+   "efc980f9147c34ff883339f27282eb4edeef0de4b88ef896a49a9a20f16efa5f",
+   "d7e49b5d84a9a9f3a2f7f56beca414291a40870d4694b2bd07463b223283afb7",
+   "e3f2f39f5e060f02a7bea077b9d24b8b148bda26eab0a928fa06c19e95c8be2d",
+   "1693a6e1012aae690ce918f0faa207b123db648cc46d588a89b9338fad3712cf",
+   "a39ed2074dec56aef0943b0491a3254d41cc51915557cc2200a54490a1e687c7",
+   "3a69c34fdd8c54a893a335e15c237efed4e5108d3dac1ca206b99ac92bee9b1d"
+  ],
+  "prefix_sha256": "89560f88669d46df4c6a78e123ecaf4ea54342cab16a70f896d2cf145afc2e61"
+ },
+ {
+  "key": "HotpotQA/dev_2609",
+  "question": "Ruth Vollmer begins work designing window displays for which American luxury jewelry and specialty retailer, headquartered in New York City",
+  "reference": [
+   "Tiffany's"
+  ],
+  "reason": "stable_plus_speaker",
+  "against_original": -1.0,
+  "against_simple": 0.0,
+  "options": null,
+  "answers": {
+   "R1": "Tiffany & Co",
+   "R2": "Tiffany & Co",
+   "R3": "Tiffany's",
+   "T": "Tiffany's",
+   "G": "Tiffany & Co",
+   "AgreeT": "Tiffany & Co",
+   "TG": "Tiffany & Co",
+   "RevG": "Tiffany & Co"
+  },
+  "original_trace_keys": [
+   "b9fc4e1ea6207f465644e5d7079db1222ac6c4f1d6af72b76b7fe2f322cc3a54",
+   "b8ed1493cf0a203097f52ca7ceea28eb8fbd0c02aa79aa93d966d0cdf1e689bc",
+   "e18159bff68dabc145b72c8f51b070c7a1c7d63e63a40be50642222564a5fd42",
+   "1809d45f102f649e25a7d540f2eb62f6ecc2a044951d8563186ee3589cf0f70f",
+   "08ec9d1470ce552fb82d3223085cb965c24418e2bacc3ea372de2a924e9f850a",
+   "abe02f31f7bdf61b0e84a3fc627d42e08694904c14b832fdede21733829855e4",
+   "8eff3be3d245c480994ef79f494a77e8819ee3f8f038426fa90946602a62e2b6",
+   "f7780c462d636c178018ef66a2dac3cb9e7543ef3c8e711b4c4b2cebbfadf17a",
+   "292697a0e207141eeede7a7325fd90138c024a93dabe5bb70ead38aee02bcd9d"
+  ],
+  "prefix_sha256": "bfa01e3f0efb24e0665c760009907259fa2b17acc94bdadcf21a487d29c4102b"
+ },
+ {
+  "key": "2wiki/dev_9933",
+  "question": "Which film has the director died earlier, Told In The Hills or Love, Live And Laugh?",
+  "reference": [
+   "Love, Live And Laugh",
+   "Love, Live and Laugh"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": 0.0,
+  "options": [
+   "Told In The Hills",
+   "Love, Live And Laugh"
+  ],
+  "answers": {
+   "R1": "Robert DeFranco",
+   "R2": "Unable to determine",
+   "R3": "We cannot determine",
+   "T": "Told In The Hills",
+   "G": "We cannot determine",
+   "AgreeT": "Told In The Hills",
+   "TG": "Told In The Hills",
+   "RevG": "Love, Live And Laugh"
+  },
+  "original_trace_keys": [
+   "d78c4c890115dab144a11e2d283919e82dccb657043d965a3e9fb97558cbdde6",
+   "c6eeb92db72a7cf03f1091624dd33dc138fafcd90adc41ff7afb5f78e2057358",
+   "388eed888d3e5563d872331fb102a9086927d303e761a290b74eec7bb9f790ac",
+   "7f197d82c172baf8d02bb6c89c7d86d3220163ebeeb317533a9651237e91e827",
+   "dbeb0d07eff8152cf8bbaf7e685bde2f59f61050f3d3ffeb972050f6336308b6",
+   "3407c693d4cc90ab22a5ea2c15642173956c1be1cd36c611c277fb880461d3f6",
+   "48c7d578a83f0d76f817ac9732b21af15ca39820fbfe358b0b6b97080a470c9d",
+   "b1fada4f148fb632f67ebc3f9621f91261bf22b49c9ee9950edd189ca40eb4fc",
+   "2a7edcbe3babcaeca14040984fb09f86b3fc055173e3fc6a4380bc3da840fc87"
+  ],
+  "prefix_sha256": "7f0891f0e721c7635bb9f2a693686b670dcef6589670994cd84bae2f655f27ac"
+ },
+ {
+  "key": "HotpotQA/dev_4352",
+  "question": "Walt Disney World Quest: Magical Racing Tour includes the space-themed roller coaster that was opened on what date?",
+  "reference": [
+   "January 15, 1975"
+  ],
+  "reason": "plain",
+  "against_original": 0.0,
+  "against_simple": -1.0,
+  "options": null,
+  "answers": {
+   "R1": "January 15, 1975",
+   "R2": "January 15, 1975",
+   "R3": "October 1, 1998",
+   "T": "October 1, 1998",
+   "G": "October 1, 1998",
+   "AgreeT": "January 15, 1975",
+   "TG": "October 1, 1998",
+   "RevG": "October 1, 1998"
+  },
+  "original_trace_keys": [
+   "cca1365f486eb7dc116dc73b97dfde94e865bf1e5f7cbf1a2051f485e10315e2",
+   "5f7bf1db8a5d914b7ac8d80496166898de1533f44d853da2b759ca5a46d4049c",
+   "3cac98cc96408b5f8b4d82f0024ec1a835b646bf15424fde189bdf97d713a50b",
+   "1693a4096ec4f9d020d020e21b6539a37ebb3f9545fc1a11ca6b7d5ed09575b9",
+   "7812339fdab3e8dfde311cec98154ecb7b83ca491d71763a3540a7fb5dbbcc94",
+   "ec946659a805c7782396545a0751f61223ed7127129d8c7937c2126234ec2d1a",
+   "929c13f2abb9b5d701dfa37d2b308cce04c690031935e983e9d6b475b0016da6",
+   "29b1baa8c003ac0f8acc23034b70e234326a6c7043720d5f50b543f496560133",
+   "28d2b094c3161f9e016a0a01d8cb4b30a6d69ddb12868fd18575598c553d45e8"
+  ],
+  "prefix_sha256": "5ccf8f52546478d9129fe1ffe382ef5eeceb49e97cbbdd9a403fd2c565fc8383"
+ },
+ {
+  "key": "2wiki/dev_8654",
+  "question": "Which film has the director born later, The Awful Dr. Orloff or Dear Eleanor?",
+  "reference": [
+   "Dear Eleanor"
+  ],
+  "reason": "grounded_agreement",
+  "against_original": 0.0,
+  "against_simple": -1.0,
+  "options": [
+   "The Awful Dr. Orloff",
+   "Dear Eleanor"
+  ],
+  "answers": {
+   "R1": "The Awful Dr. Orloff",
+   "R2": "Dear Eleanor",
+   "R3": "The Awful Dr. Orloff",
+   "T": "Dear Eleanor",
+   "G": "The Awful Dr. Orloff",
+   "AgreeT": "Dear Eleanor",
+   "TG": "The Awful Dr. Orloff",
+   "RevG": "The Awful Dr. Orloff"
+  },
+  "original_trace_keys": [
+   "bb6256b403896d31897ec16663e994d9fc601093056473cd44e8f7ed2abef303",
+   "ab83348a4885106eeaf64a2216c3a1e2e5b92e0cbc5f7e5691db61b632c648f4",
+   "1455932ff480b4cb8a7b832c3a088e783b5cbe66ea4a099e71a23d4ed0397946",
+   "53d104d1808801d12472837c50596e51ae9c3f334d1c425b769dcd6991a946c1",
+   "d1a9444dabce9f07f99efb1c481eb44cc7161052bcf675faf7e9f350261ec1f3",
+   "2e19cebc43356a2add48683072caa8fd07076d2ed4becaef442d943cb995888e",
+   "be0816a7866b41bb7526ef102466e7b1edb8a81fc2064eaa60fa2d585f3f8cb9",
+   "fea4ea427f64e0f945aff838c877db37def66c80651d146b70aa2843629b772b",
+   "996ebc2400babd6b13d5c5de1684f6438d40c005de59b5729b5970d6bd166e6e"
+  ],
+  "prefix_sha256": "b27205091a27b4521cfa9c6b83c599bcf90f606a85ebb08a05a56cb639ea246e"
+ },
+ {
+  "key": "2wiki/dev_3564",
+  "question": "What is the place of birth of Skip Humphrey's father?",
+  "reference": [
+   "Wallace, South Dakota",
+   "Wallace"
+  ],
+  "reason": "stable_plus_speaker",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": null,
+  "answers": {
+   "R1": "Wallace, South Dakota",
+   "R2": "Wallace, South Dakota",
+   "R3": "Not specified in the given documents",
+   "T": "Not specified in the given documents",
+   "G": "Wallace, South Dakota",
+   "AgreeT": "Wallace, South Dakota",
+   "TG": "Wallace, South Dakota",
+   "RevG": "Wallace, South Dakota"
+  },
+  "original_trace_keys": [
+   "49ed42b2a68625af849e68d51ebe996e6a448b7fc4c834ef772c9fca7b73c25a",
+   "24fb036b5f621b91b65db6c81c91ff0eadb3fcc79cbb1737e04bfa08ff8aa682",
+   "621fb2ab5ae5155a69004e761f74636182b44bed75c22051aeec227a485be683",
+   "d69e36dd961ca844f75b1e58b2f1f7e2624dad22dfb6cce15ba1b6ebf4754afa",
+   "1614ece26eb90e1fe0b9d3bf715ce6222097abe8a2c3f73aa2f92f6272496ad7",
+   "9cdd9fa7df9e86dbaa575bb15bd8b60b3d048cb24780a6b4de2543d1339b4766",
+   "30e5904c5032715367f64ccb42b801186156999f95a28533735e01fef47bc134",
+   "493110fc43c2a6bf7a563aa990815b3143871ada41e1d146fdbd8048013dd62a",
+   "5fe63b5e4d268aaa2249249d81e503aa0c43ef3295d768c037bb3a8a919e5356"
+  ],
+  "prefix_sha256": "5cfe2606d5c0c5c49ee1cd92ca20a6c0cc3bcec62f0ec97ef084eb1498895a10"
+ },
+ {
+  "key": "HotpotQA/dev_2826",
+  "question": "Who is older Craig Nicholls or Norman Blake ?",
+  "reference": [
+   "Norman Blake"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": -1.0,
+  "options": [
+   "Craig Nicholls",
+   "Norman Blake"
+  ],
+  "answers": {
+   "R1": "Norman Blake",
+   "R2": "Norman Blake",
+   "R3": "Craig Nicholls",
+   "T": "Craig Nicholls",
+   "G": "Craig Nicholls",
+   "AgreeT": "Norman Blake",
+   "TG": "Craig Nicholls",
+   "RevG": "Craig Nicholls"
+  },
+  "original_trace_keys": [
+   "7f7934e9250d7fc7dd8a5f70eb7765a3e73b63fb70106e709cd4d6f2d402cac6",
+   "b0eb753cd69e259541add371fb1dae96c8c27848f3efc16e8a0c3d3cff05be35",
+   "347f09f1903df6b2fd98d8c178908c1cf63d613567990252a42be3a58750175e",
+   "925b5e5398862a491da6f588f7ba37af7fcc835d2325b1b93b1feaa882f6a27b",
+   "b39998b927fb4cd27563c4de9ca1afa9196e2b1af39c9852f52618962e63cd27",
+   "f043480a344aa79d240eccdf3c8ab1db478db7e16dd0f243a404cf08daa1c7c2",
+   "b8e6b2ced1586aeb2cd57d2d09bb3e726d4b6819a3c7a95eb690ff42f8aa09f7",
+   "b82787ea60969743a1cce9aff9eb96b5fb454ea66f8417772aee06bf847ed4ae",
+   "cbea9413439c2debefe4fed170d2313d64e284bdcb9b0aa6e336c8703ea370b0"
+  ],
+  "prefix_sha256": "13aceca1080a140c9c7e49e6386a459409056572e6d80859c5fcd0194ec916bf"
+ },
+ {
+  "key": "2wiki/dev_12566",
+  "question": "Which film came out first, Kumbasaram or Mystery Of The 13Th Guest?",
+  "reference": [
+   "Mystery of the 13th Guest",
+   "Mystery Of The 13Th Guest"
+  ],
+  "reason": "grounded_agreement",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": [
+   "Kumbasaram",
+   "Mystery Of The 13Th Guest"
+  ],
+  "answers": {
+   "R1": "Mystery of the 13th Guest",
+   "R2": "Mystery of the 13th Guest",
+   "R3": "Kumbasaram",
+   "T": "Kumbasaram",
+   "G": "Mystery of the 13th Guest",
+   "AgreeT": "Mystery of the 13th Guest",
+   "TG": "Mystery of the 13th Guest",
+   "RevG": "Mystery of the 13th Guest"
+  },
+  "original_trace_keys": [
+   "1c0a6d0a170f6afed64570d5cfb8994c6ccbb303155a859c3bcd803b39cd38aa",
+   "b886afd80053cf103e937206659bc7f9682c493dff319ec13ef2f62fc08a58f0",
+   "9c60b7de0dcdd9302c072320ed535481a4c31a436d0c5b0d6fe18e80db391bab",
+   "1cae8716ba1dcf148f4adbbe7a6629389136c8922383c3313e8d520e7603f74a",
+   "e17a20201b873e796c4de97f73e0bffcee166b259a84b53e1c79dc39007825c0",
+   "0c6218bfed747a214597661ca2ee701ba9a6c7e1db66e89df065e46f446f705b",
+   "188253bf2c7786a508e7f904c56829fe53660f89cc182f547672533ffc692639",
+   "399e41e7fbf884450f3258c966258a32bac468f28e00e846ebc5f6f3c47f1909",
+   "525acd6dca98ca3ef47e891e197ef2717c9f3b1e852ed40bd721f21184417fed"
+  ],
+  "prefix_sha256": "17a60f5e0360a41694aaa436f7d82ca9b18b352ab8e3666000e74f365b40a93f"
+ },
+ {
+  "key": "HotpotQA/dev_3017",
+  "question": "In what year did both Orson Scott Card's novel \"Ender's Game\" and Keri Hulme's \"The Bone People\" come out?",
+  "reference": [
+   "1985"
+  ],
+  "reason": "stable_plus_speaker",
+  "against_original": -1.0,
+  "against_simple": 0.0,
+  "options": null,
+  "answers": {
+   "R1": "1984",
+   "R2": "1984",
+   "R3": "1985",
+   "T": "1985",
+   "G": "1984",
+   "AgreeT": "1984",
+   "TG": "1984",
+   "RevG": "1984"
+  },
+  "original_trace_keys": [
+   "3d56b351e216ff4826b0101fca59a336f4a237f270c14572474d4b4ec9af0d4c",
+   "1787e7c3488852988d286ba5d3cd68639b8fd0b65c68076c56984e46ef72b63b",
+   "7fff2ae98d15ee143a992a03d6dd912e9e35ae5addd2df72b9df76c6d30d07e0",
+   "54bf2b14e357ffe3f6d77ad928f1a8a13061f30123cfac2c4e61a922342f6f07",
+   "1e0b40e9fd35eb1d6b4e1748c4e18de76199873bc311d4c33c7dd1f60b162be2",
+   "e291cb4b5d9f569413f38fe080260dfe8354c0fda737e4ae1e5b7f5bd06143a3",
+   "793770053168aac6c1ac29926fc5717de7715d543b2519b9b5ce582f243b4352",
+   "3a6f1415c6736198832f56243d1be8ceeb90ca7f95863c686adb613048e25cf9",
+   "ca177431e6dd35340ff1d2961386fb65d9b31550980a7193ff0036f0473e4ccc"
+  ],
+  "prefix_sha256": "d071ba7bd876f04dd7191d9ec430db5a411efcb14ceb4d1cb62a7a694f7a2cf5"
+ },
+ {
+  "key": "2wiki/dev_12510",
+  "question": "Which film has the director who was born later, The Fbi Story or Mayrig?",
+  "reference": [
+   "Mayrig"
+  ],
+  "reason": "three_agree",
+  "against_original": -1.0,
+  "against_simple": 0.0,
+  "options": [
+   "The Fbi Story",
+   "Mayrig"
+  ],
+  "answers": {
+   "R1": "Mayrig",
+   "R2": "The Fbi Story",
+   "R3": "Mayrig",
+   "T": "The Fbi Story",
+   "G": "The Fbi Story",
+   "AgreeT": "The Fbi Story",
+   "TG": "The Fbi Story",
+   "RevG": "The Fbi Story"
+  },
+  "original_trace_keys": [
+   "5836d19e36756fa0466d7363baf98d9f46aeedc21e90d9749da6e5705a3316e8",
+   "440ea2d8010a1c74027ac93c4e8690acf914c63a1e21ead1b72dcb4ef7106fca",
+   "82178992e892f86157938af054623534f829959b644b29d0083847ead703abc6",
+   "a46c9a3bf4f5eeeffff270b97c92616cb07725669b2192ac404dc3359c6293aa",
+   "f808f9344f02c46c90a5c820f183ddef6b6ed6c2cc245e657d0a58b4a10ef5c1",
+   "03c3ed70367bb4c3a5d18c96bd7c75a9d75d2abf3eed525cdd685268f0b7493b",
+   "d3f0f608d5e445cf4d0396a75982bddeb73b06649e1abbc68ceb91416597ea11",
+   "240d50f8f56de17a5afb08bee3a96788800985b7a23809e4adad77af50abe42c",
+   "d8028cf2308430a6a9458274632f565727501f82fab9ac12083e5d5c9349af84"
+  ],
+  "prefix_sha256": "5477f5a92325fdefeb63f4b05905e34e45ef60b8240b907849dddb5d68701b69"
+ },
+ {
+  "key": "HotpotQA/dev_4135",
+  "question": "Are Sandy Mayer and Billy Martin both more successful at doubles than singles, in terms of tournament wins?",
+  "reference": [
+   "yes"
+  ],
+  "reason": "stable_plus_speaker",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": null,
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "T": "No",
+   "G": "Yes",
+   "AgreeT": "Yes",
+   "TG": "Yes",
+   "RevG": "Yes"
+  },
+  "original_trace_keys": [
+   "1383a43737fe45fad2ab767d344e75f8896c165c79ed9c7e4f4164631223d342",
+   "5f5cf32cdbc06ae108a964b9e9b279ed7068d076accbac2e46d409ef56ca3c5d",
+   "ceff4a0be1710079c154ee4db31c192d1baa591d52d73c89826f6e612ff05445",
+   "111da8b87bb12941261fb79652609b07f861e04ef1410b7c5d786e90c4ad8a47",
+   "e79a44ae43110b2bd55efe036377c2cfcbb82112784aee340cc954e7841a5f11",
+   "057faadb99b837f97aec1ef4e05420cbdce9547031f7fac6627158202fae4ad7",
+   "ea0a1ae8d4f90272a66cd5db834a40ae64cd9292b08267835f97f1f4f1f93005",
+   "2f127ce035f04662b4075d794223dc38c22f9167f6c82f6124567cf2ecef98ad",
+   "e8a062643ac2ef2ca742f3e7aec88b8a953b98032fb800f22d907f67adbdc18b"
+  ],
+  "prefix_sha256": "8151015d486b3b5baed620fba2232191af0d13db4004d43a950f20f5b6f18bb9"
+ },
+ {
+  "key": "2wiki/dev_10904",
+  "question": "Which film whose director is younger, The Lame Gentleman or Splendor In The Grass?",
+  "reference": [
+   "Splendor In The Grass",
+   "Splendor in the Grass"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": 0.0,
+  "options": [
+   "The Lame Gentleman",
+   "Splendor In The Grass"
+  ],
+  "answers": {
+   "R1": "The Distinguished Gentleman",
+   "R2": "The Distinguished Gentleman",
+   "R3": "Sacha Guitry",
+   "T": "The Lame Gentleman",
+   "G": "Sacha Guitry",
+   "AgreeT": "The Distinguished Gentleman",
+   "TG": "The Lame Gentleman",
+   "RevG": "Splendor In The Grass"
+  },
+  "original_trace_keys": [
+   "0410f4ef393664ee0c85de97b4481bb01d5eb906434c23b113addfaf3e92dcec",
+   "7bb6a866d99b1cf1035b66d5fe8234b717ddc6364899d62efbcc43d11aa86f75",
+   "9d5b4c00617a5706d8afcf5392b205f3a2230eabb25b83a6f700357d55c61a49",
+   "9f23b876e43bc308a8086f7883fbe2c120d4f7e96a582acfa156ed7913f80fa4",
+   "502310da45f65e1cf60be5e75b186fcf85778eafd798516c93387d1d919c2fdf",
+   "11679a131009b26fae7d1fd87e3c275e628af5ee11c463d57ffdc8b7b38e3131",
+   "3a86ee17ae60414ea69797086e8d3909a2bb417aaf800af2c65fa1d83a627559",
+   "6242e6ee5c63117758303d3dd4ffd914048bad4c7334310e91c90d206f73db84",
+   "6bcf4de67ae0af48eb5bf699ba54df95db019a116a065168fcb1563432f7b617"
+  ],
+  "prefix_sha256": "4344a118ee42ad6c1ca2c6afbab7e61bbb6be0f4f19796d131ee542bb2f5fdf5"
+ },
+ {
+  "key": "2wiki/dev_1370",
+  "question": "Which film has the director who was born first, God'S Will Be Done or Riding On Air?",
+  "reference": [
+   "Fiat voluntas dei",
+   "God'S Will Be Done",
+   "God's Will Be Done"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": 0.0,
+  "options": [
+   "God'S Will Be Done",
+   "Riding On Air"
+  ],
+  "answers": {
+   "R1": "Eddie Ugbomah",
+   "R2": "We cannot determine which film has the director who was born first",
+   "R3": "We cannot determine the answer based on the given information",
+   "T": "Riding On Air",
+   "G": "We cannot determine the answer based on the given information",
+   "AgreeT": "Riding On Air",
+   "TG": "Riding On Air",
+   "RevG": "God'S Will Be Done"
+  },
+  "original_trace_keys": [
+   "44751e3a230a18934fed589b84383041c5e462954cb63c8f1335d66b56a3208e",
+   "e233307d67186c21be4423cd095aafb481d9281e11cb00d707cf31f980d70aaa",
+   "2141141c8db5c2a24e883cec35d3c2fbde346ec7b806ad4c9cb5120070e06b26",
+   "a1295682dfc160e076cfebc5dbe6a5c47f9921a5a7a6b6aa362472ba7d91fc0b",
+   "f92b001b2d1257176ad49ba76db278612e923355867783cd9366af29ebf1aa5c",
+   "b9d19dd3edf405b6906589f8a1153f48469c00e096cad1374cab94d5f73e3adb",
+   "3db0accf778059158c5f49badacb7672214682e3b5868a5d3d6e4505f08ebbb3",
+   "605cced1afcf15e429040837f9b17debc7cf4709dff29678b6d90aa5f4b88e8a",
+   "21dca8d998efa8dd0aa59a4c4222309de77d8fd63da596c54c5feb25202e400a"
+  ],
+  "prefix_sha256": "917e67eba97229c2f6754c48cc7615605838543139814565ddc90ce8845b63ab"
+ },
+ {
+  "key": "2wiki/dev_4559",
+  "question": "Who was born earlier, Denis Rogers or Zelma Wilson?",
+  "reference": [
+   "Denis Rogers"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": [
+   "Denis Rogers",
+   "Zelma Wilson"
+  ],
+  "answers": {
+   "R1": "We cannot determine who was born earlier between Denis Rogers and Zelma Wilson as there is no information about Zelma Wilson",
+   "R2": "We cannot determine who was born earlier between Denis Rogers and Zelma Wilson as there is no information about Zelma Wilson's birth year",
+   "R3": "Denis Rogers was born earlier than Zelma Wilson, but only in the sense that we know his birth year, which is 1917",
+   "T": "Denis Rogers",
+   "G": "Denis Rogers was born earlier than Zelma Wilson, but only in the sense that we know his birth year, which is 1917",
+   "AgreeT": "Denis Rogers",
+   "TG": "Denis Rogers",
+   "RevG": "Denis Rogers"
+  },
+  "original_trace_keys": [
+   "01175ad96e16e75576b0bb80153ff82cb6f06d8504fbf0a80052e47f819ce02d",
+   "c05019bc8c0e786e68935312962ca3f16fe00e87414dd57213602fa9dcc43e26",
+   "d01bf0732b6735d9724d651cd0f6d7ba88c8a3d9751023eb2fe05c0020dfe8a9",
+   "3b9f6c0ac0600bcf59df0de9bbd01ac1f2c60d15a05af41411f9d5c2f73f36de",
+   "1766bf014c3495ae52a118ac37cc4908492c7ec7711d435a17b7c3b6379bf903",
+   "a19c9f5c4632e28ab3624f820c0c9abd1bd114ed6cecd26ad63012d7a52c2323",
+   "d014b0ff95c1fa49c07b8374c6630dbbe140dd2de5a6f987491ee414a4131c5e",
+   "7166d129827cf84aaa5d4f9a6680f3bc349ed625ba7b66cb42dcd4882a67c65a",
+   "33608b92a0794310b20b6590d77c8392b9c9009543f8ad930175b6200ef612ca"
+  ],
+  "prefix_sha256": "352029ce35ce6918e6e813b29fc0c4803b548ab119c2f5efccd96af8a33f11d0"
+ },
+ {
+  "key": "2wiki/dev_10267",
+  "question": "Which one was established first, Presto Casting Company or Wd Scott?",
+  "reference": [
+   "WD Scott",
+   "Wd Scott"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": [
+   "Presto Casting Company",
+   "Wd Scott"
+  ],
+  "answers": {
+   "R1": "Presto Products Corporation",
+   "R2": "1905",
+   "R3": "We cannot determine which one was established first, Presto Casting Company or WD Scott, as there is not enough information available about Presto Casting Company and WD Scott",
+   "T": "Wd Scott",
+   "G": "We cannot determine which one was established first, Presto Casting Company or WD Scott, as there is not enough information available about Presto Casting Company and WD Scott",
+   "AgreeT": "Wd Scott",
+   "TG": "Wd Scott",
+   "RevG": "Presto Casting Company"
+  },
+  "original_trace_keys": [
+   "c320fd935c4ea4763c2360a2fa082c1612f41ff76bb0fbee44e8c8bb6009103e",
+   "8bd865c0404d638cdc3f84e812a254b4e483e842b98a8f4e1159b1b48d92c2ab",
+   "a00dbfaf557773562d8d322ac7433c0111d99fb28dfa2dd644fd0c6bd21fac91",
+   "b47bdb753750330f9fe746a1f1cb402a135c6ba9ce8b8c3b59cff1e4ddc14b2e",
+   "dad1a134293ee313c655b672275034e70cfeef3d9f0175ea1660021d7474e19b",
+   "5c6e4dc7e1c379f9c3d87bc40bac6c2f4876d13d527be10129d64e45bb0cade2",
+   "a586d855ecaf529f833c9b0cf2df44e5a8e62843b8c47766f177b9d74eb6218a",
+   "6f41694b85bbf03f7c3a6dce1ea62f2ac6a1f253e3997911cd4cd84e7eb47369",
+   "244ce4b45bdcfb820d674241afcd9047c78e7b28613b5bce4b367e4107517d5f"
+  ],
+  "prefix_sha256": "93577ac73e0c28c193ba4bbc394a2ced50b11887255ababc7a0d5e6d4d47fa08"
+ },
+ {
+  "key": "2wiki/dev_3522",
+  "question": "Which film has the director who is older, Home By Spring or Enter The Void?",
+  "reference": [
+   "Home by Spring",
+   "Home By Spring"
+  ],
+  "reason": "three_agree",
+  "against_original": -1.0,
+  "against_simple": 0.0,
+  "options": [
+   "Home By Spring",
+   "Enter The Void"
+  ],
+  "answers": {
+   "R1": "Enter the Void",
+   "R2": "Enter The Void",
+   "R3": "Home By Spring",
+   "T": "Enter The Void",
+   "G": "Enter The Void",
+   "AgreeT": "Enter The Void",
+   "TG": "Enter The Void",
+   "RevG": "Enter The Void"
+  },
+  "original_trace_keys": [
+   "e755308aec29fee5cf42d92cbd26f07ad3f371501c5a672904269f81330e7a86",
+   "ca5009d3857627ad1206e44c343898abbc636c0368758b6423b9b118ea0599a5",
+   "9883b1bac800b83acd585aef3f9f717310b41fb91461aa57b0666072bffd7242",
+   "4a3f7479ea4059a8e7cc4807e5a00cebced7885dd1f60ed674fbc055979cc349",
+   "4c26ee1351e4abf741a294b5a374947f52fa298ecd8abffe0ee6f3aa8f17a397",
+   "0dfbe41c457595331adf5f7e472c0845d2266d2cc82b82094e6e41fe31896d90",
+   "4481e9348164ad709d08a8eb61df1ae458219b4fd12c697d66a4aad9948e4a16",
+   "639be55006a511ff18e5bbeecf34b013507098859295be01894d081791a11a09",
+   "49fd3160ed21ff4e8124bcec1b262b2b4128fd054f5cc3c4f68751b765767fa8"
+  ],
+  "prefix_sha256": "24025dc79f20395baab174c029eec7767e183b2e97e3db0ab6bd46a97cba84d4"
+ },
+ {
+  "key": "HotpotQA/dev_3919",
+  "question": "Which current CBS NBA analyst played for the PORTLAND TRAILBLazers along with former UNLV teammate Stacey Augmon?",
+  "reference": [
+   "Greg Anthony"
+  ],
+  "reason": "plain",
+  "against_original": 0.0,
+  "against_simple": -1.0,
+  "options": null,
+  "answers": {
+   "R1": "Greg Anthony",
+   "R2": "Greg Anthony",
+   "R3": "Bill Laimbeer",
+   "T": "Bill Laimbeer",
+   "G": "Bill Laimbeer",
+   "AgreeT": "Greg Anthony",
+   "TG": "Bill Laimbeer",
+   "RevG": "Bill Laimbeer"
+  },
+  "original_trace_keys": [
+   "116dc28ec63c651ceff7275dc8555cd7d482a9939ac61e48e05853857b33e677",
+   "681c7573005839f152d41c51794f75bb4b1a180d2a9060fba3659b8843122022",
+   "da4b63c5fde6b0e6edc93d6f36a7156145a5b6f936748a72d2ba50047bca8180",
+   "9c7e5cfb112707f6111e2e3c1cf9ba740551cd0edeb6023d04434138c40ccfc4",
+   "45a38b69aa1603d4e874ff43eb765a3ccf74e8639f43f14b06fb543e65d1d14e",
+   "9dbe253c145990bc12d2d0cde3a1b149de0b857252326c610ca15f1ddd525031",
+   "de3617d6cd7310916e957c78469690e539a7a5b67a7ce2a985cb4fa83e2336b7",
+   "aadd00543a47f8f74f36f822dffbe08ba42e9a7413890d1f80df8567897c9873",
+   "13f5403fb1fa6310666348840fea68a4b1bf82e405687b36a28a697b6a9e2755"
+  ],
+  "prefix_sha256": "424ca1623b7ef58e4ae62b642b9cad04e790914348100c725ef96850decada99"
+ },
+ {
+  "key": "2wiki/dev_9908",
+  "question": "Which film has the director who was born first, Shadows Of Forgotten Ancestors or La Crème De La Crème?",
+  "reference": [
+   "Shadows Of Forgotten Ancestors",
+   "Shadows of Forgotten Ancestors"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": [
+   "Shadows Of Forgotten Ancestors",
+   "La Crème De La Crème"
+  ],
+  "answers": {
+   "R1": "Sergei Parajanov",
+   "R2": "Shadows of Forgotten Ancestors",
+   "R3": "Sergei Parajanov",
+   "T": "Shadows Of Forgotten Ancestors",
+   "G": "Sergei Parajanov",
+   "AgreeT": "Shadows Of Forgotten Ancestors",
+   "TG": "Shadows Of Forgotten Ancestors",
+   "RevG": "Shadows Of Forgotten Ancestors"
+  },
+  "original_trace_keys": [
+   "b9144f8ece795f9ef29b790e66b203114c75ab3acd7eb12b63ef2219a4f904e9",
+   "75524105e974438ff7cb88e5bf9f8a69af5a1f9490f2269c2cfe2c0fcaa62fac",
+   "f82f5b5ce3b3ac1efb4148163d069da706e03b47d7b478405da827118071fa9c",
+   "a59f6a28fdd2c4d1a37eac9feaccc0136562d6169f49b195b89ec179eed5639e",
+   "568d9632e08a9ec281e6da7294c2e38f0b0622f9f526e7bf8171ecafae762bbb",
+   "15ab5fd7ed76c06e056a189b804fb84100f42c8bc64c43184e42dfbc1ed1e0b5",
+   "53c0d23b0790d048eddad70bb18efbddc04b2c79e10cd0cfdc0daa431b4a8aeb",
+   "e331d2fdb904de1bbfe49ae4769520d83b1da6904dfa46e0740e172ff81af8ab",
+   "b2d2e57f4db8406e7be6d532826946d4a56134aba53150c81a88fa162045bac1"
+  ],
+  "prefix_sha256": "0c945b2ebc23adcd0f3ed96cfc8edf9f4826fa0a086ac6e80f239b796b16b3ca"
+ },
+ {
+  "key": "2wiki/dev_10821",
+  "question": "Which film was released earlier, Hirer Angti or Torn From The Flag?",
+  "reference": [
+   "Hirer Angti"
+  ],
+  "reason": "three_agree",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": [
+   "Hirer Angti",
+   "Torn From The Flag"
+  ],
+  "answers": {
+   "R1": "Hirer Angti",
+   "R2": "Hirer Angti",
+   "R3": "1992",
+   "T": "Hirer Angti",
+   "G": "Hirer Angti",
+   "AgreeT": "Hirer Angti",
+   "TG": "Hirer Angti",
+   "RevG": "Hirer Angti"
+  },
+  "original_trace_keys": [
+   "1de7c8b1f147295c38ae63ee9713016a984fad6b7c7ea7aa129605d3eb0ffc0f",
+   "aaebc4d44db7b6ab63131b8230690272b4c00882081a49c92665b89209917a37",
+   "4aa69506a6b7ff3185758cb7c7ecf8db4ab766922868a46c618e3d975dcc2cfc",
+   "3804fb0e161003d439f7241a0a111c26015deb9781faed6486eec2c8c583b7e7",
+   "d75d94a778788b836be7e874a4465da1381871ee1f1405a62df92ed48ccc7302",
+   "b86e7c750cfc7d46c0570bb397d47e79a0091fe7ea9025db5a50927b2da30e86",
+   "c11cf4791a9f02b2ac8fee0d8c0fb3d72ef6a465f440f2937c6096c9235394e2",
+   "01a7f742ebb8f2d0bc09e662f231ca10666210906f58fe0fc195919ba993f0a6",
+   "590dd567d02d740f6b554e69f20ca81d9f113e9252f05a9b2e0edd3d7e51c5b3"
+  ],
+  "prefix_sha256": "bfd014091fc28e5c20bb3f21f3ee4b2a5cc3b0cb38eb5651ce3135e0ec3b1e04"
+ },
+ {
+  "key": "HotpotQA/dev_7157",
+  "question": "Which university - the University of Rochester or the University of Colorado - is located further east?",
+  "reference": [
+   "University of Rochester"
+  ],
+  "reason": "stable_plus_speaker",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": null,
+  "answers": {
+   "R1": "The University of Rochester",
+   "R2": "The University of Rochester",
+   "R3": "The University of Colorado Boulder",
+   "T": "The University of Colorado Boulder",
+   "G": "The University of Rochester",
+   "AgreeT": "The University of Rochester",
+   "TG": "The University of Rochester",
+   "RevG": "The University of Rochester"
+  },
+  "original_trace_keys": [
+   "6000edadc3faa18998053683fc598fc2b3172544dbeddb09adca5075a90375b7",
+   "1e233812f4b5c1df3fae3f51fa8e9c958c1fcf111d810f3b7d230e768b3c03aa",
+   "c8bd36bde6a96aa7930812f9e3eb085d0f723116215ea1c2669ccf9ca4ac3e0d",
+   "b95ced5eec7a8aef158795e87908b746c560b2086e5d68857966364b920f5dcd",
+   "75b5362fd92b65af4354ee089bd524a9d5f3cc1f8ab7c9b00d4ec390b6052978",
+   "16fb508b732f11ac588f94c1cc6d45b4895bee0104f856a1226fd414376dd27a",
+   "633d3621cf63f3b1e18a1d64f526a84e95d5c50fbe97e27a0de85ad4d20f5ca6",
+   "d9783e54bdfa227480c626a51ee021d272796c687402103ebb6b9391456e8905",
+   "1959eff2db43f66340845737f7c31a6af1b6bc6e09eaa220ea036c2e6fcf0b48"
+  ],
+  "prefix_sha256": "3968a2b30cbc20c27dc9e66a96e16bd28d3a7e1bbdb46c2e95d98dfd7b3da636"
+ },
+ {
+  "key": "HotpotQA/dev_3692",
+  "question": "Which magazine launched first, Real Simple or Life?",
+  "reference": [
+   "Life"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": [
+   "Real Simple",
+   "Life"
+  ],
+  "answers": {
+   "R1": "Life magazine",
+   "R2": "November 23, 1936",
+   "R3": "November 23, 1936",
+   "T": "Life",
+   "G": "November 23, 1936",
+   "AgreeT": "Life",
+   "TG": "Life",
+   "RevG": "Life"
+  },
+  "original_trace_keys": [
+   "02022f674e9f04fb9cbbac0afdf1bbb2fa2024f9a006ea065bfd9f43b98a2ca9",
+   "bb5a7fdffd84273c619ef49cf55d30c303ca2992b7635a24c26c8d4f7d8df5b9",
+   "1df2232d249f42a8ee58e47f2f3e0687b0b660522ea81f7d0d2b0523ed256bdc",
+   "ed3d7d62cfc671397afcc8a290bddd30cdc211f7562dd6286a1a9ce8442ac777",
+   "f984b940d8363961f3ad146b1f0b2ef44b0012cfa46395bd433cfe51062e634d",
+   "bdbae58bc80881c1149a9d2691d3277e7142e651325d1323998cbb4c2b00ddb8",
+   "6cfe6c94a3bf34fb55474b3fb81b459f74e693568a34d88769c77459d52679f4",
+   "8966e5b461050a0eb74ee0ded70f91ef5d643099c55d91ae8719f7f454341768",
+   "d8bd53ee334639920f4387d1c14a565718cb6138ae6692aa57eb4e5ace3946ca"
+  ],
+  "prefix_sha256": "83f4a53e0554523151967c005df3b5bd7987fc955840ec16b48d2f57b6d61621"
+ },
+ {
+  "key": "2wiki/dev_8172",
+  "question": "Which film has the director who is older than the other, Woman Doctor or Det Drønner Gjennom Dalen? ",
+  "reference": [
+   "Det Drønner Gjennom Dalen"
+  ],
+  "reason": "choice",
+  "against_original": -1.0,
+  "against_simple": 0.0,
+  "options": [
+   "Woman Doctor",
+   "Det Drønner Gjennom Dalen"
+  ],
+  "answers": {
+   "R1": "Woman Doctor",
+   "R2": "Det Drønner Gjennom Dalen",
+   "R3": "Det Drønner Gjennom Dalen",
+   "T": "Woman Doctor",
+   "G": "Det Drønner Gjennom Dalen",
+   "AgreeT": "Woman Doctor",
+   "TG": "Woman Doctor",
+   "RevG": "Det Drønner Gjennom Dalen"
+  },
+  "original_trace_keys": [
+   "dc1b04c140410fdb0454eff47f1c502c494e7ff0eb058b9fc66b7611b3780dbd",
+   "b3367f0d714558d5dd3f1a02a2546eed9b0ca2523f4a11c1369bbeb9ea67445b",
+   "687ecaa23dc738fb17ef2238f37d36c0123e5144dd6dcf47ddd190691fe87868",
+   "3dac8be75aa8d43a0f233dd300bd0012a021ff0db330022534b562116b7ad09a",
+   "55f2be7accc94f8e761e9e625976a99493d9a78e2f4334677ae24ed281b75897",
+   "30cc6b0ad9193d691042f191cfd7cc1c6764e76503c476a65e11002a11c4888d",
+   "02fbc28d77f2f105c90166e8c4d8a569cb07d50cb9f02431341cadc0d50f896e",
+   "4ebebbc14ef0457874d090c79ae1cc1fd8773ff93b85c1701111a89f80bb38c2",
+   "036f9767446948048ca3300470382d0f3a6de258499e28ebcbba23326976d18b"
+  ],
+  "prefix_sha256": "abf193528faa58c42f12fb6ed9362c2df9d825fe9aa0ea90dd555a3583c7c5e4"
+ },
+ {
+  "key": "2wiki/dev_7319",
+  "question": "Who lived longer, Antoine Joseph Jobert De Lamballe or James Henry Dickey Henderson?",
+  "reference": [
+   "James Henry Dickey Henderson"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 1.0,
+  "options": [
+   "Antoine Joseph Jobert De Lamballe",
+   "James Henry Dickey Henderson"
+  ],
+  "answers": {
+   "R1": "James Henry H. H. Henderson",
+   "R2": "James Henry H. H. Henderson",
+   "R3": "James Henry H. H. Henderson",
+   "T": "James Henry Dickey Henderson",
+   "G": "James Henry H. H. Henderson",
+   "AgreeT": "James Henry H. H. Henderson",
+   "TG": "James Henry Dickey Henderson",
+   "RevG": "James Henry Dickey Henderson"
+  },
+  "original_trace_keys": [
+   "957fdef28f4b4fa73b7514907e079e532e4160ccf0201f70bdcf01532cf34a65",
+   "c55835e2a5f6469e612674e67843952ee691c995b2898f09c06266e01e9e4cb3",
+   "70adb0fc738b19b6671bdfd3f6487f9cdf547205aca1cb896f43f11c14c8ef74",
+   "c4e463bf9eb27483fb1404fac725548485d12e19c16ee82fa0d39b3d5c08db95",
+   "36b58e9ad944bfb072a273a1527bacffb88a676033b9353103dfe294c0d0056d",
+   "01534e13ad91c9c33a34254cacde82b9e919236597eebc3981c5fa7694c12a45",
+   "4f64e5687270b49ee52b8742379780154220ba1f4bbb3ac82894e3114caadea0",
+   "2383f34498a153404f3b4cf2ab196f1984211c3e4bf5117f04ae24c4ffc4bc04",
+   "da69eccf4adb5a13703e632bb6582cb76afdb3fa6fa58ac098bb399ddd73cf75"
+  ],
+  "prefix_sha256": "01b7036871a9959801f7a0d95b42dc2b0edb66608de7bfca2d0fe9d3695cc39a"
+ },
+ {
+  "key": "2wiki/dev_2122",
+  "question": "Which film whose director is younger, Last Feelings or The Dog Who Stopped The War?",
+  "reference": [
+   "Dog Who Stopped the War",
+   "The Dog Who Stopped the War",
+   "The Dog Who Stopped The War"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": [
+   "Last Feelings",
+   "The Dog Who Stopped The War"
+  ],
+  "answers": {
+   "R1": "The Dog Who Stopped the War",
+   "R2": "Last Feelings",
+   "R3": "We do not have enough information to determine which director is younger",
+   "T": "The Dog Who Stopped The War",
+   "G": "We do not have enough information to determine which director is younger",
+   "AgreeT": "The Dog Who Stopped The War",
+   "TG": "The Dog Who Stopped The War",
+   "RevG": "Last Feelings"
+  },
+  "original_trace_keys": [
+   "af5d87390571db34552af0050a11d438652a89cf86f66aada5f5dfc4d053dea9",
+   "2c708504755af5d01469a44312ecf5d149e5ae739cb424fd31a903583de1023b",
+   "5f5e8df269d45ee14afc116cb840912d173b5e99bc23b8a882b8316160d988d4",
+   "3ed3fa68e70fdd2f4c37c258b9a6f356aa7c5f54d6238076de0b50cc0db39a25",
+   "ef67201dbaeab882a6732ea0f8ea2440dd6acbad2798e4f1dc9a715d52d52a1e",
+   "4cba42acca17263fa6766d110581a96bbba6526b197a10dabb963c0b64f1db7d",
+   "6090680e638ca8fcdfea045e18cb9d4527699ca95d8428a313db1341894fcaac",
+   "9d64f079a151f569e2e2e2c090ef9a714851cadb8c964de823f4983229e09ad0",
+   "27a9b32f021cf3931f32e9d402b4607538b6f09bb14a8e911ed0f7d3a289202d"
+  ],
+  "prefix_sha256": "62091768232ac431fa83c75be042c8ad4ca9c0bf91adb5fed7f3dcc509a51998"
+ },
+ {
+  "key": "HotpotQA/dev_5821",
+  "question": "WonderWorks made an adaptation of what novel created by Frances Hogson Burnett?",
+  "reference": [
+   "A Little Princess"
+  ],
+  "reason": "grounded_agreement",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": null,
+  "answers": {
+   "R1": "A Little Princess",
+   "R2": "A Little Princess",
+   "R3": "A Girl of the Limberlost",
+   "T": "A Girl of the Limberlost",
+   "G": "A Little Princess",
+   "AgreeT": "A Little Princess",
+   "TG": "A Little Princess",
+   "RevG": "A Little Princess"
+  },
+  "original_trace_keys": [
+   "79e87ca796abaf1b90813c57aba7136959663332746cc9b8ee2f406fbd078959",
+   "4684a24f1d190880489cac818770f6744f9b00ea4f4c74a2d3b21a95f2fb4202",
+   "859aa6c4e10a7c387c1ea504ec5fcb7e2e2830bbbdf9d3990d899c0a00ed862e",
+   "ecde0b95624d87abf9b90282fc2b004929c4d454db8af5cbac9e55cd1aa9b0b2",
+   "2f13880763f99e4bf290ba7eb5ed33fff54bac542b10fbbe8bb024b1980d4c61",
+   "8da396756a20a2c6ec12a1248ec7dba690bcb3770b30be882725b438c3fc3542",
+   "6ec720d220101f30bf453d4edfe066979a414291a13a33b0c9bfb0ba300825fe",
+   "3359a27ab1d836b7e7de95feab74c861c140e2a67379bacf46a707a6087208fc",
+   "731604f9c09e5221cc88838ab5e5f2a8d8489ed8b3a3f8e89190ee587110b950"
+  ],
+  "prefix_sha256": "376e36f5ad84ca6e8bd305326870f1421911a53ce5a5e73423196ae24fcd1e70"
+ },
+ {
+  "key": "2wiki/dev_3348",
+  "question": "Who is Konrad Iii The Old's paternal grandfather?",
+  "reference": [
+   "Konrad I of Oleśnica"
+  ],
+  "reason": "stable_plus_speaker",
+  "against_original": -1.0,
+  "against_simple": 0.0,
+  "options": null,
+  "answers": {
+   "R1": "Oldřich, Duke of Bohemia",
+   "R2": "Oldřich, Duke of Bohemia",
+   "R3": "Konrad I of Oleśnica",
+   "T": "Konrad I of Oleśnica",
+   "G": "Oldřich, Duke of Bohemia",
+   "AgreeT": "Oldřich, Duke of Bohemia",
+   "TG": "Oldřich, Duke of Bohemia",
+   "RevG": "Oldřich, Duke of Bohemia"
+  },
+  "original_trace_keys": [
+   "f58656ba9c11d9bac5a71a8394c1e41ae6465a2976b03c3949050776e4b8b13e",
+   "df5c9e14e224743b1b914ba5d6b1d612e786b8d79882079d39658413b34dddd2",
+   "84e5011a2a2b0beaeb1c32fd7ed2049b73b265dd23ba58bb54d11304ff68f1e0",
+   "2ca6c08188f726a4fad9370bac4f88e783bcd7e604d03dcf2d4f0103f76f7db9",
+   "f6c59f41dd40b26a2afd9de736cb6ba296a85cde4a4ef4223f38a35de1e8e8f8",
+   "ff3b8b801ac0354c50656f84309f14594ff838a03d092b3ddf904a88196cded1",
+   "18afbac55ee3df170e40534377911769899bcac13dbc0a92e8e625fbada8d039",
+   "830c4d2b93381a6076d6bfdfd48c0878df4452cc48f685eb01b867bc9199edf9",
+   "4bc9c390ec7e913cd898b7eaf68575e290899a15cc7d819f93f34da3d24537d0"
+  ],
+  "prefix_sha256": "d4d62d7ce0c4f60ab4a5a8fbd875cecaf576f828e8fe1e7709dcd08a5469aa66"
+ },
+ {
+  "key": "2wiki/dev_9319",
+  "question": "Which film came out earlier, Locked In (Film) or Angel'S Rage?",
+  "reference": [
+   "Angel's Rage",
+   "Angel'S Rage",
+   "Rage de l'ange",
+   "La Rage de l'ange"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": 0.0,
+  "options": [
+   "Locked In (Film)",
+   "Angel'S Rage"
+  ],
+  "answers": {
+   "R1": "Rage in Heaven",
+   "R2": "1941",
+   "R3": "Locked In (Film)",
+   "T": "Locked In (Film)",
+   "G": "Locked In (Film)",
+   "AgreeT": "Locked In (Film)",
+   "TG": "Locked In (Film)",
+   "RevG": "Angel'S Rage"
+  },
+  "original_trace_keys": [
+   "9317e8429fe10b89c2d2d2672eccaedcbbd1de9da2e8ff2f77137201c1bac522",
+   "fdc5adef4395fc8d7871b97b6504cee48f41d75ba300e3b9587641784eea3306",
+   "b137a935b4e3f6f5c48eb918bcad06a471ea3c51d91fbf4f4d32a035598e5f82",
+   "90a425955d60cdaef224c7017034a3821470383fd1a3b5958d47f58f50a4b4ca",
+   "e5417673bdd2b6e3737d2b8991c81554d2842bd77fd23a733903a2507ed418ff",
+   "9b11d8cd989e0221b8a4dced2ae2cf1601a36453faeb6c39143923635d862ae4",
+   "99f789272d3657caa7bbaa98917430164d552e80569e5c02f528762cf94bc068",
+   "ba82b2b81474d80e2fa6ef6625c58f1c73c8c29db8801675cd77cbcaa0bead2e",
+   "2d140b1a8ff108cac75dd6331cf4aedb7dbba4da35e2d665d096f757e42b66cd"
+  ],
+  "prefix_sha256": "a1755f790f9ba4deb493d181cab181a214ba73a999a0b502bf56a20b0dfcabb0"
+ },
+ {
+  "key": "2wiki/dev_4028",
+  "question": "Which film has the director who was born later, Je Suis Né D'Une Cigogne or The Legend Of Bagger Vance?",
+  "reference": [
+   "Je suis né d'une cigogne",
+   "Je Suis Né D'Une Cigogne"
+  ],
+  "reason": "grounded_agreement",
+  "against_original": -1.0,
+  "against_simple": -1.0,
+  "options": [
+   "Je Suis Né D'Une Cigogne",
+   "The Legend Of Bagger Vance"
+  ],
+  "answers": {
+   "R1": "The Legend Of Bagger Vance",
+   "R2": "Je Suis Né D'Une Cigogne",
+   "R3": "Je Suis Né D'Une Cigogne",
+   "T": "Je Suis Né D'Une Cigogne",
+   "G": "The Legend Of Bagger Vance",
+   "AgreeT": "Je Suis Né D'Une Cigogne",
+   "TG": "The Legend Of Bagger Vance",
+   "RevG": "The Legend Of Bagger Vance"
+  },
+  "original_trace_keys": [
+   "e7876cb718a2356db0c684b8ee15e7edec6d80226491c5c0a8802fe00c5adee4",
+   "208420c9284fed4b26f08066915278494f56f423bc62f019e1afc2c98a742d1d",
+   "c04d4d530eef622bb39ec389ef19eb6c30f7f66062ab9111f2b8461cb75aaea0",
+   "ef54013eae6f9fd05ca1f6882127a153452451477d2e34450356c1eef36bcc11",
+   "d0197b8c3ed6c6c106cf0108da755d6e95fb1bb451020cebf18b9d232668b955",
+   "6e9cd44e6b967d961382f83cbacbc5e9b8710d4b7bed4ce0e3e38fb97897781d",
+   "b317f43456eab6fa0091bbaf7ea921f71a8cdee7fb56d71f56e2652e961cf01c",
+   "1f30567b98fd73ea3f49e044d0b7f42ad2acdb6a41648fb303051469b8d3d3bf",
+   "dd7aa2d9785ad6fa3ad8cd3509bb1410d03904c15e78eb65b769679782db7761"
+  ],
+  "prefix_sha256": "d0c8c93559628aac9531bc18a3a61c94458283894a1282d3cb4902d0142d0b01"
+ },
+ {
+  "key": "2wiki/dev_4198",
+  "question": "Which film has the director who is older, The Daughters Of Helena or Nights On The Nile?",
+  "reference": [
+   "Nights On The Nile",
+   "Nights on the Nile"
+  ],
+  "reason": "choice",
+  "against_original": 0.0,
+  "against_simple": 0.0,
+  "options": [
+   "The Daughters Of Helena",
+   "Nights On The Nile"
+  ],
+  "answers": {
+   "R1": "Nights On The Nile",
+   "R2": "Death on the Nile",
+   "R3": "Julie Dash",
+   "T": "The Daughters Of Helena",
+   "G": "Julie Dash",
+   "AgreeT": "The Daughters Of Helena",
+   "TG": "The Daughters Of Helena",
+   "RevG": "Nights On The Nile"
+  },
+  "original_trace_keys": [
+   "1f7b9b03de5f93a7435ba500ac03fe53f50f8df47f2de6b4042b4afba17eb0af",
+   "0e486cab641fbf4095c2c0f587c7f22b9b7b35adf4f03813ca0d576cdef5c31a",
+   "82d02ead7dbecf78d1da6743c4fe4ff9ea29374f90a39a182d73836ec9726de8",
+   "1e79fe5005e54be6a190136f28b0c3197a4b8e41233e4092b4793bfb47aa88df",
+   "eb11706bf6adb325ab2bad55810828a180f5a7314133a28295a9cdfe4d38b3ad",
+   "4f9f4d19de387aecd87632214baae613f707f69b22da8cf527c0136e9ad410aa",
+   "f00fffd3087629f027c3b20494fe154c5b44f30c2d1a740e7a3092d62348b449",
+   "28de4aeeb8aeb0766fb811a6c80b594a03f6c7e4faa37dfed76f76c891dc9a6a",
+   "a07bb9f9051606721fcc5271e4e997c059fc46e6c72fbc3d1004ba1195d59e7d"
+  ],
+  "prefix_sha256": "67173df9c19eab5570f1d5fb37c2e812b8c3422d8f5d0c1ca090018a0fe6d7b7"
+ },
+ {
+  "key": "2wiki/dev_5414",
+  "question": "Which film has the director who is older than the other, Panic 5 Bravo or Master Of The House? ",
+  "reference": [
+   "Master Of The House"
+  ],
+  "reason": "choice",
+  "against_original": 1.0,
+  "against_simple": 0.0,
+  "options": [
+   "Panic 5 Bravo",
+   "Master Of The House"
+  ],
+  "answers": {
+   "R1": "Master Of The House",
+   "R2": "We cannot determine which film has the director who is older than the other, Panic 5 Bravo or Master Of The House",
+   "R3": "We cannot determine which film has the director who is older than the other, Panic 5 Bravo or Master Of The House, because we don't have enough information about the director of Panic 5 Bravo",
+   "T": "Master Of The House",
+   "G": "We cannot determine which film has the director who is older than the other, Panic 5 Bravo or Master Of The House, because we don't have enough information about the director of Panic 5 Bravo",
+   "AgreeT": "Master Of The House",
+   "TG": "Master Of The House",
+   "RevG": "Master Of The House"
+  },
+  "original_trace_keys": [
+   "67e120fe7731ee88e38b4ee9c861380f7501a985d2a8b50bb25362ea834dbdc8",
+   "540a5f82b78d63ac4dcec92573a9d430b25fcadd2ab7b8e9f3543d6552abd834",
+   "b0b015f91389aa063c899a02c51648304c9cb0e84e0731517fcae3d29b663037",
+   "37ef6ad9f2bf9445eba8fbd660ccca419689fccc0c0bafe9d7dc401b9612eea6",
+   "6982d76b4394c497a81890921399f33820a19101c24b5bee53a9fc8521df3e21",
+   "314b86a44c2c2497ab63ba850dbfef18b8f108cdaaabf9f3e76c165820efba1f",
+   "05916b911374d15b08944b65332d04dcb1d36075e76b79014edad8b343434d9b",
+   "bf124714235cbb86cca3f410571368b324ab283f4fe2c5eb4dbc80f7e72232fd",
+   "e3689db7d8797fc3f9d1ba438314556a3c2a30e99ee96bce7eec742c7a31fa51"
+  ],
+  "prefix_sha256": "bf4b3d506c57211644871e5c5b9cd130096fad8cc1a56d0bb773b0f27075b345"
+ }
+]
