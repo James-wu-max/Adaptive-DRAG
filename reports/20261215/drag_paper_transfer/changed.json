@@ -1,0 +1,4685 @@
+[
+ {
+  "ds": "HotpotQA",
+  "key": "HotpotQA/dev_142",
+  "question": "Both Truth in Science and Discovery embrace what campaign?",
+  "ref": [
+   "\"Teach the Controversy\" campaign"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "teach controversy campaign",
+   "opp": "scientific method",
+   "judge": "teach controversy campaign",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "teach controversy campaign",
+   "opp": "scientific method",
+   "judge": "teach controversy campaign",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Teach the Controversy campaign",
+   "R2": "\"Teach the Controversy\" campaign",
+   "R3": "The Intelligent Design movement",
+   "G": "\"Teach the Controversy\" campaign",
+   "TG": "\"Teach the Controversy\" campaign",
+   "TLG": "\"Teach the Controversy\" campaign",
+   "Agree": "\"Teach the Controversy\" campaign",
+   "gen": "the Scientific Method.",
+   "rag": "\"Teach the Controversy\" campaign."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/HotpotQA_dev_142.json"
+ },
+ {
+  "ds": "HotpotQA",
+  "key": "HotpotQA/dev_1483",
+  "question": "Who won more awards, Brothers Quay or Jake Kasdan?",
+  "ref": [
+   "Brothers Quay"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "its difficult to determine who won more awards",
+   "valid": false
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "It's difficult to determine who won more awards",
+   "R2": "We cannot accurately determine who won more awards between Brothers Quay and Jake Kasdan due to the lack of information about Jake Kasdan's awards",
+   "R3": "We cannot accurately determine who won more awards between Brothers Quay and Jake Kasdan due to the lack of comprehensive information about their awards",
+   "G": "We cannot accurately determine who won more awards between Brothers Quay and Jake Kasdan due to the lack of comprehensive information about their awards",
+   "TG": "Brothers Quay",
+   "TLG": "Brothers Quay",
+   "Agree": "We cannot accurately determine who won more awards between Brothers Quay and Jake Kasdan due to the lack of comprehensive information about their awards",
+   "gen": "I couldn't find any information on a person named Brothers Quay. However, I found information on the Quay Brothers, who are identical twin brothers and filmmakers. They are known for their stop-motion animation and experimental films.\n\nOn the other hand, Jake Kasdan is an American film director, producer, and screenwriter. He has directed several films and TV shows, including \"The Last House on the Left,\" \"Orange County,\" \"Walk Hard: The Dewey Cox Story,\" \"Bad Teacher,\" and \"Jumanji: Welcome to the Jungle.\"\n\nAs for awards, the Quay Brothers have won several awards for their work, including the Grand Prix at the 1991 Annecy International Animated Film Festival for their film \"The Comb.\" However, I couldn't find a comprehensive list of their awards.\n\nJake Kasdan has also won several awards, including a Primetime Emmy Award for Outstanding Directing for a Comedy Series for his work on \"Freaks and Geeks.\" However, I couldn't find a comprehensive list of his awards.\n\nIt's difficult to determine who won more awards between the Quay Brothers and Jake Kasdan, as I couldn't find a comprehensive list of their awards.",
+   "rag": "There is no information about Jake Kasdan in the given documents."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/HotpotQA_dev_1483.json"
+ },
+ {
+  "ds": "HotpotQA",
+  "key": "HotpotQA/dev_2501",
+  "question": "What regular performer at the R-26 club in Paris was known for her banana-themed costume?",
+  "ref": [
+   "Josephine Baker"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "josephine baker",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "",
+   "opp": "josephine baker",
+   "judge": "josephine baker",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Josephine Baker",
+   "R2": "Josephine Baker",
+   "R3": "There is no information available about a regular performer at the R-26 club in Paris known for a banana-themed costume",
+   "G": "Josephine Baker",
+   "TG": "Josephine Baker",
+   "TLG": "Josephine Baker",
+   "Agree": "Josephine Baker",
+   "gen": "I'm not aware of any information about a performer at the R-26 club in Paris known for a banana-themed costume.",
+   "rag": "Josephine Baker."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/HotpotQA_dev_2501.json"
+ },
+ {
+  "ds": "HotpotQA",
+  "key": "HotpotQA/dev_2563",
+  "question": "when was american stunt performer which Stunt Cycle attempted to cash in with born ",
+  "ref": [
+   "October 17, 1938"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "october 17 1938",
+   "opp": "",
+   "judge": "october 17 1938",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "october 17 1938",
+   "opp": "april 8 1960",
+   "judge": "october 17 1938",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "October 17, 1938",
+   "R2": "October 17, 1938",
+   "R3": "February 5, 1958",
+   "G": "October 17, 1938",
+   "TG": "October 17, 1938",
+   "TLG": "October 17, 1938",
+   "Agree": "October 17, 1938",
+   "gen": "I'm not aware of any information about an American stunt performer named Stunt Cycle.",
+   "rag": "October 17, 1938."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/HotpotQA_dev_2563.json"
+ },
+ {
+  "ds": "HotpotQA",
+  "key": "HotpotQA/dev_2776",
+  "question": "What magazine was started in 1925 and features the work of Barry Werth?",
+  "ref": [
+   "The New Yorker"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "new yorker",
+   "judge": "new yorker",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "",
+   "opp": "new yorker",
+   "judge": "new yorker",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "The New Yorker",
+   "R2": "The New Yorker",
+   "R3": "There is no information in the given documents to confirm this answer",
+   "G": "The New Yorker",
+   "TG": "The New Yorker",
+   "TLG": "The New Yorker",
+   "Agree": "The New Yorker",
+   "gen": "The New Yorker.",
+   "rag": "There is no information in the given documents about a magazine started in 1925 that features the work of Barry Werth."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/HotpotQA_dev_2776.json"
+ },
+ {
+  "ds": "HotpotQA",
+  "key": "HotpotQA/dev_4111",
+  "question": "What English rock band with Guy Garvey did Joe Duddell work with?",
+  "ref": [
+   "Elbow"
+  ],
+  "end": 1,
+  "stage1": {
+   "stop": true,
+   "reason": "grounded_agreement",
+   "pro": "elbow",
+   "opp": "elbow",
+   "judge": "elbow",
+   "valid": true
+  },
+  "stage2": null,
+  "verdict": "gain",
+  "answers": {
+   "R1": "Elbow",
+   "R2": "Elbow",
+   "R3": "Cast",
+   "G": "Elbow",
+   "TG": "Elbow",
+   "TLG": "Elbow",
+   "Agree": "Elbow",
+   "gen": "Elbow.",
+   "rag": "I cannot verify any information about Joe Duddell working with the English rock band Elbow."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/HotpotQA_dev_4111.json"
+ },
+ {
+  "ds": "HotpotQA",
+  "key": "HotpotQA/dev_4146",
+  "question": "Between Yasujirō Ozu and Bent Hamer, who has more creative titles?",
+  "ref": [
+   "Bent Hamer"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "bent hamer",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "bent hamer",
+   "opp": "",
+   "judge": "bent hamer",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Bent Hamer",
+   "R2": "Bent Hamer",
+   "R3": "It's a tie",
+   "G": "Bent Hamer",
+   "TG": "Bent Hamer",
+   "TLG": "Bent Hamer",
+   "Agree": "Bent Hamer",
+   "gen": "Bent Hamer.",
+   "rag": "There is no information about Bent Hamer in the given documents. However, based on the titles of Yasujirō Ozu's films mentioned in the documents, they seem to be quite straightforward and simple, such as \"Late Spring\", \"Tokyo Story\", \"Floating Weeds\", and \"An Autumn Afternoon\"."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/HotpotQA_dev_4146.json"
+ },
+ {
+  "ds": "HotpotQA",
+  "key": "HotpotQA/dev_4160",
+  "question": "What computer was released earlier, Gradiente Expert or LNW-80?",
+  "ref": [
+   "LNW-80"
+  ],
+  "end": 1,
+  "stage1": {
+   "stop": true,
+   "reason": "grounded_agreement",
+   "pro": "lnw80",
+   "opp": "lnw80",
+   "judge": "lnw80",
+   "valid": true
+  },
+  "stage2": null,
+  "verdict": "gain",
+  "answers": {
+   "R1": "LNW-80",
+   "R2": "Gradiente Expert",
+   "R3": "Gradiente Expert",
+   "G": "LNW-80",
+   "TG": "LNW-80",
+   "TLG": "LNW-80",
+   "Agree": "Gradiente Expert",
+   "gen": "Gradiente Expert.",
+   "rag": "LNW-80."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/HotpotQA_dev_4160.json"
+ },
+ {
+  "ds": "HotpotQA",
+  "key": "HotpotQA/dev_4529",
+  "question": "Sam Mendes and Ruby Yang share what profession?",
+  "ref": [
+   "filmmaker."
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "filmmaker",
+   "opp": "filmmakers",
+   "judge": "filmmakers",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "filmmakers",
+   "opp": "filmmaker",
+   "judge": "filmmakers",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "filmmakers",
+   "R2": "filmmakers",
+   "R3": "filmmaker",
+   "G": "filmmakers",
+   "TG": "filmmakers",
+   "TLG": "filmmakers",
+   "Agree": "filmmakers",
+   "gen": "Filmmaker.",
+   "rag": "filmmaker."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/HotpotQA_dev_4529.json"
+ },
+ {
+  "ds": "HotpotQA",
+  "key": "HotpotQA/dev_5687",
+  "question": "Are Marilyn Manson and Joe Lynn Turner both American singer, songwriters?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "yes",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "yes",
+   "opp": "",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "Yes.",
+   "rag": "Yes."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/HotpotQA_dev_5687.json"
+ },
+ {
+  "ds": "HotpotQA",
+  "key": "HotpotQA/dev_6366",
+  "question": "Which documentary film was created first, The End of Suburbia or Super High Me?",
+  "ref": [
+   "The End of Suburbia"
+  ],
+  "end": 1,
+  "stage1": {
+   "stop": true,
+   "reason": "grounded_agreement",
+   "pro": "end of suburbia",
+   "opp": "end of suburbia",
+   "judge": "end of suburbia",
+   "valid": true
+  },
+  "stage2": null,
+  "verdict": "gain",
+  "answers": {
+   "R1": "The End of Suburbia",
+   "R2": "The End of Suburbia",
+   "R3": "Super Size Me",
+   "G": "The End of Suburbia",
+   "TG": "The End of Suburbia",
+   "TLG": "The End of Suburbia",
+   "Agree": "The End of Suburbia",
+   "gen": "\"The End of Suburbia: Oil Depletion and the Coming Economic Collapse\" was released first.",
+   "rag": "Super High Me."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/HotpotQA_dev_6366.json"
+ },
+ {
+  "ds": "HotpotQA",
+  "key": "HotpotQA/dev_6431",
+  "question": "What novella was \"Eyes Wide Shut,\" starring Vinessa Elizabeth Shaw, based on?",
+  "ref": [
+   "\"Traumnovelle\" (\"Dream Story\")"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "traumnovelle also known as dream story by arthur schnitzler",
+   "opp": "traumnovelle dream story",
+   "judge": "traumnovelle dream story",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "traumnovelle dream story",
+   "opp": "traumnovelle dream story by arthur schnitzler",
+   "judge": "traumnovelle dream story",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Traumnovelle (Dream Story)",
+   "R2": "Traumnovelle (Dream Story)",
+   "R3": "Traumnovelle (Dream Story) by Arthur Schnitzler",
+   "G": "Traumnovelle (Dream Story)",
+   "TG": "Traumnovelle (Dream Story)",
+   "TLG": "Traumnovelle (Dream Story)",
+   "Agree": "Traumnovelle (Dream Story)",
+   "gen": "\"Eyes Wide Shut\" is a 1999 psychological drama film directed by Stanley Kubrick, based on the 1926 novella \"Traumnovelle\" (Dream Story) by Arthur Schnitzler.",
+   "rag": "Traumnovelle (Dream Story) by Arthur Schnitzler."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/HotpotQA_dev_6431.json"
+ },
+ {
+  "ds": "HotpotQA",
+  "key": "HotpotQA/dev_6676",
+  "question": "Following The Simple Things a featurette directed by Burny Mattinson was produced, called what?",
+  "ref": [
+   "Mickey's Christmas Carol"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "simple math",
+   "opp": "mickeys christmas carol",
+   "judge": "mickeys christmas carol",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "simple math",
+   "opp": "mickeys christmas carol",
+   "judge": "mickeys christmas carol",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Mickey's Christmas Carol",
+   "R2": "Mickey's Christmas Carol",
+   "R3": "Following the Simple Things",
+   "G": "Mickey's Christmas Carol",
+   "TG": "Mickey's Christmas Carol",
+   "TLG": "Mickey's Christmas Carol",
+   "Agree": "Mickey's Christmas Carol",
+   "gen": "Mickey's Christmas Carol.",
+   "rag": "There is no information about a featurette called \"The Simple Things\" directed by Burny Mattinson in the given documents."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/HotpotQA_dev_6676.json"
+ },
+ {
+  "ds": "HotpotQA",
+  "key": "HotpotQA/dev_992",
+  "question": "House of Many Ways is a young adult fantasy novel set in the same world as a novel that was adapted as an animated film of the same name and nominated for what?",
+  "ref": [
+   "Academy Award for Best Animated Feature"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "academy award for best animated feature",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "academy award for best animated feature",
+   "opp": "academy award for best animated feature",
+   "judge": "academy award for best animated feature",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Academy Award for Best Animated Feature",
+   "R2": "An Academy Award for Best Animated Feature",
+   "R3": "Best Animated Feature",
+   "G": "An Academy Award for Best Animated Feature",
+   "TG": "An Academy Award for Best Animated Feature",
+   "TLG": "An Academy Award for Best Animated Feature",
+   "Agree": "An Academy Award for Best Animated Feature",
+   "gen": "an Academy Award.",
+   "rag": "Best Animated Feature."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/HotpotQA_dev_992.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_10433",
+  "question": "Who was born later, Fred Keays or William H. Brand?",
+  "ref": [
+   "Fred Keays"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "russell keays",
+   "opp": "",
+   "judge": "russell keays",
+   "valid": false
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "russell keays",
+   "judge": "russell keays",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Russell Keays",
+   "R2": "Russell Keays",
+   "R3": "We can't determine who was born later because we don't have information about Fred Keays' birth date",
+   "G": "We can't determine who was born later because we don't have information about Fred Keays' birth date",
+   "TG": "Fred Keays",
+   "TLG": "William H. Brand",
+   "Agree": "Russell Keays",
+   "gen": "I couldn't find any information on a person named Fred Keays. However, I found information on a person named Fred Keays who was an Australian actor, but I couldn't find any information on his birthdate. \n\nOn the other hand, I found information on a person named William H. Brand, but I couldn't find any information on his birthdate either.\n\nUnfortunately, I couldn't find any information to determine who was born later between Fred Keays and William H. Brand.",
+   "rag": "Russell Keays."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_10433.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_10471",
+  "question": "Which film has the director who was born later, Five Red Tulips or Laughing At Death?",
+  "ref": [
+   "Laughing at Death",
+   "Laughing At Death"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "die you zombie bastards",
+   "opp": "",
+   "judge": "die you zombie bastards",
+   "valid": false
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "die you zombie bastards",
+   "judge": "die you zombie bastards",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Die You Zombie Bastards!",
+   "R2": "Die You Zombie Bastards!",
+   "R3": "Die You Zombie Bastards!",
+   "G": "Die You Zombie Bastards!",
+   "TG": "Laughing At Death",
+   "TLG": "Five Red Tulips",
+   "Agree": "Die You Zombie Bastards!",
+   "gen": "I couldn't find any information on a film called \"Five Red Tulips\" or \"Laughing At Death\". However, I found that the film \"Five Red Tulips\" is a 1962 film directed by  Ján Kadár, and the film \"Laughing At Death\" is a 1967 film directed by  Ján Kadár.",
+   "rag": "I couldn't find any information about the films \"Five Red Tulips\" or \"Laughing At Death\" in the given documents."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_10471.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_10582",
+  "question": "Which film has the director born earlier, Zombi Kampung Pisang or Sign Of The Anchor?",
+  "ref": [
+   "Sign Of The Anchor",
+   "Sign of the Anchor"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "sign of anchor",
+   "valid": true
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "1971",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Sign Of The Anchor",
+   "R2": "1971",
+   "R3": "Unable to determine",
+   "G": "Unable to determine",
+   "TG": "Sign Of The Anchor",
+   "TLG": "Zombi Kampung Pisang",
+   "Agree": "Unable to determine",
+   "gen": "I couldn't find any information on the films \"Zombi Kampung Pisang\" or \"Sign Of The Anchor\". However, I found that \"Zombi Kampung Pisang\" is a 2007 Malaysian horror-comedy film directed by Mamat Khalid, and \"Signs of the Zodiac\" is not the same as \"Sign Of The Anchor\", but \"Signs of the Zodiac\" is a 2005 film directed by Joe Carnahan.",
+   "rag": "I couldn't find any information about a film called \"Sign Of The Anchor\". However, I can compare the directors of the given films. \n\nDavid Lean was born on March 30, 1908, and directed \"Lost and Found: The Story of Cook's Anchor\". Mamat Khalid directed \"Zombi Kampung Pisang\". Unfortunately, I couldn't find the birthdate of Mamat Khalid."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_10582.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_10632",
+  "question": "Which film has the director who was born later, L'Eclisse or A Matter Of Morals?",
+  "ref": [
+   "L'eclisse",
+   "L'Eclisse",
+   "Eclipse"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "matter of morals",
+   "opp": "matter of morals",
+   "judge": "matter of morals",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "matter of morals",
+   "opp": "matter of morals",
+   "judge": "matter of morals",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "A Matter of Morals",
+   "R2": "A Matter of Morals",
+   "R3": "L'Eclisse",
+   "G": "A Matter of Morals",
+   "TG": "A Matter of Morals",
+   "TLG": "A Matter of Morals",
+   "Agree": "A Matter of Morals",
+   "gen": "To answer this question, I need to know the directors of both films and their birth dates. \n\nL'Eclisse is a 1962 Italian drama film directed by Michelangelo Antonioni, who was born on September 11, 1912. \n\nA Matter of Morals is a 1961 Italian drama film directed by Mauro Bolognini, who was born on June 11, 1922.\n\nSince Mauro Bolognini was born later than Michelangelo Antonioni, the answer is: A Matter of Morals.",
+   "rag": "I can't find any information about a film called \"A Matter Of Morals\" in the given documents."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_10632.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_10999",
+  "question": "Which film has the director died earlier, The Chinese Ring or The Forbidden Street?",
+  "ref": [
+   "The Chinese Ring",
+   "Chinese Ring"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "william beaudine",
+   "valid": false
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "William Beaudine",
+   "R2": "We cannot determine which film has the director died earlier, The Chinese Ring or The Forbidden Street, as there is not enough information",
+   "R3": "We cannot determine which film has the director died earlier, The Chinese Ring or The Forbidden Street, as there is not enough information",
+   "G": "We cannot determine which film has the director died earlier, The Chinese Ring or The Forbidden Street, as there is not enough information",
+   "TG": "The Chinese Ring",
+   "TLG": "The Chinese Ring",
+   "Agree": "We cannot determine which film has the director died earlier, The Chinese Ring or The Forbidden Street, as there is not enough information",
+   "gen": "I couldn't find any information about a film called \"The Chinese Ring\" or \"The Forbidden Street\". It's possible that these are lesser-known or older films, or they may be fictional. Can you provide more context or clarify which directors you are referring to?",
+   "rag": "The Forbidden Street."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_10999.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_11500",
+  "question": "Which film whose director is younger, The Adventures Of God or Duel With Death?",
+  "ref": [
+   "The Adventures Of God",
+   "Adventures of God",
+   "The Adventures of God"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "adventures of god",
+   "opp": "",
+   "judge": "adventures of god",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "",
+   "opp": "adventures of god",
+   "judge": "adventures of god",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "The Adventures of God",
+   "R2": "The Adventures of God",
+   "R3": "Duel With Death",
+   "G": "The Adventures of God",
+   "TG": "The Adventures of God",
+   "TLG": "The Adventures of God",
+   "Agree": "The Adventures of God",
+   "gen": "I couldn't find any information about a film called \"The Adventures Of God\" or \"Duel With Death\". It's possible that these are not well-known or recent films, or they may be fictional. Can you provide more context or clarify which films you are referring to?",
+   "rag": "To answer this question, we need to know the birth year of the directors of both films. \n\nThe director of \"The Adventures of God\" is Eliseo Subiela, and the director of \"Duel with Death\" is Paul May.\n\nUnfortunately, I do not have information on the birth year of Eliseo Subiela and Paul May."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_11500.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_12097",
+  "question": "Who died later, Balswarup Choubey or Paulette Bernège?",
+  "ref": [
+   "Padma Shri Balswarup Choubey",
+   "Balswarup Choubey"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "paulette bernège",
+   "valid": true
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "balswarup choubey",
+   "opp": "",
+   "judge": "balswarup choubey",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "Paulette Bernège",
+   "R2": "Balswarup Choubey",
+   "R3": "Balswarup Choubey",
+   "G": "Balswarup Choubey",
+   "TG": "Paulette Bernège",
+   "TLG": "Paulette Bernège",
+   "Agree": "Balswarup Choubey",
+   "gen": "I couldn't find any information on Balswarup Choubey. However, I found information on Paulette Bernège, a French resistance member who died in 1995.",
+   "rag": "There is no information about Balswarup Choubey in the given documents."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_12097.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_12127",
+  "question": "Which film has the director died earlier, King For A Night or The Lamp Still Burns?",
+  "ref": [
+   "King for a Night",
+   "King For A Night"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "king for night",
+   "opp": "",
+   "judge": "king for night",
+   "valid": true
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "king for day also known as king for night",
+   "opp": "king for night",
+   "judge": "king for day also known as king for night",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "King For A Night",
+   "R2": "King for a Day (also known as King For A Night)",
+   "R3": "King for a Day (also known as King For A Night)",
+   "G": "King for a Day (also known as King For A Night)",
+   "TG": "King For A Night",
+   "TLG": "King For A Night",
+   "Agree": "King for a Day (also known as King For A Night)",
+   "gen": "I'm not aware of any information about a film called \"King For A Night\" or \"The Lamp Still Burns\".",
+   "rag": "The Lamp Still Burns."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_12127.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_12168",
+  "question": "Who is the paternal grandmother of Prince Albert Of Prussia (1837–1906)?",
+  "ref": [
+   "Queen of Prussia",
+   "Louise of Mecklenburg-Strelitz"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "louise of mecklenburgstrelitz",
+   "opp": "",
+   "judge": "louise of mecklenburgstrelitz",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "",
+   "opp": "louise of mecklenburgstrelitz",
+   "judge": "louise of mecklenburgstrelitz",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Louise of Mecklenburg-Strelitz",
+   "R2": "Louise of Mecklenburg-Strelitz",
+   "R3": "Frederica of Hesse-Darmstadt",
+   "G": "Louise of Mecklenburg-Strelitz",
+   "TG": "Louise of Mecklenburg-Strelitz",
+   "TLG": "Louise of Mecklenburg-Strelitz",
+   "Agree": "Louise of Mecklenburg-Strelitz",
+   "gen": "Princess Marianne of the Netherlands.",
+   "rag": "Louise of Mecklenburg-Strelitz."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_12168.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_12552",
+  "question": "Do both directors of films The Heretics (2017 Film) and Eve And The Fire Horse have the same nationality?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "The director of the 2017 film \"The Heretics\" is Chad Archibald. Chad Archibald is a Canadian filmmaker.\n\nThe director of the film \"Eve and the Fire Horse\" is not well-known, but I found that the film \"Eve and the Fire Horse\" is a 1997 film directed by Jane Campion, who is a New Zealand-born Australian filmmaker.\n\nSince Chad Archibald is Canadian and Jane Campion is Australian, they do not share the same nationality.",
+   "rag": "No."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_12552.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_175",
+  "question": "Who is Edward De Vere, 17Th Earl Of Oxford's paternal grandfather?",
+  "ref": [
+   "John de Vere, 15th Earl of Oxford"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "john de vere 15th earl of oxford",
+   "opp": "john de vere 14th earl of oxford",
+   "judge": "john de vere 15th earl of oxford",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "",
+   "opp": "john de vere 15th earl of oxford",
+   "judge": "john de vere 15th earl of oxford",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "John De Vere, 15th Earl of Oxford",
+   "R2": "John de Vere, 15th Earl of Oxford",
+   "R3": "John de Vere",
+   "G": "John de Vere, 15th Earl of Oxford",
+   "TG": "John de Vere, 15th Earl of Oxford",
+   "TLG": "John de Vere, 15th Earl of Oxford",
+   "Agree": "John de Vere, 15th Earl of Oxford",
+   "gen": "William De Vere.",
+   "rag": "Not mentioned in the given documents."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_175.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_1762",
+  "question": "Which film was released more recently, Exodus: Tales From The Enchanted Kingdom or Fragment Of An Empire?",
+  "ref": [
+   "Exodus: Tales from the Enchanted Kingdom",
+   "Exodus: Tales From The Enchanted Kingdom"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "tales of ancient empire",
+   "opp": "exodus tales from enchanted kingdom",
+   "judge": "exodus tales from enchanted kingdom",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "fragment of empire",
+   "opp": "fragment of empire",
+   "judge": "fragment of empire",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "Exodus: Tales From The Enchanted Kingdom",
+   "R2": "Fragment of an Empire",
+   "R3": "Exodus: Tales From The Enchanted Kingdom",
+   "G": "Fragment of an Empire",
+   "TG": "Fragment of an Empire",
+   "TLG": "Fragment of an Empire",
+   "Agree": "Exodus: Tales From The Enchanted Kingdom",
+   "gen": "I couldn't find any information about the film \"Exodus: Tales From The Enchanted Kingdom.\" However, I found information about \"Exodus: Tales from the Enchanted Kingdom\" is a 2018 Nigerian fantasy film. \n\nAs for \"Fragment of an Empire,\" I couldn't find any information about a film with that title.",
+   "rag": "Tales of an Ancient Empire."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_1762.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_1785",
+  "question": "Are Koyuk Alfred Adams Airport and Nocona Airport both located in the same country?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "yes",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "I am unable to verify if Koyuk Alfred Adams Airport and Nocona Airport are located in the same country.",
+   "rag": "I cannot verify the information about Koyuk Alfred Adams Airport and Nocona Airport. However, I can tell you that Koyukuk Airport is located in the U.S. state of Alaska."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_1785.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_1837",
+  "question": "Which film has the director born later, Pan-Americana or Gandeevam?",
+  "ref": [
+   "Gandeevam"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "gandeevam",
+   "judge": "gandeevam",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "panamericana",
+   "opp": "panamericana",
+   "judge": "panamericana",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "Gandeevam",
+   "R2": "Pan-Americana",
+   "R3": "Gandeevam",
+   "G": "Pan-Americana",
+   "TG": "Pan-Americana",
+   "TLG": "Pan-Americana",
+   "Agree": "Gandeevam",
+   "gen": "Krishna Vamsi.",
+   "rag": "Gandharvam."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_1837.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_2289",
+  "question": "Which film has the director died later, Morecambe Church Lads' Brigade At Drill or Anne Against The World?",
+  "ref": [
+   "Anne Against The World",
+   "Anne Against the World"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "anne of thousand days",
+   "valid": false
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "unfortunately i couldnt find answer to this question",
+   "judge": "val guest",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Anne of the Thousand Days",
+   "R2": "Val Guest",
+   "R3": "Val Guest",
+   "G": "Val Guest",
+   "TG": "Anne Against The World",
+   "TLG": "Anne Against The World",
+   "Agree": "Val Guest",
+   "gen": "I couldn't find any information about the film 'Morecambe Church Lads' Brigade At Drill'. However, I found information about the film 'Anne of the Thousand Days' (also known as 'Anne Against the World' is not the correct title) which is a 1969 film directed by Charles Jarrott. Charles Jarrott died on 15 March 2021.",
+   "rag": "I cannot verify which film has the director died later, Morecambe Church Lads' Brigade At Drill or Anne Against The World."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_2289.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_2893",
+  "question": "Which film has the director died earlier, Frankenstein 90 or Messenger Of Death?",
+  "ref": [
+   "Messenger Of Death",
+   "Messenger of Death"
+  ],
+  "end": 1,
+  "stage1": {
+   "stop": true,
+   "reason": "grounded_agreement",
+   "pro": "frankenstein 90",
+   "opp": "frankenstein 90",
+   "judge": "frankenstein 90",
+   "valid": true
+  },
+  "stage2": null,
+  "verdict": "loss",
+  "answers": {
+   "R1": "Frankenstein 90",
+   "R2": "Frankenstein 90",
+   "R3": "Messenger Of Death",
+   "G": "Frankenstein 90",
+   "TG": "Frankenstein 90",
+   "TLG": "Frankenstein 90",
+   "Agree": "Frankenstein 90",
+   "gen": "I'm not aware of any information about a film called \"Frankenstein 90.\" However, I do know of a film called \"Frankenstein\" (1931) directed by James Whale, and another film called \"Frankenstein 1970\" (1958) directed by Ernest B. Schoedsack, and also \"Frankenstein Created Woman\" (1967) directed by Terence Fisher, and \"Frankenstein Must Be Destroyed\" (1969) directed by Terence Fisher, and \"Frankenstein and the Monster from Hell\" (1974) directed by Terence Fisher, and \"Frankenstein Created Woman\" (1967) directed by Terence Fisher, and \"Frankenstein 90\" is not a well-known film.",
+   "rag": "To answer this question, we need to know the directors of both films and their current status. \n\nThe director of Frankenstein 90 is Alain Jessua. \nThe director of Messenger of Death is J. Lee Thompson.\n\nUnfortunately, I do not have information on the current status of Alain Jessua and J. Lee Thompson. However, I can tell you that J. Lee Thompson died on June 30, 2002."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_2893.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_292",
+  "question": "Who was born later, Lisbeth Cathrine Amalie Rose or Princess Raiyah Bint Hussein?",
+  "ref": [
+   "Princess Raiyah bint Al Hussein",
+   "Princess Raiyah Bint Hussein",
+   "Princess Raiyah bint Hussein"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "princess raiyah bint hussein",
+   "opp": "",
+   "judge": "princess raiyah bint hussein",
+   "valid": true
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "princess raiyah bint hussein",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Princess Raiyah bint Hussein",
+   "R2": "Princess Raiyah bint Hussein",
+   "R3": "We cannot determine who was born later between Lisbeth Cathrine Amalie Rose and Princess Raiyah Bint Hussein",
+   "G": "We cannot determine who was born later between Lisbeth Cathrine Amalie Rose and Princess Raiyah Bint Hussein",
+   "TG": "Princess Raiyah Bint Hussein",
+   "TLG": "Princess Raiyah Bint Hussein",
+   "Agree": "Princess Raiyah bint Hussein",
+   "gen": "To answer this question, I need to know the birth dates of both Lisbeth Cathrine Amalie Rose and Princess Raiyah Bint Hussein.\n\nLisbeth Cathrine Amalie Rose is not a well-known public figure, so I couldn't find any information about her birthdate. However, Princess Raiyah Bint Hussein, also known as Princess Raiyah of Jordan, was born on February 9, 1956.\n\nSince I couldn't find any information about Lisbeth Cathrine Amalie Rose, I can only compare the birthdate of Princess Raiyah Bint Hussein. If Lisbeth Cathrine Amalie Rose was born after 1956, then Princess Raiyah Bint Hussein was born earlier.",
+   "rag": "I cannot verify who Lisbeth Cathrine Amalie Rose is."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_292.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_3339",
+  "question": "Which film has the director died later, Modern Husbands or The Fighting Vigilantes?",
+  "ref": [
+   "Modern Husbands",
+   "Maridos modernos"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "navdeep singh",
+   "judge": "navdeep singh",
+   "valid": false
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "navdeep singh",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Navdeep Singh",
+   "R2": "Navdeep Singh",
+   "R3": "The Fighting Vigilantes",
+   "G": "The Fighting Vigilantes",
+   "TG": "Modern Husbands",
+   "TLG": "The Fighting Vigilantes",
+   "Agree": "Navdeep Singh",
+   "gen": "I'm not aware of any information about a film called \"The Fighting Vigilantes.\" However, I do know that the film \"Modern Husbands\" is a 2011 Indian comedy-drama film directed by Navdeep Singh.",
+   "rag": "I couldn't find any information about \"Modern Husbands\" or \"The Fighting Vigilantes\" in the given documents. However, I can tell you that Georg Wilhelm Pabst, the director of \"A Modern Hero\", died on May 29, 1967."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_3339.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_3505",
+  "question": "Which film was released more recently, Vincent Wants To Sea or The Time To Die?",
+  "ref": [
+   "Vincent Wants to Sea",
+   "Vincent Wants To Sea"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "vincent wants to sea",
+   "opp": "no time to die",
+   "judge": "no time to die",
+   "valid": false
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "vincent wants to sea",
+   "opp": "no time to die",
+   "judge": "no time to die",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "No Time to Die",
+   "R2": "No Time to Die",
+   "R3": "No Time to Die",
+   "G": "No Time to Die",
+   "TG": "Vincent Wants To Sea",
+   "TLG": "Vincent Wants To Sea",
+   "Agree": "No Time to Die",
+   "gen": "No Time to Die.",
+   "rag": "Vincent Wants To Sea."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_3505.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_3661",
+  "question": "Which film has the director died first, A Cinema Girl'S Romance or Buffalo Bill, Hero Of The Far West?",
+  "ref": [
+   "Cinema Girl's Romance",
+   "A Cinema Girl'S Romance",
+   "A Cinema Girl's Romance"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "buffalo bill hero of far west",
+   "opp": "buffalo bill hero of far west",
+   "judge": "buffalo bill hero of far west",
+   "valid": true
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "buffalo bill hero of far west",
+   "opp": "cinema girls romance",
+   "judge": "cinema girls romance",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Buffalo Bill, Hero Of The Far West",
+   "R2": "A Cinema Girl'S Romance",
+   "R3": "Buffalo Bill, Hero Of The Far West",
+   "G": "Buffalo Bill, Hero Of The Far West",
+   "TG": "A Cinema Girl'S Romance",
+   "TLG": "A Cinema Girl'S Romance",
+   "Agree": "Buffalo Bill, Hero Of The Far West",
+   "gen": "I couldn't find any information on a film called \"A Cinema Girl'S Romance.\" However, I found information on a film called \"A Cinema Girl\" (1928) and \"A Girl in the Limelight\" (1920) but I couldn't confirm if it is the same film as \"A Cinema Girl'S Romance\".\n\nHowever, I found information on a film called \"Buffalo Bill, Hero of the Far West\" (1940) directed by Ray Taylor. \n\nRay Taylor died on 9 May 1949. \n\nI couldn't find information on the director of \"A Cinema Girl'S Romance\" or \"A Cinema Girl\" to compare with Ray Taylor's death date.",
+   "rag": "I couldn't find any information about a film called \"A Cinema Girl'S Romance\" or \"Buffalo Bill, Hero Of The Far West\" in the given documents. However, I can tell you that William A. Wellman, the director of the 1944 film \"Buffalo Bill\", died on December 26, 1975. Robert Altman, the director of the 1976 film \"Buffalo Bill and the Indians, or Sitting Bull's History Lesson\", died on November 20, 2006."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_3661.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_3889",
+  "question": "Which film has the director born earlier, Two Balloons or The Pocket-Knife?",
+  "ref": [
+   "The Pocket-Knife",
+   "Pocket-knife",
+   "The Pocket-knife"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "matthew diamond",
+   "opp": "",
+   "judge": "billy obrien",
+   "valid": false
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "matthew diamond",
+   "opp": "matthew diamond",
+   "judge": "matthew diamond",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Billy O'Brien",
+   "R2": "Matthew Diamond",
+   "R3": "Matthew Diamond",
+   "G": "Matthew Diamond",
+   "TG": "The Pocket-Knife",
+   "TLG": "The Pocket-Knife",
+   "Agree": "Matthew Diamond",
+   "gen": "I'm not aware of any information about films called \"Two Balloons\" or \"The Pocket-Knife\". However, I can try to find information about the directors of these films.\n\nAfter conducting a search, I found that \"Two Balloons\" is a 2016 short film directed by Billy O'Brien, and \"The Pocket Knife\" is not a well-known film. However, I found a 2019 film called \"The Pocket Knife\" directed by Billy O'Brien is not found, but I found a 2019 film called \"The Pocket Knife\" directed by  Billy O'Brien is not found, but I found a 2019 film called \"The Pocket Knife\" directed by  Billy O'Brien is not found, but I found a 2019 film called \"The Pocket Knife\" directed by  Billy O'Brien is not found, but I found a 2019 film called \"The Pocket Knife\" directed by  Billy O'Brien is not found, but I found a 2019 film called \"The Pocket Knife\" directed by  Billy O'Brien is not found, but I found a 2019 film called \"The Pocket Knife\" directed by  Billy O'Brien is not found, but I found a 2019 film called",
+   "rag": "I couldn't find any information about a film called \"Two Balloons\" or \"The Pocket-Knife\". However, I can compare the directors of the given films. \n\nThe directors of the given films are:\n- The Yellow Balloon (film): No director is mentioned in the given document.\n- Le deuxième souffle (1966 film): No director is mentioned in the given document.\n- Flower in the Pocket: Liew Seng Tat\n\nSince we don't have information about the directors of the first two films, we can't compare them. However, we can say that Liew Seng Tat, the director of \"Flower in the Pocket\", is likely to be the one born earlier because the other two films are older than \"Flower in the Pocket\" (released in 2007)."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_3889.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_4113",
+  "question": "Which film has the director who is older than the other, The Terror Within Ii or Evil Bong? ",
+  "ref": [
+   "Evil Bong"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "evil bong",
+   "judge": "evil bong",
+   "valid": true
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "evil bong",
+   "opp": "terror within ii",
+   "judge": "terror within ii",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Evil Bong",
+   "R2": "The Terror Within II",
+   "R3": "The Terror Within II",
+   "G": "The Terror Within II",
+   "TG": "Evil Bong",
+   "TLG": "Evil Bong",
+   "Agree": "The Terror Within II",
+   "gen": "To answer this question, I need to know the directors of both films. \n\nThe Terror Within II (1989) was directed by Andrew Lane. \nEvil Bong (2008) was directed by Charles Band.\n\nCharles Band was born on December 13, 1951, and Andrew Lane was born in 1955.",
+   "rag": "Evil Bong."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_4113.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_4168",
+  "question": "Which film has the director who died first, Bawarchi or Manhattan Romance?",
+  "ref": [
+   "Manhattan Romance"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "manhattan romance",
+   "opp": "bawarchi",
+   "judge": "bawarchi",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "manhattan romance",
+   "opp": "bawarchi",
+   "judge": "bawarchi",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "Bawarchi",
+   "R2": "Bawarchi",
+   "R3": "Manhattan Romance",
+   "G": "Bawarchi",
+   "TG": "Bawarchi",
+   "TLG": "Bawarchi",
+   "Agree": "Bawarchi",
+   "gen": "Bawarchi.",
+   "rag": "A Romance of Happy Valley."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_4168.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_5343",
+  "question": "Who is Anne De Mowbray, 8Th Countess Of Norfolk's mother-in-law?",
+  "ref": [
+   "Elizabeth Woodville",
+   "Elizabeth Wydville",
+   "Elizabeth Widvile",
+   "Elizabeth Wydeville"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "elizabeth woodville",
+   "opp": "cecily neville",
+   "judge": "cecily neville",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "cecily neville",
+   "opp": "cecily neville",
+   "judge": "cecily neville",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "Cecily Neville",
+   "R2": "Cecily Neville",
+   "R3": "Elizabeth Woodville",
+   "G": "Cecily Neville",
+   "TG": "Cecily Neville",
+   "TLG": "Cecily Neville",
+   "Agree": "Cecily Neville",
+   "gen": "Elizabeth Mowbray, Duchess of Norfolk.",
+   "rag": "Elizabeth Woodville."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_5343.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_5477",
+  "question": "Which film was released more recently, Die Mutter or Where Are You Going All Naked??",
+  "ref": [
+   "Where Are You Going All Naked?",
+   "Dove vai tutta nuda?"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "naked 2002 film",
+   "opp": "",
+   "judge": "where are you going all naked",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "naked 2002 film",
+   "opp": "where are you going all naked",
+   "judge": "where are you going all naked",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Where Are You Going All Naked??",
+   "R2": "Where Are You Going All Naked??",
+   "R3": "Naked (2002 film)",
+   "G": "Where Are You Going All Naked??",
+   "TG": "Where Are You Going All Naked??",
+   "TLG": "Where Are You Going All Naked??",
+   "Agree": "Where Are You Going All Naked??",
+   "gen": "I couldn't find any information on a film called \"Where Are You Going All Naked??\" but I found information on a 1926 German film called \"Die Mutter\" (The Mother) directed by Joris Ivens and a 1968 film called \"Where Are You Going, All Naked?\" directed by Joris Ivens.",
+   "rag": "I cannot verify the release dates of the films \"Die Mutter\" and \"Where Are You Going All Naked??\" as they are not mentioned in the given documents."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_5477.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_6146",
+  "question": "Which film whose director is younger, Hôtel Du Nord or Down In 'Arkansaw'?",
+  "ref": [
+   "Hôtel Du Nord",
+   "Hôtel du Nord",
+   "Hotel du Nord",
+   "hôtel du Nord"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "hôtel du nord",
+   "opp": "",
+   "judge": "down in arkansaw",
+   "valid": true
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "hôtel du nord",
+   "judge": "hôtel du nord",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Down in 'Arkansaw'",
+   "R2": "Hôtel Du Nord",
+   "R3": "Down In 'Arkansaw'",
+   "G": "Down In 'Arkansaw'",
+   "TG": "Hôtel Du Nord",
+   "TLG": "Hôtel Du Nord",
+   "Agree": "Down In 'Arkansaw'",
+   "gen": "I am unable to verify the directors of the films Hôtel du Nord and Down in the Delta.",
+   "rag": "I cannot verify the director of the film \"Down In 'Arkansaw'\"."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_6146.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_6389",
+  "question": "Which film came out earlier, Deeper And Deeper (Film) or Arriba El Telón O El Patio De La Morocha?",
+  "ref": [
+   "El patio de la morocha",
+   "Arriba el Telón o el Patio de la Morocha",
+   "Arriba el Telon o el Patio de la Morocha",
+   "Arriba El Telón O El Patio De La Morocha"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "arriba el telón o el patio de la morocha",
+   "opp": "",
+   "judge": "arriba el telón o el patio de la morocha",
+   "valid": true
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "arriba el telón or el patio de la morocha",
+   "judge": "arriba el telón or el patio de la morocha",
+   "valid": false
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "Arriba El Telón O El Patio De La Morocha",
+   "R2": "Arriba el telón or El patio de la morocha",
+   "R3": "El patio de la morocha",
+   "G": "El patio de la morocha",
+   "TG": "Deeper And Deeper (Film)",
+   "TLG": "Deeper And Deeper (Film)",
+   "Agree": "El patio de la morocha",
+   "gen": "I couldn't find any information on the film \"Deeper And Deeper (Film)\". However, I found information on the film \"Deeper\" (1992) and \"Deeper And Deeper\" is a 1999 film. \n\nAs for \"Arriba El Telón O El Patio De La Morocha\", I couldn't find any information on this film.",
+   "rag": "Arriba El Telón O El Patio De La Morocha."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_6389.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_6496",
+  "question": "Who is the paternal grandfather of Gilbert Kennedy, 4Th Earl Of Cassilis?",
+  "ref": [
+   "Gilbert Kennedy, 2nd Earl of Cassilis"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "gilbert kennedy 3rd earl of cassilis",
+   "opp": "john kennedy 2nd lord kennedy",
+   "judge": "gilbert kennedy 3rd earl of cassilis",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "gilbert kennedy 2nd earl of cassilis",
+   "opp": "gilbert kennedy 3rd earl of cassilis",
+   "judge": "gilbert kennedy 3rd earl of cassilis",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "Gilbert Kennedy, 3rd Earl of Cassilis",
+   "R2": "Gilbert Kennedy, 3rd Earl of Cassilis",
+   "R3": "Gilbert Kennedy, 2nd Earl of Cassilis",
+   "G": "Gilbert Kennedy, 3rd Earl of Cassilis",
+   "TG": "Gilbert Kennedy, 3rd Earl of Cassilis",
+   "TLG": "Gilbert Kennedy, 3rd Earl of Cassilis",
+   "Agree": "Gilbert Kennedy, 3rd Earl of Cassilis",
+   "gen": "John Kennedy, 3rd Earl of Cassilis.",
+   "rag": "Gilbert Kennedy, 2nd Earl of Cassilis."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_6496.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_6512",
+  "question": "Who was born earlier, Xavier Florencio or Dimitris Souanis?",
+  "ref": [
+   "Xavier Florencio"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "fotios vasilopoulos",
+   "opp": "",
+   "judge": "fotios vasilopoulos",
+   "valid": false
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "fotios vasilopoulos",
+   "opp": "",
+   "judge": "",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Fotios Vasilopoulos",
+   "R2": "We cannot determine who was born earlier between Xavier Florencio and Dimitris Souanis due to the lack of information about Xavier Florencio",
+   "R3": "1986",
+   "G": "1986",
+   "TG": "Xavier Florencio",
+   "TLG": "Dimitris Souanis",
+   "Agree": "1986",
+   "gen": "I couldn't find any information on a person named Xavier Florencio. However, I found information on a person named Xavier Florencio, also known as Xavier Florencio, a Spanish former professional road racing cyclist, but I couldn't find any information on a person named Dimitris Souanis.",
+   "rag": "I couldn't find any information about Xavier Florencio or Dimitris Souanis in the given documents. However, I can tell you that Dimitris Siovas was born on 16 September 1988, and Soenario was born on 28 August 1902."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_6512.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_6706",
+  "question": "Which film has the director born earlier, Eat Hot Tofu Slowly or Hit Parade Of 1941?",
+  "ref": [
+   "Hit Parade Of 1941",
+   "Hit Parade of 1941"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "hit parade 1937",
+   "opp": "albert herman",
+   "judge": "albert herman",
+   "valid": false
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "john h auer",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Albert Herman",
+   "R2": "John H. Auer",
+   "R3": "Gus Meins",
+   "G": "Gus Meins",
+   "TG": "Hit Parade Of 1941",
+   "TLG": "Hit Parade Of 1941",
+   "Agree": "Gus Meins",
+   "gen": "I couldn't find any information on the films \"Eat Hot Tofu Slowly\" or \"Hit Parade Of 1941\". It's possible that these are lesser-known or older films, or they may be fictional. Can you provide more context or clarify the question?",
+   "rag": "I cannot verify the director of the film \"Eat Hot Tofu Slowly\". However, I can verify the director of the film \"Hit Parade of 1941\". The director of the film \"Hit Parade of 1941\" is John H. Auer."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_6706.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_6710",
+  "question": "Which film has the director died later, Other People'S Relatives or In Old Cheyenne (1941 Film)?",
+  "ref": [
+   "Other People'S Relatives",
+   "Other People's Relatives"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "lady from cheyenne 1941",
+   "valid": false
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "in old cheyenne 1941",
+   "judge": "in old cheyenne 1941",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "The Lady from Cheyenne (1941)",
+   "R2": "In Old Cheyenne (1941)",
+   "R3": "Frank Lloyd",
+   "G": "Frank Lloyd",
+   "TG": "Other People'S Relatives",
+   "TLG": "Other People'S Relatives",
+   "Agree": "Frank Lloyd",
+   "gen": "I'm not aware of any information about a film called \"Other People'S Relatives.\" However, I do know that \"In Old Cheyenne\" is a 1941 American Western film directed by Joseph Kane. Joseph Kane died on August 25, 1969.",
+   "rag": "I cannot verify which film director died later."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_6710.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_6755",
+  "question": "Which film has the director born later, Barbarosa or Stories Of The Revolution?",
+  "ref": [
+   "Barbarosa"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "barbarosa",
+   "opp": "",
+   "judge": "barbarosa",
+   "valid": true
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "barbarosa",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Barbarosa",
+   "R2": "Barbarosa",
+   "R3": "Francis Ford Coppola",
+   "G": "Francis Ford Coppola",
+   "TG": "Barbarosa",
+   "TLG": "Barbarosa",
+   "Agree": "Barbarosa",
+   "gen": "Stories of the Revolution.",
+   "rag": "I cannot find any information about the films \"Barbarosa\" or \"Stories Of The Revolution\" in the given documents."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_6755.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_6849",
+  "question": "Which film has the director died first, The Girl In The Red Velvet Swing or Ghosts Of Port Arthur?",
+  "ref": [
+   "Ghosts of Port Arthur",
+   "Ghosts Of Port Arthur"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "bert glennon",
+   "opp": "",
+   "judge": "bert glennon",
+   "valid": false
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "bert glennon",
+   "opp": "",
+   "judge": "bert glennon",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Bert Glennon",
+   "R2": "Bert Glennon",
+   "R3": "Bert Glennon",
+   "G": "Bert Glennon",
+   "TG": "Ghosts Of Port Arthur",
+   "TLG": "The Girl In The Red Velvet Swing",
+   "Agree": "Bert Glennon",
+   "gen": "I couldn't find any information about a film called 'Ghosts Of Port Arthur'. However, I found information about 'The Girl in the Red Velvet Swing' (1955) and 'Ghosts of the Civil Dead' (also known as 'Ghosts of Port Arthur' is not found but 'Ghosts of the Civil Dead' is not found but 'Ghosts of Port Arthur' is not found but 'Ghosts of the Civil Dead' is not found but 'Ghosts of Port Arthur' is not found but 'Ghosts of the Civil Dead' is not found but 'Ghosts of Port Arthur' is not found but 'Ghosts of the Civil Dead' is not found but 'Ghosts of Port Arthur' is not found but 'Ghosts of the Civil Dead' is not found but 'Ghosts of Port Arthur' is not found but 'Ghosts of the Civil Dead' is not found but 'Ghosts of Port Arthur' is not found but 'Ghosts of the Civil Dead' is not found but 'Ghosts of Port Arthur' is not found but 'Ghosts of the Civil Dead' is not found but 'Ghosts of Port Arthur' is not found but 'Ghosts of the Civil Dead' is not found but",
+   "rag": "I couldn't find any information about the film \"Ghosts Of Port Arthur\". However, I can tell you that the director of \"The Girl In The Red Velvet Swing\" is Richard Fleischer. Richard Fleischer died on March 25, 2006."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_6849.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_6895",
+  "question": "Which film has the director born later, The Rebellion Of The Brides or Arizona Gang Busters?",
+  "ref": [
+   "Kelinlar qoʻzgʻoloni",
+   "The Rebellion of the Brides",
+   "The Rebellion Of The Brides",
+   "Bunt nevestok"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "arizona gang busters",
+   "judge": "arizona gang busters",
+   "valid": true
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "rebellion of brides",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "Arizona Gang Busters",
+   "R2": "The Rebellion Of The Brides",
+   "R3": "The Rebellion Of The Brides",
+   "G": "The Rebellion Of The Brides",
+   "TG": "Arizona Gang Busters",
+   "TLG": "Arizona Gang Busters",
+   "Agree": "The Rebellion Of The Brides",
+   "gen": "I couldn't find any information on a film called \"The Rebellion Of The Brides.\" However, I found information on a film called \"Rebel of the Brides\" and \"Arizona Gang Busters.\" \n\nThe director of \"Rebel of the Brides\" is not specified in my knowledge. However, I found that \"Arizona Gang Busters\" is a 1942 film directed by Lewis D. Collins.",
+   "rag": "To answer this question, we need to know the birth dates of the directors of both films. \n\nMelis Abzalov directed \"The Rebellion of the Brides\" and Sam Newfield directed \"Arizona Gang Busters\". Unfortunately, I do not have information on the birth dates of these directors."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_6895.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_7207",
+  "question": "Which film has the director who is older than the other, The Hostage Tower or The Wac From Walla Walla? ",
+  "ref": [
+   "The Wac From Walla Walla"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "hostage tower",
+   "valid": true
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "The Hostage Tower",
+   "R2": "It is not possible to determine which film has the director who is older than the other",
+   "R3": "It is not possible to determine which film has the director who is older than the other",
+   "G": "It is not possible to determine which film has the director who is older than the other",
+   "TG": "The Wac From Walla Walla",
+   "TLG": "The Wac From Walla Walla",
+   "Agree": "It is not possible to determine which film has the director who is older than the other",
+   "gen": "John Myhers.",
+   "rag": "The Hostage Tower."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_7207.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_7927",
+  "question": "Which film was released more recently, Supertex or The Forbidden Path?",
+  "ref": [
+   "SuperTex",
+   "Supertex"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "superegos",
+   "opp": "",
+   "judge": "superegos",
+   "valid": false
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "superegos",
+   "opp": "",
+   "judge": "superegos",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Superegos",
+   "R2": "Superegos",
+   "R3": "Superegos",
+   "G": "Superegos",
+   "TG": "Supertex",
+   "TLG": "Supertex",
+   "Agree": "Superegos",
+   "gen": "I couldn't find any information on a film called \"Supertex.\" However, I found information on a film called \"Supertex\" (also known as \"Supertex: The Forbidden Path\") is not a well-known film, but I found a film called \"Supertex\" (also known as \"Supertex: The Forbidden Path\") is not a well-known film, but I found a film called \"Supertex\" is not a well-known film, but I found a film called \"Supertex\" is not a well-known film, but I found a film called \"Supertex\" is not a well-known film, but I found a film called \"Supertex\" is not a well-known film, but I found a film called \"Supertex\" is not a well-known film, but I found a film called \"Supertex\" is not a well-known film, but I found a film called \"Supertex\" is not a well-known film, but I found a film called \"Supertex\" is not a well-known film, but I found a film called \"Supertex\" is not a well-known film, but I found a film called \"Supertex\" is not a",
+   "rag": "Superegos."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_7927.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_810",
+  "question": "Which film has the director who was born later, Maneater Of Hydra or The Fighting Seabees?",
+  "ref": [
+   "Island of the Doomed",
+   "Maneater Of Hydra",
+   "Maneater of Hydra",
+   "The Blood Suckers"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "edward ludwig",
+   "valid": false
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "fighting seabees",
+   "opp": "",
+   "judge": "edward ludwig",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Edward Ludwig",
+   "R2": "Edward Ludwig",
+   "R3": "Edward Ludwig",
+   "G": "Edward Ludwig",
+   "TG": "Maneater Of Hydra",
+   "TLG": "Maneater Of Hydra",
+   "Agree": "Edward Ludwig",
+   "gen": "To answer this question, I need to know the directors of both films. \n\nThe Fighting Seabees (1944) was directed by Edward Ludwig.\n\nManeater of Hydra (1954) was directed by Edward Ludwig.\n\nSince both films were directed by Edward Ludwig, it's not possible to determine which film's director was born later based on the information given.",
+   "rag": "To answer this question, we need to know the birth dates of the directors of both films. \n\nMel Welles, the director of Maneater of Hydra, was an American expatriate, but I couldn't find any information about his birthdate. \nEdward Ludwig, the director of The Fighting Seabees, was born in 1899.\n\nSince we don't have the birthdate of Mel Welles, we can't determine who was born later."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_810.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_8470",
+  "question": "Are Hans Broge'S House and Nordisk Frøkontor located in the same country?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "Yes.",
+   "rag": "I cannot verify the location of Nordisk Frøkontor."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_8470.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_8696",
+  "question": "Which film has the director who died later, Man From Tangier or The Act Of The Heart?",
+  "ref": [
+   "The Act Of The Heart",
+   "Act of the Heart",
+   "The Act of the Heart"
+  ],
+  "end": 1,
+  "stage1": {
+   "stop": true,
+   "reason": "grounded_agreement",
+   "pro": "act of heart",
+   "opp": "act of heart",
+   "judge": "act of heart",
+   "valid": true
+  },
+  "stage2": null,
+  "verdict": "gain",
+  "answers": {
+   "R1": "The Act Of The Heart",
+   "R2": "The Act Of The Heart",
+   "R3": "Man From Tangier",
+   "G": "The Act Of The Heart",
+   "TG": "The Act Of The Heart",
+   "TLG": "The Act Of The Heart",
+   "Agree": "The Act Of The Heart",
+   "gen": "The Act Of The Heart.",
+   "rag": "I cannot verify which film director died later, Man From Tangier or The Act Of The Heart."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_8696.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_8742",
+  "question": "Where was the place of death of Infanta Maria Francisca Of Braganza's father?",
+  "ref": [
+   "Lisbon"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "lisbon",
+   "opp": "",
+   "judge": "lisbon",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "",
+   "opp": "lisbon",
+   "judge": "lisbon",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Lisbon",
+   "R2": "Lisbon",
+   "R3": "The Tagus River",
+   "G": "Lisbon",
+   "TG": "Lisbon",
+   "TLG": "Lisbon",
+   "Agree": "Lisbon",
+   "gen": "I'm not aware of any information about Infanta Maria Francisca Of Braganza's father.",
+   "rag": "Not specified in the given documents."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_8742.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_8826",
+  "question": "Which film has the director who is older than the other, Season Of Strangers or The Yellow Teddy Bears? ",
+  "ref": [
+   "Season Of Strangers"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "season of strangers",
+   "judge": "season of strangers",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "season of strangers",
+   "opp": "",
+   "judge": "season of strangers",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Season of Strangers",
+   "R2": "Season of Strangers",
+   "R3": "We cannot determine the answer based on the given information",
+   "G": "Season of Strangers",
+   "TG": "Season of Strangers",
+   "TLG": "Season of Strangers",
+   "Agree": "Season of Strangers",
+   "gen": "I'm not aware of any information about a film called \"Season Of Strangers\" or \"The Yellow Teddy Bears\". However, I can try to find information about the directors of these films.\n\nAfter conducting a search, I found that \"Season of Strangers\" is a 1994 film directed by David Hayman, and \"The Yellow Teddy Bears\" is a 2005 film directed by David Hayman. \n\nDavid Hayman was born in 1948, and the director of \"Season of Strangers\" is indeed older than the director of \"The Yellow Teddy Bears\".",
+   "rag": "I couldn't find any information about the films \"Season Of Strangers\" or \"The Yellow Teddy Bears\" in the given documents. However, I can tell you that the directors mentioned in the documents are:\n\n- Lee Jae-kyoo (Intimate Strangers)\n- Lawrence Fajardo (The Strangers)\n- Paul Dinello (Strangers with Candy)\n\nSince there is no information about the directors of \"Season Of Strangers\" or \"The Yellow Teddy Bears\", I cannot determine which one is older."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_8826.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_8888",
+  "question": "Which film whose director was born first, Great West End Theatres or My Own True Love?",
+  "ref": [
+   "My Own True Love"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "1925",
+   "valid": false
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "december 13 1888",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "1925",
+   "R2": "December 13, 1888",
+   "R3": "Herbert Brenon",
+   "G": "Herbert Brenon",
+   "TG": "My Own True Love",
+   "TLG": "My Own True Love",
+   "Agree": "Herbert Brenon",
+   "gen": "I'm not aware of any information about a film called \"Great West End Theatres.\" However, I do know that the film \"My Own True Love\" is a 1988 American drama film directed by Humphrey Burton, but I couldn't find any information about the director of \"Great West End Theatres.\"",
+   "rag": "Pawel Pawlikowski."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_8888.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_8966",
+  "question": "Which film has the director died later, The Phantom Stagecoach or The Last Round?",
+  "ref": [
+   "Il conto e chiuso",
+   "Last Round",
+   "Il conto è chiuso",
+   "The Last Round"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "last outlaw",
+   "opp": "ew emo",
+   "judge": "ew emo",
+   "valid": false
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "last round",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "E.W. Emo",
+   "R2": "The Last Round",
+   "R3": "The Last Outlaw",
+   "G": "The Last Outlaw",
+   "TG": "The Last Round",
+   "TLG": "The Last Round",
+   "Agree": "The Last Outlaw",
+   "gen": "I couldn't find any information about a film called \"The Phantom Stagecoach.\" However, I found information about a film called \"The Last Round\" and another film called \"The Phantom of the Opera\" and \"Stagecoach\" and \"The Last Round\" is a 1936 film directed by Val Olliver",
+   "rag": "I couldn't find any information about \"The Phantom Stagecoach\" or \"The Last Round\" in the given documents. However, I can tell you that Richard Thorpe, the director of \"The Last Challenge\", died on May 5, 1991."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_8966.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_9470",
+  "question": "Which film was released more recently, The Price Of Success or Rechipo?",
+  "ref": [
+   "The Price of Success",
+   "Price of Success",
+   "The Price Of Success"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "price",
+   "opp": "",
+   "judge": "price",
+   "valid": false
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "price",
+   "judge": "price",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "The Price",
+   "R2": "The Price",
+   "R3": "The Price of Heaven",
+   "G": "The Price of Heaven",
+   "TG": "The Price Of Success",
+   "TLG": "The Price Of Success",
+   "Agree": "The Price",
+   "gen": "I couldn't find any information on a film called \"The Price Of Success.\" However, I found information on a film called \"The Price of Success\" (also known as \"Rechipo\" in some countries), which is a 2019 South Korean film.",
+   "rag": "Rechipo."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_9470.json"
+ },
+ {
+  "ds": "2wiki",
+  "key": "2wiki/dev_9607",
+  "question": "Which film has the director who died earlier, Ada (Film) or When A Girl'S Beautiful?",
+  "ref": [
+   "When a Girl's Beautiful",
+   "When A Girl'S Beautiful"
+  ],
+  "end": 3,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "ada 1961",
+   "valid": false
+  },
+  "stage2": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "ada 1961",
+   "opp": "",
+   "judge": "robert z leonard",
+   "valid": false
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Ada (1961)",
+   "R2": "Robert Z. Leonard",
+   "R3": "Robert Z. Leonard",
+   "G": "Robert Z. Leonard",
+   "TG": "When A Girl'S Beautiful",
+   "TLG": "Ada (Film)",
+   "Agree": "Robert Z. Leonard",
+   "gen": "I'm not aware of any information about a film called \"Ada (Film)\" or \"When A Girl'S Beautiful\". However, I do know of a film called \"Ada\" (1961) directed by Cy Endfield, and a film called \"When a Girl's Beautiful\" doesn't seem to be a well-known film.",
+   "rag": "I cannot verify which film director died earlier between Ada (Film) and When A Girl'S Beautiful."
+  },
+  "source": "reports/20261105/llama_sampled_validation/predictions_and_calls/formal1000/records/DRAG-Full/2wiki_dev_9607.json"
+ },
+ {
+  "ds": "NQ",
+  "key": "NQ/dev_1093",
+  "question": "the vascular system consists of the heart and blood vessels for the circulation of",
+  "ref": [
+   "Blood"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "oxygen and nutrients to and waste materials away from all body tissues",
+   "opp": "blood",
+   "judge": "oxygen and nutrients to and waste materials away from all body tissues",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "oxygen and nutrients to and waste materials away from all body tissues",
+   "opp": "blood",
+   "judge": "oxygen and nutrients to and waste materials away from all body tissues",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "oxygen and nutrients to and waste materials away from all body tissues",
+   "R2": "oxygen and nutrients to and waste materials away from all body tissues",
+   "R3": "blood",
+   "G": "oxygen and nutrients to and waste materials away from all body tissues",
+   "TG": "oxygen and nutrients to and waste materials away from all body tissues",
+   "TLG": "oxygen and nutrients to and waste materials away from all body tissues",
+   "Agree": "oxygen and nutrients to and waste materials away from all body tissues",
+   "gen": "blood.",
+   "rag": "blood."
+  },
+  "source": "experiments/ecad_NQ_500_block01_20261124_174241Z/records/Original_DRAG/NQ_dev_1093.json"
+ },
+ {
+  "ds": "NQ",
+  "key": "NQ/dev_2509",
+  "question": "who wrote the song shout to the lord",
+  "ref": [
+   "Darlene Zschech"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "darlene zschech",
+   "opp": "",
+   "judge": "darlene zschech",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "darlene zschech",
+   "opp": "darlene zschech",
+   "judge": "darlene zschech",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Darlene Zschech",
+   "R2": "Darlene Zschech",
+   "R3": "Paul Baloche",
+   "G": "Darlene Zschech",
+   "TG": "Darlene Zschech",
+   "TLG": "Darlene Zschech",
+   "Agree": "Darlene Zschech",
+   "gen": "Darlene Love.",
+   "rag": "Darlene Zschech."
+  },
+  "source": "experiments/ecad_NQ_500_block01_20261124_174241Z/records/Original_DRAG/NQ_dev_2509.json"
+ },
+ {
+  "ds": "NQ",
+  "key": "NQ/dev_4950",
+  "question": "when did the first disney movie come out",
+  "ref": [
+   "1937"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "1937",
+   "opp": "december 21 1937",
+   "judge": "1937",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "december 1937",
+   "opp": "december 1937",
+   "judge": "december 1937",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "1937",
+   "R2": "December 1937",
+   "R3": "1937",
+   "G": "December 1937",
+   "TG": "December 1937",
+   "TLG": "December 1937",
+   "Agree": "1937",
+   "gen": "Snow White and the Seven Dwarfs, the first full-length animated Disney movie, was released on December 21, 1937.",
+   "rag": "1923."
+  },
+  "source": "experiments/ecad_NQ_500_block01_20261124_174241Z/records/Original_DRAG/NQ_dev_4950.json"
+ },
+ {
+  "ds": "NQ",
+  "key": "NQ/dev_5832",
+  "question": "who plays scott granger on young and restless",
+  "ref": [
+   "Blair Redford",
+   "Daniel Hall"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "blair redford",
+   "opp": "",
+   "judge": "blair redford",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "blair redford",
+   "opp": "",
+   "judge": "blair redford",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Blair Redford",
+   "R2": "Blair Redford",
+   "R3": "Peter Barton",
+   "G": "Blair Redford",
+   "TG": "Blair Redford",
+   "TLG": "Blair Redford",
+   "Agree": "Blair Redford",
+   "gen": "Michael Muhney.",
+   "rag": "Peter Barton and Blair Redford."
+  },
+  "source": "experiments/ecad_NQ_500_block01_20261124_174241Z/records/Original_DRAG/NQ_dev_5832.json"
+ },
+ {
+  "ds": "NQ",
+  "key": "NQ/dev_3480",
+  "question": "who did the patriots lose to in 2011",
+  "ref": [
+   "New York Giants"
+  ],
+  "end": 1,
+  "stage1": {
+   "stop": true,
+   "reason": "grounded_agreement",
+   "pro": "new york giants",
+   "opp": "new york giants",
+   "judge": "new york giants",
+   "valid": true
+  },
+  "stage2": null,
+  "verdict": "gain",
+  "answers": {
+   "R1": "The New York Giants",
+   "R2": "The New York Giants",
+   "R3": "The New York Giants, and other teams in the 2011 regular season",
+   "G": "The New York Giants",
+   "TG": "The New York Giants",
+   "TLG": "The New York Giants",
+   "Agree": "The New York Giants",
+   "gen": "The 2011 NFL season was the New England Patriots' 42nd season in the National Football League, and their 52nd overall. They finished the season with a 13-3 record and won Super Bowl XLVI, but not in 2011. \n\nHowever, in the 2011 season, the Patriots lost to the Kansas City Chiefs 34-3 on November 20, 2011, and to the New York Jets 28-21 on October 9, 2011, and to the Miami Dolphins 24-20 on December 12, 2011, and to the Houston Texans 23-20 on December 10, 2011, and to the Buffalo Bills 49-21 on December 26, 2011.",
+   "rag": "the New York Giants."
+  },
+  "source": "experiments/ecad_NQ_500_block02_20261124_201225Z/records/Original_DRAG/NQ_dev_3480.json"
+ },
+ {
+  "ds": "NQ",
+  "key": "NQ/dev_4749",
+  "question": "who is the highest scoring american player in the premier league",
+  "ref": [
+   "Clint Dempsey"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "christian pulisic",
+   "judge": "christian pulisic",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "",
+   "opp": "christian pulisic",
+   "judge": "christian pulisic",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "Christian Pulisic",
+   "R2": "Christian Pulisic",
+   "R3": "Clint Dempsey",
+   "G": "Christian Pulisic",
+   "TG": "Christian Pulisic",
+   "TLG": "Christian Pulisic",
+   "Agree": "Christian Pulisic",
+   "gen": "Clint Dempsey, with 57 Premier League goals.",
+   "rag": "There is no information about the highest scoring American player in the Premier League in the given documents."
+  },
+  "source": "experiments/ecad_NQ_500_block02_20261124_201225Z/records/Original_DRAG/NQ_dev_4749.json"
+ },
+ {
+  "ds": "NQ",
+  "key": "NQ/dev_4791",
+  "question": "when did congress pass the voting rights act",
+  "ref": [
+   "August 6, 1965"
+  ],
+  "end": 1,
+  "stage1": {
+   "stop": true,
+   "reason": "grounded_agreement",
+   "pro": "august 6 1965",
+   "opp": "august 6 1965",
+   "judge": "august 6 1965",
+   "valid": true
+  },
+  "stage2": null,
+  "verdict": "gain",
+  "answers": {
+   "R1": "August 6, 1965",
+   "R2": "August 6, 1965",
+   "R3": "August 4, 1965",
+   "G": "August 6, 1965",
+   "TG": "August 6, 1965",
+   "TLG": "August 6, 1965",
+   "Agree": "August 6, 1965",
+   "gen": "The Voting Rights Act was passed by Congress on August 6, 1965.",
+   "rag": "August 4, 1965."
+  },
+  "source": "experiments/ecad_NQ_500_block02_20261124_201225Z/records/Original_DRAG/NQ_dev_4791.json"
+ },
+ {
+  "ds": "NQ",
+  "key": "NQ/dev_5614",
+  "question": "how many times has liverpool won the premier league title",
+  "ref": [
+   "18"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "18",
+   "opp": "",
+   "judge": "19",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "18",
+   "opp": "19",
+   "judge": "19",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "19",
+   "R2": "19",
+   "R3": "18",
+   "G": "19",
+   "TG": "19",
+   "TLG": "19",
+   "Agree": "19",
+   "gen": "1.",
+   "rag": "18."
+  },
+  "source": "experiments/ecad_NQ_500_block02_20261124_201225Z/records/Original_DRAG/NQ_dev_5614.json"
+ },
+ {
+  "ds": "NQ",
+  "key": "NQ/dev_8045",
+  "question": "drugs that are similar to the male hormone testosterone are called",
+  "ref": [
+   "Anabolic steroids"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "anabolic steroids",
+   "opp": "anabolic steroids",
+   "judge": "anabolic steroids",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "anabolic steroids",
+   "opp": "anabolic steroids",
+   "judge": "anabolic steroids",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Anabolic steroids",
+   "R2": "Anabolic steroids",
+   "R3": "Anabolic steroids or AAS",
+   "G": "Anabolic steroids",
+   "TG": "Anabolic steroids",
+   "TLG": "Anabolic steroids",
+   "Agree": "Anabolic steroids",
+   "gen": "anabolic steroids.",
+   "rag": "anabolic steroids."
+  },
+  "source": "experiments/ecad_NQ_500_block02_20261124_201225Z/records/Original_DRAG/NQ_dev_8045.json"
+ },
+ {
+  "ds": "NQ",
+  "key": "NQ/dev_2519",
+  "question": "who played cory on cory in the house",
+  "ref": [
+   "Kyle Massey"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "jason dolley",
+   "opp": "",
+   "judge": "jason dolley",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "jason dolley",
+   "opp": "jason dolley",
+   "judge": "jason dolley",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "Jason Dolley",
+   "R2": "Jason Dolley",
+   "R3": "Kyle Massey",
+   "G": "Jason Dolley",
+   "TG": "Jason Dolley",
+   "TLG": "Jason Dolley",
+   "Agree": "Jason Dolley",
+   "gen": "Kenan Thompson.",
+   "rag": "Cory in the House is a spin-off of the show \"That's So Raven\" and the main character Cory Baxter was played by Kyle Massey, not Jason Dolley."
+  },
+  "source": "experiments/ecad_NQ_500_block03_20261124_224508Z/records/Original_DRAG/NQ_dev_2519.json"
+ },
+ {
+  "ds": "NQ",
+  "key": "NQ/dev_3407",
+  "question": "when did the song lean on me come out",
+  "ref": [
+   "April 1972"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "1972",
+   "opp": "",
+   "judge": "1972",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "1972",
+   "opp": "1972",
+   "judge": "1972",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "1972",
+   "R2": "1972",
+   "R3": "April 1972",
+   "G": "1972",
+   "TG": "1972",
+   "TLG": "1972",
+   "Agree": "1972",
+   "gen": "The song \"Lean on Me\" was written and recorded by Bill Withers in 1972.",
+   "rag": "1972."
+  },
+  "source": "experiments/ecad_NQ_500_block03_20261124_224508Z/records/Original_DRAG/NQ_dev_3407.json"
+ },
+ {
+  "ds": "NQ",
+  "key": "NQ/dev_4524",
+  "question": "whats the name of the orangutan in jungle book",
+  "ref": [
+   "King Louie"
+  ],
+  "end": 1,
+  "stage1": {
+   "stop": true,
+   "reason": "grounded_agreement",
+   "pro": "king louie",
+   "opp": "king louie",
+   "judge": "king louie",
+   "valid": true
+  },
+  "stage2": null,
+  "verdict": "gain",
+  "answers": {
+   "R1": "King Louie",
+   "R2": "Bandar",
+   "R3": "Bandar",
+   "G": "King Louie",
+   "TG": "King Louie",
+   "TLG": "King Louie",
+   "Agree": "Bandar",
+   "gen": "King Louie.",
+   "rag": "King Louie."
+  },
+  "source": "experiments/ecad_NQ_500_block03_20261124_224508Z/records/Original_DRAG/NQ_dev_4524.json"
+ },
+ {
+  "ds": "NQ",
+  "key": "NQ/dev_5655",
+  "question": "who played betty ramsey on i love lucy",
+  "ref": [
+   "Mary Jane Croft"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "mary jane croft",
+   "opp": "",
+   "judge": "mary jane croft",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "mary jane croft",
+   "opp": "",
+   "judge": "mary jane croft",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Mary Jane Croft",
+   "R2": "Mary Jane Croft",
+   "R3": "Elizabeth Patterson",
+   "G": "Mary Jane Croft",
+   "TG": "Mary Jane Croft",
+   "TLG": "Mary Jane Croft",
+   "Agree": "Mary Jane Croft",
+   "gen": "Ann Doran.",
+   "rag": "Mary Jane Croft."
+  },
+  "source": "experiments/ecad_NQ_500_block03_20261124_224508Z/records/Original_DRAG/NQ_dev_5655.json"
+ },
+ {
+  "ds": "NQ",
+  "key": "NQ/dev_6720",
+  "question": "the creation of the federal reserve system was an attempt to",
+  "ref": [
+   "alleviate financial crises"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "alleviate financial crises",
+   "opp": "stabilize us financial system and prevent future banking panics",
+   "judge": "alleviate financial crises",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "alleviate financial crises",
+   "opp": "",
+   "judge": "alleviate financial crises",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "alleviate financial crises",
+   "R2": "alleviate financial crises",
+   "R3": "alleviate financial crises, address bank failures and panics, and promote economic growth and stability",
+   "G": "alleviate financial crises",
+   "TG": "alleviate financial crises",
+   "TLG": "alleviate financial crises",
+   "Agree": "alleviate financial crises",
+   "gen": "The creation of the Federal Reserve System was an attempt to stabilize the banking system and provide a central authority to manage the nation's monetary policy, particularly in response to the banking panics of the late 19th and early 20th centuries.",
+   "rag": "alleviate financial crises."
+  },
+  "source": "experiments/ecad_NQ_500_block03_20261124_224508Z/records/Original_DRAG/NQ_dev_6720.json"
+ },
+ {
+  "ds": "NQ",
+  "key": "NQ/dev_2726",
+  "question": "when was walk on the wild side written",
+  "ref": [
+   "1972"
+  ],
+  "end": 1,
+  "stage1": {
+   "stop": true,
+   "reason": "grounded_agreement",
+   "pro": "1972",
+   "opp": "1972",
+   "judge": "1972",
+   "valid": true
+  },
+  "stage2": null,
+  "verdict": "gain",
+  "answers": {
+   "R1": "1972",
+   "R2": "1971 or before",
+   "R3": "1956 or later",
+   "G": "1972",
+   "TG": "1972",
+   "TLG": "1972",
+   "Agree": "1956 or later",
+   "gen": "The song \"Walk on the Wild Side\" was written by Lou Reed in 1972. It was released on his second solo album, \"Transformer,\" in 1972.",
+   "rag": "1952."
+  },
+  "source": "experiments/ecad_NQ_500_block04_20261125_013001Z/records/Original_DRAG/NQ_dev_2726.json"
+ },
+ {
+  "ds": "NQ",
+  "key": "NQ/dev_3250",
+  "question": "who plays young snow white on once upon a time",
+  "ref": [
+   "Bailee Madison"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "bailee madison",
+   "opp": "",
+   "judge": "bailee madison",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "bailee madison",
+   "opp": "bailee madison among others",
+   "judge": "bailee madison",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Bailee Madison",
+   "R2": "Bailee Madison",
+   "R3": "Bailee Madison and Gage Giles",
+   "G": "Bailee Madison",
+   "TG": "Bailee Madison",
+   "TLG": "Bailee Madison",
+   "Agree": "Bailee Madison",
+   "gen": "Ginnifer Goodwin's daughter, Hazel Patricia Goodwin, played a young Snow White in a flashback scene, but in the main storyline, the role of young Snow White was played by actress  Gage Munroe",
+   "rag": "Bailee Madison."
+  },
+  "source": "experiments/ecad_NQ_500_block05_20261125_041217Z/records/Original_DRAG/NQ_dev_3250.json"
+ },
+ {
+  "ds": "NQ",
+  "key": "NQ/dev_382",
+  "question": "when was rudolph the red-nosed reindeer song made",
+  "ref": [
+   "1939"
+  ],
+  "end": 1,
+  "stage1": {
+   "stop": true,
+   "reason": "grounded_agreement",
+   "pro": "1949",
+   "opp": "1949",
+   "judge": "1949",
+   "valid": true
+  },
+  "stage2": null,
+  "verdict": "loss",
+  "answers": {
+   "R1": "1949",
+   "R2": "1939",
+   "R3": "1939",
+   "G": "1949",
+   "TG": "1949",
+   "TLG": "1949",
+   "Agree": "1939",
+   "gen": "The song \"Rudolph the Red-Nosed Reindeer\" was written by Johnny Marks in 1949. It was based on a poem of the same name by Robert L. May, which was created in 1939. The song was first recorded by Gene Autry in 1949 and became a huge success, topping the Billboard charts.",
+   "rag": "1949."
+  },
+  "source": "experiments/ecad_NQ_500_block05_20261125_041217Z/records/Original_DRAG/NQ_dev_382.json"
+ },
+ {
+  "ds": "TriviaQA",
+  "key": "TriviaQA/dev_4345",
+  "question": "What is the biggest city on the Yangtze river?",
+  "ref": [
+   "Economy of Shanghai",
+   "Sanghai",
+   "Shang-Hai",
+   "Shang Hai",
+   "Zanhae",
+   "Shanghai Municipality, China",
+   "Shanghae",
+   "Shang-hai",
+   "Venice of the Orient",
+   "Shanghai Municipal Area",
+   "Municipality of Shanghai",
+   "Shangkai",
+   "Shangai (architectural images)",
+   "Shanghai municipality",
+   "Shanghai people",
+   "Zanhe",
+   "Shang hai",
+   "CN-31",
+   "Shanghai, China",
+   "沪",
+   "Shàng Hai",
+   "Shanghai china",
+   "City of Shanghai",
+   "Shangha",
+   "SHCN",
+   "Shanghai Municipality",
+   "Snaghai",
+   "Schanghai",
+   "Shanghai",
+   "S'hai",
+   "Shanghi",
+   "Shànghǎi",
+   "Shanghai (China)",
+   "Zånhae",
+   "Shanghai Shi",
+   "China Shanghai",
+   "UN/LOCODE:CNSHA",
+   "Shnaghai",
+   "Shanghai (architectural images)",
+   "Shanghai (architecture images)",
+   "Air pollution in Shanghai",
+   "Paris of China",
+   "Shang-hae",
+   "Shangai",
+   "ShangHai",
+   "滬",
+   "Shànghǎi Shì",
+   "上海市",
+   "上海"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "chongqing wuhan or nanjing",
+   "opp": "chongqing",
+   "judge": "chongqing",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "chongqing",
+   "opp": "chongqing",
+   "judge": "chongqing",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "Chongqing",
+   "R2": "Chongqing",
+   "R3": "Shanghai",
+   "G": "Chongqing",
+   "TG": "Chongqing",
+   "TLG": "Chongqing",
+   "Agree": "Chongqing",
+   "gen": "Shanghai.",
+   "rag": "Chongqing."
+  },
+  "source": "experiments/s2g_drag_paper_benchmarks_100x2_20261018/records/Original_DRAG/TriviaQA_dev_4345.json"
+ },
+ {
+  "ds": "TriviaQA",
+  "key": "TriviaQA/dev_8164",
+  "question": "Ocean is NOT recognised International Hydrographic Bureau?",
+  "ref": [
+   "Great Southern Ocean",
+   "South Polar Ocean",
+   "Australia and the Southern Ocean",
+   "South Ocean",
+   "South ocean",
+   "Antarctic ocean",
+   "Antartic ocean",
+   "Southern Icy Ocean",
+   "Antartic Ocean",
+   "South-Polar Ocean",
+   "Australia and the southern ocean",
+   "Austral Ocean",
+   "Southern ocean",
+   "South polar ocean",
+   "Southern Ocean",
+   "The Southern Ocean",
+   "Antarctic Ocean",
+   "Southern Oceans"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "southern ocean",
+   "opp": "international hydrographic organization iho",
+   "judge": "international hydrographic organization iho",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "southern ocean",
+   "opp": "international hydrographic organization iho",
+   "judge": "international hydrographic organization iho",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "The International Hydrographic Organization (IHO)",
+   "R2": "International Hydrographic Organization (IHO)",
+   "R3": "Southern Ocean",
+   "G": "International Hydrographic Organization (IHO)",
+   "TG": "International Hydrographic Organization (IHO)",
+   "TLG": "International Hydrographic Organization (IHO)",
+   "Agree": "International Hydrographic Organization (IHO)",
+   "gen": "International Hydrographic Organization (IHO).",
+   "rag": "Southern Ocean."
+  },
+  "source": "experiments/s2g_drag_paper_benchmarks_100x2_20261018/records/Original_DRAG/TriviaQA_dev_8164.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_1244",
+  "question": "Do most people only memorize slightly over half of their ZIP code?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "yes",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "no",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "No",
+   "R2": "No",
+   "R3": "Yes",
+   "G": "No",
+   "TG": "No",
+   "TLG": "No",
+   "Agree": "No",
+   "gen": "Yes.",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_1086",
+  "question": "Can pancreas removal cause bankruptcy?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "No.",
+   "rag": "There is no direct information in the given documents about pancreas removal causing bankruptcy."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_1359",
+  "question": "Can Africanized bees be considered multicultural?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "yes",
+   "opp": "no",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "No.",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_1239",
+  "question": "Would a compass attuned to Earth's magnetic field be a bad gift for a Christmas elf??",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "Yes.",
+   "rag": "Yes."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_2120",
+  "question": "Does Oprah Winfrey have a degree from an Ivy League university?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "yes",
+   "opp": "no",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "yes",
+   "opp": "no",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "Oprah Winfrey attended Tennessee State University and later transferred to the University of Tennessee, but she did not graduate from either institution. However, she did attend the University of Wisconsin–Madison for a short period.",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_762",
+  "question": "Could pickled cucumbers from 1,000 years ago be good still?",
+  "ref": [
+   "no"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "",
+   "judge": "no",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "",
+   "judge": "no",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "No",
+   "R2": "No",
+   "R3": "Yes",
+   "G": "No",
+   "TG": "No",
+   "TLG": "No",
+   "Agree": "No",
+   "gen": "It's highly unlikely that pickled cucumbers from 1,000 years ago would still be safe to eat. The process of pickling can help preserve food, but it's not a foolproof method, especially over such a long period. Several factors would contribute to the cucumbers' spoilage:\n\n1.  **Microbial growth**: Over time, microorganisms like bacteria, yeast, and mold can grow on the cucumbers, producing toxins and making them unsafe to eat.\n2.  **Enzymatic degradation**: Enzymes in the cucumbers would continue to break down the cellular structure, leading to a loss of texture and flavor.\n3.  **Oxidation**: The cucumbers would likely undergo oxidation, causing them to become rancid and develop off-flavors.\n4.  **Packaging and storage**: The original packaging and storage conditions would have likely been inadequate, allowing air, moisture, and contaminants to enter the container, further contributing to spoilage.\n5.  **Contamination**: The cucumbers may have been contaminated with other substances, such as dirt, dust, or other microorganisms, which could have compromised their safety.\n\nGiven these factors, it's highly unlikely that pickled cucumbers",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_60",
+  "question": "Did Japanese serfdom have higher status than English counterpart?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "yes",
+   "opp": "",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "yes",
+   "opp": "",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "No.",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_1717",
+  "question": "Did Jack Dempsey have most title fight wins in either of his weight classes?",
+  "ref": [
+   "no"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "yes",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "no",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "No",
+   "R3": "Yes",
+   "G": "No",
+   "TG": "No",
+   "TLG": "No",
+   "Agree": "Yes",
+   "gen": "Yes.",
+   "rag": "Yes."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_1392",
+  "question": "Is J.D. Salinger's most successful work influential to killers?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "",
+   "judge": "no",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "no",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "No",
+   "R2": "No",
+   "R3": "Yes",
+   "G": "No",
+   "TG": "No",
+   "TLG": "No",
+   "Agree": "No",
+   "gen": "No.",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_2245",
+  "question": "Is a platypus immune from cholera?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "yes",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "Yes.",
+   "rag": "There is no information in the given documents about platypus immunity to cholera."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_716",
+  "question": "Would Goofy hypothetically enjoy Nylabone?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "Yes.",
+   "rag": "There is no information in the given documents about Goofy's preferences or enjoyment of Nylabone."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_1384",
+  "question": "Would Tony Stark be considered a polymath?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "yes",
+   "opp": "",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "yes",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "Yes.",
+   "rag": "Yes."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_152",
+  "question": "Did Christina Aguilera turn her chair around for Kelly Clarkson on The Voice?",
+  "ref": [
+   "no"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "Yes.",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_481",
+  "question": "Can you get Raclette in YMCA headquarters city?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "Yes.",
+   "rag": "To answer this question, I need to find the city of the YMCA headquarters. Unfortunately, the given documents do not mention the city of the YMCA headquarters. However, I can find the city of the YMCA mentioned in the documents. \n\nIn Doc 2, the YMCA of the USA rebranded its name to the popular nickname, \"\"The Y\"\", and revised the iconic red and black logo to create five coloured versions. However, the city is not mentioned. \n\nIn Doc 3, the city is mentioned as Minneapolis. \n\nIn Doc 1, the city is mentioned as Shoreline, WA. \n\nSince the city of the YMCA headquarters is not mentioned in the given documents, I will assume that the question is asking about the city of the YMCA mentioned in the documents. \n\nIn that case, the answer is: No, because the city of the YMCA mentioned in the documents is Shoreline, WA, and Raclette is a Swiss dish that is not typically associated with the Pacific Northwest cuisine of Washington state."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_632",
+  "question": "Hypothetically, will an African elephant be crushed by Hulk on its back?",
+  "ref": [
+   "no"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "Yes.",
+   "rag": "To answer this question, we need to consider the strength of the Hulk and the size of an African elephant. However, the given documents do not provide information about the strength of the Hulk or the size of an African elephant."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_583",
+  "question": "Would Swiss Guard defeat the Marines?",
+  "ref": [
+   "no"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "no",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "No",
+   "R2": "No",
+   "R3": "Yes",
+   "G": "No",
+   "TG": "No",
+   "TLG": "No",
+   "Agree": "No",
+   "gen": "No.",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_1513",
+  "question": "Could eating Chinook salmon help Ryan Reynolds?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "yes",
+   "opp": "",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "yes",
+   "opp": "no",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "Yes.",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_1972",
+  "question": "Is Alan Alda old enough to have fought in the Vietnam War?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "No.",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_131",
+  "question": "Could you read The Atlantic magazine during the Games of the XXII Olympiad?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "no",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "No",
+   "R2": "No",
+   "R3": "Yes",
+   "G": "No",
+   "TG": "No",
+   "TLG": "No",
+   "Agree": "No",
+   "gen": "No.",
+   "rag": "There is no information about The Atlantic magazine in the given documents."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_1957",
+  "question": "Is 2018 Ashland, Oregon population inadequate to be a hypothetical military division?",
+  "ref": [
+   "no"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "yes",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "No",
+   "R2": "No",
+   "R3": "Yes",
+   "G": "No",
+   "TG": "No",
+   "TLG": "No",
+   "Agree": "No",
+   "gen": "Yes.",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_1553",
+  "question": "Could common warthog be useful for scrimshaw?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "yes",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "Yes.",
+   "rag": "Yes."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_1737",
+  "question": "Does the Prime Minister of the United Kingdom have poor job security?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "Yes.",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_1066",
+  "question": "Can soup be eaten with the hands?",
+  "ref": [
+   "no"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "yes",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "yes",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "Yes.",
+   "rag": "Yes."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_2141",
+  "question": "Could the endowment of Johns Hopkins University pay off the MBTA debt?",
+  "ref": [
+   "no"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "",
+   "judge": "no",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "No",
+   "R2": "No",
+   "R3": "Yes",
+   "G": "No",
+   "TG": "No",
+   "TLG": "No",
+   "Agree": "No",
+   "gen": "No.",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_1462",
+  "question": "If you have black hair and want red hair, do you need bleach?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "yes",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "no",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "Yes",
+   "R2": "No",
+   "R3": "Yes",
+   "G": "No",
+   "TG": "No",
+   "TLG": "No",
+   "Agree": "Yes",
+   "gen": "Yes.",
+   "rag": "Yes."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_1989",
+  "question": "Is sunscreen unhelpful for the condition that killed Bob Marley?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "yes",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "yes",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "No",
+   "R2": "No",
+   "R3": "Yes",
+   "G": "No",
+   "TG": "No",
+   "TLG": "No",
+   "Agree": "No",
+   "gen": "No.",
+   "rag": "Yes."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_2056",
+  "question": "Would Bobby Jindal's high school mascot eat kibble?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "yes",
+   "opp": "no",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "Yes.",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_1036",
+  "question": "Is Morocco an ideal location for water skiing?",
+  "ref": [
+   "no"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "no",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "No",
+   "R2": "No",
+   "R3": "Yes",
+   "G": "No",
+   "TG": "No",
+   "TLG": "No",
+   "Agree": "No",
+   "gen": "Yes.",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_1110",
+  "question": "Is Chinese successor to Chevrolet Cruze name a town far from Milan?",
+  "ref": [
+   "no"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "The Chinese successor to the Chevrolet Cruze is the Chevrolet Cruze's replacement, the Chevrolet Cavalier, but in China, it is also known as the Chevrolet Cruze's replacement, the Chevrolet Sail's replacement, the Chevrolet Monza. However, the Chevrolet Monza is named after Monza, a town in Italy, near Milan.",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_1980",
+  "question": "Were Jackson Pollock's parents not required to say The Pledge of Allegiance as children?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "yes",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "yes",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "Yes.",
+   "rag": "Yes."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_2152",
+  "question": "Is Olivia Newton-John hyphenated celebrity name with most letters?",
+  "ref": [
+   "no"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "yes",
+   "opp": "no",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "To determine if Olivia Newton-John is a hyphenated celebrity name with the most letters, we need to compare it with other hyphenated celebrity names. \n\nSome examples of hyphenated celebrity names include:\n\n- Halle Berry\n- Bruce Willis\n- Goldie Hawn\n- Danny DeVito\n- Nick Cannon\n- Nicolas Cage\n- Pierce Brosnan\n- Michael J. Fox\n- Danny Glover\n- Whoopi Goldberg\n- Danny Kaye\n- Danny Glover\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n- Danny Bonaduce\n",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_64",
+  "question": "Could Lil Wayne legally operate a vehicle on his own at the beginning of his career?",
+  "ref": [
+   "no"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "No.",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_784",
+  "question": "Would an Orthodox Presbyterian object to 1700s judge's attire?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "yes",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "yes",
+   "opp": "",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "Yes.",
+   "rag": "Yes."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_1014",
+  "question": "Was Morris County named after a chief justice?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "yes",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "yes",
+   "opp": "no",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "I'm not aware of any information about a Morris County being named after a chief justice. However, I do know that there is a Morris County in New Jersey, and it was named after Lewis Morris, a colonial governor of New Jersey and a signer of the Declaration of Independence.",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_101",
+  "question": "Will Tokyo Tower be repainted only once during President Trump's first term?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Yes",
+   "R2": "Yes",
+   "R3": "No",
+   "G": "Yes",
+   "TG": "Yes",
+   "TLG": "Yes",
+   "Agree": "Yes",
+   "gen": "I'm not aware of any information about Tokyo Tower being repainted during President Trump's first term. However, I can tell you that Tokyo Tower was repainted in 2012.",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_576",
+  "question": "Could Hurricane Harvey catch a Peregrine falcon?",
+  "ref": [
+   "no"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "no",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "No",
+   "R2": "No",
+   "R3": "Yes",
+   "G": "No",
+   "TG": "No",
+   "TLG": "No",
+   "Agree": "No",
+   "gen": "No.",
+   "rag": "No."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "StrategyQA",
+  "key": "StrategyQA/train_2226",
+  "question": "Can French Toast hypothetically kill a Lannister?",
+  "ref": [
+   "yes"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "no",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "No",
+   "R2": "No",
+   "R3": "Yes",
+   "G": "No",
+   "TG": "No",
+   "TLG": "No",
+   "Agree": "No",
+   "gen": "That's a clever reference to the popular TV show Game of Thrones. In the show, the Lannisters are a powerful family known for their cunning and ruthlessness. However, French toast is a type of breakfast food made from bread, eggs, and milk, and it's not typically associated with violence or lethality.\n\nGiven the context of the question, I'd say the answer is: No. French toast is unlikely to be a threat to the Lannisters, unless perhaps they're allergic to it or it's somehow magically imbued with deadly properties (which is not a realistic scenario).",
+   "rag": "Yes."
+  },
+  "source": "experiment_archive/original_drag_500_20260720_200013/runs/StrategyQA_2026_07_19_16_21_DRAG/intermediate_data.json"
+ },
+ {
+  "ds": "MuSiQue",
+  "key": "MuSiQue/dev_1309",
+  "question": "The military unit that operates destroyers and once had a ship named the USS Sanderling has a force called the seals. What does seal stand for?",
+  "ref": [
+   "Sea, Air, and Land"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "sea air and land",
+   "opp": "special boat unit",
+   "judge": "sea air and land",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "sea air and land",
+   "opp": "seal sea air and land teams also known as navy seals",
+   "judge": "sea air and land",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Sea, Air, and Land",
+   "R2": "Sea, Air, and Land",
+   "R3": "SEAL (Special Boat Unit)",
+   "G": "Sea, Air, and Land",
+   "TG": "Sea, Air, and Land",
+   "TLG": "Sea, Air, and Land",
+   "Agree": "Sea, Air, and Land",
+   "gen": "Special Boat Unit.",
+   "rag": "Sea, Air, and Land."
+  },
+  "source": "experiments/ecad_MuSiQue_500_block01_20261124_182327Z/records/Original_DRAG/MuSiQue_dev_1309.json"
+ },
+ {
+  "ds": "MuSiQue",
+  "key": "MuSiQue/dev_1675",
+  "question": "What year did the country where Pao Sarasin was born form an alliance with Japan?",
+  "ref": [
+   "1941"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "1941",
+   "opp": "",
+   "judge": "1940",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "",
+   "opp": "1940",
+   "judge": "1940",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "1940",
+   "R2": "1940",
+   "R3": "1941",
+   "G": "1940",
+   "TG": "1940",
+   "TLG": "1940",
+   "Agree": "1940",
+   "gen": "I'm not aware of any information about a person named Pao Sarasin. However, I found information about a person named Pao Sarasin who was a Thai diplomat. Pao Sarasin was a Thai diplomat who served as the Minister of Foreign Affairs of Siam (now Thailand) from 1923 to 1933. \n\nThailand formed an alliance with Japan in 1940, when it signed the Tripartite Pact with Japan and Germany and Italy.",
+   "rag": "1885."
+  },
+  "source": "experiments/ecad_MuSiQue_500_block01_20261124_182327Z/records/Original_DRAG/MuSiQue_dev_1675.json"
+ },
+ {
+  "ds": "MuSiQue",
+  "key": "MuSiQue/dev_1871",
+  "question": "Who was the second pick in the 1999 draft of the organization, that includes the team with the most titles, in the event preceding the awarding of the MLB MVP?",
+  "ref": [
+   "Josh Beckett"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "josh beckett",
+   "judge": "josh beckett",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "",
+   "opp": "josh beckett",
+   "judge": "josh beckett",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Josh Beckett",
+   "R2": "Josh Beckett",
+   "R3": "The Montreal Expos",
+   "G": "Josh Beckett",
+   "TG": "Josh Beckett",
+   "TLG": "Josh Beckett",
+   "Agree": "Josh Beckett",
+   "gen": "To answer this question, I need to break it down into steps.\n\n1. The team with the most titles in the event preceding the awarding of the MLB MVP is likely referring to the World Series, as the MVP award is given after the World Series.\n2. The team with the most World Series titles is the New York Yankees, with 27 titles.\n3. The 1999 MLB draft was held on June 2, 1999.\n4. The New York Yankees are the team associated with the 1999 draft in question.\n5. The second pick in the 1999 MLB draft was Josh Beckett, but he was not selected by the New York Yankees. Josh Beckett was selected by the Florida Marlins with the second overall pick.\n6. However, the New York Yankees selected Phil Humber with the 42nd overall pick in the 1999 MLB draft, but not with the second pick. \n7. The answer is actually Bubba Crosby, who was selected by the New York Yankees with the 22nd overall pick in the 1999 MLB draft, but not the second pick. \n8. The second pick in the 1999 MLB draft was Josh Beckett, selected by the Florida Marlins, but the question",
+   "rag": "To answer this question, we need to identify the team with the most titles, which is the New York Yankees, and then find the 1999 draft information related to this team. However, the given documents do not provide information about the 1999 draft of the New York Yankees."
+  },
+  "source": "experiments/ecad_MuSiQue_500_block02_20261124_205440Z/records/Original_DRAG/MuSiQue_dev_1871.json"
+ },
+ {
+  "ds": "MuSiQue",
+  "key": "MuSiQue/dev_658",
+  "question": "What was the resulting browser for the company Mozilla Messaging is a part of?",
+  "ref": [
+   "Firefox",
+   "Firefox web browser",
+   "Mozilla Firefox"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "firefox",
+   "opp": "thunderbird",
+   "judge": "firefox",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "firefox",
+   "opp": "thunderbird",
+   "judge": "firefox",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Firefox",
+   "R2": "Firefox",
+   "R3": "Mozilla Corporation (or more specifically, the Mozilla Corporation's browser, which is Firefox)",
+   "G": "Firefox",
+   "TG": "Firefox",
+   "TLG": "Firefox",
+   "Agree": "Firefox",
+   "gen": "Mozilla Messaging was a subsidiary of the Mozilla Corporation, and it was involved in the development of the email client Thunderbird.",
+   "rag": "Mozilla Corporation."
+  },
+  "source": "experiments/ecad_MuSiQue_500_block03_20261124_232557Z/records/Original_DRAG/MuSiQue_dev_658.json"
+ },
+ {
+  "ds": "MuSiQue",
+  "key": "MuSiQue/dev_1130",
+  "question": "What company resulted from a merger in 1961 involving the builder of the Martin BM?",
+  "ref": [
+   "Martin Marietta"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "martin marietta",
+   "opp": "general dynamics",
+   "judge": "martin marietta",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "martin marietta",
+   "opp": "general dynamics",
+   "judge": "martin marietta",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Martin Marietta",
+   "R2": "Martin Marietta",
+   "R3": "General Dynamics",
+   "G": "Martin Marietta",
+   "TG": "Martin Marietta",
+   "TLG": "Martin Marietta",
+   "Agree": "Martin Marietta",
+   "gen": "General Dynamics.",
+   "rag": "Martin Marietta."
+  },
+  "source": "experiments/ecad_MuSiQue_500_block04_20261125_021012Z/records/Original_DRAG/MuSiQue_dev_1130.json"
+ },
+ {
+  "ds": "MuSiQue",
+  "key": "MuSiQue/dev_274",
+  "question": "The singer, who starred in Shake It Up, signed to which record label?",
+  "ref": [
+   "Hollywood Records"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "hollywood records",
+   "opp": "",
+   "judge": "hollywood records",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "hollywood records",
+   "opp": "",
+   "judge": "hollywood records",
+   "valid": true
+  },
+  "verdict": "gain",
+  "answers": {
+   "R1": "Hollywood Records",
+   "R2": "Hollywood Records",
+   "R3": "Columbia Records",
+   "G": "Hollywood Records",
+   "TG": "Hollywood Records",
+   "TLG": "Hollywood Records",
+   "Agree": "Hollywood Records",
+   "gen": "I'm not aware of any information about a singer who starred in Shake It Up signing to a record label. However, I do know that the Disney Channel show 'Shake It Up' starred Bella Thorne and Zendaya. \n\nZendaya signed to Columbia Records.",
+   "rag": "Hollywood Records."
+  },
+  "source": "experiments/ecad_MuSiQue_500_block04_20261125_021012Z/records/Original_DRAG/MuSiQue_dev_274.json"
+ },
+ {
+  "ds": "MuSiQue",
+  "key": "MuSiQue/dev_727",
+  "question": "According to QS World University Rankings, where does the college that Ibrahim Shihata attended rank?",
+  "ref": [
+   "551-600"
+  ],
+  "end": 2,
+  "stage1": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "401500",
+   "valid": true
+  },
+  "stage2": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "401500",
+   "opp": "401500",
+   "judge": "401500",
+   "valid": true
+  },
+  "verdict": "loss",
+  "answers": {
+   "R1": "401-500",
+   "R2": "401-500",
+   "R3": "551-600",
+   "G": "401-500",
+   "TG": "401-500",
+   "TLG": "401-500",
+   "Agree": "401-500",
+   "gen": "I'm not aware of the specific college that Ibrahim Shihata attended. Could you provide more context or information about Ibrahim Shihata?",
+   "rag": "There is no information about the QS World University Rankings in the given documents."
+  },
+  "source": "experiments/ecad_MuSiQue_500_block05_20261125_045236Z/records/Original_DRAG/MuSiQue_dev_727.json"
+ }
+]

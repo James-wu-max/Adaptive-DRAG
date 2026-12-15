@@ -1,0 +1,11 @@
+MAD 9 0 'So the answer is: Fox.'
+IRCoT 1 1 'Fox.'
+Iter-RetGen 3 3 'So the answer is: Fox.'
+Inference:   0%|          | 0/1 [00:00<?, ?it/s]Inference: 100%|██████████| 1/1 [00:00<00:00, 178.88it/s]
+FLARE 5 0 'So the answer is: Fox.So the answer is: Fox.So the answer is: Fox.So the answer
+Pipeline runing:   0%|          | 0/1 [00:00<?, ?it/s]Pipeline runing: 100%|██████████| 1/1 [00:00<00:00, 86.39it/s]
+SuRe 7 1 'Fox'
+gen 1 0 'So the answer is: Fox.'
+rag 1 1 'So the answer is: Fox.'
+Inference:   0%|          | 0/1 [00:00<?, ?it/s]Inference: 100%|██████████| 1/1 [00:00<00:00, 62.22it/s]
+DRAG 12 1 'So the answer is: Fox.'

@@ -1,0 +1,64 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 12-15 13:15:13 config.py:510] This model supports multiple tasks: {'classify', 'embed', 'score', 'generate', 'reward'}. Defaulting to 'generate'.
+WARNING 12-15 13:15:13 cuda.py:98] To see benefits of async output processing, enable CUDA graph. Since, enforce-eager is enabled, async output processor cannot be used
+WARNING 12-15 13:15:13 config.py:642] Async output processing is not supported on the current platform type cuda.
+INFO 12-15 13:15:13 llm_engine.py:234] Initializing an LLM engine (v0.6.6.post1) with config: model='/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct', speculative_config=None, tokenizer='/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4352, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto, quantization_param_path=None, device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='xgrammar'), observability_config=ObservabilityConfig(otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=2024, served_model_name=/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=False, use_async_output_proc=False, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output"],"candidate_compile_sizes":[],"compile_sizes":[],"capture_sizes":[],"max_capture_size":0}, use_cached_outputs=False, 
+INFO 12-15 13:15:15 selector.py:217] Cannot use FlashAttention-2 backend for Volta and Turing GPUs.
+INFO 12-15 13:15:15 selector.py:129] Using XFormers backend.
+INFO 12-15 13:15:15 model_runner.py:1094] Starting to load model /public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct...
+Loading safetensors checkpoint shards:   0% Completed | 0/4 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  25% Completed | 1/4 [00:02<00:08,  2.73s/it]
+Loading safetensors checkpoint shards:  50% Completed | 2/4 [00:05<00:05,  2.71s/it]
+Loading safetensors checkpoint shards:  75% Completed | 3/4 [00:08<00:02,  2.68s/it]
+Loading safetensors checkpoint shards: 100% Completed | 4/4 [00:08<00:00,  1.90s/it]
+Loading safetensors checkpoint shards: 100% Completed | 4/4 [00:08<00:00,  2.19s/it]
+
+INFO 12-15 13:15:25 model_runner.py:1099] Loading model weights took 14.9888 GB
+INFO 12-15 13:15:28 worker.py:241] Memory profiling takes 3.28 seconds
+INFO 12-15 13:15:28 worker.py:241] the current vLLM instance can use total_gpu_memory (44.29GiB) x gpu_memory_utilization (0.62) = 27.46GiB
+INFO 12-15 13:15:28 worker.py:241] model weights take 14.99GiB; non_torch_memory takes 0.07GiB; PyTorch activation peak memory takes 0.85GiB; the rest of the memory reserved for KV Cache is 11.56GiB.
+INFO 12-15 13:15:28 gpu_executor.py:76] # GPU blocks: 5916, # CPU blocks: 2048
+INFO 12-15 13:15:28 gpu_executor.py:80] Maximum concurrency for 4352 tokens per request: 21.75x
+INFO 12-15 13:15:30 llm_engine.py:431] init engine (profile, create kv cache, warmup model) took 5.32 seconds
+128 5208 45.7
+256 5208 87.9
+384 5208 139.1
+512 5208 186.1
+640 5208 226.7
+768 5208 273.7
+896 5208 317.3
+1024 5208 360.8
+1152 5208 404.5
+1280 5208 447.0
+1408 5208 490.4
+1536 5208 525.1
+1664 5208 566.5
+1792 5208 604.4
+1920 5208 645.1
+2048 5208 684.9
+2176 5208 729.1
+2304 5208 771.0
+2432 5208 813.7
+2560 5208 856.9
+2688 5208 899.7
+2816 5208 945.9
+2944 5208 988.1
+3072 5208 1031.3
+3200 5208 1090.9
+3328 5208 1148.3
+3456 5208 1193.6
+3584 5208 1247.3
+3712 5208 1294.8
+3840 5208 1346.7
+3968 5208 1401.4
+4096 5208 1438.2
+4224 5208 1476.0
+4352 5208 1522.0
+4480 5208 1563.7
+4608 5208 1608.5
+4736 5208 1653.6
+4864 5208 1704.4
+4992 5208 1749.8
+5120 5208 1795.0
+5208 5208 1827.4
+[rank0]:[W1215 13:45:58.035225415 ProcessGroupNCCL.cpp:1250] Warning: WARNING: process group has NOT been destroyed before we destruct ProcessGroupNCCL. On normal program exit, the application should call destroy_process_group to ensure that any pending NCCL operations have finished in this process. In rare cases this process can exit before this point and block the progress of another member of the process group. This constraint has always been present,  but this warning has only been added since PyTorch 2.4 (function operator())
