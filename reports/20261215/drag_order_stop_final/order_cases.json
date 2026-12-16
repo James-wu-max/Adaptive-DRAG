@@ -1,0 +1,5992 @@
+[
+ {
+  "key": "NQ/dev_7153",
+  "question": "who has won more super bowls afc or nfc",
+  "opts": [
+   "super bowls afc",
+   "nfc"
+  ],
+  "reference": [
+   "NFC"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 1.9609374925494194,
+    "D": 1.6796875521540642,
+    "Q": -3.187500050815288
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "super bowls afc",
+    0.0
+   ],
+   "Hflip": [
+    "super bowls afc",
+    0.0
+   ],
+   "Hsym": [
+    "super bowls afc",
+    0.0
+   ],
+   "Hcal": [
+    "super bowls afc",
+    0.0
+   ],
+   "Hdoc": [
+    "super bowls afc",
+    0.0
+   ],
+   "Hblind": [
+    "nfc",
+    1.0
+   ],
+   "TG": [
+    "super bowls afc",
+    0.0
+   ],
+   "AgreeT": [
+    "AFC",
+    0.0
+   ],
+   "R3": [
+    "AFC",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_3884",
+  "question": "Which film was released earlier, Secret Venture or Man In Blues?",
+  "opts": [
+   "Secret Venture",
+   "Man In Blues"
+  ],
+  "reference": [
+   "Secret Venture"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 0,
+   "avg": {
+    "T": 0.0,
+    "D": 4.218750164378434,
+    "Q": 0.2187500074505806
+   },
+   "calibrated": 0,
+   "symmetric": 1,
+   "conflict": true
+  },
+  "variants": {
+   "H": [
+    "Man In Blues",
+    0.0
+   ],
+   "Hflip": [
+    "Secret Venture",
+    1.0
+   ],
+   "Hsym": [
+    "Man In Blues",
+    0.0
+   ],
+   "Hcal": [
+    "Secret Venture",
+    1.0
+   ],
+   "Hdoc": [
+    "Secret Venture",
+    1.0
+   ],
+   "Hblind": [
+    "Secret Venture",
+    1.0
+   ],
+   "TG": [
+    "Man In Blues",
+    0.0
+   ],
+   "AgreeT": [
+    "Man In Blues",
+    0.0
+   ],
+   "R3": [
+    "Man In Blues",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_8862",
+  "question": "Which film has the director who died later, Dumb Dicks or Joe Palooka In Triple Cross?",
+  "opts": [
+   "Dumb Dicks",
+   "Joe Palooka In Triple Cross"
+  ],
+  "reference": [
+   "Joe Palooka in Triple Cross",
+   "Joe Palooka In Triple Cross"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -4.085937421768904,
+    "D": -1.4375000447034836,
+    "Q": -1.226562511175871
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Joe Palooka In Triple Cross",
+    1.0
+   ],
+   "Hflip": [
+    "Joe Palooka In Triple Cross",
+    1.0
+   ],
+   "Hsym": [
+    "Joe Palooka In Triple Cross",
+    1.0
+   ],
+   "Hcal": [
+    "Joe Palooka In Triple Cross",
+    1.0
+   ],
+   "Hdoc": [
+    "Joe Palooka In Triple Cross",
+    1.0
+   ],
+   "Hblind": [
+    "Joe Palooka In Triple Cross",
+    1.0
+   ],
+   "TG": [
+    "Dumb Dicks",
+    0.0
+   ],
+   "AgreeT": [
+    "Dumb Dicks",
+    0.0
+   ],
+   "R3": [
+    "Dumb Dicks",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_1149",
+  "question": "Which film has the director who died later, Akhono Onek Raat or Bitter Rice?",
+  "opts": [
+   "Akhono Onek Raat",
+   "Bitter Rice"
+  ],
+  "reference": [
+   "Ekhono Anek Raat",
+   "Akhono Onek Raat"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 2.0390625139698386,
+    "D": -0.1171875149011612,
+    "Q": -0.062499985098838806
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Akhono Onek Raat",
+    1.0
+   ],
+   "Hflip": [
+    "Akhono Onek Raat",
+    1.0
+   ],
+   "Hsym": [
+    "Akhono Onek Raat",
+    1.0
+   ],
+   "Hcal": [
+    "Akhono Onek Raat",
+    1.0
+   ],
+   "Hdoc": [
+    "Bitter Rice",
+    0.0
+   ],
+   "Hblind": [
+    "Bitter Rice",
+    0.0
+   ],
+   "TG": [
+    "Akhono Onek Raat",
+    1.0
+   ],
+   "AgreeT": [
+    "Akhono Onek Raat",
+    1.0
+   ],
+   "R3": [
+    "Akhono Onek Raat",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_9802",
+  "question": "Who was born earlier, Armando Ribeiro or Kostas Papoutsis?",
+  "opts": [
+   "Armando Ribeiro",
+   "Kostas Papoutsis"
+  ],
+  "reference": [
+   "Armando Ribeiro",
+   "Armando Riveiro"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -3.6718750577419996,
+    "D": -0.4296875,
+    "Q": 1.6484374478459358
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Kostas Papoutsis",
+    0.0
+   ],
+   "Hflip": [
+    "Kostas Papoutsis",
+    0.0
+   ],
+   "Hsym": [
+    "Kostas Papoutsis",
+    0.0
+   ],
+   "Hcal": [
+    "Kostas Papoutsis",
+    0.0
+   ],
+   "Hdoc": [
+    "Kostas Papoutsis",
+    0.0
+   ],
+   "Hblind": [
+    "Armando Ribeiro",
+    1.0
+   ],
+   "TG": [
+    "Kostas Papoutsis",
+    0.0
+   ],
+   "AgreeT": [
+    "Kostas Papoutsis",
+    0.0
+   ],
+   "R3": [
+    "Kostas Papoutsis",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_11717",
+  "question": "Which film has the director born later, You'Re Next or Alias Jimmy Valentine (1915 Film)?",
+  "opts": [
+   "You'Re Next",
+   "Alias Jimmy Valentine (1915 Film)"
+  ],
+  "reference": [
+   "You'Re Next",
+   "You're Next"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 5.101562597090378,
+    "D": 0.8671874850988388,
+    "Q": 1.6953125596046448
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "You'Re Next",
+    1.0
+   ],
+   "Hflip": [
+    "You'Re Next",
+    1.0
+   ],
+   "Hsym": [
+    "You'Re Next",
+    1.0
+   ],
+   "Hcal": [
+    "You'Re Next",
+    1.0
+   ],
+   "Hdoc": [
+    "You'Re Next",
+    1.0
+   ],
+   "Hblind": [
+    "You'Re Next",
+    1.0
+   ],
+   "TG": [
+    "You'Re Next",
+    1.0
+   ],
+   "AgreeT": [
+    "You'Re Next",
+    1.0
+   ],
+   "R3": [
+    "You're Next",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_5604",
+  "question": "Which film has the director who was born earlier, The Town That Dreaded Sundown or Voltati Eugenio?",
+  "opts": [
+   "The Town That Dreaded Sundown",
+   "Voltati Eugenio"
+  ],
+  "reference": [
+   "Voltati, Eugenio",
+   "Voltati Eugenio"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 1,
+   "avg": {
+    "T": -0.7265624776482582,
+    "D": 1.9453124962747097,
+    "Q": 0.8437499478459358
+   },
+   "calibrated": 0,
+   "symmetric": 1,
+   "conflict": true
+  },
+  "variants": {
+   "H": [
+    "The Town That Dreaded Sundown",
+    0.0
+   ],
+   "Hflip": [
+    "Voltati Eugenio",
+    1.0
+   ],
+   "Hsym": [
+    "Voltati Eugenio",
+    1.0
+   ],
+   "Hcal": [
+    "The Town That Dreaded Sundown",
+    0.0
+   ],
+   "Hdoc": [
+    "The Town That Dreaded Sundown",
+    0.0
+   ],
+   "Hblind": [
+    "The Town That Dreaded Sundown",
+    0.0
+   ],
+   "TG": [
+    "Voltati Eugenio",
+    1.0
+   ],
+   "AgreeT": [
+    "Voltati Eugenio",
+    1.0
+   ],
+   "R3": [
+    "Voltati Eugenio",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_11151",
+  "question": "Which film has the director who was born later, Esterina or The Loves Of Letty?",
+  "opts": [
+   "Esterina",
+   "The Loves Of Letty"
+  ],
+  "reference": [
+   "Esterina"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 0.578125,
+    "D": 0.78125,
+    "Q": 0.4140624850988388
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Esterina",
+    1.0
+   ],
+   "Hflip": [
+    "Esterina",
+    1.0
+   ],
+   "Hsym": [
+    "Esterina",
+    1.0
+   ],
+   "Hcal": [
+    "Esterina",
+    1.0
+   ],
+   "Hdoc": [
+    "Esterina",
+    1.0
+   ],
+   "Hblind": [
+    "Esterina",
+    1.0
+   ],
+   "TG": [
+    "The Loves Of Letty",
+    0.0
+   ],
+   "AgreeT": [
+    "The Loves Of Letty",
+    0.0
+   ],
+   "R3": [
+    "The Loves Of Letty",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_3141",
+  "question": "Which film has the director who was born first, Gold For The Caesars or Heinz In The Moon?",
+  "opts": [
+   "Gold For The Caesars",
+   "Heinz In The Moon"
+  ],
+  "reference": [
+   "Heinz in the Moon",
+   "Heinz In The Moon"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 1,
+   "avg": {
+    "T": 0.8906249962747097,
+    "D": 1.3203124925494194,
+    "Q": 0.30468742176890373
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": true
+  },
+  "variants": {
+   "H": [
+    "Gold For The Caesars",
+    0.0
+   ],
+   "Hflip": [
+    "Heinz In The Moon",
+    1.0
+   ],
+   "Hsym": [
+    "Gold For The Caesars",
+    0.0
+   ],
+   "Hcal": [
+    "Gold For The Caesars",
+    0.0
+   ],
+   "Hdoc": [
+    "Gold For The Caesars",
+    0.0
+   ],
+   "Hblind": [
+    "Gold For The Caesars",
+    0.0
+   ],
+   "TG": [
+    "Gold For The Caesars",
+    0.0
+   ],
+   "AgreeT": [
+    "Gold For The Caesars",
+    0.0
+   ],
+   "R3": [
+    "Ken Annakin",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_10123",
+  "question": "Which film has the director died later, The Strange Vengeance Of Rosalie or Father O'Nine?",
+  "opts": [
+   "The Strange Vengeance Of Rosalie",
+   "Father O'Nine"
+  ],
+  "reference": [
+   "The Strange Vengeance Of Rosalie",
+   "The Strange Vengeance of Rosalie",
+   "Strange Vengeance of Rosalie"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 3.046875028871,
+    "D": 0.359375,
+    "Q": 0.617187574505806
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "The Strange Vengeance Of Rosalie",
+    1.0
+   ],
+   "Hflip": [
+    "The Strange Vengeance Of Rosalie",
+    1.0
+   ],
+   "Hsym": [
+    "The Strange Vengeance Of Rosalie",
+    1.0
+   ],
+   "Hcal": [
+    "The Strange Vengeance Of Rosalie",
+    1.0
+   ],
+   "Hdoc": [
+    "The Strange Vengeance Of Rosalie",
+    1.0
+   ],
+   "Hblind": [
+    "The Strange Vengeance Of Rosalie",
+    1.0
+   ],
+   "TG": [
+    "The Strange Vengeance Of Rosalie",
+    1.0
+   ],
+   "AgreeT": [
+    "The Strange Vengeance Of Rosalie",
+    1.0
+   ],
+   "R3": [
+    "The Strange Vengeance Of Rosalie",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7579",
+  "question": "Which film has the director who was born first, Swabhimana or Mission Allahu Akbar?",
+  "opts": [
+   "Swabhimana",
+   "Mission Allahu Akbar"
+  ],
+  "reference": [
+   "Swabhimana"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 0,
+   "avg": {
+    "T": 0.03906252980232239,
+    "D": 0.4218750074505806,
+    "Q": 0.6562499776482582
+   },
+   "calibrated": 1,
+   "symmetric": 0,
+   "conflict": true
+  },
+  "variants": {
+   "H": [
+    "Mission Allahu Akbar",
+    0.0
+   ],
+   "Hflip": [
+    "Swabhimana",
+    1.0
+   ],
+   "Hsym": [
+    "Swabhimana",
+    1.0
+   ],
+   "Hcal": [
+    "Mission Allahu Akbar",
+    0.0
+   ],
+   "Hdoc": [
+    "Swabhimana",
+    1.0
+   ],
+   "Hblind": [
+    "Swabhimana",
+    1.0
+   ],
+   "TG": [
+    "Mission Allahu Akbar",
+    0.0
+   ],
+   "AgreeT": [
+    "Mission Allahu Akbar",
+    0.0
+   ],
+   "R3": [
+    "Sati Savitri",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_10914",
+  "question": "Which film has the director born earlier, Swat The Spy or The Crimson City?",
+  "opts": [
+   "Swat The Spy",
+   "The Crimson City"
+  ],
+  "reference": [
+   "Swat the Spy",
+   "Swat The Spy"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -1.0703125298023224,
+    "D": -0.3984375298023224,
+    "Q": 0.21875
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "The Crimson City",
+    0.0
+   ],
+   "Hflip": [
+    "The Crimson City",
+    0.0
+   ],
+   "Hsym": [
+    "The Crimson City",
+    0.0
+   ],
+   "Hcal": [
+    "The Crimson City",
+    0.0
+   ],
+   "Hdoc": [
+    "The Crimson City",
+    0.0
+   ],
+   "Hblind": [
+    "Swat The Spy",
+    1.0
+   ],
+   "TG": [
+    "The Crimson City",
+    0.0
+   ],
+   "AgreeT": [
+    "The Crimson City",
+    0.0
+   ],
+   "R3": [
+    "We cannot determine which film has the director born earlier",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_3470",
+  "question": "Who died later, Pierre Lemonnier or Hasanaga Sadigov?",
+  "opts": [
+   "Pierre Lemonnier",
+   "Hasanaga Sadigov"
+  ],
+  "reference": [
+   "Hasanaga Sadigov"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 2.6093749292194843,
+    "D": 0.7187499850988388,
+    "Q": 1.5234375353902578
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Pierre Lemonnier",
+    0.0
+   ],
+   "Hflip": [
+    "Pierre Lemonnier",
+    0.0
+   ],
+   "Hsym": [
+    "Pierre Lemonnier",
+    0.0
+   ],
+   "Hcal": [
+    "Pierre Lemonnier",
+    0.0
+   ],
+   "Hdoc": [
+    "Pierre Lemonnier",
+    0.0
+   ],
+   "Hblind": [
+    "Pierre Lemonnier",
+    0.0
+   ],
+   "TG": [
+    "Pierre Lemonnier",
+    0.0
+   ],
+   "AgreeT": [
+    "Pierre Lemonnier",
+    0.0
+   ],
+   "R3": [
+    "Pierre Lemonnier",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_6632",
+  "question": "Who is older, Sandro Notaroberto or Keith Vaughan?",
+  "opts": [
+   "Sandro Notaroberto",
+   "Keith Vaughan"
+  ],
+  "reference": [
+   "Keith Vaughan",
+   "John Keith Vaughan"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -2.4609374552965164,
+    "D": -2.0234375316649675,
+    "Q": 0.1875000298023224
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Keith Vaughan",
+    1.0
+   ],
+   "Hflip": [
+    "Keith Vaughan",
+    1.0
+   ],
+   "Hsym": [
+    "Keith Vaughan",
+    1.0
+   ],
+   "Hcal": [
+    "Keith Vaughan",
+    1.0
+   ],
+   "Hdoc": [
+    "Keith Vaughan",
+    1.0
+   ],
+   "Hblind": [
+    "Sandro Notaroberto",
+    0.0
+   ],
+   "TG": [
+    "Keith Vaughan",
+    1.0
+   ],
+   "AgreeT": [
+    "Keith Vaughan",
+    1.0
+   ],
+   "R3": [
+    "We cannot determine who is older between Sandro Notaroberto and Keith Vaughan due to the lack of information about Sandro Notaroberto's birth date",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_10456",
+  "question": "Which film whose director was born first, Crimen A Las Tres or The Working Class Goes To Heaven?",
+  "opts": [
+   "Crimen A Las Tres",
+   "The Working Class Goes To Heaven"
+  ],
+  "reference": [
+   "Crimen a las tres",
+   "Crimen A Las Tres",
+   "Crimen a las 3"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 1.6953125558793545,
+    "D": -0.9609374850988388,
+    "Q": -1.3593749515712261
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Crimen A Las Tres",
+    1.0
+   ],
+   "Hflip": [
+    "Crimen A Las Tres",
+    1.0
+   ],
+   "Hsym": [
+    "Crimen A Las Tres",
+    1.0
+   ],
+   "Hcal": [
+    "Crimen A Las Tres",
+    1.0
+   ],
+   "Hdoc": [
+    "The Working Class Goes To Heaven",
+    0.0
+   ],
+   "Hblind": [
+    "The Working Class Goes To Heaven",
+    0.0
+   ],
+   "TG": [
+    "The Working Class Goes To Heaven",
+    0.0
+   ],
+   "AgreeT": [
+    "The Working Class Goes To Heaven",
+    0.0
+   ],
+   "R3": [
+    "The Working Class Goes To Heaven",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_8899",
+  "question": "Which film has the director who was born first, Un Altro Mondo or Seviştiğimiz Günler?",
+  "opts": [
+   "Un Altro Mondo",
+   "Seviştiğimiz Günler"
+  ],
+  "reference": [
+   "Seviştiğimiz Günler"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 1,
+   "avg": {
+    "T": -0.1015625,
+    "D": 0.4843749850988388,
+    "Q": 0.3750000074505806
+   },
+   "calibrated": 0,
+   "symmetric": 1,
+   "conflict": true
+  },
+  "variants": {
+   "H": [
+    "Un Altro Mondo",
+    0.0
+   ],
+   "Hflip": [
+    "Seviştiğimiz Günler",
+    1.0
+   ],
+   "Hsym": [
+    "Seviştiğimiz Günler",
+    1.0
+   ],
+   "Hcal": [
+    "Un Altro Mondo",
+    0.0
+   ],
+   "Hdoc": [
+    "Un Altro Mondo",
+    0.0
+   ],
+   "Hblind": [
+    "Un Altro Mondo",
+    0.0
+   ],
+   "TG": [
+    "Un Altro Mondo",
+    0.0
+   ],
+   "AgreeT": [
+    "Un Altro Mondo",
+    0.0
+   ],
+   "R3": [
+    "We cannot determine which film has the director who was born first",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_9394",
+  "question": "Who died first, Earl Valiquette or Jean-Joseph Gaume?",
+  "opts": [
+   "Earl Valiquette",
+   "Jean-Joseph Gaume"
+  ],
+  "reference": [
+   "Jean-Joseph Gaume"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -1.1796874552965164,
+    "D": -2.671875014901161,
+    "Q": 0.8906250298023224
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Jean-Joseph Gaume",
+    1.0
+   ],
+   "Hflip": [
+    "Jean-Joseph Gaume",
+    1.0
+   ],
+   "Hsym": [
+    "Jean-Joseph Gaume",
+    1.0
+   ],
+   "Hcal": [
+    "Jean-Joseph Gaume",
+    1.0
+   ],
+   "Hdoc": [
+    "Jean-Joseph Gaume",
+    1.0
+   ],
+   "Hblind": [
+    "Earl Valiquette",
+    0.0
+   ],
+   "TG": [
+    "Jean-Joseph Gaume",
+    1.0
+   ],
+   "AgreeT": [
+    "Jean-Joseph Gaume",
+    1.0
+   ],
+   "R3": [
+    "We cannot determine who died first, Earl Valiquette or Jean-Joseph Gaume, because we have no information about Earl Valiquette",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_11945",
+  "question": "Which film was released first, Vetri Vizha or The Supporter?",
+  "opts": [
+   "Vetri Vizha",
+   "The Supporter"
+  ],
+  "reference": [
+   "Vetri Vizha"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 4.062499979510903,
+    "D": 5.906249906343874,
+    "Q": 3.4765625884756446
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Vetri Vizha",
+    1.0
+   ],
+   "Hflip": [
+    "Vetri Vizha",
+    1.0
+   ],
+   "Hsym": [
+    "Vetri Vizha",
+    1.0
+   ],
+   "Hcal": [
+    "Vetri Vizha",
+    1.0
+   ],
+   "Hdoc": [
+    "Vetri Vizha",
+    1.0
+   ],
+   "Hblind": [
+    "Vetri Vizha",
+    1.0
+   ],
+   "TG": [
+    "Vetri Vizha",
+    1.0
+   ],
+   "AgreeT": [
+    "Vetri Vizha",
+    1.0
+   ],
+   "R3": [
+    "Veta",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7238",
+  "question": "Which film has the director who is older, New York Nights or The Seventh Sign?",
+  "opts": [
+   "New York Nights",
+   "The Seventh Sign"
+  ],
+  "reference": [
+   "New York Nights"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -3.210937582887709,
+    "D": 0.1093749850988388,
+    "Q": 0.0546875
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "The Seventh Sign",
+    0.0
+   ],
+   "Hflip": [
+    "The Seventh Sign",
+    0.0
+   ],
+   "Hsym": [
+    "The Seventh Sign",
+    0.0
+   ],
+   "Hcal": [
+    "The Seventh Sign",
+    0.0
+   ],
+   "Hdoc": [
+    "New York Nights",
+    1.0
+   ],
+   "Hblind": [
+    "New York Nights",
+    1.0
+   ],
+   "TG": [
+    "The Seventh Sign",
+    0.0
+   ],
+   "AgreeT": [
+    "The Seventh Sign",
+    0.0
+   ],
+   "R3": [
+    "The Seventh Sign",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_3076",
+  "question": "Who is younger, Casimir Gide or Gorka Brit?",
+  "opts": [
+   "Casimir Gide",
+   "Gorka Brit"
+  ],
+  "reference": [
+   "Gorka Brit",
+   "Gorka Brit Gallego"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -0.2734375,
+    "D": -0.6328124850988388,
+    "Q": -0.09375002235174179
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Gorka Brit",
+    1.0
+   ],
+   "Hflip": [
+    "Gorka Brit",
+    1.0
+   ],
+   "Hsym": [
+    "Gorka Brit",
+    1.0
+   ],
+   "Hcal": [
+    "Gorka Brit",
+    1.0
+   ],
+   "Hdoc": [
+    "Gorka Brit",
+    1.0
+   ],
+   "Hblind": [
+    "Gorka Brit",
+    1.0
+   ],
+   "TG": [
+    "Gorka Brit",
+    1.0
+   ],
+   "AgreeT": [
+    "Gorka Brit",
+    1.0
+   ],
+   "R3": [
+    "Gorka Irujo Brit",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_2365",
+  "question": "Who was born later, Harry Greenwood or Manuel Sánchez Mármol?",
+  "opts": [
+   "Harry Greenwood",
+   "Manuel Sánchez Mármol"
+  ],
+  "reference": [
+   "Harry Greenwood"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -0.6171874850988388,
+    "D": -1.2187499850988388,
+    "Q": 1.7656250186264515
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Manuel Sánchez Mármol",
+    0.0
+   ],
+   "Hflip": [
+    "Manuel Sánchez Mármol",
+    0.0
+   ],
+   "Hsym": [
+    "Manuel Sánchez Mármol",
+    0.0
+   ],
+   "Hcal": [
+    "Manuel Sánchez Mármol",
+    0.0
+   ],
+   "Hdoc": [
+    "Manuel Sánchez Mármol",
+    0.0
+   ],
+   "Hblind": [
+    "Harry Greenwood",
+    1.0
+   ],
+   "TG": [
+    "Manuel Sánchez Mármol",
+    0.0
+   ],
+   "AgreeT": [
+    "Manuel Sánchez Mármol",
+    0.0
+   ],
+   "R3": [
+    "We can't determine who was born later between Harry Greenwood and Manuel Sánchez Mármol due to the lack of information about Harry Greenwood's birthdate",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_774",
+  "question": "Who was born first, Thomas Rolfe or Roger Miret?",
+  "opts": [
+   "Thomas Rolfe",
+   "Roger Miret"
+  ],
+  "reference": [
+   "Thomas Rolfe"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 7.67187510430449,
+    "D": -0.5078125,
+    "Q": 3.4687500335276127
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Thomas Rolfe",
+    1.0
+   ],
+   "Hflip": [
+    "Thomas Rolfe",
+    1.0
+   ],
+   "Hsym": [
+    "Thomas Rolfe",
+    1.0
+   ],
+   "Hcal": [
+    "Thomas Rolfe",
+    1.0
+   ],
+   "Hdoc": [
+    "Roger Miret",
+    0.0
+   ],
+   "Hblind": [
+    "Thomas Rolfe",
+    1.0
+   ],
+   "TG": [
+    "Thomas Rolfe",
+    1.0
+   ],
+   "AgreeT": [
+    "Thomas Rolfe",
+    1.0
+   ],
+   "R3": [
+    "Thomas Rolfe",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_2711",
+  "question": "Who is younger, Ralph Galloway or Antonio Campbell?",
+  "opts": [
+   "Ralph Galloway",
+   "Antonio Campbell"
+  ],
+  "reference": [
+   "Antonio Campbell"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 0.3828125,
+    "D": -1.3359375,
+    "Q": -1.9531249813735485
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Ralph Galloway",
+    0.0
+   ],
+   "Hflip": [
+    "Ralph Galloway",
+    0.0
+   ],
+   "Hsym": [
+    "Ralph Galloway",
+    0.0
+   ],
+   "Hcal": [
+    "Ralph Galloway",
+    0.0
+   ],
+   "Hdoc": [
+    "Antonio Campbell",
+    1.0
+   ],
+   "Hblind": [
+    "Antonio Campbell",
+    1.0
+   ],
+   "TG": [
+    "Ralph Galloway",
+    0.0
+   ],
+   "AgreeT": [
+    "Ralph Galloway",
+    0.0
+   ],
+   "R3": [
+    "We cannot determine who is younger between Ralph Galloway and Antonio Campbell without more information about Antonio Campbell's birthdate",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_2311",
+  "question": "Who is older, Eliseo Salugta or Serjius?",
+  "opts": [
+   "Eliseo Salugta",
+   "Serjius"
+  ],
+  "reference": [
+   "Serjius"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 0,
+   "avg": {
+    "T": 0.046875,
+    "D": 0.234375,
+    "Q": 1.531250024214387
+   },
+   "calibrated": 1,
+   "symmetric": 0,
+   "conflict": true
+  },
+  "variants": {
+   "H": [
+    "Serjius",
+    1.0
+   ],
+   "Hflip": [
+    "Eliseo Salugta",
+    0.0
+   ],
+   "Hsym": [
+    "Eliseo Salugta",
+    0.0
+   ],
+   "Hcal": [
+    "Serjius",
+    1.0
+   ],
+   "Hdoc": [
+    "Eliseo Salugta",
+    0.0
+   ],
+   "Hblind": [
+    "Eliseo Salugta",
+    0.0
+   ],
+   "TG": [
+    "Serjius",
+    1.0
+   ],
+   "AgreeT": [
+    "Serjius",
+    1.0
+   ],
+   "R3": [
+    "We cannot determine who is older between Eliseo Salugta and Serjius",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_2927",
+  "question": "Which film has the director died earlier, The Nun And The Devil or Aladdin'S Other Lamp?",
+  "opts": [
+   "The Nun And The Devil",
+   "Aladdin'S Other Lamp"
+  ],
+  "reference": [
+   "Aladdin'S Other Lamp",
+   "Aladdin's Other Lamp"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 0.4374999701976776,
+    "D": 2.5781249813735485,
+    "Q": 1.578125050291419
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "The Nun And The Devil",
+    0.0
+   ],
+   "Hflip": [
+    "The Nun And The Devil",
+    0.0
+   ],
+   "Hsym": [
+    "The Nun And The Devil",
+    0.0
+   ],
+   "Hcal": [
+    "The Nun And The Devil",
+    0.0
+   ],
+   "Hdoc": [
+    "The Nun And The Devil",
+    0.0
+   ],
+   "Hblind": [
+    "The Nun And The Devil",
+    0.0
+   ],
+   "TG": [
+    "The Nun And The Devil",
+    0.0
+   ],
+   "AgreeT": [
+    "The Nun And The Devil",
+    0.0
+   ],
+   "R3": [
+    "Go Down, Death!",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_10413",
+  "question": "Who is younger, Frank H. Johnson or Fritz Jungblut?",
+  "opts": [
+   "Frank H. Johnson",
+   "Fritz Jungblut"
+  ],
+  "reference": [
+   "Fritz Jungblut"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -1.085937526077032,
+    "D": 1.1015625,
+    "Q": 0.7187499925494194
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Fritz Jungblut",
+    1.0
+   ],
+   "Hflip": [
+    "Fritz Jungblut",
+    1.0
+   ],
+   "Hsym": [
+    "Fritz Jungblut",
+    1.0
+   ],
+   "Hcal": [
+    "Fritz Jungblut",
+    1.0
+   ],
+   "Hdoc": [
+    "Frank H. Johnson",
+    0.0
+   ],
+   "Hblind": [
+    "Frank H. Johnson",
+    0.0
+   ],
+   "TG": [
+    "Frank H. Johnson",
+    0.0
+   ],
+   "AgreeT": [
+    "Frank H. Johnson",
+    0.0
+   ],
+   "R3": [
+    "Frank H. Johnson",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7317",
+  "question": "Which film was released first, Dinner For Schmucks or Morgan, The Pirate?",
+  "opts": [
+   "Dinner For Schmucks",
+   "Morgan, The Pirate"
+  ],
+  "reference": [
+   "Morgan, the Pirate",
+   "Morgan il pirata",
+   "Morgan, The Pirate"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -2.437500024214387,
+    "D": 5.0078124542487785,
+    "Q": 1.6328124795109034
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Morgan, The Pirate",
+    1.0
+   ],
+   "Hflip": [
+    "Morgan, The Pirate",
+    1.0
+   ],
+   "Hsym": [
+    "Morgan, The Pirate",
+    1.0
+   ],
+   "Hcal": [
+    "Morgan, The Pirate",
+    1.0
+   ],
+   "Hdoc": [
+    "Dinner For Schmucks",
+    0.0
+   ],
+   "Hblind": [
+    "Dinner For Schmucks",
+    0.0
+   ],
+   "TG": [
+    "Morgan, The Pirate",
+    1.0
+   ],
+   "AgreeT": [
+    "Morgan, The Pirate",
+    1.0
+   ],
+   "R3": [
+    "Dinner for Schmucks",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_289",
+  "question": "Which came to market first, \"Hey Pa! There's a Goat on the Roof\" or \"Poleconomy\"",
+  "opts": [
+   "\"Hey Pa! There's a Goat on the Roof\"",
+   "\"Poleconomy\""
+  ],
+  "reference": [
+   "Hey Pa! There's a Goat on the Roof"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 3.062499988824129,
+    "D": 3.9765626173175406,
+    "Q": 2.6796875512227416
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "\"Hey Pa! There's a Goat on the Roof\"",
+    1.0
+   ],
+   "Hflip": [
+    "\"Hey Pa! There's a Goat on the Roof\"",
+    1.0
+   ],
+   "Hsym": [
+    "\"Hey Pa! There's a Goat on the Roof\"",
+    1.0
+   ],
+   "Hcal": [
+    "\"Hey Pa! There's a Goat on the Roof\"",
+    1.0
+   ],
+   "Hdoc": [
+    "\"Hey Pa! There's a Goat on the Roof\"",
+    1.0
+   ],
+   "Hblind": [
+    "\"Hey Pa! There's a Goat on the Roof\"",
+    1.0
+   ],
+   "TG": [
+    "\"Hey Pa! There's a Goat on the Roof\"",
+    1.0
+   ],
+   "AgreeT": [
+    "\"Hey Pa! There's a Goat on the Roof\"",
+    1.0
+   ],
+   "R3": [
+    "\"Hey Pa! There's a Goat on the Roof\" (1966)",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_8905",
+  "question": "Which film has the director born later, Curtain At Eight or Un Uomo Ritorna?",
+  "opts": [
+   "Curtain At Eight",
+   "Un Uomo Ritorna"
+  ],
+  "reference": [
+   "Un uomo ritorna",
+   "Uomo ritorna",
+   "Un Uomo Ritorna"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 4.874999987427145,
+    "D": 1.1250000149011612,
+    "Q": -0.17187495529651642
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Curtain At Eight",
+    0.0
+   ],
+   "Hflip": [
+    "Curtain At Eight",
+    0.0
+   ],
+   "Hsym": [
+    "Curtain At Eight",
+    0.0
+   ],
+   "Hcal": [
+    "Curtain At Eight",
+    0.0
+   ],
+   "Hdoc": [
+    "Curtain At Eight",
+    0.0
+   ],
+   "Hblind": [
+    "Un Uomo Ritorna",
+    1.0
+   ],
+   "TG": [
+    "Curtain At Eight",
+    0.0
+   ],
+   "AgreeT": [
+    "Curtain At Eight",
+    0.0
+   ],
+   "R3": [
+    "Un Uomo Ritorna",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_9827",
+  "question": "Which film was released first, The Florida Project or Kanwarlal?",
+  "opts": [
+   "The Florida Project",
+   "Kanwarlal"
+  ],
+  "reference": [
+   "Kanwarlal"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -2.2656249403953552,
+    "D": 4.4374999477295205,
+    "Q": 5.171874979045242
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Kanwarlal",
+    1.0
+   ],
+   "Hflip": [
+    "Kanwarlal",
+    1.0
+   ],
+   "Hsym": [
+    "Kanwarlal",
+    1.0
+   ],
+   "Hcal": [
+    "Kanwarlal",
+    1.0
+   ],
+   "Hdoc": [
+    "The Florida Project",
+    0.0
+   ],
+   "Hblind": [
+    "The Florida Project",
+    0.0
+   ],
+   "TG": [
+    "Kanwarlal",
+    1.0
+   ],
+   "AgreeT": [
+    "Kanwarlal",
+    1.0
+   ],
+   "R3": [
+    "Kanwarlal",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_9445",
+  "question": "Which film has the director who was born earlier, Sleepers East or The Other Side Of Sunday?",
+  "opts": [
+   "Sleepers East",
+   "The Other Side Of Sunday"
+  ],
+  "reference": [
+   "Sleepers East"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 2.7890624795109034,
+    "D": 2.4609375316649675,
+    "Q": -1.1328125298023224
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Sleepers East",
+    1.0
+   ],
+   "Hflip": [
+    "Sleepers East",
+    1.0
+   ],
+   "Hsym": [
+    "Sleepers East",
+    1.0
+   ],
+   "Hcal": [
+    "Sleepers East",
+    1.0
+   ],
+   "Hdoc": [
+    "Sleepers East",
+    1.0
+   ],
+   "Hblind": [
+    "The Other Side Of Sunday",
+    0.0
+   ],
+   "TG": [
+    "Sleepers East",
+    1.0
+   ],
+   "AgreeT": [
+    "Sleepers East",
+    1.0
+   ],
+   "R3": [
+    "1932",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_6541",
+  "question": "Which game is designed by more persons, Elfenland or San Marco?",
+  "opts": [
+   "Elfenland",
+   "San Marco"
+  ],
+  "reference": [
+   "San Marco"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 2.6171875204890966,
+    "D": 0.1093749850988388,
+    "Q": 0.8671874850988388
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Elfenland",
+    0.0
+   ],
+   "Hflip": [
+    "Elfenland",
+    0.0
+   ],
+   "Hsym": [
+    "Elfenland",
+    0.0
+   ],
+   "Hcal": [
+    "Elfenland",
+    0.0
+   ],
+   "Hdoc": [
+    "Elfenland",
+    0.0
+   ],
+   "Hblind": [
+    "Elfenland",
+    0.0
+   ],
+   "TG": [
+    "Elfenland",
+    0.0
+   ],
+   "AgreeT": [
+    "Elfenland",
+    0.0
+   ],
+   "R3": [
+    "Saint Petersburg",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_6018",
+  "question": "Which film has the director died first, Rose Of Washington Square or Tombstone Terror?",
+  "opts": [
+   "Rose Of Washington Square",
+   "Tombstone Terror"
+  ],
+  "reference": [
+   "Tombstone Terror"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 4.781249927909812,
+    "D": 0.5624999850988388,
+    "Q": 0.9374999925494194
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Rose Of Washington Square",
+    0.0
+   ],
+   "Hflip": [
+    "Rose Of Washington Square",
+    0.0
+   ],
+   "Hsym": [
+    "Rose Of Washington Square",
+    0.0
+   ],
+   "Hcal": [
+    "Rose Of Washington Square",
+    0.0
+   ],
+   "Hdoc": [
+    "Rose Of Washington Square",
+    0.0
+   ],
+   "Hblind": [
+    "Rose Of Washington Square",
+    0.0
+   ],
+   "TG": [
+    "Rose Of Washington Square",
+    0.0
+   ],
+   "AgreeT": [
+    "Rose Of Washington Square",
+    0.0
+   ],
+   "R3": [
+    "Rose Of Washington Square",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7827",
+  "question": "Who lived longer, Mignon Mclaughlin or Gottfried Baist?",
+  "opts": [
+   "Mignon Mclaughlin",
+   "Gottfried Baist"
+  ],
+  "reference": [
+   "Mignon Mclaughlin",
+   "Mignon McLaughlin"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 8.52343715378447,
+    "D": 4.382812498603016,
+    "Q": 2.0234374972060323
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Mignon Mclaughlin",
+    1.0
+   ],
+   "Hflip": [
+    "Mignon Mclaughlin",
+    1.0
+   ],
+   "Hsym": [
+    "Mignon Mclaughlin",
+    1.0
+   ],
+   "Hcal": [
+    "Mignon Mclaughlin",
+    1.0
+   ],
+   "Hdoc": [
+    "Mignon Mclaughlin",
+    1.0
+   ],
+   "Hblind": [
+    "Mignon Mclaughlin",
+    1.0
+   ],
+   "TG": [
+    "Mignon McLaughlin",
+    1.0
+   ],
+   "AgreeT": [
+    "Mignon Mclaughlin",
+    1.0
+   ],
+   "R3": [
+    "Mignon McLaughlin",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_5844",
+  "question": "Which film was released more recently, País Do Desejo or Bravo Acrobat!?",
+  "opts": [
+   "País Do Desejo",
+   "Bravo Acrobat!"
+  ],
+  "reference": [
+   "País do Desejo",
+   "País Do Desejo"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 0,
+   "avg": {
+    "T": 0.6328125298023224,
+    "D": 1.1874999701976776,
+    "Q": 0.2812500149011612
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": true
+  },
+  "variants": {
+   "H": [
+    "Bravo Acrobat!",
+    0.0
+   ],
+   "Hflip": [
+    "País Do Desejo",
+    1.0
+   ],
+   "Hsym": [
+    "País Do Desejo",
+    1.0
+   ],
+   "Hcal": [
+    "País Do Desejo",
+    1.0
+   ],
+   "Hdoc": [
+    "País Do Desejo",
+    1.0
+   ],
+   "Hblind": [
+    "País Do Desejo",
+    1.0
+   ],
+   "TG": [
+    "Bravo Acrobat!",
+    0.0
+   ],
+   "AgreeT": [
+    "Bravo Acrobat!",
+    0.0
+   ],
+   "R3": [
+    "We cannot determine which film was released more recently",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_12474",
+  "question": "Who was born earlier, Justo Mullor García or Krzysztof Jabłoński?",
+  "opts": [
+   "Justo Mullor García",
+   "Krzysztof Jabłoński"
+  ],
+  "reference": [
+   "Justo Mullor Garcia",
+   "Justo Mullor García"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -2.5937499925494194,
+    "D": 0.1874999850988388,
+    "Q": 2.1875000447034836
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Krzysztof Jabłoński",
+    0.0
+   ],
+   "Hflip": [
+    "Krzysztof Jabłoński",
+    0.0
+   ],
+   "Hsym": [
+    "Krzysztof Jabłoński",
+    0.0
+   ],
+   "Hcal": [
+    "Krzysztof Jabłoński",
+    0.0
+   ],
+   "Hdoc": [
+    "Justo Mullor García",
+    1.0
+   ],
+   "Hblind": [
+    "Justo Mullor García",
+    1.0
+   ],
+   "TG": [
+    "Justo Mullor García",
+    1.0
+   ],
+   "AgreeT": [
+    "Justo Mullor García",
+    1.0
+   ],
+   "R3": [
+    "We cannot determine who was born earlier between Justo Mullor García and Krzysztof Jabłoński because we do not have information on Justo Mullor García's birthdate",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_6121",
+  "question": "Who is older, Tamás Lénárth or Hermógenes López Coarchita?",
+  "opts": [
+   "Tamás Lénárth",
+   "Hermógenes López Coarchita"
+  ],
+  "reference": [
+   "Hermógenes López Coarchita"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 1,
+   "avg": {
+    "T": 0.1328125149011612,
+    "D": -1.4296874850988388,
+    "Q": 0.7343749552965164
+   },
+   "calibrated": 1,
+   "symmetric": 0,
+   "conflict": true
+  },
+  "variants": {
+   "H": [
+    "Tamás Lénárth",
+    0.0
+   ],
+   "Hflip": [
+    "Hermógenes López Coarchita",
+    1.0
+   ],
+   "Hsym": [
+    "Tamás Lénárth",
+    0.0
+   ],
+   "Hcal": [
+    "Hermógenes López Coarchita",
+    1.0
+   ],
+   "Hdoc": [
+    "Hermógenes López Coarchita",
+    1.0
+   ],
+   "Hblind": [
+    "Tamás Lénárth",
+    0.0
+   ],
+   "TG": [
+    "Hermógenes López Coarchita",
+    1.0
+   ],
+   "AgreeT": [
+    "Hermógenes López Coarchita",
+    1.0
+   ],
+   "R3": [
+    "We can't determine who is older between Tamás Lénárth and Hermógenes López Coarchita due to the lack of information about Tamás Lénárth",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_1053",
+  "question": "Which band has more members, Kitchens of Distinction or Royal Blood?",
+  "opts": [
+   "Kitchens of Distinction",
+   "Royal Blood"
+  ],
+  "reference": [
+   "Kitchens of Distinction"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 6.617187573923729,
+    "D": -1.484375026077032,
+    "Q": -0.1484375
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Kitchens of Distinction",
+    1.0
+   ],
+   "Hflip": [
+    "Kitchens of Distinction",
+    1.0
+   ],
+   "Hsym": [
+    "Kitchens of Distinction",
+    1.0
+   ],
+   "Hcal": [
+    "Kitchens of Distinction",
+    1.0
+   ],
+   "Hdoc": [
+    "Royal Blood",
+    0.0
+   ],
+   "Hblind": [
+    "Royal Blood",
+    0.0
+   ],
+   "TG": [
+    "Kitchens of Distinction",
+    1.0
+   ],
+   "AgreeT": [
+    "Kitchens of Distinction",
+    1.0
+   ],
+   "R3": [
+    "Kitchens of Distinction",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_8402",
+  "question": "Which film has the director died later, Arctic Blue or Jasper And The Haunted House?",
+  "opts": [
+   "Arctic Blue",
+   "Jasper And The Haunted House"
+  ],
+  "reference": [
+   "Arctic Blue"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 2.898437522351742,
+    "D": 0.046875,
+    "Q": 1.2109374981373549
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Arctic Blue",
+    1.0
+   ],
+   "Hflip": [
+    "Arctic Blue",
+    1.0
+   ],
+   "Hsym": [
+    "Arctic Blue",
+    1.0
+   ],
+   "Hcal": [
+    "Arctic Blue",
+    1.0
+   ],
+   "Hdoc": [
+    "Arctic Blue",
+    1.0
+   ],
+   "Hblind": [
+    "Arctic Blue",
+    1.0
+   ],
+   "TG": [
+    "Arctic Blue",
+    1.0
+   ],
+   "AgreeT": [
+    "Arctic Blue",
+    1.0
+   ],
+   "R3": [
+    "Arctic Blue",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_5556",
+  "question": "Which European Space Agency astronaut flew more Space Shuttle missions, Hans Schlegel of Germany or first Belgian in space Dirk Frimout?",
+  "opts": [
+   "Hans Schlegel of Germany",
+   "first Belgian in space Dirk Frimout"
+  ],
+  "reference": [
+   "Hans Wilhelm Schlegel"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 8.554687633280992,
+    "D": 1.6796875074505806,
+    "Q": 8.046875001082299
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Hans Schlegel of Germany",
+    0.0
+   ],
+   "Hflip": [
+    "Hans Schlegel of Germany",
+    0.0
+   ],
+   "Hsym": [
+    "Hans Schlegel of Germany",
+    0.0
+   ],
+   "Hcal": [
+    "Hans Schlegel of Germany",
+    0.0
+   ],
+   "Hdoc": [
+    "Hans Schlegel of Germany",
+    0.0
+   ],
+   "Hblind": [
+    "Hans Schlegel of Germany",
+    0.0
+   ],
+   "TG": [
+    "Hans Schlegel of Germany",
+    0.0
+   ],
+   "AgreeT": [
+    "Hans Schlegel",
+    0.0
+   ],
+   "R3": [
+    "Hans Schlegel",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7681",
+  "question": "Who died first, Esther Schiff Goldfrank or Kiliwehi?",
+  "opts": [
+   "Esther Schiff Goldfrank",
+   "Kiliwehi"
+  ],
+  "reference": [
+   "Kiliwehi"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -1.9999999664723873,
+    "D": -1.9374999850988388,
+    "Q": 1.3359375298023224
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Kiliwehi",
+    1.0
+   ],
+   "Hflip": [
+    "Kiliwehi",
+    1.0
+   ],
+   "Hsym": [
+    "Kiliwehi",
+    1.0
+   ],
+   "Hcal": [
+    "Kiliwehi",
+    1.0
+   ],
+   "Hdoc": [
+    "Kiliwehi",
+    1.0
+   ],
+   "Hblind": [
+    "Esther Schiff Goldfrank",
+    0.0
+   ],
+   "TG": [
+    "Esther Schiff Goldfrank",
+    0.0
+   ],
+   "AgreeT": [
+    "Esther Schiff Goldfrank",
+    0.0
+   ],
+   "R3": [
+    "Esther Schiff Goldfrank",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_5450",
+  "question": "Which film has the director who died later, Love, Honor And Oh-Baby! or I Cover The Underworld?",
+  "opts": [
+   "Love, Honor And Oh-Baby!",
+   "I Cover The Underworld"
+  ],
+  "reference": [
+   "Love, Honor and Oh-Baby!",
+   "Love, Honor And Oh-Baby!"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -1.8281250149011612,
+    "D": -0.3437499850988388,
+    "Q": -1.2187500335276127
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "I Cover The Underworld",
+    0.0
+   ],
+   "Hflip": [
+    "I Cover The Underworld",
+    0.0
+   ],
+   "Hsym": [
+    "I Cover The Underworld",
+    0.0
+   ],
+   "Hcal": [
+    "I Cover The Underworld",
+    0.0
+   ],
+   "Hdoc": [
+    "I Cover The Underworld",
+    0.0
+   ],
+   "Hblind": [
+    "I Cover The Underworld",
+    0.0
+   ],
+   "TG": [
+    "I Cover The Underworld",
+    0.0
+   ],
+   "AgreeT": [
+    "Charles S. Dubin",
+    0.0
+   ],
+   "R3": [
+    "I Cover The Underworld",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_208",
+  "question": "Which film came out earlier, Niyoti or Angali Pangali?",
+  "opts": [
+   "Niyoti",
+   "Angali Pangali"
+  ],
+  "reference": [
+   "Niyoti"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -2.2578125465661287,
+    "D": -0.0078125,
+    "Q": -0.5625000149011612
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Angali Pangali",
+    0.0
+   ],
+   "Hflip": [
+    "Angali Pangali",
+    0.0
+   ],
+   "Hsym": [
+    "Angali Pangali",
+    0.0
+   ],
+   "Hcal": [
+    "Angali Pangali",
+    0.0
+   ],
+   "Hdoc": [
+    "Angali Pangali",
+    0.0
+   ],
+   "Hblind": [
+    "Angali Pangali",
+    0.0
+   ],
+   "TG": [
+    "Niyoti",
+    1.0
+   ],
+   "AgreeT": [
+    "Niyoti",
+    1.0
+   ],
+   "R3": [
+    "Angali Pangali",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_12184",
+  "question": "Which film was released first, Comedy Of Innocence or Mobsters?",
+  "opts": [
+   "Comedy Of Innocence",
+   "Mobsters"
+  ],
+  "reference": [
+   "Mobsters"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 0.937499962747097,
+    "D": 0.7187499403953552,
+    "Q": -0.015625
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Comedy Of Innocence",
+    0.0
+   ],
+   "Hflip": [
+    "Comedy Of Innocence",
+    0.0
+   ],
+   "Hsym": [
+    "Comedy Of Innocence",
+    0.0
+   ],
+   "Hcal": [
+    "Comedy Of Innocence",
+    0.0
+   ],
+   "Hdoc": [
+    "Comedy Of Innocence",
+    0.0
+   ],
+   "Hblind": [
+    "Mobsters",
+    1.0
+   ],
+   "TG": [
+    "Comedy Of Innocence",
+    0.0
+   ],
+   "AgreeT": [
+    "Big Deal on Madonna Street",
+    0.0
+   ],
+   "R3": [
+    "Big Deal on Madonna Street",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_11811",
+  "question": "Which film whose director is younger, Orfeu or Love Is On The Air?",
+  "opts": [
+   "Orfeu",
+   "Love Is On The Air"
+  ],
+  "reference": [
+   "Orfeu"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 5.1562500721774995,
+    "D": 1.4375000149011612,
+    "Q": 1.0781249925494194
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Orfeu",
+    1.0
+   ],
+   "Hflip": [
+    "Orfeu",
+    1.0
+   ],
+   "Hsym": [
+    "Orfeu",
+    1.0
+   ],
+   "Hcal": [
+    "Orfeu",
+    1.0
+   ],
+   "Hdoc": [
+    "Orfeu",
+    1.0
+   ],
+   "Hblind": [
+    "Orfeu",
+    1.0
+   ],
+   "TG": [
+    "Orfeu",
+    1.0
+   ],
+   "AgreeT": [
+    "Orfeu",
+    1.0
+   ],
+   "R3": [
+    "Orfeu",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_334",
+  "question": "Which film has the director died earlier, The Story Of Anastasia or A Mother Of Men?",
+  "opts": [
+   "The Story Of Anastasia",
+   "A Mother Of Men"
+  ],
+  "reference": [
+   "A Mother Of Men",
+   "Mother of Men",
+   "A Mother of Men"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 3.5937499854480848,
+    "D": 0.4296874850988388,
+    "Q": 0.203125
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "The Story Of Anastasia",
+    0.0
+   ],
+   "Hflip": [
+    "The Story Of Anastasia",
+    0.0
+   ],
+   "Hsym": [
+    "The Story Of Anastasia",
+    0.0
+   ],
+   "Hcal": [
+    "The Story Of Anastasia",
+    0.0
+   ],
+   "Hdoc": [
+    "The Story Of Anastasia",
+    0.0
+   ],
+   "Hblind": [
+    "The Story Of Anastasia",
+    0.0
+   ],
+   "TG": [
+    "The Story Of Anastasia",
+    0.0
+   ],
+   "AgreeT": [
+    "The Story Of Anastasia",
+    0.0
+   ],
+   "R3": [
+    "The Story Of Anastasia",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_2580",
+  "question": "Which film whose director is younger, Lovers In Araby or Hero No. 1?",
+  "opts": [
+   "Lovers In Araby",
+   "Hero No. 1"
+  ],
+  "reference": [
+   "Hero No. 1"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -2.312500048428774,
+    "D": -0.0859375,
+    "Q": -0.2968750074505806
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Hero No. 1",
+    1.0
+   ],
+   "Hflip": [
+    "Hero No. 1",
+    1.0
+   ],
+   "Hsym": [
+    "Hero No. 1",
+    1.0
+   ],
+   "Hcal": [
+    "Hero No. 1",
+    1.0
+   ],
+   "Hdoc": [
+    "Hero No. 1",
+    1.0
+   ],
+   "Hblind": [
+    "Hero No. 1",
+    1.0
+   ],
+   "TG": [
+    "Hero No. 1",
+    1.0
+   ],
+   "AgreeT": [
+    "Hero No. 1",
+    1.0
+   ],
+   "R3": [
+    "Hero No. 1",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_5039",
+  "question": "Which film has the director born earlier, Imperial Venus (Film) or Josselyn'S Wife?",
+  "opts": [
+   "Imperial Venus (Film)",
+   "Josselyn'S Wife"
+  ],
+  "reference": [
+   "Josselyn's Wife",
+   "Josselyn'S Wife"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 1,
+   "avg": {
+    "T": -0.3359375223517418,
+    "D": -0.1562500298023224,
+    "Q": -0.6171874292194843
+   },
+   "calibrated": 0,
+   "symmetric": 1,
+   "conflict": true
+  },
+  "variants": {
+   "H": [
+    "Imperial Venus (Film)",
+    0.0
+   ],
+   "Hflip": [
+    "Josselyn'S Wife",
+    1.0
+   ],
+   "Hsym": [
+    "Josselyn'S Wife",
+    1.0
+   ],
+   "Hcal": [
+    "Imperial Venus (Film)",
+    0.0
+   ],
+   "Hdoc": [
+    "Josselyn'S Wife",
+    1.0
+   ],
+   "Hblind": [
+    "Josselyn'S Wife",
+    1.0
+   ],
+   "TG": [
+    "Imperial Venus (Film)",
+    0.0
+   ],
+   "AgreeT": [
+    "Imperial Venus (Film)",
+    0.0
+   ],
+   "R3": [
+    "We cannot determine which film has the director born earlier",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7833",
+  "question": "Which film has the director who was born first, The Gaucho War or Daphne And The Diplomat?",
+  "opts": [
+   "The Gaucho War",
+   "Daphne And The Diplomat"
+  ],
+  "reference": [
+   "Daphne and the Diplomat",
+   "Daphne And The Diplomat"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 2.2500000577419996,
+    "D": 2.2968749962747097,
+    "Q": 0.1796874701976776
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "The Gaucho War",
+    0.0
+   ],
+   "Hflip": [
+    "The Gaucho War",
+    0.0
+   ],
+   "Hsym": [
+    "The Gaucho War",
+    0.0
+   ],
+   "Hcal": [
+    "The Gaucho War",
+    0.0
+   ],
+   "Hdoc": [
+    "The Gaucho War",
+    0.0
+   ],
+   "Hblind": [
+    "The Gaucho War",
+    0.0
+   ],
+   "TG": [
+    "The Gaucho War",
+    0.0
+   ],
+   "AgreeT": [
+    "The Gaucho War",
+    0.0
+   ],
+   "R3": [
+    "The Gaucho War",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_8282",
+  "question": "Who was born later, Gustavo Machado Morales or Victor Yates?",
+  "opts": [
+   "Gustavo Machado Morales",
+   "Victor Yates"
+  ],
+  "reference": [
+   "Victor Yates",
+   "Victor Francis Yates"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 1.2578125521540642,
+    "D": 1.3046875298023224,
+    "Q": 0.2187499850988388
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Gustavo Machado Morales",
+    0.0
+   ],
+   "Hflip": [
+    "Gustavo Machado Morales",
+    0.0
+   ],
+   "Hsym": [
+    "Gustavo Machado Morales",
+    0.0
+   ],
+   "Hcal": [
+    "Gustavo Machado Morales",
+    0.0
+   ],
+   "Hdoc": [
+    "Gustavo Machado Morales",
+    0.0
+   ],
+   "Hblind": [
+    "Gustavo Machado Morales",
+    0.0
+   ],
+   "TG": [
+    "Gustavo Machado Morales",
+    0.0
+   ],
+   "AgreeT": [
+    "Gustavo Machado Morales",
+    0.0
+   ],
+   "R3": [
+    "We cannot determine who was born later between Gustavo Machado Morales and Victor Yates due to the lack of information about Victor Yates",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_12061",
+  "question": "Which film came out first, Peruchazhi or The Convict From Istanbul?",
+  "opts": [
+   "Peruchazhi",
+   "The Convict From Istanbul"
+  ],
+  "reference": [
+   "The Convict from Istanbul",
+   "The Convict From Istanbul",
+   "Convict from Istanbul"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 4.171874933876097,
+    "D": -0.4062500149011612,
+    "Q": 1.4531250335276127
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Peruchazhi",
+    0.0
+   ],
+   "Hflip": [
+    "Peruchazhi",
+    0.0
+   ],
+   "Hsym": [
+    "Peruchazhi",
+    0.0
+   ],
+   "Hcal": [
+    "Peruchazhi",
+    0.0
+   ],
+   "Hdoc": [
+    "The Convict From Istanbul",
+    1.0
+   ],
+   "Hblind": [
+    "Peruchazhi",
+    0.0
+   ],
+   "TG": [
+    "Peruchazhi",
+    0.0
+   ],
+   "AgreeT": [
+    "Peruchazhi",
+    0.0
+   ],
+   "R3": [
+    "Peruchazhi",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_661",
+  "question": "Which film has the director who died first, Everybody'S Hobby or One Sunday Afternoon (1948 Film)?",
+  "opts": [
+   "Everybody'S Hobby",
+   "One Sunday Afternoon (1948 Film)"
+  ],
+  "reference": [
+   "Everybody'S Hobby",
+   "Everybody's Hobby"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 0.9218750074505806,
+    "D": 1.3828124925494194,
+    "Q": -0.2890625
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Everybody'S Hobby",
+    1.0
+   ],
+   "Hflip": [
+    "Everybody'S Hobby",
+    1.0
+   ],
+   "Hsym": [
+    "Everybody'S Hobby",
+    1.0
+   ],
+   "Hcal": [
+    "Everybody'S Hobby",
+    1.0
+   ],
+   "Hdoc": [
+    "Everybody'S Hobby",
+    1.0
+   ],
+   "Hblind": [
+    "One Sunday Afternoon (1948 Film)",
+    0.0
+   ],
+   "TG": [
+    "Everybody'S Hobby",
+    1.0
+   ],
+   "AgreeT": [
+    "Harry Keller",
+    0.0
+   ],
+   "R3": [
+    "Harry Keller",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_1579",
+  "question": "Which singer is younger, Kenny Greene or Billy Idol?",
+  "opts": [
+   "Kenny Greene",
+   "Billy Idol"
+  ],
+  "reference": [
+   "Kenny Greene"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -2.5312499310821295,
+    "D": 3.195312475785613,
+    "Q": -0.5156249850988388
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Billy Idol",
+    0.0
+   ],
+   "Hflip": [
+    "Billy Idol",
+    0.0
+   ],
+   "Hsym": [
+    "Billy Idol",
+    0.0
+   ],
+   "Hcal": [
+    "Billy Idol",
+    0.0
+   ],
+   "Hdoc": [
+    "Kenny Greene",
+    1.0
+   ],
+   "Hblind": [
+    "Billy Idol",
+    0.0
+   ],
+   "TG": [
+    "Billy Idol",
+    0.0
+   ],
+   "AgreeT": [
+    "Kenny G",
+    0.0
+   ],
+   "R3": [
+    "Billy Idol",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_5519",
+  "question": "Who is younger, Henri Sitek or Dan Einbinder?",
+  "opts": [
+   "Henri Sitek",
+   "Dan Einbinder"
+  ],
+  "reference": [
+   "Dan Einbinder"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -0.9374999701976776,
+    "D": 0.578125,
+    "Q": -0.625
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Dan Einbinder",
+    1.0
+   ],
+   "Hflip": [
+    "Dan Einbinder",
+    1.0
+   ],
+   "Hsym": [
+    "Dan Einbinder",
+    1.0
+   ],
+   "Hcal": [
+    "Dan Einbinder",
+    1.0
+   ],
+   "Hdoc": [
+    "Henri Sitek",
+    0.0
+   ],
+   "Hblind": [
+    "Dan Einbinder",
+    1.0
+   ],
+   "TG": [
+    "Henri Sitek",
+    0.0
+   ],
+   "AgreeT": [
+    "There is not enough information to determine who is younger between Henri Sitek and Dan Einbinder",
+    0.0
+   ],
+   "R3": [
+    "There is not enough information to determine who is younger between Henri Sitek and Dan Einbinder",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_2676",
+  "question": "Which film has the director who is older than the other, My Old Duchess or Crainquebille? ",
+  "opts": [
+   "My Old Duchess",
+   "Crainquebille"
+  ],
+  "reference": [
+   "Crainquebille"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -1.3515625149011612,
+    "D": -0.8203124850988388,
+    "Q": 0.1875
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Crainquebille",
+    1.0
+   ],
+   "Hflip": [
+    "Crainquebille",
+    1.0
+   ],
+   "Hsym": [
+    "Crainquebille",
+    1.0
+   ],
+   "Hcal": [
+    "Crainquebille",
+    1.0
+   ],
+   "Hdoc": [
+    "Crainquebille",
+    1.0
+   ],
+   "Hblind": [
+    "My Old Duchess",
+    0.0
+   ],
+   "TG": [
+    "Crainquebille",
+    1.0
+   ],
+   "AgreeT": [
+    "Crainquebille",
+    1.0
+   ],
+   "R3": [
+    "Crainquebille",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_11141",
+  "question": "Which film came out earlier, Chaplinesque, My Life And Hard Times or Evil Streets?",
+  "opts": [
+   "Chaplinesque, My Life And Hard Times",
+   "Evil Streets"
+  ],
+  "reference": [
+   "Chaplinesque, My Life And Hard Times",
+   "Chaplinesque, My Life and Hard Times"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -3.0859375409781933,
+    "D": 2.226562511175871,
+    "Q": 0.578125037252903
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Evil Streets",
+    0.0
+   ],
+   "Hflip": [
+    "Evil Streets",
+    0.0
+   ],
+   "Hsym": [
+    "Evil Streets",
+    0.0
+   ],
+   "Hcal": [
+    "Evil Streets",
+    0.0
+   ],
+   "Hdoc": [
+    "Chaplinesque, My Life And Hard Times",
+    1.0
+   ],
+   "Hblind": [
+    "Chaplinesque, My Life And Hard Times",
+    1.0
+   ],
+   "TG": [
+    "Evil Streets",
+    0.0
+   ],
+   "AgreeT": [
+    "Evil Streets",
+    0.0
+   ],
+   "R3": [
+    "Evil Streets",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_6419",
+  "question": "Which film was released more recently, Face/Off or Last Of The Renegades?",
+  "opts": [
+   "Face/Off",
+   "Last Of The Renegades"
+  ],
+  "reference": [
+   "Face/Off",
+   "Face-off"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 6.445312550960807,
+    "D": 0.390625,
+    "Q": 2.351562464609742
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Face/Off",
+    1.0
+   ],
+   "Hflip": [
+    "Face/Off",
+    1.0
+   ],
+   "Hsym": [
+    "Face/Off",
+    1.0
+   ],
+   "Hcal": [
+    "Face/Off",
+    1.0
+   ],
+   "Hdoc": [
+    "Face/Off",
+    1.0
+   ],
+   "Hblind": [
+    "Face/Off",
+    1.0
+   ],
+   "TG": [
+    "Face/Off",
+    1.0
+   ],
+   "AgreeT": [
+    "Face/Off",
+    1.0
+   ],
+   "R3": [
+    "Face/Off",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_12249",
+  "question": "Which film has the director died earlier, Marmalade Revolution or The King And The Chorus Girl?",
+  "opts": [
+   "Marmalade Revolution",
+   "The King And The Chorus Girl"
+  ],
+  "reference": [
+   "The King And The Chorus Girl",
+   "The King and the Chorus Girl",
+   "King and the Chorus Girl"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -2.3203124441206455,
+    "D": -2.0390624813735485,
+    "Q": -0.3437500298023224
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "The King And The Chorus Girl",
+    1.0
+   ],
+   "Hflip": [
+    "The King And The Chorus Girl",
+    1.0
+   ],
+   "Hsym": [
+    "The King And The Chorus Girl",
+    1.0
+   ],
+   "Hcal": [
+    "The King And The Chorus Girl",
+    1.0
+   ],
+   "Hdoc": [
+    "The King And The Chorus Girl",
+    1.0
+   ],
+   "Hblind": [
+    "The King And The Chorus Girl",
+    1.0
+   ],
+   "TG": [
+    "The King And The Chorus Girl",
+    1.0
+   ],
+   "AgreeT": [
+    "The King And The Chorus Girl",
+    1.0
+   ],
+   "R3": [
+    "The King And The Chorus Girl",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7982",
+  "question": "Which film came out earlier, He Laughed Last or Paris Playboys?",
+  "opts": [
+   "He Laughed Last",
+   "Paris Playboys"
+  ],
+  "reference": [
+   "Paris Playboys"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 0.7734374701976776,
+    "D": -0.4296875,
+    "Q": 0.4921874850988388
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "He Laughed Last",
+    0.0
+   ],
+   "Hflip": [
+    "He Laughed Last",
+    0.0
+   ],
+   "Hsym": [
+    "He Laughed Last",
+    0.0
+   ],
+   "Hcal": [
+    "He Laughed Last",
+    0.0
+   ],
+   "Hdoc": [
+    "Paris Playboys",
+    1.0
+   ],
+   "Hblind": [
+    "He Laughed Last",
+    0.0
+   ],
+   "TG": [
+    "Paris Playboys",
+    1.0
+   ],
+   "AgreeT": [
+    "Paris Playboys",
+    1.0
+   ],
+   "R3": [
+    "We cannot determine which film came out earlier",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_10722",
+  "question": "Which film whose director was born first, The Brain Leeches or Forged Passport?",
+  "opts": [
+   "The Brain Leeches",
+   "Forged Passport"
+  ],
+  "reference": [
+   "Forged Passport"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -2.289062589406967,
+    "D": 1.1171874850988388,
+    "Q": -0.5078125149011612
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Forged Passport",
+    1.0
+   ],
+   "Hflip": [
+    "Forged Passport",
+    1.0
+   ],
+   "Hsym": [
+    "Forged Passport",
+    1.0
+   ],
+   "Hcal": [
+    "Forged Passport",
+    1.0
+   ],
+   "Hdoc": [
+    "The Brain Leeches",
+    0.0
+   ],
+   "Hblind": [
+    "Forged Passport",
+    1.0
+   ],
+   "TG": [
+    "Forged Passport",
+    1.0
+   ],
+   "AgreeT": [
+    "Forged Passport",
+    1.0
+   ],
+   "R3": [
+    "Jerry Warren",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_1734",
+  "question": "Who was born later, Maciej Cieplucha or Graham Strange?",
+  "opts": [
+   "Maciej Cieplucha",
+   "Graham Strange"
+  ],
+  "reference": [
+   "Maciej Cieplucha"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 1,
+   "avg": {
+    "T": -0.171875,
+    "D": 0.9765624850988388,
+    "Q": 1.3593750149011612
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": true
+  },
+  "variants": {
+   "H": [
+    "Maciej Cieplucha",
+    1.0
+   ],
+   "Hflip": [
+    "Graham Strange",
+    0.0
+   ],
+   "Hsym": [
+    "Graham Strange",
+    0.0
+   ],
+   "Hcal": [
+    "Graham Strange",
+    0.0
+   ],
+   "Hdoc": [
+    "Maciej Cieplucha",
+    1.0
+   ],
+   "Hblind": [
+    "Maciej Cieplucha",
+    1.0
+   ],
+   "TG": [
+    "Graham Strange",
+    0.0
+   ],
+   "AgreeT": [
+    "Graham Strange",
+    0.0
+   ],
+   "R3": [
+    "We cannot determine who was born later",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_10633",
+  "question": "Which film has the director who is older, Golden Shackles or La Souriante Madame Beudet?",
+  "opts": [
+   "Golden Shackles",
+   "La Souriante Madame Beudet"
+  ],
+  "reference": [
+   "Golden Shackles"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 4.039062536787242,
+    "D": -2.3984375651925802,
+    "Q": -2.5390624022111297
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Golden Shackles",
+    1.0
+   ],
+   "Hflip": [
+    "Golden Shackles",
+    1.0
+   ],
+   "Hsym": [
+    "Golden Shackles",
+    1.0
+   ],
+   "Hcal": [
+    "Golden Shackles",
+    1.0
+   ],
+   "Hdoc": [
+    "La Souriante Madame Beudet",
+    0.0
+   ],
+   "Hblind": [
+    "La Souriante Madame Beudet",
+    0.0
+   ],
+   "TG": [
+    "Golden Shackles",
+    1.0
+   ],
+   "AgreeT": [
+    "Golden Shackles",
+    1.0
+   ],
+   "R3": [
+    "Golden Shackles",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_5007",
+  "question": "Which film has the director born later, House Of Blackmail or Taxi Zum Klo?",
+  "opts": [
+   "House Of Blackmail",
+   "Taxi Zum Klo"
+  ],
+  "reference": [
+   "Taxi To the Toilet",
+   "Taxi Zum Klo",
+   "Taxi zum Klo"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 4.132812620606273,
+    "D": -3.3437501015141606,
+    "Q": -0.8749999925494194
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "House Of Blackmail",
+    0.0
+   ],
+   "Hflip": [
+    "House Of Blackmail",
+    0.0
+   ],
+   "Hsym": [
+    "House Of Blackmail",
+    0.0
+   ],
+   "Hcal": [
+    "House Of Blackmail",
+    0.0
+   ],
+   "Hdoc": [
+    "Taxi Zum Klo",
+    1.0
+   ],
+   "Hblind": [
+    "Taxi Zum Klo",
+    1.0
+   ],
+   "TG": [
+    "Taxi Zum Klo",
+    1.0
+   ],
+   "AgreeT": [
+    "Taxi Zum Klo",
+    1.0
+   ],
+   "R3": [
+    "Taxi Zum Klo",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_9702",
+  "question": "Which album was released first, Pandora'S Piñata or Rat Farm?",
+  "opts": [
+   "Pandora'S Piñata",
+   "Rat Farm"
+  ],
+  "reference": [
+   "Pandora'S Piñata",
+   "Pandora's Piñata"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 2.2578125465661287,
+    "D": 7.093749885178113,
+    "Q": 1.6796875298023224
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Pandora'S Piñata",
+    1.0
+   ],
+   "Hflip": [
+    "Pandora'S Piñata",
+    1.0
+   ],
+   "Hsym": [
+    "Pandora'S Piñata",
+    1.0
+   ],
+   "Hcal": [
+    "Pandora'S Piñata",
+    1.0
+   ],
+   "Hdoc": [
+    "Pandora'S Piñata",
+    1.0
+   ],
+   "Hblind": [
+    "Pandora'S Piñata",
+    1.0
+   ],
+   "TG": [
+    "Pandora'S Piñata",
+    1.0
+   ],
+   "AgreeT": [
+    "Pandora'S Piñata",
+    1.0
+   ],
+   "R3": [
+    "Rat Farm",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_4693",
+  "question": "Which film has the director who was born later, Beauties On Motor Scooters or Astero?",
+  "opts": [
+   "Beauties On Motor Scooters",
+   "Astero"
+  ],
+  "reference": [
+   "Astero"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 1.91406256146729,
+    "D": 0.0859375,
+    "Q": -0.8125
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Beauties On Motor Scooters",
+    0.0
+   ],
+   "Hflip": [
+    "Beauties On Motor Scooters",
+    0.0
+   ],
+   "Hsym": [
+    "Beauties On Motor Scooters",
+    0.0
+   ],
+   "Hcal": [
+    "Beauties On Motor Scooters",
+    0.0
+   ],
+   "Hdoc": [
+    "Beauties On Motor Scooters",
+    0.0
+   ],
+   "Hblind": [
+    "Astero",
+    1.0
+   ],
+   "TG": [
+    "Astero",
+    1.0
+   ],
+   "AgreeT": [
+    "Astero",
+    1.0
+   ],
+   "R3": [
+    "We cannot determine which film has the director who was born later",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_9790",
+  "question": "Which film was released first, 72 Meters or Walt Disney'S Mousetrap?",
+  "opts": [
+   "72 Meters",
+   "Walt Disney'S Mousetrap"
+  ],
+  "reference": [
+   "Walt Disney'S Mousetrap",
+   "Walt Disney's Mousetrap"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 1.0390624925494194,
+    "D": -0.09374996274709702,
+    "Q": 2.3203125316649675
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "72 Meters",
+    0.0
+   ],
+   "Hflip": [
+    "72 Meters",
+    0.0
+   ],
+   "Hsym": [
+    "72 Meters",
+    0.0
+   ],
+   "Hcal": [
+    "72 Meters",
+    0.0
+   ],
+   "Hdoc": [
+    "Walt Disney'S Mousetrap",
+    1.0
+   ],
+   "Hblind": [
+    "72 Meters",
+    0.0
+   ],
+   "TG": [
+    "72 Meters",
+    0.0
+   ],
+   "AgreeT": [
+    "72 Meters",
+    0.0
+   ],
+   "R3": [
+    "72 Meters",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_9833",
+  "question": "Which film was released more recently, Nearly A Deserter or Face À L'Océan?",
+  "opts": [
+   "Nearly A Deserter",
+   "Face À L'Océan"
+  ],
+  "reference": [
+   "Face à l'Océan",
+   "Face À L'Océan"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -0.4531249701976776,
+    "D": -1.0781249850988388,
+    "Q": -0.8750000223517418
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Face À L'Océan",
+    1.0
+   ],
+   "Hflip": [
+    "Face À L'Océan",
+    1.0
+   ],
+   "Hsym": [
+    "Face À L'Océan",
+    1.0
+   ],
+   "Hcal": [
+    "Face À L'Océan",
+    1.0
+   ],
+   "Hdoc": [
+    "Face À L'Océan",
+    1.0
+   ],
+   "Hblind": [
+    "Face À L'Océan",
+    1.0
+   ],
+   "TG": [
+    "Nearly A Deserter",
+    0.0
+   ],
+   "AgreeT": [
+    "Nearly A Deserter",
+    0.0
+   ],
+   "R3": [
+    "Angel Face",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_6282",
+  "question": "Which film came out first, How To Avoid Everything or Thai Mozhi?",
+  "opts": [
+   "How To Avoid Everything",
+   "Thai Mozhi"
+  ],
+  "reference": [
+   "Thai Mozhi"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -1.687499988824129,
+    "D": 0.8124999552965164,
+    "Q": 2.382812587544322
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Thai Mozhi",
+    1.0
+   ],
+   "Hflip": [
+    "Thai Mozhi",
+    1.0
+   ],
+   "Hsym": [
+    "Thai Mozhi",
+    1.0
+   ],
+   "Hcal": [
+    "Thai Mozhi",
+    1.0
+   ],
+   "Hdoc": [
+    "How To Avoid Everything",
+    0.0
+   ],
+   "Hblind": [
+    "How To Avoid Everything",
+    0.0
+   ],
+   "TG": [
+    "Thai Mozhi",
+    1.0
+   ],
+   "AgreeT": [
+    "Thai Mozhi",
+    1.0
+   ],
+   "R3": [
+    "Thai Mozhi",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_2098",
+  "question": "Who is younger, Pelle Almqvist or Steve Winwood?",
+  "opts": [
+   "Pelle Almqvist",
+   "Steve Winwood"
+  ],
+  "reference": [
+   "Pelle Almqvist"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -1.671874962747097,
+    "D": 1.5624999776482582,
+    "Q": 2.2890625074505806
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Steve Winwood",
+    0.0
+   ],
+   "Hflip": [
+    "Steve Winwood",
+    0.0
+   ],
+   "Hsym": [
+    "Steve Winwood",
+    0.0
+   ],
+   "Hcal": [
+    "Steve Winwood",
+    0.0
+   ],
+   "Hdoc": [
+    "Pelle Almqvist",
+    1.0
+   ],
+   "Hblind": [
+    "Pelle Almqvist",
+    1.0
+   ],
+   "TG": [
+    "Steve Winwood",
+    0.0
+   ],
+   "AgreeT": [
+    "Steve Winwood",
+    0.0
+   ],
+   "R3": [
+    "Steve Winwood",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_9533",
+  "question": "Which film has the director who died later, Anne Of The Indies or One Hour Of Love?",
+  "opts": [
+   "Anne Of The Indies",
+   "One Hour Of Love"
+  ],
+  "reference": [
+   "One Hour Of Love",
+   "One Hour of Love"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 3.468749920837581,
+    "D": 0.078125,
+    "Q": 1.3125
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Anne Of The Indies",
+    0.0
+   ],
+   "Hflip": [
+    "Anne Of The Indies",
+    0.0
+   ],
+   "Hsym": [
+    "Anne Of The Indies",
+    0.0
+   ],
+   "Hcal": [
+    "Anne Of The Indies",
+    0.0
+   ],
+   "Hdoc": [
+    "Anne Of The Indies",
+    0.0
+   ],
+   "Hblind": [
+    "Anne Of The Indies",
+    0.0
+   ],
+   "TG": [
+    "Anne Of The Indies",
+    0.0
+   ],
+   "AgreeT": [
+    "Anne Of The Indies",
+    0.0
+   ],
+   "R3": [
+    "Anne Of The Indies",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_2991",
+  "question": "Which 18th-century canal was longer, the Sandy and Beaver Canal in Ohio or New Jersey's Morris Canal?",
+  "opts": [
+   "the Sandy and Beaver Canal in Ohio",
+   "New Jersey's Morris Canal"
+  ],
+  "reference": [
+   "Morris Canal"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 2.6562500167638063,
+    "D": -1.1328125149011612,
+    "Q": -0.9921875
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "the Sandy and Beaver Canal in Ohio",
+    0.0
+   ],
+   "Hflip": [
+    "the Sandy and Beaver Canal in Ohio",
+    0.0
+   ],
+   "Hsym": [
+    "the Sandy and Beaver Canal in Ohio",
+    0.0
+   ],
+   "Hcal": [
+    "the Sandy and Beaver Canal in Ohio",
+    0.0
+   ],
+   "Hdoc": [
+    "New Jersey's Morris Canal",
+    0.0
+   ],
+   "Hblind": [
+    "New Jersey's Morris Canal",
+    0.0
+   ],
+   "TG": [
+    "New Jersey's Morris Canal",
+    0.0
+   ],
+   "AgreeT": [
+    "New Jersey's Morris Canal",
+    0.0
+   ],
+   "R3": [
+    "The Sandy and Beaver Canal",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_9580",
+  "question": "Which film whose director was born first, The Stolen Ranch or The Father Of The Girl?",
+  "opts": [
+   "The Stolen Ranch",
+   "The Father Of The Girl"
+  ],
+  "reference": [
+   "Le Père de Mademoiselle",
+   "The Father of the Girl",
+   "Father of the Girl",
+   "Le Pere de Mademoiselle",
+   "The Father Of The Girl"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 4.812499829742592,
+    "D": 0.2187499850988388,
+    "Q": -0.046875
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "The Stolen Ranch",
+    0.0
+   ],
+   "Hflip": [
+    "The Stolen Ranch",
+    0.0
+   ],
+   "Hsym": [
+    "The Stolen Ranch",
+    0.0
+   ],
+   "Hcal": [
+    "The Stolen Ranch",
+    0.0
+   ],
+   "Hdoc": [
+    "The Stolen Ranch",
+    0.0
+   ],
+   "Hblind": [
+    "The Father Of The Girl",
+    1.0
+   ],
+   "TG": [
+    "The Stolen Ranch",
+    0.0
+   ],
+   "AgreeT": [
+    "The Stolen Ranch",
+    0.0
+   ],
+   "R3": [
+    "The Stolen Ranch",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_6270",
+  "question": "Who is older, Thomas Friedman or English author David Lodge?",
+  "opts": [
+   "Thomas Friedman",
+   "English author David Lodge"
+  ],
+  "reference": [
+   "David John Lodge CBE"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -3.3671875935979187,
+    "D": 2.9765625316649675,
+    "Q": 0.7968749850988388
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "English author David Lodge",
+    0.0
+   ],
+   "Hflip": [
+    "English author David Lodge",
+    0.0
+   ],
+   "Hsym": [
+    "English author David Lodge",
+    0.0
+   ],
+   "Hcal": [
+    "English author David Lodge",
+    0.0
+   ],
+   "Hdoc": [
+    "Thomas Friedman",
+    0.0
+   ],
+   "Hblind": [
+    "Thomas Friedman",
+    0.0
+   ],
+   "TG": [
+    "English author David Lodge",
+    0.0
+   ],
+   "AgreeT": [
+    "David Lodge",
+    0.0
+   ],
+   "R3": [
+    "David Lodge",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_11081",
+  "question": "Which film has the director who died earlier, The Fountain Of Madness or Wild And Wonderful?",
+  "opts": [
+   "The Fountain Of Madness",
+   "Wild And Wonderful"
+  ],
+  "reference": [
+   "The Fountain of Madness",
+   "The Fountain Of Madness"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -1.9843749571591616,
+    "D": -2.3437500186264515,
+    "Q": -0.6328124552965164
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Wild And Wonderful",
+    0.0
+   ],
+   "Hflip": [
+    "Wild And Wonderful",
+    0.0
+   ],
+   "Hsym": [
+    "Wild And Wonderful",
+    0.0
+   ],
+   "Hcal": [
+    "Wild And Wonderful",
+    0.0
+   ],
+   "Hdoc": [
+    "Wild And Wonderful",
+    0.0
+   ],
+   "Hblind": [
+    "Wild And Wonderful",
+    0.0
+   ],
+   "TG": [
+    "Wild And Wonderful",
+    0.0
+   ],
+   "AgreeT": [
+    "The Wild and Wonderful Whites of West Virginia",
+    0.0
+   ],
+   "R3": [
+    "The Wild and Wonderful Whites of West Virginia",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_11998",
+  "question": "Which film was released first, Raadha Aur Seeta or The Fate Of The Furious?",
+  "opts": [
+   "Raadha Aur Seeta",
+   "The Fate Of The Furious"
+  ],
+  "reference": [
+   "Raadha Aur Seeta"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 6.476562707430276,
+    "D": -0.6640625149011612,
+    "Q": 4.351562469499186
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Raadha Aur Seeta",
+    1.0
+   ],
+   "Hflip": [
+    "Raadha Aur Seeta",
+    1.0
+   ],
+   "Hsym": [
+    "Raadha Aur Seeta",
+    1.0
+   ],
+   "Hcal": [
+    "Raadha Aur Seeta",
+    1.0
+   ],
+   "Hdoc": [
+    "The Fate Of The Furious",
+    0.0
+   ],
+   "Hblind": [
+    "Raadha Aur Seeta",
+    1.0
+   ],
+   "TG": [
+    "Raadha Aur Seeta",
+    1.0
+   ],
+   "AgreeT": [
+    "Raadha Aur Seeta",
+    1.0
+   ],
+   "R3": [
+    "Raadha Aur Seeta",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_2197",
+  "question": "Which film came out earlier, Painted Post (Film) or Katka'S Reinette Apples?",
+  "opts": [
+   "Painted Post (Film)",
+   "Katka'S Reinette Apples"
+  ],
+  "reference": [
+   "Katka'S Reinette Apples",
+   "Katka's Reinette Apples"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 0.5234375298023224,
+    "D": 1.3046874515712261,
+    "Q": 0.9921875484287739
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Painted Post (Film)",
+    0.0
+   ],
+   "Hflip": [
+    "Painted Post (Film)",
+    0.0
+   ],
+   "Hsym": [
+    "Painted Post (Film)",
+    0.0
+   ],
+   "Hcal": [
+    "Painted Post (Film)",
+    0.0
+   ],
+   "Hdoc": [
+    "Painted Post (Film)",
+    0.0
+   ],
+   "Hblind": [
+    "Painted Post (Film)",
+    0.0
+   ],
+   "TG": [
+    "Painted Post (Film)",
+    0.0
+   ],
+   "AgreeT": [
+    "The Man from Painted Post",
+    0.0
+   ],
+   "R3": [
+    "We cannot determine",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_9462",
+  "question": "Which film has the director who was born earlier, Angélique, Marquise Des Anges or That Man George?",
+  "opts": [
+   "Angélique, Marquise Des Anges",
+   "That Man George"
+  ],
+  "reference": [
+   "Angélique, marquise des anges",
+   "Angélique, Marquise des Anges",
+   "Angélique, Marquise Des Anges"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -2.9687500102445483,
+    "D": 0.4140624850988388,
+    "Q": 0.8437500558793545
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "That Man George",
+    0.0
+   ],
+   "Hflip": [
+    "That Man George",
+    0.0
+   ],
+   "Hsym": [
+    "That Man George",
+    0.0
+   ],
+   "Hcal": [
+    "That Man George",
+    0.0
+   ],
+   "Hdoc": [
+    "Angélique, Marquise Des Anges",
+    1.0
+   ],
+   "Hblind": [
+    "Angélique, Marquise Des Anges",
+    1.0
+   ],
+   "TG": [
+    "That Man George",
+    0.0
+   ],
+   "AgreeT": [
+    "That Man George",
+    0.0
+   ],
+   "R3": [
+    "That Man George",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_3049",
+  "question": "Which film was released more recently, Hollywood Ending or Tales Of An Ancient Empire?",
+  "opts": [
+   "Hollywood Ending",
+   "Tales Of An Ancient Empire"
+  ],
+  "reference": [
+   "Tales Of An Ancient Empire",
+   "Tales of an Ancient Empire"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 5.023437312571332,
+    "D": -2.3359375409781933,
+    "Q": -2.468750037252903
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Hollywood Ending",
+    0.0
+   ],
+   "Hflip": [
+    "Hollywood Ending",
+    0.0
+   ],
+   "Hsym": [
+    "Hollywood Ending",
+    0.0
+   ],
+   "Hcal": [
+    "Hollywood Ending",
+    0.0
+   ],
+   "Hdoc": [
+    "Tales Of An Ancient Empire",
+    1.0
+   ],
+   "Hblind": [
+    "Tales Of An Ancient Empire",
+    1.0
+   ],
+   "TG": [
+    "Hollywood Ending",
+    0.0
+   ],
+   "AgreeT": [
+    "Hollywood Ending",
+    0.0
+   ],
+   "R3": [
+    "Hollywood Ending",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_12006",
+  "question": "Which film has the director who died earlier, The Quest Of Life or A Lizard In A Woman'S Skin?",
+  "opts": [
+   "The Quest Of Life",
+   "A Lizard In A Woman'S Skin"
+  ],
+  "reference": [
+   "Quest of Life",
+   "The Quest Of Life",
+   "The Quest of Life"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -0.9531249850988388,
+    "D": -3.179687443189323,
+    "Q": -1.187500037252903
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "A Lizard In A Woman'S Skin",
+    0.0
+   ],
+   "Hflip": [
+    "A Lizard In A Woman'S Skin",
+    0.0
+   ],
+   "Hsym": [
+    "A Lizard In A Woman'S Skin",
+    0.0
+   ],
+   "Hcal": [
+    "A Lizard In A Woman'S Skin",
+    0.0
+   ],
+   "Hdoc": [
+    "A Lizard In A Woman'S Skin",
+    0.0
+   ],
+   "Hblind": [
+    "A Lizard In A Woman'S Skin",
+    0.0
+   ],
+   "TG": [
+    "A Lizard In A Woman'S Skin",
+    0.0
+   ],
+   "AgreeT": [
+    "A Lizard In A Woman'S Skin",
+    0.0
+   ],
+   "R3": [
+    "A Lizard In A Woman'S Skin",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_8314",
+  "question": "Which film came out first, Made Men (Film) or Mystère À Shanghai?",
+  "opts": [
+   "Made Men (Film)",
+   "Mystère À Shanghai"
+  ],
+  "reference": [
+   "Mystère À Shanghai",
+   "Mystere a Shanghai",
+   "Mystère à Shanghai"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -2.5703125558793545,
+    "D": -1.4296874850988388,
+    "Q": -0.3515625
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Mystère À Shanghai",
+    1.0
+   ],
+   "Hflip": [
+    "Mystère À Shanghai",
+    1.0
+   ],
+   "Hsym": [
+    "Mystère À Shanghai",
+    1.0
+   ],
+   "Hcal": [
+    "Mystère À Shanghai",
+    1.0
+   ],
+   "Hdoc": [
+    "Mystère À Shanghai",
+    1.0
+   ],
+   "Hblind": [
+    "Mystère À Shanghai",
+    1.0
+   ],
+   "TG": [
+    "Mystère À Shanghai",
+    1.0
+   ],
+   "AgreeT": [
+    "Mystère À Shanghai",
+    1.0
+   ],
+   "R3": [
+    "Mystère à Shanghai",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_8615",
+  "question": "Which film has the director who was born earlier, Marooned In Iraq or The Woman In 47?",
+  "opts": [
+   "Marooned In Iraq",
+   "The Woman In 47"
+  ],
+  "reference": [
+   "Woman in 47",
+   "The Woman in 47",
+   "The Woman In 47"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 3.171874917112291,
+    "D": 0.25,
+    "Q": -0.015625033527612686
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Marooned In Iraq",
+    0.0
+   ],
+   "Hflip": [
+    "Marooned In Iraq",
+    0.0
+   ],
+   "Hsym": [
+    "Marooned In Iraq",
+    0.0
+   ],
+   "Hcal": [
+    "Marooned In Iraq",
+    0.0
+   ],
+   "Hdoc": [
+    "Marooned In Iraq",
+    0.0
+   ],
+   "Hblind": [
+    "The Woman In 47",
+    1.0
+   ],
+   "TG": [
+    "Marooned In Iraq",
+    0.0
+   ],
+   "AgreeT": [
+    "Marooned In Iraq",
+    0.0
+   ],
+   "R3": [
+    "Marooned In Iraq",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_4730",
+  "question": "Which film has the director who was born earlier, Broadway Melody Of 1940 or A Slave Of Love?",
+  "opts": [
+   "Broadway Melody Of 1940",
+   "A Slave Of Love"
+  ],
+  "reference": [
+   "Broadway Melody of 1940",
+   "Broadway Melody Of 1940"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 4.937500061554601,
+    "D": -1.0468750298023224,
+    "Q": -1.3671874552965164
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Broadway Melody Of 1940",
+    1.0
+   ],
+   "Hflip": [
+    "Broadway Melody Of 1940",
+    1.0
+   ],
+   "Hsym": [
+    "Broadway Melody Of 1940",
+    1.0
+   ],
+   "Hcal": [
+    "Broadway Melody Of 1940",
+    1.0
+   ],
+   "Hdoc": [
+    "A Slave Of Love",
+    0.0
+   ],
+   "Hblind": [
+    "A Slave Of Love",
+    0.0
+   ],
+   "TG": [
+    "Broadway Melody Of 1940",
+    1.0
+   ],
+   "AgreeT": [
+    "Broadway Melody Of 1940",
+    1.0
+   ],
+   "R3": [
+    "Broadway Melody Of 1940",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_4639",
+  "question": "Who is older, Esko Tommola or Hughes De Beaumont?",
+  "opts": [
+   "Esko Tommola",
+   "Hughes De Beaumont"
+  ],
+  "reference": [
+   "Beaumont",
+   "Hugues De Beaumont",
+   "Hugues de Beaumont",
+   "Hughes De Beaumont",
+   "Hughes de Beaumont"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -1.4843749925494194,
+    "D": 0.8828124552965164,
+    "Q": 2.132812574505806
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Hughes De Beaumont",
+    1.0
+   ],
+   "Hflip": [
+    "Hughes De Beaumont",
+    1.0
+   ],
+   "Hsym": [
+    "Hughes De Beaumont",
+    1.0
+   ],
+   "Hcal": [
+    "Hughes De Beaumont",
+    1.0
+   ],
+   "Hdoc": [
+    "Esko Tommola",
+    0.0
+   ],
+   "Hblind": [
+    "Esko Tommola",
+    0.0
+   ],
+   "TG": [
+    "Hughes De Beaumont",
+    1.0
+   ],
+   "AgreeT": [
+    "Hughes De Beaumont",
+    1.0
+   ],
+   "R3": [
+    "T. Rowland Hughes",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_2802",
+  "question": "Which film whose director was born first, Let'S Live Tonight or Nice Guy Johnny?",
+  "opts": [
+   "Let'S Live Tonight",
+   "Nice Guy Johnny"
+  ],
+  "reference": [
+   "Let's Live Tonight",
+   "Let'S Live Tonight"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 5.22656253745663,
+    "D": -1.2578125596046448,
+    "Q": -1.0156249962747097
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Let'S Live Tonight",
+    1.0
+   ],
+   "Hflip": [
+    "Let'S Live Tonight",
+    1.0
+   ],
+   "Hsym": [
+    "Let'S Live Tonight",
+    1.0
+   ],
+   "Hcal": [
+    "Let'S Live Tonight",
+    1.0
+   ],
+   "Hdoc": [
+    "Nice Guy Johnny",
+    0.0
+   ],
+   "Hblind": [
+    "Nice Guy Johnny",
+    0.0
+   ],
+   "TG": [
+    "Let'S Live Tonight",
+    1.0
+   ],
+   "AgreeT": [
+    "Victor Schertzinger",
+    0.0
+   ],
+   "R3": [
+    "Victor Schertzinger",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7082",
+  "question": "Which film has the director who died first, Eyes Of The Forest or Stardust On The Sage?",
+  "opts": [
+   "Eyes Of The Forest",
+   "Stardust On The Sage"
+  ],
+  "reference": [
+   "Eyes Of The Forest",
+   "Eyes of the Forest"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 0.2109375,
+    "D": -1.8203124403953552,
+    "Q": 0.07812495529651642
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Eyes Of The Forest",
+    1.0
+   ],
+   "Hflip": [
+    "Eyes Of The Forest",
+    1.0
+   ],
+   "Hsym": [
+    "Eyes Of The Forest",
+    1.0
+   ],
+   "Hcal": [
+    "Eyes Of The Forest",
+    1.0
+   ],
+   "Hdoc": [
+    "Stardust On The Sage",
+    0.0
+   ],
+   "Hblind": [
+    "Eyes Of The Forest",
+    1.0
+   ],
+   "TG": [
+    "Eyes Of The Forest",
+    1.0
+   ],
+   "AgreeT": [
+    "Eyes Of The Forest",
+    1.0
+   ],
+   "R3": [
+    "Stardust On The Sage",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7550",
+  "question": "Which film has the director who was born earlier, Holiday In Tyrol or Las Aventuras De Pito Pérez?",
+  "opts": [
+   "Holiday In Tyrol",
+   "Las Aventuras De Pito Pérez"
+  ],
+  "reference": [
+   "Las Aventuras De Pito Pérez",
+   "Las aventuras de Pito Pérez",
+   "Las aventuras de Pito Perez"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 5.867187454627128,
+    "D": 0.3515625,
+    "Q": 2.0468749604187906
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Holiday In Tyrol",
+    0.0
+   ],
+   "Hflip": [
+    "Holiday In Tyrol",
+    0.0
+   ],
+   "Hsym": [
+    "Holiday In Tyrol",
+    0.0
+   ],
+   "Hcal": [
+    "Holiday In Tyrol",
+    0.0
+   ],
+   "Hdoc": [
+    "Holiday In Tyrol",
+    0.0
+   ],
+   "Hblind": [
+    "Holiday In Tyrol",
+    0.0
+   ],
+   "TG": [
+    "Holiday In Tyrol",
+    0.0
+   ],
+   "AgreeT": [
+    "Holiday In Tyrol",
+    0.0
+   ],
+   "R3": [
+    "Holiday In Tyrol",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_123",
+  "question": "Which film has the director born first, Leave It To Henry or The Last Night Of Scheherazade?",
+  "opts": [
+   "Leave It To Henry",
+   "The Last Night Of Scheherazade"
+  ],
+  "reference": [
+   "Leave It To Henry",
+   "Leave It to Henry"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -4.812499973922968,
+    "D": 0.0078125,
+    "Q": -0.6484375149011612
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "The Last Night Of Scheherazade",
+    0.0
+   ],
+   "Hflip": [
+    "The Last Night Of Scheherazade",
+    0.0
+   ],
+   "Hsym": [
+    "The Last Night Of Scheherazade",
+    0.0
+   ],
+   "Hcal": [
+    "The Last Night Of Scheherazade",
+    0.0
+   ],
+   "Hdoc": [
+    "Leave It To Henry",
+    1.0
+   ],
+   "Hblind": [
+    "The Last Night Of Scheherazade",
+    0.0
+   ],
+   "TG": [
+    "The Last Night Of Scheherazade",
+    0.0
+   ],
+   "AgreeT": [
+    "The Last Night Of Scheherazade",
+    0.0
+   ],
+   "R3": [
+    "The Last Night Of Scheherazade",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_10483",
+  "question": "Which film whose director is younger, And Now Tomorrow or Angel On The Amazon?",
+  "opts": [
+   "And Now Tomorrow",
+   "Angel On The Amazon"
+  ],
+  "reference": [
+   "Angel On The Amazon",
+   "Angel on the Amazon",
+   "Drums Along the Amazon"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 2.3671875279396772,
+    "D": 0.5703124701976776,
+    "Q": -0.1953125
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "And Now Tomorrow",
+    0.0
+   ],
+   "Hflip": [
+    "And Now Tomorrow",
+    0.0
+   ],
+   "Hsym": [
+    "And Now Tomorrow",
+    0.0
+   ],
+   "Hcal": [
+    "And Now Tomorrow",
+    0.0
+   ],
+   "Hdoc": [
+    "And Now Tomorrow",
+    0.0
+   ],
+   "Hblind": [
+    "Angel On The Amazon",
+    1.0
+   ],
+   "TG": [
+    "Angel On The Amazon",
+    1.0
+   ],
+   "AgreeT": [
+    "Angel On The Amazon",
+    1.0
+   ],
+   "R3": [
+    "Angel On The Amazon",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_4599",
+  "question": "Who has worked for more film companies, Kelly Reichardt or Jacques Tourneur?",
+  "opts": [
+   "Kelly Reichardt",
+   "Jacques Tourneur"
+  ],
+  "reference": [
+   "Jacques Tourneur"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -6.906250149681,
+    "D": 0.03125,
+    "Q": 0.3984374701976776
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Jacques Tourneur",
+    1.0
+   ],
+   "Hflip": [
+    "Jacques Tourneur",
+    1.0
+   ],
+   "Hsym": [
+    "Jacques Tourneur",
+    1.0
+   ],
+   "Hcal": [
+    "Jacques Tourneur",
+    1.0
+   ],
+   "Hdoc": [
+    "Kelly Reichardt",
+    0.0
+   ],
+   "Hblind": [
+    "Kelly Reichardt",
+    0.0
+   ],
+   "TG": [
+    "Jacques Tourneur",
+    1.0
+   ],
+   "AgreeT": [
+    "Jacques Tourneur",
+    1.0
+   ],
+   "R3": [
+    "Kelly Reichardt",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_10184",
+  "question": "Which film has the director who was born earlier, Spy Of Napoleon or Song Of Dolores?",
+  "opts": [
+   "Spy Of Napoleon",
+   "Song Of Dolores"
+  ],
+  "reference": [
+   "Spy of Napoleon",
+   "Spy Of Napoleon"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -1.9296874552965164,
+    "D": 0.5312499850988388,
+    "Q": -0.7187499776482582
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Song Of Dolores",
+    0.0
+   ],
+   "Hflip": [
+    "Song Of Dolores",
+    0.0
+   ],
+   "Hsym": [
+    "Song Of Dolores",
+    0.0
+   ],
+   "Hcal": [
+    "Song Of Dolores",
+    0.0
+   ],
+   "Hdoc": [
+    "Spy Of Napoleon",
+    1.0
+   ],
+   "Hblind": [
+    "Song Of Dolores",
+    0.0
+   ],
+   "TG": [
+    "Song Of Dolores",
+    0.0
+   ],
+   "AgreeT": [
+    "Frank Lloyd",
+    0.0
+   ],
+   "R3": [
+    "Frank Lloyd",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_6911",
+  "question": "Which film has the director who died later, Lukket Avdeling or Three Hearts For Julia?",
+  "opts": [
+   "Lukket Avdeling",
+   "Three Hearts For Julia"
+  ],
+  "reference": [
+   "Three Hearts For Julia",
+   "Three Hearts for Julia"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 0,
+   "avg": {
+    "T": -0.2812500298023224,
+    "D": -0.0546875,
+    "Q": -0.4609374925494194
+   },
+   "calibrated": 0,
+   "symmetric": 1,
+   "conflict": true
+  },
+  "variants": {
+   "H": [
+    "Three Hearts For Julia",
+    1.0
+   ],
+   "Hflip": [
+    "Lukket Avdeling",
+    0.0
+   ],
+   "Hsym": [
+    "Three Hearts For Julia",
+    1.0
+   ],
+   "Hcal": [
+    "Lukket Avdeling",
+    0.0
+   ],
+   "Hdoc": [
+    "Three Hearts For Julia",
+    1.0
+   ],
+   "Hblind": [
+    "Three Hearts For Julia",
+    1.0
+   ],
+   "TG": [
+    "Three Hearts For Julia",
+    1.0
+   ],
+   "AgreeT": [
+    "Three Hearts For Julia",
+    1.0
+   ],
+   "R3": [
+    "May 10, 1991",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_5400",
+  "question": "Which film was released more recently, My Dear Muthachan or Tüzolto Utca 25?",
+  "opts": [
+   "My Dear Muthachan",
+   "Tüzolto Utca 25"
+  ],
+  "reference": [
+   "My Dear Muthachan"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -1.3750000447034836,
+    "D": -0.5000000298023224,
+    "Q": -1.1640625149011612
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Tüzolto Utca 25",
+    0.0
+   ],
+   "Hflip": [
+    "Tüzolto Utca 25",
+    0.0
+   ],
+   "Hsym": [
+    "Tüzolto Utca 25",
+    0.0
+   ],
+   "Hcal": [
+    "Tüzolto Utca 25",
+    0.0
+   ],
+   "Hdoc": [
+    "Tüzolto Utca 25",
+    0.0
+   ],
+   "Hblind": [
+    "Tüzolto Utca 25",
+    0.0
+   ],
+   "TG": [
+    "My Dear Muthachan",
+    1.0
+   ],
+   "AgreeT": [
+    "52Hz, I Love You",
+    0.0
+   ],
+   "R3": [
+    "52Hz, I Love You",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_6429",
+  "question": "Which film has the director who is older, The Right Person or The Curtain Falls?",
+  "opts": [
+   "The Right Person",
+   "The Curtain Falls"
+  ],
+  "reference": [
+   "Curtain Falls",
+   "The Curtain Falls"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 6.421875099425961,
+    "D": 0.007812514901161194,
+    "Q": 0.2578124850988388
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "The Right Person",
+    0.0
+   ],
+   "Hflip": [
+    "The Right Person",
+    0.0
+   ],
+   "Hsym": [
+    "The Right Person",
+    0.0
+   ],
+   "Hcal": [
+    "The Right Person",
+    0.0
+   ],
+   "Hdoc": [
+    "The Right Person",
+    0.0
+   ],
+   "Hblind": [
+    "The Right Person",
+    0.0
+   ],
+   "TG": [
+    "The Right Person",
+    0.0
+   ],
+   "AgreeT": [
+    "The Right Person",
+    0.0
+   ],
+   "R3": [
+    "The Right Person",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_10546",
+  "question": "Who was born earlier, Vladimir Jovančić or Denisa Dvořáková?",
+  "opts": [
+   "Vladimir Jovančić",
+   "Denisa Dvořáková"
+  ],
+  "reference": [
+   "Vladimir Jovančić"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 1.367187462747097,
+    "D": 0.5703124850988388,
+    "Q": 0.8515624776482582
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Vladimir Jovančić",
+    1.0
+   ],
+   "Hflip": [
+    "Vladimir Jovančić",
+    1.0
+   ],
+   "Hsym": [
+    "Vladimir Jovančić",
+    1.0
+   ],
+   "Hcal": [
+    "Vladimir Jovančić",
+    1.0
+   ],
+   "Hdoc": [
+    "Vladimir Jovančić",
+    1.0
+   ],
+   "Hblind": [
+    "Vladimir Jovančić",
+    1.0
+   ],
+   "TG": [
+    "Vladimir Jovančić",
+    1.0
+   ],
+   "AgreeT": [
+    "Vladimir Jovančić",
+    1.0
+   ],
+   "R3": [
+    "Vladimir Jovančić",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_2714",
+  "question": "Which film has the director who is older than the other, Anjaan Hai Koi or Calling The Tune? ",
+  "opts": [
+   "Anjaan Hai Koi",
+   "Calling The Tune"
+  ],
+  "reference": [
+   "Calling The Tune"
+  ],
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -2.9531249571591616,
+    "D": -0.1953125,
+    "Q": -0.3515624385327101
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Calling The Tune",
+    1.0
+   ],
+   "Hflip": [
+    "Calling The Tune",
+    1.0
+   ],
+   "Hsym": [
+    "Calling The Tune",
+    1.0
+   ],
+   "Hcal": [
+    "Calling The Tune",
+    1.0
+   ],
+   "Hdoc": [
+    "Calling The Tune",
+    1.0
+   ],
+   "Hblind": [
+    "Calling The Tune",
+    1.0
+   ],
+   "TG": [
+    "Calling The Tune",
+    1.0
+   ],
+   "AgreeT": [
+    "Calling The Tune",
+    1.0
+   ],
+   "R3": [
+    "Calling The Tune",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7733",
+  "question": "Which film has the director who is older, Shehar Aur Sapna or The Last Lord?",
+  "opts": [
+   "Shehar Aur Sapna",
+   "The Last Lord"
+  ],
+  "reference": [
+   "Last Lord",
+   "The Last Lord",
+   "L'ultimo lord"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 2.25781246740371,
+    "D": 2.0937500465661287,
+    "Q": 0.4218750633299351
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Shehar Aur Sapna",
+    0.0
+   ],
+   "Hflip": [
+    "Shehar Aur Sapna",
+    0.0
+   ],
+   "Hsym": [
+    "Shehar Aur Sapna",
+    0.0
+   ],
+   "Hcal": [
+    "Shehar Aur Sapna",
+    0.0
+   ],
+   "Hdoc": [
+    "Shehar Aur Sapna",
+    0.0
+   ],
+   "Hblind": [
+    "Shehar Aur Sapna",
+    0.0
+   ],
+   "TG": [
+    "Shehar Aur Sapna",
+    0.0
+   ],
+   "AgreeT": [
+    "Shehar Aur Sapna",
+    0.0
+   ],
+   "R3": [
+    "Shehar Aur Sapna",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_6831",
+  "question": "Which film has the director who was born first, Song O' My Heart or Sons Of New Mexico?",
+  "opts": [
+   "Song O' My Heart",
+   "Sons Of New Mexico"
+  ],
+  "reference": [
+   "Song o' My Heart",
+   "Song O' My Heart"
+  ],
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 1.984374973922968,
+    "D": 2.492187477648258,
+    "Q": 0.5781250204890966
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "variants": {
+   "H": [
+    "Song O' My Heart",
+    1.0
+   ],
+   "Hflip": [
+    "Song O' My Heart",
+    1.0
+   ],
+   "Hsym": [
+    "Song O' My Heart",
+    1.0
+   ],
+   "Hcal": [
+    "Song O' My Heart",
+    1.0
+   ],
+   "Hdoc": [
+    "Song O' My Heart",
+    1.0
+   ],
+   "Hblind": [
+    "Song O' My Heart",
+    1.0
+   ],
+   "TG": [
+    "Song O' My Heart",
+    1.0
+   ],
+   "AgreeT": [
+    "Song O' My Heart",
+    1.0
+   ],
+   "R3": [
+    "Song o' My Heart",
+    1.0
+   ]
+  }
+ }
+]

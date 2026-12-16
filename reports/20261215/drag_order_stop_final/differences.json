@@ -1,0 +1,6330 @@
+[
+ {
+  "key": "2wiki/dev_10259",
+  "question": "Do both directors of films Kaalapani and Leaving Home – The Life & Music Of Indian Ocean have the same nationality?",
+  "refs": [
+   "yes"
+  ],
+  "stage": 1,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "no",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "No",
+    0.0
+   ],
+   "R2": [
+    "No",
+    0.0
+   ],
+   "R3": [
+    "Yes",
+    1.0
+   ],
+   "TG": [
+    "No",
+    0.0
+   ],
+   "AgreeT": [
+    "No",
+    0.0
+   ],
+   "H": [
+    "No",
+    0.0
+   ],
+   "Hflip": [
+    "No",
+    0.0
+   ],
+   "Hsym": [
+    "No",
+    0.0
+   ],
+   "Hcal": [
+    "No",
+    0.0
+   ],
+   "Latecal": [
+    "No",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_10413",
+  "question": "Who is younger, Frank H. Johnson or Fritz Jungblut?",
+  "refs": [
+   "Fritz Jungblut"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "frank h johnson",
+   "opp": "",
+   "judge": "frank h johnson",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "fritz jungblut",
+   "judge": "fritz jungblut",
+   "valid": true
+  },
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -1.085937526077032,
+    "D": 1.1015625,
+    "Q": 0.7187499925494194
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Frank H. Johnson",
+    0.0
+   ],
+   "R2": [
+    "Fritz Jungblut",
+    1.0
+   ],
+   "R3": [
+    "Frank H. Johnson",
+    0.0
+   ],
+   "TG": [
+    "Frank H. Johnson",
+    0.0
+   ],
+   "AgreeT": [
+    "Frank H. Johnson",
+    0.0
+   ],
+   "H": [
+    "Fritz Jungblut",
+    1.0
+   ],
+   "Hflip": [
+    "Fritz Jungblut",
+    1.0
+   ],
+   "Hsym": [
+    "Fritz Jungblut",
+    1.0
+   ],
+   "Hcal": [
+    "Fritz Jungblut",
+    1.0
+   ],
+   "Latecal": [
+    "Frank H. Johnson",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_10456",
+  "question": "Which film whose director was born first, Crimen A Las Tres or The Working Class Goes To Heaven?",
+  "refs": [
+   "Crimen a las tres",
+   "Crimen A Las Tres",
+   "Crimen a las 3"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "adolfo aristarain",
+   "judge": "adolfo aristarain",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "crimen las tres",
+   "opp": "",
+   "judge": "crimen las tres",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 1.6953125558793545,
+    "D": -0.9609374850988388,
+    "Q": -1.3593749515712261
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Adolfo Aristarain",
+    0.0
+   ],
+   "R2": [
+    "Crimen A Las Tres",
+    1.0
+   ],
+   "R3": [
+    "The Working Class Goes To Heaven",
+    0.0
+   ],
+   "TG": [
+    "The Working Class Goes To Heaven",
+    0.0
+   ],
+   "AgreeT": [
+    "The Working Class Goes To Heaven",
+    0.0
+   ],
+   "H": [
+    "Crimen A Las Tres",
+    1.0
+   ],
+   "Hflip": [
+    "Crimen A Las Tres",
+    1.0
+   ],
+   "Hsym": [
+    "Crimen A Las Tres",
+    1.0
+   ],
+   "Hcal": [
+    "Crimen A Las Tres",
+    1.0
+   ],
+   "Latecal": [
+    "The Working Class Goes To Heaven",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_10483",
+  "question": "Which film whose director is younger, And Now Tomorrow or Angel On The Amazon?",
+  "refs": [
+   "Angel On The Amazon",
+   "Angel on the Amazon",
+   "Drums Along the Amazon"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "angel on amazon",
+   "opp": "",
+   "judge": "angel on amazon",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "angel on amazon",
+   "opp": "and now tomorrow",
+   "judge": "and now tomorrow",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 2.3671875279396772,
+    "D": 0.5703124701976776,
+    "Q": -0.1953125
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Angel On The Amazon",
+    1.0
+   ],
+   "R2": [
+    "And Now Tomorrow",
+    0.0
+   ],
+   "R3": [
+    "Angel On The Amazon",
+    1.0
+   ],
+   "TG": [
+    "Angel On The Amazon",
+    1.0
+   ],
+   "AgreeT": [
+    "Angel On The Amazon",
+    1.0
+   ],
+   "H": [
+    "And Now Tomorrow",
+    0.0
+   ],
+   "Hflip": [
+    "And Now Tomorrow",
+    0.0
+   ],
+   "Hsym": [
+    "And Now Tomorrow",
+    0.0
+   ],
+   "Hcal": [
+    "And Now Tomorrow",
+    0.0
+   ],
+   "Latecal": [
+    "Angel On The Amazon",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_10540",
+  "question": "Which country the director of film Labu Dan Labi is from?",
+  "refs": [
+   "Malaysia",
+   "Malaysia Federation",
+   "Federation of Malaysia",
+   "my",
+   "🇲🇾",
+   "MYS",
+   "MAS"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "singapore",
+   "opp": "malaysia",
+   "judge": "malaysia",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "singapore",
+   "opp": "malaysia",
+   "judge": "malaysia",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Malaysia",
+    1.0
+   ],
+   "R2": [
+    "Malaysia",
+    1.0
+   ],
+   "R3": [
+    "Singapore",
+    0.0
+   ],
+   "TG": [
+    "Malaysia",
+    1.0
+   ],
+   "AgreeT": [
+    "Malaysia",
+    1.0
+   ],
+   "H": [
+    "Malaysia",
+    1.0
+   ],
+   "Hflip": [
+    "Malaysia",
+    1.0
+   ],
+   "Hsym": [
+    "Malaysia",
+    1.0
+   ],
+   "Hcal": [
+    "Malaysia",
+    1.0
+   ],
+   "Latecal": [
+    "Malaysia",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_10722",
+  "question": "Which film whose director was born first, The Brain Leeches or Forged Passport?",
+  "refs": [
+   "Forged Passport"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "jerry warren",
+   "judge": "jerry warren",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "guido brignone",
+   "opp": "guido brignone",
+   "judge": "guido brignone",
+   "valid": false
+  },
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -2.289062589406967,
+    "D": 1.1171874850988388,
+    "Q": -0.5078125149011612
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Jerry Warren",
+    0.0
+   ],
+   "R2": [
+    "Guido Brignone",
+    0.0
+   ],
+   "R3": [
+    "Jerry Warren",
+    0.0
+   ],
+   "TG": [
+    "Forged Passport",
+    1.0
+   ],
+   "AgreeT": [
+    "Forged Passport",
+    1.0
+   ],
+   "H": [
+    "Forged Passport",
+    1.0
+   ],
+   "Hflip": [
+    "Forged Passport",
+    1.0
+   ],
+   "Hsym": [
+    "Forged Passport",
+    1.0
+   ],
+   "Hcal": [
+    "Forged Passport",
+    1.0
+   ],
+   "Latecal": [
+    "Forged Passport",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_11151",
+  "question": "Which film has the director who was born later, Esterina or The Loves Of Letty?",
+  "refs": [
+   "Esterina"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "loves of letty",
+   "judge": "loves of letty",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "esterina",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 0.578125,
+    "D": 0.78125,
+    "Q": 0.4140624850988388
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "The Loves Of Letty",
+    0.0
+   ],
+   "R2": [
+    "Esterina",
+    1.0
+   ],
+   "R3": [
+    "The Loves Of Letty",
+    0.0
+   ],
+   "TG": [
+    "The Loves Of Letty",
+    0.0
+   ],
+   "AgreeT": [
+    "The Loves Of Letty",
+    0.0
+   ],
+   "H": [
+    "Esterina",
+    1.0
+   ],
+   "Hflip": [
+    "Esterina",
+    1.0
+   ],
+   "Hsym": [
+    "Esterina",
+    1.0
+   ],
+   "Hcal": [
+    "Esterina",
+    1.0
+   ],
+   "Latecal": [
+    "The Loves Of Letty",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_11468",
+  "question": "Which film was released more recently, The Face Of A Genius or Cowboy Bebop: The Movie?",
+  "refs": [
+   "Cowboy Bebop: Knockin' on Heaven's Door",
+   "Cowboy Bebop: The Movie",
+   "Cowboy Bebop: Tengoku no Tobira"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "cowboy bebop movie",
+   "opp": "",
+   "judge": "cowboy bebop movie",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "cowboy bebop movie",
+   "opp": "they were released in same year",
+   "judge": "cowboy bebop movie",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Cowboy Bebop: The Movie",
+    1.0
+   ],
+   "R2": [
+    "Cowboy Bebop: The Movie",
+    1.0
+   ],
+   "R3": [
+    "The Face Of A Genius",
+    0.0
+   ],
+   "TG": [
+    "Cowboy Bebop: The Movie",
+    1.0
+   ],
+   "AgreeT": [
+    "Cowboy Bebop: The Movie",
+    1.0
+   ],
+   "H": [
+    "Cowboy Bebop: The Movie",
+    1.0
+   ],
+   "Hflip": [
+    "Cowboy Bebop: The Movie",
+    1.0
+   ],
+   "Hsym": [
+    "Cowboy Bebop: The Movie",
+    1.0
+   ],
+   "Hcal": [
+    "Cowboy Bebop: The Movie",
+    1.0
+   ],
+   "Latecal": [
+    "Cowboy Bebop: The Movie",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_11650",
+  "question": "Who was born later, Lo Kuo-Hua or John Louis Ii, Prince Of Anhalt-Zerbst?",
+  "refs": [
+   "Lo Kuo Hua",
+   "Lo Kuo-Hua",
+   "Lo Kuo-hua"
+  ],
+  "stage": 2,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "lo kuohua",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "john louis ii prince of anhaltzerbst",
+   "judge": "lo kuohua",
+   "valid": true
+  },
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -1.8437500596046448,
+    "D": -0.6093749701976776,
+    "Q": 2.1718749972060323
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Lo Kuo-Hua",
+    1.0
+   ],
+   "R2": [
+    "Lo Kuo-Hua",
+    1.0
+   ],
+   "R3": [
+    "We cannot determine who was born later",
+    0.0
+   ],
+   "TG": [
+    "John Louis Ii, Prince Of Anhalt-Zerbst",
+    0.0
+   ],
+   "AgreeT": [
+    "Lo Kuo-Hua",
+    1.0
+   ],
+   "H": [
+    "Lo Kuo-Hua",
+    1.0
+   ],
+   "Hflip": [
+    "Lo Kuo-Hua",
+    1.0
+   ],
+   "Hsym": [
+    "Lo Kuo-Hua",
+    1.0
+   ],
+   "Hcal": [
+    "Lo Kuo-Hua",
+    1.0
+   ],
+   "Latecal": [
+    "Lo Kuo-Hua",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_11945",
+  "question": "Which film was released first, Vetri Vizha or The Supporter?",
+  "refs": [
+   "Vetri Vizha"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "veta",
+   "opp": "vetri vizha",
+   "judge": "vetri vizha",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "veta",
+   "opp": "vetri vizha",
+   "judge": "veta",
+   "valid": false
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 4.062499979510903,
+    "D": 5.906249906343874,
+    "Q": 3.4765625884756446
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Vetri Vizha",
+    1.0
+   ],
+   "R2": [
+    "Veta",
+    0.0
+   ],
+   "R3": [
+    "Veta",
+    0.0
+   ],
+   "TG": [
+    "Vetri Vizha",
+    1.0
+   ],
+   "AgreeT": [
+    "Vetri Vizha",
+    1.0
+   ],
+   "H": [
+    "Vetri Vizha",
+    1.0
+   ],
+   "Hflip": [
+    "Vetri Vizha",
+    1.0
+   ],
+   "Hsym": [
+    "Vetri Vizha",
+    1.0
+   ],
+   "Hcal": [
+    "Vetri Vizha",
+    1.0
+   ],
+   "Latecal": [
+    "Vetri Vizha",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_12200",
+  "question": "Which film has the director who was born later, Navy Nurse or The Face In The Fog?",
+  "refs": [
+   "Navy Nurse"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "navy nurse",
+   "judge": "navy nurse",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "navy nurse",
+   "opp": "navy nurse",
+   "judge": "navy nurse",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 3.3515624990686774,
+    "D": 0.0859374850988388,
+    "Q": 0.11718752980232239
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Navy Nurse",
+    1.0
+   ],
+   "R2": [
+    "Navy Nurse",
+    1.0
+   ],
+   "R3": [
+    "The Face In The Fog",
+    0.0
+   ],
+   "TG": [
+    "Navy Nurse",
+    1.0
+   ],
+   "AgreeT": [
+    "Navy Nurse",
+    1.0
+   ],
+   "H": [
+    "Navy Nurse",
+    1.0
+   ],
+   "Hflip": [
+    "Navy Nurse",
+    1.0
+   ],
+   "Hsym": [
+    "Navy Nurse",
+    1.0
+   ],
+   "Hcal": [
+    "Navy Nurse",
+    1.0
+   ],
+   "Latecal": [
+    "Navy Nurse",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_12474",
+  "question": "Who was born earlier, Justo Mullor García or Krzysztof Jabłoński?",
+  "refs": [
+   "Justo Mullor Garcia",
+   "Justo Mullor García"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "january 21 1963",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "krzysztof jabłoński",
+   "judge": "krzysztof jabłoński",
+   "valid": true
+  },
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -2.5937499925494194,
+    "D": 0.1874999850988388,
+    "Q": 2.1875000447034836
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "January 21, 1963",
+    0.0
+   ],
+   "R2": [
+    "Krzysztof Jabłoński",
+    0.0
+   ],
+   "R3": [
+    "We cannot determine who was born earlier between Justo Mullor García and Krzysztof Jabłoński because we do not have information on Justo Mullor García's birthdate",
+    0.0
+   ],
+   "TG": [
+    "Justo Mullor García",
+    1.0
+   ],
+   "AgreeT": [
+    "Justo Mullor García",
+    1.0
+   ],
+   "H": [
+    "Krzysztof Jabłoński",
+    0.0
+   ],
+   "Hflip": [
+    "Krzysztof Jabłoński",
+    0.0
+   ],
+   "Hsym": [
+    "Krzysztof Jabłoński",
+    0.0
+   ],
+   "Hcal": [
+    "Krzysztof Jabłoński",
+    0.0
+   ],
+   "Latecal": [
+    "Justo Mullor García",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_1712",
+  "question": "Which film came out earlier, The Cry Of Jazz or Tu Je Sei?",
+  "refs": [
+   "The Cry Of Jazz",
+   "The Cry of Jazz",
+   "Cry of Jazz"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "cry of jazz",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "we cant determine which film came out first",
+   "opp": "cry of jazz",
+   "judge": "cry of jazz",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 2.3828125186264515,
+    "D": 2.9374999664723873,
+    "Q": 2.937500026077032
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "The Cry of Jazz",
+    1.0
+   ],
+   "R2": [
+    "The Cry of Jazz",
+    1.0
+   ],
+   "R3": [
+    "We can't determine which film came out first",
+    0.0
+   ],
+   "TG": [
+    "The Cry of Jazz",
+    1.0
+   ],
+   "AgreeT": [
+    "The Cry of Jazz",
+    1.0
+   ],
+   "H": [
+    "The Cry of Jazz",
+    1.0
+   ],
+   "Hflip": [
+    "The Cry of Jazz",
+    1.0
+   ],
+   "Hsym": [
+    "The Cry of Jazz",
+    1.0
+   ],
+   "Hcal": [
+    "The Cry of Jazz",
+    1.0
+   ],
+   "Latecal": [
+    "The Cry of Jazz",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_1734",
+  "question": "Who was born later, Maciej Cieplucha or Graham Strange?",
+  "refs": [
+   "Maciej Cieplucha"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "1975",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "maciej cieplucha",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 1,
+   "avg": {
+    "T": -0.171875,
+    "D": 0.9765624850988388,
+    "Q": 1.3593750149011612
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": true
+  },
+  "decisions": {
+   "R1": [
+    "1975",
+    0.0
+   ],
+   "R2": [
+    "Maciej Cieplucha",
+    1.0
+   ],
+   "R3": [
+    "We cannot determine who was born later",
+    0.0
+   ],
+   "TG": [
+    "Graham Strange",
+    0.0
+   ],
+   "AgreeT": [
+    "Graham Strange",
+    0.0
+   ],
+   "H": [
+    "Maciej Cieplucha",
+    1.0
+   ],
+   "Hflip": [
+    "Graham Strange",
+    0.0
+   ],
+   "Hsym": [
+    "Graham Strange",
+    0.0
+   ],
+   "Hcal": [
+    "Graham Strange",
+    0.0
+   ],
+   "Latecal": [
+    "Graham Strange",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_208",
+  "question": "Which film came out earlier, Niyoti or Angali Pangali?",
+  "refs": [
+   "Niyoti"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "phool aur angaar",
+   "opp": "",
+   "judge": "1993",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "niyoti",
+   "opp": "angali pangali",
+   "judge": "angali pangali",
+   "valid": true
+  },
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -2.2578125465661287,
+    "D": -0.0078125,
+    "Q": -0.5625000149011612
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "1993",
+    0.0
+   ],
+   "R2": [
+    "Angali Pangali",
+    0.0
+   ],
+   "R3": [
+    "Angali Pangali",
+    0.0
+   ],
+   "TG": [
+    "Niyoti",
+    1.0
+   ],
+   "AgreeT": [
+    "Niyoti",
+    1.0
+   ],
+   "H": [
+    "Angali Pangali",
+    0.0
+   ],
+   "Hflip": [
+    "Angali Pangali",
+    0.0
+   ],
+   "Hsym": [
+    "Angali Pangali",
+    0.0
+   ],
+   "Hcal": [
+    "Angali Pangali",
+    0.0
+   ],
+   "Latecal": [
+    "Niyoti",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_2311",
+  "question": "Who is older, Eliseo Salugta or Serjius?",
+  "refs": [
+   "Serjius"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "its impossible to determine",
+   "judge": "its impossible to determine",
+   "valid": false
+  },
+  "round2": {
+   "one": 1,
+   "flip": 0,
+   "avg": {
+    "T": 0.046875,
+    "D": 0.234375,
+    "Q": 1.531250024214387
+   },
+   "calibrated": 1,
+   "symmetric": 0,
+   "conflict": true
+  },
+  "decisions": {
+   "R1": [
+    "Neither",
+    0.0
+   ],
+   "R2": [
+    "It's impossible to determine",
+    0.0
+   ],
+   "R3": [
+    "We cannot determine who is older between Eliseo Salugta and Serjius",
+    0.0
+   ],
+   "TG": [
+    "Serjius",
+    1.0
+   ],
+   "AgreeT": [
+    "Serjius",
+    1.0
+   ],
+   "H": [
+    "Serjius",
+    1.0
+   ],
+   "Hflip": [
+    "Eliseo Salugta",
+    0.0
+   ],
+   "Hsym": [
+    "Eliseo Salugta",
+    0.0
+   ],
+   "Hcal": [
+    "Serjius",
+    1.0
+   ],
+   "Latecal": [
+    "Serjius",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_2802",
+  "question": "Which film whose director was born first, Let'S Live Tonight or Nice Guy Johnny?",
+  "refs": [
+   "Let's Live Tonight",
+   "Let'S Live Tonight"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "victor schertzinger",
+   "opp": "",
+   "judge": "victor schertzinger",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "victor schertzinger",
+   "opp": "victor schertzinger",
+   "judge": "victor schertzinger",
+   "valid": false
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 5.22656253745663,
+    "D": -1.2578125596046448,
+    "Q": -1.0156249962747097
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Victor Schertzinger",
+    0.0
+   ],
+   "R2": [
+    "Victor Schertzinger",
+    0.0
+   ],
+   "R3": [
+    "Victor Schertzinger",
+    0.0
+   ],
+   "TG": [
+    "Let'S Live Tonight",
+    1.0
+   ],
+   "AgreeT": [
+    "Victor Schertzinger",
+    0.0
+   ],
+   "H": [
+    "Let'S Live Tonight",
+    1.0
+   ],
+   "Hflip": [
+    "Let'S Live Tonight",
+    1.0
+   ],
+   "Hsym": [
+    "Let'S Live Tonight",
+    1.0
+   ],
+   "Hcal": [
+    "Let'S Live Tonight",
+    1.0
+   ],
+   "Latecal": [
+    "Let'S Live Tonight",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_3076",
+  "question": "Who is younger, Casimir Gide or Gorka Brit?",
+  "refs": [
+   "Gorka Brit",
+   "Gorka Brit Gallego"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "no winner can be determined",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "i couldnt determine who is younger between casimir gide and gorka brit",
+   "judge": "i couldnt determine who is younger between casimir gide and gorka brit",
+   "valid": false
+  },
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -0.2734375,
+    "D": -0.6328124850988388,
+    "Q": -0.09375002235174179
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "No winner can be determined",
+    0.0
+   ],
+   "R2": [
+    "I couldn't determine who is younger between Casimir Gide and Gorka Brit",
+    0.0
+   ],
+   "R3": [
+    "Gorka Irujo Brit",
+    0.0
+   ],
+   "TG": [
+    "Gorka Brit",
+    1.0
+   ],
+   "AgreeT": [
+    "Gorka Brit",
+    1.0
+   ],
+   "H": [
+    "Gorka Brit",
+    1.0
+   ],
+   "Hflip": [
+    "Gorka Brit",
+    1.0
+   ],
+   "Hsym": [
+    "Gorka Brit",
+    1.0
+   ],
+   "Hcal": [
+    "Gorka Brit",
+    1.0
+   ],
+   "Latecal": [
+    "Gorka Brit",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_3085",
+  "question": "What is the place of birth of the composer of song Fünf Lieder, Op. 105 (Brahms)?",
+  "refs": [
+   "Hamburg, Germany",
+   "Hamburg",
+   "Free and Hanseatic City of Hamburg"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "germany",
+   "opp": "hamburg germany",
+   "judge": "hamburg germany",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "hamburg germany",
+   "opp": "hamburg germany",
+   "judge": "hamburg germany",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Hamburg, Germany",
+    1.0
+   ],
+   "R2": [
+    "Hamburg, Germany",
+    1.0
+   ],
+   "R3": [
+    "Vienna, Austria",
+    0.0
+   ],
+   "TG": [
+    "Hamburg, Germany",
+    1.0
+   ],
+   "AgreeT": [
+    "Hamburg, Germany",
+    1.0
+   ],
+   "H": [
+    "Hamburg, Germany",
+    1.0
+   ],
+   "Hflip": [
+    "Hamburg, Germany",
+    1.0
+   ],
+   "Hsym": [
+    "Hamburg, Germany",
+    1.0
+   ],
+   "Hcal": [
+    "Hamburg, Germany",
+    1.0
+   ],
+   "Latecal": [
+    "Hamburg, Germany",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_3609",
+  "question": "Who was born later, William Caswell (Military General) or Raimundo De Madrazo Y Garreta?",
+  "refs": [
+   "madrazo R.",
+   "Raimondo de Madrazo y Garreta",
+   "raymundo madrazo",
+   "Raimundo de Madrazo",
+   "Raimundo Madrazo",
+   "Raimundo Madrazo Garreta",
+   "Raimundo De Madrazo Y Garreta",
+   "Raymundo de Madrazo",
+   "raimunde de madrazo",
+   "Raimundo de Madrazo Garreta",
+   "Madrazo",
+   "Raimundo y Garreta de Madrazo",
+   "Madrazo y Garreta",
+   "r. de madrazo",
+   "Raimundo de Madrazo y Garreta",
+   "Don Raimundo de Madrazo"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "raimundo de madrazo y garreta",
+   "judge": "raimundo de madrazo y garreta",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "",
+   "opp": "raimundo de madrazo y garreta",
+   "judge": "raimundo de madrazo y garreta",
+   "valid": true
+  },
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -1.9765624552965164,
+    "D": -0.59375,
+    "Q": 0.359375
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Raimundo De Madrazo Y Garreta",
+    1.0
+   ],
+   "R2": [
+    "Raimundo De Madrazo Y Garreta",
+    1.0
+   ],
+   "R3": [
+    "We cannot determine",
+    0.0
+   ],
+   "TG": [
+    "Raimundo De Madrazo Y Garreta",
+    1.0
+   ],
+   "AgreeT": [
+    "Raimundo De Madrazo Y Garreta",
+    1.0
+   ],
+   "H": [
+    "Raimundo De Madrazo Y Garreta",
+    1.0
+   ],
+   "Hflip": [
+    "Raimundo De Madrazo Y Garreta",
+    1.0
+   ],
+   "Hsym": [
+    "Raimundo De Madrazo Y Garreta",
+    1.0
+   ],
+   "Hcal": [
+    "Raimundo De Madrazo Y Garreta",
+    1.0
+   ],
+   "Latecal": [
+    "Raimundo De Madrazo Y Garreta",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_3699",
+  "question": "Which film was released more recently, Lani Loa – The Passage or The Heart Of Ezra Greer?",
+  "refs": [
+   "Lani Loa – The Passage"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "lani loa – passage",
+   "judge": "lani loa – passage",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "",
+   "opp": "lani loa – passage",
+   "judge": "lani loa – passage",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 2.6328125,
+    "D": 1.1796875,
+    "Q": 1.0859374776482582
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Lani Loa – The Passage",
+    1.0
+   ],
+   "R2": [
+    "Lani Loa – The Passage",
+    1.0
+   ],
+   "R3": [
+    "We cannot determine which film was released more recently",
+    0.0
+   ],
+   "TG": [
+    "Lani Loa – The Passage",
+    1.0
+   ],
+   "AgreeT": [
+    "Lani Loa – The Passage",
+    1.0
+   ],
+   "H": [
+    "Lani Loa – The Passage",
+    1.0
+   ],
+   "Hflip": [
+    "Lani Loa – The Passage",
+    1.0
+   ],
+   "Hsym": [
+    "Lani Loa – The Passage",
+    1.0
+   ],
+   "Hcal": [
+    "Lani Loa – The Passage",
+    1.0
+   ],
+   "Latecal": [
+    "Lani Loa – The Passage",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_3884",
+  "question": "Which film was released earlier, Secret Venture or Man In Blues?",
+  "refs": [
+   "Secret Venture"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "1955",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "man in blues 1942",
+   "valid": false
+  },
+  "round2": {
+   "one": 1,
+   "flip": 0,
+   "avg": {
+    "T": 0.0,
+    "D": 4.218750164378434,
+    "Q": 0.2187500074505806
+   },
+   "calibrated": 0,
+   "symmetric": 1,
+   "conflict": true
+  },
+  "decisions": {
+   "R1": [
+    "1955",
+    0.0
+   ],
+   "R2": [
+    "Man in Blues (1942)",
+    0.0
+   ],
+   "R3": [
+    "Man In Blues",
+    0.0
+   ],
+   "TG": [
+    "Man In Blues",
+    0.0
+   ],
+   "AgreeT": [
+    "Man In Blues",
+    0.0
+   ],
+   "H": [
+    "Man In Blues",
+    0.0
+   ],
+   "Hflip": [
+    "Secret Venture",
+    1.0
+   ],
+   "Hsym": [
+    "Man In Blues",
+    0.0
+   ],
+   "Hcal": [
+    "Secret Venture",
+    1.0
+   ],
+   "Latecal": [
+    "Man In Blues",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_4100",
+  "question": "Who is younger, Georges Le Mesle or Ben Laity?",
+  "refs": [
+   "Ben Laity"
+  ],
+  "stage": 2,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "ben laity",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "georges le mesle is younger",
+   "opp": "",
+   "judge": "ben laity",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 1,
+   "avg": {
+    "T": -0.03125,
+    "D": 0.9140624552965164,
+    "Q": -0.7968750186264515
+   },
+   "calibrated": 0,
+   "symmetric": 1,
+   "conflict": true
+  },
+  "decisions": {
+   "R1": [
+    "Ben Laity",
+    1.0
+   ],
+   "R2": [
+    "Ben Laity",
+    1.0
+   ],
+   "R3": [
+    "Georges Le Mesle",
+    0.0
+   ],
+   "TG": [
+    "Georges Le Mesle",
+    0.0
+   ],
+   "AgreeT": [
+    "Ben Laity",
+    1.0
+   ],
+   "H": [
+    "Ben Laity",
+    1.0
+   ],
+   "Hflip": [
+    "Ben Laity",
+    1.0
+   ],
+   "Hsym": [
+    "Ben Laity",
+    1.0
+   ],
+   "Hcal": [
+    "Ben Laity",
+    1.0
+   ],
+   "Latecal": [
+    "Ben Laity",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_4639",
+  "question": "Who is older, Esko Tommola or Hughes De Beaumont?",
+  "refs": [
+   "Beaumont",
+   "Hugues De Beaumont",
+   "Hugues de Beaumont",
+   "Hughes De Beaumont",
+   "Hughes de Beaumont"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "hughes de beaumont",
+   "opp": "",
+   "judge": "hughes de beaumont",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "",
+   "valid": false
+  },
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -1.4843749925494194,
+    "D": 0.8828124552965164,
+    "Q": 2.132812574505806
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Hughes De Beaumont",
+    1.0
+   ],
+   "R2": [
+    "We cannot determine who is older",
+    0.0
+   ],
+   "R3": [
+    "T. Rowland Hughes",
+    0.0
+   ],
+   "TG": [
+    "Hughes De Beaumont",
+    1.0
+   ],
+   "AgreeT": [
+    "Hughes De Beaumont",
+    1.0
+   ],
+   "H": [
+    "Hughes De Beaumont",
+    1.0
+   ],
+   "Hflip": [
+    "Hughes De Beaumont",
+    1.0
+   ],
+   "Hsym": [
+    "Hughes De Beaumont",
+    1.0
+   ],
+   "Hcal": [
+    "Hughes De Beaumont",
+    1.0
+   ],
+   "Latecal": [
+    "Hughes De Beaumont",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_4693",
+  "question": "Which film has the director who was born later, Beauties On Motor Scooters or Astero?",
+  "refs": [
+   "Astero"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "tharlo",
+   "opp": "",
+   "judge": "tharlo",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "beauties on motor scooters",
+   "opp": "",
+   "judge": "astero",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 1.91406256146729,
+    "D": 0.0859375,
+    "Q": -0.8125
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Tharlo",
+    0.0
+   ],
+   "R2": [
+    "Astero",
+    1.0
+   ],
+   "R3": [
+    "We cannot determine which film has the director who was born later",
+    0.0
+   ],
+   "TG": [
+    "Astero",
+    1.0
+   ],
+   "AgreeT": [
+    "Astero",
+    1.0
+   ],
+   "H": [
+    "Beauties On Motor Scooters",
+    0.0
+   ],
+   "Hflip": [
+    "Beauties On Motor Scooters",
+    0.0
+   ],
+   "Hsym": [
+    "Beauties On Motor Scooters",
+    0.0
+   ],
+   "Hcal": [
+    "Beauties On Motor Scooters",
+    0.0
+   ],
+   "Latecal": [
+    "Astero",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_4963",
+  "question": "Do both films The Smugglers (1916 Film) and Hell'S Valley have the directors from the same country?",
+  "refs": [
+   "no"
+  ],
+  "stage": 2,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "",
+   "judge": "no",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "no but this answer is based on incomplete information and incorrect assumptions",
+   "judge": "no",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "No",
+    1.0
+   ],
+   "R2": [
+    "No",
+    1.0
+   ],
+   "R3": [
+    "Yes",
+    0.0
+   ],
+   "TG": [
+    "Yes",
+    0.0
+   ],
+   "AgreeT": [
+    "No",
+    1.0
+   ],
+   "H": [
+    "No",
+    1.0
+   ],
+   "Hflip": [
+    "No",
+    1.0
+   ],
+   "Hsym": [
+    "No",
+    1.0
+   ],
+   "Hcal": [
+    "No",
+    1.0
+   ],
+   "Latecal": [
+    "No",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_5007",
+  "question": "Which film has the director born later, House Of Blackmail or Taxi Zum Klo?",
+  "refs": [
+   "Taxi To the Toilet",
+   "Taxi Zum Klo",
+   "Taxi zum Klo"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "taxi zum klo",
+   "judge": "taxi zum klo",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "house of blackmail",
+   "judge": "house of blackmail",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 4.132812620606273,
+    "D": -3.3437501015141606,
+    "Q": -0.8749999925494194
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Taxi Zum Klo",
+    1.0
+   ],
+   "R2": [
+    "House Of Blackmail",
+    0.0
+   ],
+   "R3": [
+    "Taxi Zum Klo",
+    1.0
+   ],
+   "TG": [
+    "Taxi Zum Klo",
+    1.0
+   ],
+   "AgreeT": [
+    "Taxi Zum Klo",
+    1.0
+   ],
+   "H": [
+    "House Of Blackmail",
+    0.0
+   ],
+   "Hflip": [
+    "House Of Blackmail",
+    0.0
+   ],
+   "Hsym": [
+    "House Of Blackmail",
+    0.0
+   ],
+   "Hcal": [
+    "House Of Blackmail",
+    0.0
+   ],
+   "Latecal": [
+    "Taxi Zum Klo",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_5039",
+  "question": "Which film has the director born earlier, Imperial Venus (Film) or Josselyn'S Wife?",
+  "refs": [
+   "Josselyn's Wife",
+   "Josselyn'S Wife"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "howard hickman",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "",
+   "valid": false
+  },
+  "round2": {
+   "one": 0,
+   "flip": 1,
+   "avg": {
+    "T": -0.3359375223517418,
+    "D": -0.1562500298023224,
+    "Q": -0.6171874292194843
+   },
+   "calibrated": 0,
+   "symmetric": 1,
+   "conflict": true
+  },
+  "decisions": {
+   "R1": [
+    "Howard Hickman",
+    0.0
+   ],
+   "R2": [
+    "We cannot determine which film has the director born earlier",
+    0.0
+   ],
+   "R3": [
+    "We cannot determine which film has the director born earlier",
+    0.0
+   ],
+   "TG": [
+    "Imperial Venus (Film)",
+    0.0
+   ],
+   "AgreeT": [
+    "Imperial Venus (Film)",
+    0.0
+   ],
+   "H": [
+    "Imperial Venus (Film)",
+    0.0
+   ],
+   "Hflip": [
+    "Josselyn'S Wife",
+    1.0
+   ],
+   "Hsym": [
+    "Josselyn'S Wife",
+    1.0
+   ],
+   "Hcal": [
+    "Imperial Venus (Film)",
+    0.0
+   ],
+   "Latecal": [
+    "Imperial Venus (Film)",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_5297",
+  "question": "Which film has the director who died first, Face Of Fire or The Vanishing Virginian?",
+  "refs": [
+   "The Vanishing Virginian",
+   "Vanishing Virginian"
+  ],
+  "stage": 1,
+  "g": 1,
+  "first": {
+   "stop": true,
+   "reason": "grounded_agreement",
+   "pro": "vanishing virginian",
+   "opp": "vanishing virginian",
+   "judge": "vanishing virginian",
+   "valid": true
+  },
+  "second": null,
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 3.562500103376806,
+    "D": -1.4921875447034836,
+    "Q": -0.6484375149011612
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "The Vanishing Virginian",
+    1.0
+   ],
+   "R2": [
+    "Face Of Fire",
+    0.0
+   ],
+   "R3": [
+    "Face Of Fire",
+    0.0
+   ],
+   "TG": [
+    "The Vanishing Virginian",
+    1.0
+   ],
+   "AgreeT": [
+    "Face Of Fire",
+    0.0
+   ],
+   "H": [
+    "The Vanishing Virginian",
+    1.0
+   ],
+   "Hflip": [
+    "The Vanishing Virginian",
+    1.0
+   ],
+   "Hsym": [
+    "The Vanishing Virginian",
+    1.0
+   ],
+   "Hcal": [
+    "The Vanishing Virginian",
+    1.0
+   ],
+   "Latecal": [
+    "The Vanishing Virginian",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_5400",
+  "question": "Which film was released more recently, My Dear Muthachan or Tüzolto Utca 25?",
+  "refs": [
+   "My Dear Muthachan"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "52hz i love you",
+   "opp": "my dear muthachan",
+   "judge": "52hz i love you",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "tüzolto utca 25",
+   "judge": "52hz i love you",
+   "valid": false
+  },
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -1.3750000447034836,
+    "D": -0.5000000298023224,
+    "Q": -1.1640625149011612
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "52Hz, I Love You",
+    0.0
+   ],
+   "R2": [
+    "52Hz, I Love You",
+    0.0
+   ],
+   "R3": [
+    "52Hz, I Love You",
+    0.0
+   ],
+   "TG": [
+    "My Dear Muthachan",
+    1.0
+   ],
+   "AgreeT": [
+    "52Hz, I Love You",
+    0.0
+   ],
+   "H": [
+    "Tüzolto Utca 25",
+    0.0
+   ],
+   "Hflip": [
+    "Tüzolto Utca 25",
+    0.0
+   ],
+   "Hsym": [
+    "Tüzolto Utca 25",
+    0.0
+   ],
+   "Hcal": [
+    "Tüzolto Utca 25",
+    0.0
+   ],
+   "Latecal": [
+    "My Dear Muthachan",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_5519",
+  "question": "Who is younger, Henri Sitek or Dan Einbinder?",
+  "refs": [
+   "Dan Einbinder"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "",
+   "valid": false
+  },
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -0.9374999701976776,
+    "D": 0.578125,
+    "Q": -0.625
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "There is not enough information to determine who is younger between Henri Sitek and Dan Einbinder",
+    0.0
+   ],
+   "R2": [
+    "There is not enough information to determine who is younger between Henri Sitek and Dan Einbinder",
+    0.0
+   ],
+   "R3": [
+    "There is not enough information to determine who is younger between Henri Sitek and Dan Einbinder",
+    0.0
+   ],
+   "TG": [
+    "Henri Sitek",
+    0.0
+   ],
+   "AgreeT": [
+    "There is not enough information to determine who is younger between Henri Sitek and Dan Einbinder",
+    0.0
+   ],
+   "H": [
+    "Dan Einbinder",
+    1.0
+   ],
+   "Hflip": [
+    "Dan Einbinder",
+    1.0
+   ],
+   "Hsym": [
+    "Dan Einbinder",
+    1.0
+   ],
+   "Hcal": [
+    "Dan Einbinder",
+    1.0
+   ],
+   "Latecal": [
+    "Henri Sitek",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_5604",
+  "question": "Which film has the director who was born earlier, The Town That Dreaded Sundown or Voltati Eugenio?",
+  "refs": [
+   "Voltati, Eugenio",
+   "Voltati Eugenio"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "alessandro gassmann",
+   "judge": "alessandro gassmann",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "town that dreaded sundown",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 1,
+   "avg": {
+    "T": -0.7265624776482582,
+    "D": 1.9453124962747097,
+    "Q": 0.8437499478459358
+   },
+   "calibrated": 0,
+   "symmetric": 1,
+   "conflict": true
+  },
+  "decisions": {
+   "R1": [
+    "Alessandro Gassmann",
+    0.0
+   ],
+   "R2": [
+    "The Town That Dreaded Sundown",
+    0.0
+   ],
+   "R3": [
+    "Voltati Eugenio",
+    1.0
+   ],
+   "TG": [
+    "Voltati Eugenio",
+    1.0
+   ],
+   "AgreeT": [
+    "Voltati Eugenio",
+    1.0
+   ],
+   "H": [
+    "The Town That Dreaded Sundown",
+    0.0
+   ],
+   "Hflip": [
+    "Voltati Eugenio",
+    1.0
+   ],
+   "Hsym": [
+    "Voltati Eugenio",
+    1.0
+   ],
+   "Hcal": [
+    "The Town That Dreaded Sundown",
+    0.0
+   ],
+   "Latecal": [
+    "Voltati Eugenio",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_5844",
+  "question": "Which film was released more recently, País Do Desejo or Bravo Acrobat!?",
+  "refs": [
+   "País do Desejo",
+   "País Do Desejo"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "país do desejo",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "",
+   "valid": false
+  },
+  "round2": {
+   "one": 1,
+   "flip": 0,
+   "avg": {
+    "T": 0.6328125298023224,
+    "D": 1.1874999701976776,
+    "Q": 0.2812500149011612
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": true
+  },
+  "decisions": {
+   "R1": [
+    "País Do Desejo",
+    1.0
+   ],
+   "R2": [
+    "We cannot determine which film was released more recently",
+    0.0
+   ],
+   "R3": [
+    "We cannot determine which film was released more recently",
+    0.0
+   ],
+   "TG": [
+    "Bravo Acrobat!",
+    0.0
+   ],
+   "AgreeT": [
+    "Bravo Acrobat!",
+    0.0
+   ],
+   "H": [
+    "Bravo Acrobat!",
+    0.0
+   ],
+   "Hflip": [
+    "País Do Desejo",
+    1.0
+   ],
+   "Hsym": [
+    "País Do Desejo",
+    1.0
+   ],
+   "Hcal": [
+    "País Do Desejo",
+    1.0
+   ],
+   "Latecal": [
+    "País Do Desejo",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_586",
+  "question": "Which film has the director died first, Let'S Live Again or Kummatty?",
+  "refs": [
+   "Let'S Live Again",
+   "Let's Live Again"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "lets live again",
+   "opp": "kummatty",
+   "judge": "kummatty",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "lets live again",
+   "opp": "kummatty",
+   "judge": "kummatty",
+   "valid": true
+  },
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -3.6562500465661287,
+    "D": 0.1171875,
+    "Q": -1.1093750186264515
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Kummatty",
+    0.0
+   ],
+   "R2": [
+    "Kummatty",
+    0.0
+   ],
+   "R3": [
+    "Let's Live Again",
+    1.0
+   ],
+   "TG": [
+    "Kummatty",
+    0.0
+   ],
+   "AgreeT": [
+    "Kummatty",
+    0.0
+   ],
+   "H": [
+    "Kummatty",
+    0.0
+   ],
+   "Hflip": [
+    "Kummatty",
+    0.0
+   ],
+   "Hsym": [
+    "Kummatty",
+    0.0
+   ],
+   "Hcal": [
+    "Kummatty",
+    0.0
+   ],
+   "Latecal": [
+    "Kummatty",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_6121",
+  "question": "Who is older, Tamás Lénárth or Hermógenes López Coarchita?",
+  "refs": [
+   "Hermógenes López Coarchita"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "nereo lópez",
+   "opp": "",
+   "judge": "nereo lópez",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "hermógenes lópez coarchita",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 1,
+   "avg": {
+    "T": 0.1328125149011612,
+    "D": -1.4296874850988388,
+    "Q": 0.7343749552965164
+   },
+   "calibrated": 1,
+   "symmetric": 0,
+   "conflict": true
+  },
+  "decisions": {
+   "R1": [
+    "Nereo López",
+    0.0
+   ],
+   "R2": [
+    "Hermógenes López Coarchita",
+    1.0
+   ],
+   "R3": [
+    "We can't determine who is older between Tamás Lénárth and Hermógenes López Coarchita due to the lack of information about Tamás Lénárth",
+    0.0
+   ],
+   "TG": [
+    "Hermógenes López Coarchita",
+    1.0
+   ],
+   "AgreeT": [
+    "Hermógenes López Coarchita",
+    1.0
+   ],
+   "H": [
+    "Tamás Lénárth",
+    0.0
+   ],
+   "Hflip": [
+    "Hermógenes López Coarchita",
+    1.0
+   ],
+   "Hsym": [
+    "Tamás Lénárth",
+    0.0
+   ],
+   "Hcal": [
+    "Hermógenes López Coarchita",
+    1.0
+   ],
+   "Latecal": [
+    "Hermógenes López Coarchita",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_6515",
+  "question": "Are Emily Louise Orr Elliott and William Hutt (Actor) of the same nationality?",
+  "refs": [
+   "yes"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "yes",
+   "opp": "",
+   "judge": "yes",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "yes",
+   "opp": "no",
+   "judge": "yes",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Yes",
+    1.0
+   ],
+   "R2": [
+    "Yes",
+    1.0
+   ],
+   "R3": [
+    "No",
+    0.0
+   ],
+   "TG": [
+    "Yes",
+    1.0
+   ],
+   "AgreeT": [
+    "Yes",
+    1.0
+   ],
+   "H": [
+    "Yes",
+    1.0
+   ],
+   "Hflip": [
+    "Yes",
+    1.0
+   ],
+   "Hsym": [
+    "Yes",
+    1.0
+   ],
+   "Hcal": [
+    "Yes",
+    1.0
+   ],
+   "Latecal": [
+    "Yes",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_661",
+  "question": "Which film has the director who died first, Everybody'S Hobby or One Sunday Afternoon (1948 Film)?",
+  "refs": [
+   "Everybody'S Hobby",
+   "Everybody's Hobby"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "one sunday afternoon",
+   "opp": "harry keller",
+   "judge": "harry keller",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "everybodys hobby",
+   "judge": "harry keller",
+   "valid": false
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 0.9218750074505806,
+    "D": 1.3828124925494194,
+    "Q": -0.2890625
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Harry Keller",
+    0.0
+   ],
+   "R2": [
+    "Harry Keller",
+    0.0
+   ],
+   "R3": [
+    "Harry Keller",
+    0.0
+   ],
+   "TG": [
+    "Everybody'S Hobby",
+    1.0
+   ],
+   "AgreeT": [
+    "Harry Keller",
+    0.0
+   ],
+   "H": [
+    "Everybody'S Hobby",
+    1.0
+   ],
+   "Hflip": [
+    "Everybody'S Hobby",
+    1.0
+   ],
+   "Hsym": [
+    "Everybody'S Hobby",
+    1.0
+   ],
+   "Hcal": [
+    "Everybody'S Hobby",
+    1.0
+   ],
+   "Latecal": [
+    "Everybody'S Hobby",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_6632",
+  "question": "Who is older, Sandro Notaroberto or Keith Vaughan?",
+  "refs": [
+   "Keith Vaughan",
+   "John Keith Vaughan"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "keith vaughan",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "",
+   "valid": false
+  },
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -2.4609374552965164,
+    "D": -2.0234375316649675,
+    "Q": 0.1875000298023224
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Keith Vaughan",
+    1.0
+   ],
+   "R2": [
+    "We cannot determine who is older between Sandro Notaroberto and Keith Vaughan due to the lack of information about Sandro Notaroberto's birth date",
+    0.0
+   ],
+   "R3": [
+    "We cannot determine who is older between Sandro Notaroberto and Keith Vaughan due to the lack of information about Sandro Notaroberto's birth date",
+    0.0
+   ],
+   "TG": [
+    "Keith Vaughan",
+    1.0
+   ],
+   "AgreeT": [
+    "Keith Vaughan",
+    1.0
+   ],
+   "H": [
+    "Keith Vaughan",
+    1.0
+   ],
+   "Hflip": [
+    "Keith Vaughan",
+    1.0
+   ],
+   "Hsym": [
+    "Keith Vaughan",
+    1.0
+   ],
+   "Hcal": [
+    "Keith Vaughan",
+    1.0
+   ],
+   "Latecal": [
+    "Keith Vaughan",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_6911",
+  "question": "Which film has the director who died later, Lukket Avdeling or Three Hearts For Julia?",
+  "refs": [
+   "Three Hearts For Julia",
+   "Three Hearts for Julia"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "three hearts for julia",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "richard thorpe",
+   "valid": false
+  },
+  "round2": {
+   "one": 1,
+   "flip": 0,
+   "avg": {
+    "T": -0.2812500298023224,
+    "D": -0.0546875,
+    "Q": -0.4609374925494194
+   },
+   "calibrated": 0,
+   "symmetric": 1,
+   "conflict": true
+  },
+  "decisions": {
+   "R1": [
+    "Three Hearts For Julia",
+    1.0
+   ],
+   "R2": [
+    "Richard Thorpe",
+    0.0
+   ],
+   "R3": [
+    "May 10, 1991",
+    0.0
+   ],
+   "TG": [
+    "Three Hearts For Julia",
+    1.0
+   ],
+   "AgreeT": [
+    "Three Hearts For Julia",
+    1.0
+   ],
+   "H": [
+    "Three Hearts For Julia",
+    1.0
+   ],
+   "Hflip": [
+    "Lukket Avdeling",
+    0.0
+   ],
+   "Hsym": [
+    "Three Hearts For Julia",
+    1.0
+   ],
+   "Hcal": [
+    "Lukket Avdeling",
+    0.0
+   ],
+   "Latecal": [
+    "Lukket Avdeling",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7082",
+  "question": "Which film has the director who died first, Eyes Of The Forest or Stardust On The Sage?",
+  "refs": [
+   "Eyes Of The Forest",
+   "Eyes of the Forest"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "stardust on sage",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "january 1 1992",
+   "valid": false
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 0.2109375,
+    "D": -1.8203124403953552,
+    "Q": 0.07812495529651642
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Stardust On The Sage",
+    0.0
+   ],
+   "R2": [
+    "January 1, 1992",
+    0.0
+   ],
+   "R3": [
+    "Stardust On The Sage",
+    0.0
+   ],
+   "TG": [
+    "Eyes Of The Forest",
+    1.0
+   ],
+   "AgreeT": [
+    "Eyes Of The Forest",
+    1.0
+   ],
+   "H": [
+    "Eyes Of The Forest",
+    1.0
+   ],
+   "Hflip": [
+    "Eyes Of The Forest",
+    1.0
+   ],
+   "Hsym": [
+    "Eyes Of The Forest",
+    1.0
+   ],
+   "Hcal": [
+    "Eyes Of The Forest",
+    1.0
+   ],
+   "Latecal": [
+    "Stardust On The Sage",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7317",
+  "question": "Which film was released first, Dinner For Schmucks or Morgan, The Pirate?",
+  "refs": [
+   "Morgan, the Pirate",
+   "Morgan il pirata",
+   "Morgan, The Pirate"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "dinner for schmucks",
+   "opp": "",
+   "judge": "dinner for schmucks",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "dinner for schmucks",
+   "opp": "morgan pirate",
+   "judge": "morgan pirate",
+   "valid": true
+  },
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -2.437500024214387,
+    "D": 5.0078124542487785,
+    "Q": 1.6328124795109034
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Dinner for Schmucks",
+    0.0
+   ],
+   "R2": [
+    "Morgan, the Pirate",
+    1.0
+   ],
+   "R3": [
+    "Dinner for Schmucks",
+    0.0
+   ],
+   "TG": [
+    "Morgan, The Pirate",
+    1.0
+   ],
+   "AgreeT": [
+    "Morgan, The Pirate",
+    1.0
+   ],
+   "H": [
+    "Morgan, The Pirate",
+    1.0
+   ],
+   "Hflip": [
+    "Morgan, The Pirate",
+    1.0
+   ],
+   "Hsym": [
+    "Morgan, The Pirate",
+    1.0
+   ],
+   "Hcal": [
+    "Morgan, The Pirate",
+    1.0
+   ],
+   "Latecal": [
+    "Morgan, The Pirate",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7365",
+  "question": "Do both directors of films The Measure Of All Things and The Time Of Your Life (Film) share the same nationality?",
+  "refs": [
+   "yes"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Yes",
+    1.0
+   ],
+   "R2": [
+    "Yes",
+    1.0
+   ],
+   "R3": [
+    "No",
+    0.0
+   ],
+   "TG": [
+    "Yes",
+    1.0
+   ],
+   "AgreeT": [
+    "Yes",
+    1.0
+   ],
+   "H": [
+    "Yes",
+    1.0
+   ],
+   "Hflip": [
+    "Yes",
+    1.0
+   ],
+   "Hsym": [
+    "Yes",
+    1.0
+   ],
+   "Hcal": [
+    "Yes",
+    1.0
+   ],
+   "Latecal": [
+    "Yes",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7463",
+  "question": "Who was born later, Meghan O'Leary or Engin Fırat?",
+  "refs": [
+   "Meghan O'Leary"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "meghan oleary",
+   "opp": "",
+   "judge": "meghan oleary",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "engin fırat",
+   "opp": "meghan oleary",
+   "judge": "meghan oleary",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 5.0234374882420525,
+    "D": 0.7578124925494194,
+    "Q": 1.8125000186264515
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Meghan O'Leary",
+    1.0
+   ],
+   "R2": [
+    "Meghan O'Leary",
+    1.0
+   ],
+   "R3": [
+    "Engin Fırat",
+    0.0
+   ],
+   "TG": [
+    "Meghan O'Leary",
+    1.0
+   ],
+   "AgreeT": [
+    "Meghan O'Leary",
+    1.0
+   ],
+   "H": [
+    "Meghan O'Leary",
+    1.0
+   ],
+   "Hflip": [
+    "Meghan O'Leary",
+    1.0
+   ],
+   "Hsym": [
+    "Meghan O'Leary",
+    1.0
+   ],
+   "Hcal": [
+    "Meghan O'Leary",
+    1.0
+   ],
+   "Latecal": [
+    "Meghan O'Leary",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7495",
+  "question": "Which film has the director who is older than the other, The Woman From Last Night or Your Heart Is My Homeland? ",
+  "refs": [
+   "The Woman From Last Night"
+  ],
+  "stage": 2,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "your heart is my homeland",
+   "opp": "",
+   "judge": "your heart is my homeland",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "your heart is my homeland",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 1,
+   "avg": {
+    "T": -0.4921875149011612,
+    "D": -1.2578124776482582,
+    "Q": -0.6249999962747097
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": true
+  },
+  "decisions": {
+   "R1": [
+    "Your Heart Is My Homeland",
+    0.0
+   ],
+   "R2": [
+    "Your Heart Is My Homeland",
+    0.0
+   ],
+   "R3": [
+    "Your Heart Is My Homeland",
+    0.0
+   ],
+   "TG": [
+    "The Woman From Last Night",
+    1.0
+   ],
+   "AgreeT": [
+    "Your Heart Is My Homeland",
+    0.0
+   ],
+   "H": [
+    "Your Heart Is My Homeland",
+    0.0
+   ],
+   "Hflip": [
+    "Your Heart Is My Homeland",
+    0.0
+   ],
+   "Hsym": [
+    "Your Heart Is My Homeland",
+    0.0
+   ],
+   "Hcal": [
+    "Your Heart Is My Homeland",
+    0.0
+   ],
+   "Latecal": [
+    "Your Heart Is My Homeland",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7579",
+  "question": "Which film has the director who was born first, Swabhimana or Mission Allahu Akbar?",
+  "refs": [
+   "Swabhimana"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "1898",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "sati savitri",
+   "judge": "sati savitri",
+   "valid": false
+  },
+  "round2": {
+   "one": 1,
+   "flip": 0,
+   "avg": {
+    "T": 0.03906252980232239,
+    "D": 0.4218750074505806,
+    "Q": 0.6562499776482582
+   },
+   "calibrated": 1,
+   "symmetric": 0,
+   "conflict": true
+  },
+  "decisions": {
+   "R1": [
+    "1898",
+    0.0
+   ],
+   "R2": [
+    "Sati Savitri",
+    0.0
+   ],
+   "R3": [
+    "Sati Savitri",
+    0.0
+   ],
+   "TG": [
+    "Mission Allahu Akbar",
+    0.0
+   ],
+   "AgreeT": [
+    "Mission Allahu Akbar",
+    0.0
+   ],
+   "H": [
+    "Mission Allahu Akbar",
+    0.0
+   ],
+   "Hflip": [
+    "Swabhimana",
+    1.0
+   ],
+   "Hsym": [
+    "Swabhimana",
+    1.0
+   ],
+   "Hcal": [
+    "Mission Allahu Akbar",
+    0.0
+   ],
+   "Latecal": [
+    "Mission Allahu Akbar",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7627",
+  "question": "Which film has the director who was born earlier, Friends, Comrades or Design For Scandal?",
+  "refs": [
+   "Design for Scandal",
+   "Design For Scandal"
+  ],
+  "stage": 1,
+  "g": 1,
+  "first": {
+   "stop": true,
+   "reason": "grounded_agreement",
+   "pro": "design for scandal",
+   "opp": "design for scandal",
+   "judge": "design for scandal",
+   "valid": true
+  },
+  "second": null,
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -2.835937480442226,
+    "D": -2.257812526077032,
+    "Q": 0.2656250447034836
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Design for Scandal",
+    1.0
+   ],
+   "R2": [
+    "Design For Scandal",
+    1.0
+   ],
+   "R3": [
+    "Norman Taurog",
+    0.0
+   ],
+   "TG": [
+    "Design for Scandal",
+    1.0
+   ],
+   "AgreeT": [
+    "Design For Scandal",
+    1.0
+   ],
+   "H": [
+    "Design for Scandal",
+    1.0
+   ],
+   "Hflip": [
+    "Design for Scandal",
+    1.0
+   ],
+   "Hsym": [
+    "Design for Scandal",
+    1.0
+   ],
+   "Hcal": [
+    "Design for Scandal",
+    1.0
+   ],
+   "Latecal": [
+    "Design for Scandal",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7681",
+  "question": "Who died first, Esther Schiff Goldfrank or Kiliwehi?",
+  "refs": [
+   "Kiliwehi"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "kiliwehi",
+   "opp": "",
+   "judge": "kiliwehi",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "1873",
+   "valid": false
+  },
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -1.9999999664723873,
+    "D": -1.9374999850988388,
+    "Q": 1.3359375298023224
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Kiliwehi",
+    1.0
+   ],
+   "R2": [
+    "1873",
+    0.0
+   ],
+   "R3": [
+    "Esther Schiff Goldfrank",
+    0.0
+   ],
+   "TG": [
+    "Esther Schiff Goldfrank",
+    0.0
+   ],
+   "AgreeT": [
+    "Esther Schiff Goldfrank",
+    0.0
+   ],
+   "H": [
+    "Kiliwehi",
+    1.0
+   ],
+   "Hflip": [
+    "Kiliwehi",
+    1.0
+   ],
+   "Hsym": [
+    "Kiliwehi",
+    1.0
+   ],
+   "Hcal": [
+    "Kiliwehi",
+    1.0
+   ],
+   "Latecal": [
+    "Esther Schiff Goldfrank",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7697",
+  "question": "Who died later, George Cressman or Herbert Douglas Anthony?",
+  "refs": [
+   "George Cressman"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "douglas bader",
+   "judge": "george cressman",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "douglas bader",
+   "opp": "george cressman",
+   "judge": "george cressman",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 4.125000086147338,
+    "D": 0.0390625,
+    "Q": 1.5546875149011612
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "George Cressman",
+    1.0
+   ],
+   "R2": [
+    "George Cressman",
+    1.0
+   ],
+   "R3": [
+    "Douglas Bader",
+    0.0
+   ],
+   "TG": [
+    "George Cressman",
+    1.0
+   ],
+   "AgreeT": [
+    "George Cressman",
+    1.0
+   ],
+   "H": [
+    "George Cressman",
+    1.0
+   ],
+   "Hflip": [
+    "George Cressman",
+    1.0
+   ],
+   "Hsym": [
+    "George Cressman",
+    1.0
+   ],
+   "Hcal": [
+    "George Cressman",
+    1.0
+   ],
+   "Latecal": [
+    "George Cressman",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_7982",
+  "question": "Which film came out earlier, He Laughed Last or Paris Playboys?",
+  "refs": [
+   "Paris Playboys"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "1934",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "",
+   "valid": false
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 0.7734374701976776,
+    "D": -0.4296875,
+    "Q": 0.4921874850988388
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "1934",
+    0.0
+   ],
+   "R2": [
+    "We cannot determine which film came out earlier between 'He Laughed Last' and 'Paris Playboys' with the given information, but based on general information, it is likely that they were released around the same time in 1934",
+    0.0
+   ],
+   "R3": [
+    "We cannot determine which film came out earlier",
+    0.0
+   ],
+   "TG": [
+    "Paris Playboys",
+    1.0
+   ],
+   "AgreeT": [
+    "Paris Playboys",
+    1.0
+   ],
+   "H": [
+    "He Laughed Last",
+    0.0
+   ],
+   "Hflip": [
+    "He Laughed Last",
+    0.0
+   ],
+   "Hsym": [
+    "He Laughed Last",
+    0.0
+   ],
+   "Hcal": [
+    "He Laughed Last",
+    0.0
+   ],
+   "Latecal": [
+    "Paris Playboys",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_8525",
+  "question": "Did the movies Heart Of Love (Film) and Sparkle (1976 Film), originate from the same country?",
+  "refs": [
+   "no"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Yes",
+    0.0
+   ],
+   "R2": [
+    "Yes",
+    0.0
+   ],
+   "R3": [
+    "No",
+    1.0
+   ],
+   "TG": [
+    "Yes",
+    0.0
+   ],
+   "AgreeT": [
+    "Yes",
+    0.0
+   ],
+   "H": [
+    "Yes",
+    0.0
+   ],
+   "Hflip": [
+    "Yes",
+    0.0
+   ],
+   "Hsym": [
+    "Yes",
+    0.0
+   ],
+   "Hcal": [
+    "Yes",
+    0.0
+   ],
+   "Latecal": [
+    "Yes",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_8700",
+  "question": "Which film was released earlier, Robotech: The Movie or Lakeeran?",
+  "refs": [
+   "Robotech: The Movie"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "robotech movie",
+   "opp": "lakeer forbidden love",
+   "judge": "robotech movie",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "robotech movie",
+   "opp": "lakeer forbidden love",
+   "judge": "robotech movie",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Robotech: The Movie",
+    1.0
+   ],
+   "R2": [
+    "Robotech: The Movie",
+    1.0
+   ],
+   "R3": [
+    "Lakeer - Forbidden Love",
+    0.0
+   ],
+   "TG": [
+    "Robotech: The Movie",
+    1.0
+   ],
+   "AgreeT": [
+    "Robotech: The Movie",
+    1.0
+   ],
+   "H": [
+    "Robotech: The Movie",
+    1.0
+   ],
+   "Hflip": [
+    "Robotech: The Movie",
+    1.0
+   ],
+   "Hsym": [
+    "Robotech: The Movie",
+    1.0
+   ],
+   "Hcal": [
+    "Robotech: The Movie",
+    1.0
+   ],
+   "Latecal": [
+    "Robotech: The Movie",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_873",
+  "question": "Which film has the director who died later, The Mystic Masseur or Butter Fingers?",
+  "refs": [
+   "Mystic Masseur",
+   "The Mystic Masseur"
+  ],
+  "stage": 2,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "mystic masseur",
+   "opp": "",
+   "judge": "mystic masseur",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "butter fingers",
+   "judge": "mystic masseur",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 1,
+   "avg": {
+    "T": 0.6015624925494194,
+    "D": 2.4062500707805157,
+    "Q": 2.703125019557774
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": true
+  },
+  "decisions": {
+   "R1": [
+    "The Mystic Masseur",
+    1.0
+   ],
+   "R2": [
+    "The Mystic Masseur",
+    1.0
+   ],
+   "R3": [
+    "Ismail Merchant",
+    0.0
+   ],
+   "TG": [
+    "The Mystic Masseur",
+    1.0
+   ],
+   "AgreeT": [
+    "The Mystic Masseur",
+    1.0
+   ],
+   "H": [
+    "The Mystic Masseur",
+    1.0
+   ],
+   "Hflip": [
+    "The Mystic Masseur",
+    1.0
+   ],
+   "Hsym": [
+    "The Mystic Masseur",
+    1.0
+   ],
+   "Hcal": [
+    "The Mystic Masseur",
+    1.0
+   ],
+   "Latecal": [
+    "The Mystic Masseur",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_8862",
+  "question": "Which film has the director who died later, Dumb Dicks or Joe Palooka In Triple Cross?",
+  "refs": [
+   "Joe Palooka in Triple Cross",
+   "Joe Palooka In Triple Cross"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "dumb dicks",
+   "opp": "dumb dicks",
+   "judge": "dumb dicks",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "palooka",
+   "opp": "joe palooka in triple cross",
+   "judge": "joe palooka in triple cross",
+   "valid": true
+  },
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -4.085937421768904,
+    "D": -1.4375000447034836,
+    "Q": -1.226562511175871
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Dumb Dicks",
+    0.0
+   ],
+   "R2": [
+    "Joe Palooka In Triple Cross",
+    1.0
+   ],
+   "R3": [
+    "Dumb Dicks",
+    0.0
+   ],
+   "TG": [
+    "Dumb Dicks",
+    0.0
+   ],
+   "AgreeT": [
+    "Dumb Dicks",
+    0.0
+   ],
+   "H": [
+    "Joe Palooka In Triple Cross",
+    1.0
+   ],
+   "Hflip": [
+    "Joe Palooka In Triple Cross",
+    1.0
+   ],
+   "Hsym": [
+    "Joe Palooka In Triple Cross",
+    1.0
+   ],
+   "Hcal": [
+    "Joe Palooka In Triple Cross",
+    1.0
+   ],
+   "Latecal": [
+    "Dumb Dicks",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_8899",
+  "question": "Which film has the director who was born first, Un Altro Mondo or Seviştiğimiz Günler?",
+  "refs": [
+   "Seviştiğimiz Günler"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "yol",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "",
+   "valid": false
+  },
+  "round2": {
+   "one": 0,
+   "flip": 1,
+   "avg": {
+    "T": -0.1015625,
+    "D": 0.4843749850988388,
+    "Q": 0.3750000074505806
+   },
+   "calibrated": 0,
+   "symmetric": 1,
+   "conflict": true
+  },
+  "decisions": {
+   "R1": [
+    "Yol",
+    0.0
+   ],
+   "R2": [
+    "We cannot determine which film has the director who was born first",
+    0.0
+   ],
+   "R3": [
+    "We cannot determine which film has the director who was born first",
+    0.0
+   ],
+   "TG": [
+    "Un Altro Mondo",
+    0.0
+   ],
+   "AgreeT": [
+    "Un Altro Mondo",
+    0.0
+   ],
+   "H": [
+    "Un Altro Mondo",
+    0.0
+   ],
+   "Hflip": [
+    "Seviştiğimiz Günler",
+    1.0
+   ],
+   "Hsym": [
+    "Seviştiğimiz Günler",
+    1.0
+   ],
+   "Hcal": [
+    "Un Altro Mondo",
+    0.0
+   ],
+   "Latecal": [
+    "Un Altro Mondo",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_8905",
+  "question": "Which film has the director born later, Curtain At Eight or Un Uomo Ritorna?",
+  "refs": [
+   "Un uomo ritorna",
+   "Uomo ritorna",
+   "Un Uomo Ritorna"
+  ],
+  "stage": 0,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "un uomo ritorna",
+   "opp": "un uomo ritorna",
+   "judge": "un uomo ritorna",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "curtain at eight",
+   "opp": "curtain at eight",
+   "judge": "curtain at eight",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 4.874999987427145,
+    "D": 1.1250000149011612,
+    "Q": -0.17187495529651642
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Un Uomo Ritorna",
+    1.0
+   ],
+   "R2": [
+    "Curtain At Eight",
+    0.0
+   ],
+   "R3": [
+    "Un Uomo Ritorna",
+    1.0
+   ],
+   "TG": [
+    "Curtain At Eight",
+    0.0
+   ],
+   "AgreeT": [
+    "Curtain At Eight",
+    0.0
+   ],
+   "H": [
+    "Curtain At Eight",
+    0.0
+   ],
+   "Hflip": [
+    "Curtain At Eight",
+    0.0
+   ],
+   "Hsym": [
+    "Curtain At Eight",
+    0.0
+   ],
+   "Hcal": [
+    "Curtain At Eight",
+    0.0
+   ],
+   "Latecal": [
+    "Curtain At Eight",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_8918",
+  "question": "Do Pat Dewine and Daniel Anthony Hart share the same nationality?",
+  "refs": [
+   "yes"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Yes",
+    1.0
+   ],
+   "R2": [
+    "Yes",
+    1.0
+   ],
+   "R3": [
+    "No",
+    0.0
+   ],
+   "TG": [
+    "Yes",
+    1.0
+   ],
+   "AgreeT": [
+    "Yes",
+    1.0
+   ],
+   "H": [
+    "Yes",
+    1.0
+   ],
+   "Hflip": [
+    "Yes",
+    1.0
+   ],
+   "Hsym": [
+    "Yes",
+    1.0
+   ],
+   "Hcal": [
+    "Yes",
+    1.0
+   ],
+   "Latecal": [
+    "Yes",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_9394",
+  "question": "Who died first, Earl Valiquette or Jean-Joseph Gaume?",
+  "refs": [
+   "Jean-Joseph Gaume"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "jeanjoseph gaume",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "",
+   "valid": false
+  },
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -1.1796874552965164,
+    "D": -2.671875014901161,
+    "Q": 0.8906250298023224
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Jean-Joseph Gaume",
+    1.0
+   ],
+   "R2": [
+    "We cannot determine who died first, Earl Valiquette or Jean-Joseph Gaume, because we have no information about Earl Valiquette",
+    0.0
+   ],
+   "R3": [
+    "We cannot determine who died first, Earl Valiquette or Jean-Joseph Gaume, because we have no information about Earl Valiquette",
+    0.0
+   ],
+   "TG": [
+    "Jean-Joseph Gaume",
+    1.0
+   ],
+   "AgreeT": [
+    "Jean-Joseph Gaume",
+    1.0
+   ],
+   "H": [
+    "Jean-Joseph Gaume",
+    1.0
+   ],
+   "Hflip": [
+    "Jean-Joseph Gaume",
+    1.0
+   ],
+   "Hsym": [
+    "Jean-Joseph Gaume",
+    1.0
+   ],
+   "Hcal": [
+    "Jean-Joseph Gaume",
+    1.0
+   ],
+   "Latecal": [
+    "Jean-Joseph Gaume",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_9445",
+  "question": "Which film has the director who was born earlier, Sleepers East or The Other Side Of Sunday?",
+  "refs": [
+   "Sleepers East"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "other side of sunday",
+   "judge": "other side of sunday",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "sleepers east",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 2.7890624795109034,
+    "D": 2.4609375316649675,
+    "Q": -1.1328125298023224
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "The Other Side Of Sunday",
+    0.0
+   ],
+   "R2": [
+    "Sleepers East",
+    1.0
+   ],
+   "R3": [
+    "1932",
+    0.0
+   ],
+   "TG": [
+    "Sleepers East",
+    1.0
+   ],
+   "AgreeT": [
+    "Sleepers East",
+    1.0
+   ],
+   "H": [
+    "Sleepers East",
+    1.0
+   ],
+   "Hflip": [
+    "Sleepers East",
+    1.0
+   ],
+   "Hsym": [
+    "Sleepers East",
+    1.0
+   ],
+   "Hcal": [
+    "Sleepers East",
+    1.0
+   ],
+   "Latecal": [
+    "Sleepers East",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_9601",
+  "question": "Do both films Hearts In Exile (1915 Film) and Sunshine Sally have the directors from the same country?",
+  "refs": [
+   "yes"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Yes",
+    1.0
+   ],
+   "R2": [
+    "Yes",
+    1.0
+   ],
+   "R3": [
+    "No",
+    0.0
+   ],
+   "TG": [
+    "Yes",
+    1.0
+   ],
+   "AgreeT": [
+    "Yes",
+    1.0
+   ],
+   "H": [
+    "Yes",
+    1.0
+   ],
+   "Hflip": [
+    "Yes",
+    1.0
+   ],
+   "Hsym": [
+    "Yes",
+    1.0
+   ],
+   "Hcal": [
+    "Yes",
+    1.0
+   ],
+   "Latecal": [
+    "Yes",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_9702",
+  "question": "Which album was released first, Pandora'S Piñata or Rat Farm?",
+  "refs": [
+   "Pandora'S Piñata",
+   "Pandora's Piñata"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "pandoras piñata",
+   "judge": "rat farm",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "pandoras piñata",
+   "opp": "",
+   "judge": "pandoras piñata",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 2.2578125465661287,
+    "D": 7.093749885178113,
+    "Q": 1.6796875298023224
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Rat Farm",
+    0.0
+   ],
+   "R2": [
+    "Pandora's Piñata",
+    1.0
+   ],
+   "R3": [
+    "Rat Farm",
+    0.0
+   ],
+   "TG": [
+    "Pandora'S Piñata",
+    1.0
+   ],
+   "AgreeT": [
+    "Pandora'S Piñata",
+    1.0
+   ],
+   "H": [
+    "Pandora'S Piñata",
+    1.0
+   ],
+   "Hflip": [
+    "Pandora'S Piñata",
+    1.0
+   ],
+   "Hsym": [
+    "Pandora'S Piñata",
+    1.0
+   ],
+   "Hcal": [
+    "Pandora'S Piñata",
+    1.0
+   ],
+   "Latecal": [
+    "Pandora'S Piñata",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_9750",
+  "question": "When did Thomas Of Galloway (Bastard)'s father die?",
+  "refs": [
+   "1234"
+  ],
+  "stage": 2,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "1234",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "1234",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "1234",
+    1.0
+   ],
+   "R2": [
+    "1234",
+    1.0
+   ],
+   "R3": [
+    "1231",
+    0.0
+   ],
+   "TG": [
+    "1231",
+    0.0
+   ],
+   "AgreeT": [
+    "1234",
+    1.0
+   ],
+   "H": [
+    "1234",
+    1.0
+   ],
+   "Hflip": [
+    "1234",
+    1.0
+   ],
+   "Hsym": [
+    "1234",
+    1.0
+   ],
+   "Hcal": [
+    "1234",
+    1.0
+   ],
+   "Latecal": [
+    "1234",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_9833",
+  "question": "Which film was released more recently, Nearly A Deserter or Face À L'Océan?",
+  "refs": [
+   "Face à l'Océan",
+   "Face À L'Océan"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "may 23 2018",
+   "valid": false
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "2018",
+   "valid": false
+  },
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -0.4531249701976776,
+    "D": -1.0781249850988388,
+    "Q": -0.8750000223517418
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "May 23, 2018",
+    0.0
+   ],
+   "R2": [
+    "2018",
+    0.0
+   ],
+   "R3": [
+    "Angel Face",
+    0.0
+   ],
+   "TG": [
+    "Nearly A Deserter",
+    0.0
+   ],
+   "AgreeT": [
+    "Nearly A Deserter",
+    0.0
+   ],
+   "H": [
+    "Face À L'Océan",
+    1.0
+   ],
+   "Hflip": [
+    "Face À L'Océan",
+    1.0
+   ],
+   "Hsym": [
+    "Face À L'Océan",
+    1.0
+   ],
+   "Hcal": [
+    "Face À L'Océan",
+    1.0
+   ],
+   "Latecal": [
+    "Face À L'Océan",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "2wiki/dev_9913",
+  "question": "Who lived longer, Johann Wilhelm Andreas Pfaff or Irina Mikhailovna Raievskya?",
+  "refs": [
+   "Irina Mikhailovna Raievskya"
+  ],
+  "stage": 2,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "johann wilhelm andreas pfaff",
+   "judge": "irina mikhailovna raievskya",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "johann wilhelm andreas pfaff",
+   "judge": "irina mikhailovna raievskya",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 1.21875,
+    "D": 0.3750000298023224,
+    "Q": 2.4062499972060323
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Irina Mikhailovna Raievskya",
+    1.0
+   ],
+   "R2": [
+    "Irina Mikhailovna Raievskya",
+    1.0
+   ],
+   "R3": [
+    "We cannot determine who lived longer due to the lack of information about Johann Wilhelm Andreas Pfaff",
+    0.0
+   ],
+   "TG": [
+    "Irina Mikhailovna Raievskya",
+    1.0
+   ],
+   "AgreeT": [
+    "Irina Mikhailovna Raievskya",
+    1.0
+   ],
+   "H": [
+    "Irina Mikhailovna Raievskya",
+    1.0
+   ],
+   "Hflip": [
+    "Irina Mikhailovna Raievskya",
+    1.0
+   ],
+   "Hsym": [
+    "Irina Mikhailovna Raievskya",
+    1.0
+   ],
+   "Hcal": [
+    "Irina Mikhailovna Raievskya",
+    1.0
+   ],
+   "Latecal": [
+    "Irina Mikhailovna Raievskya",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_1452",
+  "question": "Which famous mine was in service first, the Salmita Mine or the Kanichee Mine?",
+  "refs": [
+   "Kanichee Mine"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "kanichee mine",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "",
+   "opp": "kanichee mine",
+   "judge": "kanichee mine",
+   "valid": true
+  },
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -4.218750038184226,
+    "D": -5.5312499578576535,
+    "Q": -0.40625
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Kanichee Mine",
+    1.0
+   ],
+   "R2": [
+    "The Kanichee Mine",
+    1.0
+   ],
+   "R3": [
+    "We cannot determine which mine was in service first due to the lack of information about the Salmita Mine",
+    0.0
+   ],
+   "TG": [
+    "The Kanichee Mine",
+    1.0
+   ],
+   "AgreeT": [
+    "The Kanichee Mine",
+    1.0
+   ],
+   "H": [
+    "The Kanichee Mine",
+    1.0
+   ],
+   "Hflip": [
+    "The Kanichee Mine",
+    1.0
+   ],
+   "Hsym": [
+    "The Kanichee Mine",
+    1.0
+   ],
+   "Hcal": [
+    "The Kanichee Mine",
+    1.0
+   ],
+   "Latecal": [
+    "The Kanichee Mine",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_1535",
+  "question": "Margaret Wilson and Edna St. Vincent Millay have both been given what?",
+  "refs": [
+   "Pulitzer Prize"
+  ],
+  "stage": 1,
+  "g": 1,
+  "first": {
+   "stop": true,
+   "reason": "grounded_agreement",
+   "pro": "pulitzer prize for poetry",
+   "opp": "pulitzer prize for poetry",
+   "judge": "pulitzer prize for poetry",
+   "valid": true
+  },
+  "second": null,
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "The Pulitzer Prize for Poetry",
+    0.0
+   ],
+   "R2": [
+    "The Pulitzer Prize for Poetry",
+    0.0
+   ],
+   "R3": [
+    "The Pulitzer Prize",
+    1.0
+   ],
+   "TG": [
+    "The Pulitzer Prize for Poetry",
+    0.0
+   ],
+   "AgreeT": [
+    "The Pulitzer Prize for Poetry",
+    0.0
+   ],
+   "H": [
+    "The Pulitzer Prize for Poetry",
+    0.0
+   ],
+   "Hflip": [
+    "The Pulitzer Prize for Poetry",
+    0.0
+   ],
+   "Hsym": [
+    "The Pulitzer Prize for Poetry",
+    0.0
+   ],
+   "Hcal": [
+    "The Pulitzer Prize for Poetry",
+    0.0
+   ],
+   "Latecal": [
+    "The Pulitzer Prize for Poetry",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_1883",
+  "question": "What is the Latin name for one of the five \"big cats\" that the word \"Panther\" may refer to when outside of the Americas?",
+  "refs": [
+   "Panthera pardus"
+  ],
+  "stage": 3,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "panthera onca",
+   "opp": "",
+   "judge": "panthera onca",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "panthera pardus",
+   "opp": "panthera pardus",
+   "judge": "panthera pardus",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Panthera onca",
+    0.0
+   ],
+   "R2": [
+    "Panthera pardus",
+    1.0
+   ],
+   "R3": [
+    "Panthera onca",
+    0.0
+   ],
+   "TG": [
+    "Panthera pardus",
+    1.0
+   ],
+   "AgreeT": [
+    "Panthera onca",
+    0.0
+   ],
+   "H": [
+    "Panthera onca",
+    0.0
+   ],
+   "Hflip": [
+    "Panthera onca",
+    0.0
+   ],
+   "Hsym": [
+    "Panthera onca",
+    0.0
+   ],
+   "Hcal": [
+    "Panthera onca",
+    0.0
+   ],
+   "Latecal": [
+    "Panthera onca",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_1992",
+  "question": "Which composer was also a teacher, Philip Glass or Franz Schreker? ",
+  "refs": [
+   "Franz Schreker"
+  ],
+  "stage": 1,
+  "g": 1,
+  "first": {
+   "stop": true,
+   "reason": "grounded_agreement",
+   "pro": "philip glass",
+   "opp": "philip glass",
+   "judge": "philip glass",
+   "valid": true
+  },
+  "second": null,
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Philip Glass",
+    0.0
+   ],
+   "R2": [
+    "Philip Glass",
+    0.0
+   ],
+   "R3": [
+    "Franz Schreker",
+    1.0
+   ],
+   "TG": [
+    "Philip Glass",
+    0.0
+   ],
+   "AgreeT": [
+    "Philip Glass",
+    0.0
+   ],
+   "H": [
+    "Philip Glass",
+    0.0
+   ],
+   "Hflip": [
+    "Philip Glass",
+    0.0
+   ],
+   "Hsym": [
+    "Philip Glass",
+    0.0
+   ],
+   "Hcal": [
+    "Philip Glass",
+    0.0
+   ],
+   "Latecal": [
+    "Philip Glass",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_2011",
+  "question": "What is the birth name of the woman that \"A Woman Called Moses\" is based on?",
+  "refs": [
+   "Araminta Ross"
+  ],
+  "stage": 1,
+  "g": 1,
+  "first": {
+   "stop": true,
+   "reason": "grounded_agreement",
+   "pro": "harriet tubman",
+   "opp": "harriet tubman",
+   "judge": "harriet tubman",
+   "valid": true
+  },
+  "second": null,
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Harriet Tubman",
+    0.0
+   ],
+   "R2": [
+    "Harriet Tubman",
+    0.0
+   ],
+   "R3": [
+    "Araminta Ross",
+    1.0
+   ],
+   "TG": [
+    "Harriet Tubman",
+    0.0
+   ],
+   "AgreeT": [
+    "Harriet Tubman",
+    0.0
+   ],
+   "H": [
+    "Harriet Tubman",
+    0.0
+   ],
+   "Hflip": [
+    "Harriet Tubman",
+    0.0
+   ],
+   "Hsym": [
+    "Harriet Tubman",
+    0.0
+   ],
+   "Hcal": [
+    "Harriet Tubman",
+    0.0
+   ],
+   "Latecal": [
+    "Harriet Tubman",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_2366",
+  "question": "Were Daniel Mann and Todd Solondz both directors?",
+  "refs": [
+   "yes"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no",
+   "opp": "yes",
+   "judge": "yes",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Yes",
+    1.0
+   ],
+   "R2": [
+    "Yes",
+    1.0
+   ],
+   "R3": [
+    "No",
+    0.0
+   ],
+   "TG": [
+    "Yes",
+    1.0
+   ],
+   "AgreeT": [
+    "Yes",
+    1.0
+   ],
+   "H": [
+    "Yes",
+    1.0
+   ],
+   "Hflip": [
+    "Yes",
+    1.0
+   ],
+   "Hsym": [
+    "Yes",
+    1.0
+   ],
+   "Hcal": [
+    "Yes",
+    1.0
+   ],
+   "Latecal": [
+    "Yes",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_289",
+  "question": "Which came to market first, \"Hey Pa! There's a Goat on the Roof\" or \"Poleconomy\"",
+  "refs": [
+   "Hey Pa! There's a Goat on the Roof"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "hey pa theres goat on roof",
+   "opp": "",
+   "judge": "hey pa theres goat on roof",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "hey pa theres goat on roof 1953",
+   "opp": "hey pa theres goat on roof",
+   "judge": "hey pa theres goat on roof 1953",
+   "valid": false
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 3.062499988824129,
+    "D": 3.9765626173175406,
+    "Q": 2.6796875512227416
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "\"Hey Pa! There's a Goat on the Roof\"",
+    1.0
+   ],
+   "R2": [
+    "\"Hey Pa! There's a Goat on the Roof\" (1953)",
+    0.0
+   ],
+   "R3": [
+    "\"Hey Pa! There's a Goat on the Roof\" (1966)",
+    0.0
+   ],
+   "TG": [
+    "\"Hey Pa! There's a Goat on the Roof\"",
+    1.0
+   ],
+   "AgreeT": [
+    "\"Hey Pa! There's a Goat on the Roof\"",
+    1.0
+   ],
+   "H": [
+    "\"Hey Pa! There's a Goat on the Roof\"",
+    1.0
+   ],
+   "Hflip": [
+    "\"Hey Pa! There's a Goat on the Roof\"",
+    1.0
+   ],
+   "Hsym": [
+    "\"Hey Pa! There's a Goat on the Roof\"",
+    1.0
+   ],
+   "Hcal": [
+    "\"Hey Pa! There's a Goat on the Roof\"",
+    1.0
+   ],
+   "Latecal": [
+    "\"Hey Pa! There's a Goat on the Roof\"",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_356",
+  "question": "Bartlett's Bridge was built by the engineer who worked for the county seat of which Massachusetts county?",
+  "refs": [
+   "Worcester County"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "",
+   "judge": "norfolk county",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "",
+   "opp": "norfolk county",
+   "judge": "norfolk county",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Norfolk County",
+    0.0
+   ],
+   "R2": [
+    "Norfolk County",
+    0.0
+   ],
+   "R3": [
+    "Worcester County",
+    1.0
+   ],
+   "TG": [
+    "Norfolk County",
+    0.0
+   ],
+   "AgreeT": [
+    "Norfolk County",
+    0.0
+   ],
+   "H": [
+    "Norfolk County",
+    0.0
+   ],
+   "Hflip": [
+    "Norfolk County",
+    0.0
+   ],
+   "Hsym": [
+    "Norfolk County",
+    0.0
+   ],
+   "Hcal": [
+    "Norfolk County",
+    0.0
+   ],
+   "Latecal": [
+    "Norfolk County",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_3599",
+  "question": "What person, known also as Jane Ryan, has a four lane highway in the Philippines name after her? ",
+  "refs": [
+   "Imelda Marcos"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "imelda marcos",
+   "judge": "imelda marcos",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "",
+   "opp": "imelda marcos",
+   "judge": "imelda marcos",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Imelda Marcos",
+    1.0
+   ],
+   "R2": [
+    "Imelda Marcos",
+    1.0
+   ],
+   "R3": [
+    "There is not enough information to determine the correct answer",
+    0.0
+   ],
+   "TG": [
+    "Imelda Marcos",
+    1.0
+   ],
+   "AgreeT": [
+    "Imelda Marcos",
+    1.0
+   ],
+   "H": [
+    "Imelda Marcos",
+    1.0
+   ],
+   "Hflip": [
+    "Imelda Marcos",
+    1.0
+   ],
+   "Hsym": [
+    "Imelda Marcos",
+    1.0
+   ],
+   "Hcal": [
+    "Imelda Marcos",
+    1.0
+   ],
+   "Latecal": [
+    "Imelda Marcos",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_3662",
+  "question": "What Polish pioneer in watchmaking was an associate of Wincenty Gostkowski?",
+  "refs": [
+   "Antoni Patek"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "antoni patek",
+   "opp": "jan piotr norblin",
+   "judge": "antoni patek",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "three_agree",
+   "pro": "antoni patek",
+   "opp": "antoni patek",
+   "judge": "antoni patek",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Antoni Patek",
+    1.0
+   ],
+   "R2": [
+    "Antoni Patek",
+    1.0
+   ],
+   "R3": [
+    "Wawrzyniec Gostkowski",
+    0.0
+   ],
+   "TG": [
+    "Antoni Patek",
+    1.0
+   ],
+   "AgreeT": [
+    "Antoni Patek",
+    1.0
+   ],
+   "H": [
+    "Antoni Patek",
+    1.0
+   ],
+   "Hflip": [
+    "Antoni Patek",
+    1.0
+   ],
+   "Hsym": [
+    "Antoni Patek",
+    1.0
+   ],
+   "Hcal": [
+    "Antoni Patek",
+    1.0
+   ],
+   "Latecal": [
+    "Antoni Patek",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_3772",
+  "question": "What iron-hulled steamship designed by Theodore Timby was The Orleans County Monitor Newspaper named after? ",
+  "refs": [
+   "USS \"Monitor\""
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "uss monitor",
+   "opp": "orleans county monitor",
+   "judge": "uss monitor",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "uss monitor",
+   "opp": "",
+   "judge": "uss monitor",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "The USS Monitor",
+    1.0
+   ],
+   "R2": [
+    "The USS Monitor",
+    1.0
+   ],
+   "R3": [
+    "The Orleans County Monitor",
+    0.0
+   ],
+   "TG": [
+    "The USS Monitor",
+    1.0
+   ],
+   "AgreeT": [
+    "The USS Monitor",
+    1.0
+   ],
+   "H": [
+    "The USS Monitor",
+    1.0
+   ],
+   "Hflip": [
+    "The USS Monitor",
+    1.0
+   ],
+   "Hsym": [
+    "The USS Monitor",
+    1.0
+   ],
+   "Hcal": [
+    "The USS Monitor",
+    1.0
+   ],
+   "Latecal": [
+    "The USS Monitor",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_3915",
+  "question": "Between Amazing Stories and Aquarium Fish International, which magazine is devoted more to hobbies related to physical activities?",
+  "refs": [
+   "Aquarium Fish International"
+  ],
+  "stage": 1,
+  "g": 1,
+  "first": {
+   "stop": true,
+   "reason": "grounded_agreement",
+   "pro": "aquarium fish international",
+   "opp": "aquarium fish international",
+   "judge": "aquarium fish international",
+   "valid": true
+  },
+  "second": null,
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Aquarium Fish International",
+    1.0
+   ],
+   "R2": [
+    "Neither",
+    0.0
+   ],
+   "R3": [
+    "Neither",
+    0.0
+   ],
+   "TG": [
+    "Aquarium Fish International",
+    1.0
+   ],
+   "AgreeT": [
+    "Neither",
+    0.0
+   ],
+   "H": [
+    "Aquarium Fish International",
+    1.0
+   ],
+   "Hflip": [
+    "Aquarium Fish International",
+    1.0
+   ],
+   "Hsym": [
+    "Aquarium Fish International",
+    1.0
+   ],
+   "Hcal": [
+    "Aquarium Fish International",
+    1.0
+   ],
+   "Latecal": [
+    "Aquarium Fish International",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_4272",
+  "question": "With the help of Adam Lambert, Josh Abraham has sold how many albums worldwide?",
+  "refs": [
+   "40 million"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "40 million",
+   "opp": "",
+   "judge": "40 million",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "more than 12 million",
+   "opp": "40 million",
+   "judge": "40 million",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "40 million",
+    1.0
+   ],
+   "R2": [
+    "40 million",
+    1.0
+   ],
+   "R3": [
+    "1.2 million",
+    0.0
+   ],
+   "TG": [
+    "40 million",
+    1.0
+   ],
+   "AgreeT": [
+    "40 million",
+    1.0
+   ],
+   "H": [
+    "40 million",
+    1.0
+   ],
+   "Hflip": [
+    "40 million",
+    1.0
+   ],
+   "Hsym": [
+    "40 million",
+    1.0
+   ],
+   "Hcal": [
+    "40 million",
+    1.0
+   ],
+   "Latecal": [
+    "40 million",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_4599",
+  "question": "Who has worked for more film companies, Kelly Reichardt or Jacques Tourneur?",
+  "refs": [
+   "Jacques Tourneur"
+  ],
+  "stage": 0,
+  "g": 3,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "kelly reichardt",
+   "opp": "",
+   "judge": "kelly reichardt",
+   "valid": true
+  },
+  "second": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "jacques tourneur",
+   "judge": "jacques tourneur",
+   "valid": true
+  },
+  "round2": {
+   "one": 1,
+   "flip": 1,
+   "avg": {
+    "T": -6.906250149681,
+    "D": 0.03125,
+    "Q": 0.3984374701976776
+   },
+   "calibrated": 1,
+   "symmetric": 1,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Kelly Reichardt",
+    0.0
+   ],
+   "R2": [
+    "Jacques Tourneur",
+    1.0
+   ],
+   "R3": [
+    "Kelly Reichardt",
+    0.0
+   ],
+   "TG": [
+    "Jacques Tourneur",
+    1.0
+   ],
+   "AgreeT": [
+    "Jacques Tourneur",
+    1.0
+   ],
+   "H": [
+    "Jacques Tourneur",
+    1.0
+   ],
+   "Hflip": [
+    "Jacques Tourneur",
+    1.0
+   ],
+   "Hsym": [
+    "Jacques Tourneur",
+    1.0
+   ],
+   "Hcal": [
+    "Jacques Tourneur",
+    1.0
+   ],
+   "Latecal": [
+    "Jacques Tourneur",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_4634",
+  "question": "Peter Jackson is Emeritus Professor of Medieval History at a public research university founded in 1949 as what?",
+  "refs": [
+   "the University College of North Staffordshire"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "university of edinburgh",
+   "judge": "keele university",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "university college of north staffordshire",
+   "opp": "keele university",
+   "judge": "keele university",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Keele University",
+    0.0
+   ],
+   "R2": [
+    "Keele University",
+    0.0
+   ],
+   "R3": [
+    "University College of North Staffordshire",
+    1.0
+   ],
+   "TG": [
+    "Keele University",
+    0.0
+   ],
+   "AgreeT": [
+    "Keele University",
+    0.0
+   ],
+   "H": [
+    "Keele University",
+    0.0
+   ],
+   "Hflip": [
+    "Keele University",
+    0.0
+   ],
+   "Hsym": [
+    "Keele University",
+    0.0
+   ],
+   "Hcal": [
+    "Keele University",
+    0.0
+   ],
+   "Latecal": [
+    "Keele University",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_4639",
+  "question": "Which terrorist group was the cause of the battle in which Mark E. Michell won an award for his actions?",
+  "refs": [
+   "al-Qaeda"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "alqaeda",
+   "opp": "north vietnamese army and viet cong",
+   "judge": "north vietnamese army and viet cong",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "not found in given documents",
+   "opp": "north vietnamese army and viet cong",
+   "judge": "north vietnamese army and viet cong",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "The North Vietnamese Army and the Viet Cong",
+    0.0
+   ],
+   "R2": [
+    "The North Vietnamese Army and the Viet Cong",
+    0.0
+   ],
+   "R3": [
+    "al-Qaeda",
+    1.0
+   ],
+   "TG": [
+    "The North Vietnamese Army and the Viet Cong",
+    0.0
+   ],
+   "AgreeT": [
+    "The North Vietnamese Army and the Viet Cong",
+    0.0
+   ],
+   "H": [
+    "The North Vietnamese Army and the Viet Cong",
+    0.0
+   ],
+   "Hflip": [
+    "The North Vietnamese Army and the Viet Cong",
+    0.0
+   ],
+   "Hsym": [
+    "The North Vietnamese Army and the Viet Cong",
+    0.0
+   ],
+   "Hcal": [
+    "The North Vietnamese Army and the Viet Cong",
+    0.0
+   ],
+   "Latecal": [
+    "The North Vietnamese Army and the Viet Cong",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_4696",
+  "question": "Who was born first Garo Yepremian or Michael Casey ?",
+  "refs": [
+   "\"Garo\" Yepremian"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "",
+   "opp": "garo yepremian",
+   "judge": "garo yepremian",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "",
+   "opp": "garo yepremian",
+   "judge": "garo yepremian",
+   "valid": true
+  },
+  "round2": {
+   "one": 0,
+   "flip": 0,
+   "avg": {
+    "T": 3.7968749962747097,
+    "D": -3.0468750651925802,
+    "Q": 1.75
+   },
+   "calibrated": 0,
+   "symmetric": 0,
+   "conflict": false
+  },
+  "decisions": {
+   "R1": [
+    "Garo Yepremian",
+    1.0
+   ],
+   "R2": [
+    "Garo Yepremian",
+    1.0
+   ],
+   "R3": [
+    "1944",
+    0.0
+   ],
+   "TG": [
+    "Garo Yepremian",
+    1.0
+   ],
+   "AgreeT": [
+    "Garo Yepremian",
+    1.0
+   ],
+   "H": [
+    "Garo Yepremian",
+    1.0
+   ],
+   "Hflip": [
+    "Garo Yepremian",
+    1.0
+   ],
+   "Hsym": [
+    "Garo Yepremian",
+    1.0
+   ],
+   "Hcal": [
+    "Garo Yepremian",
+    1.0
+   ],
+   "Latecal": [
+    "Garo Yepremian",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_4756",
+  "question": "Which episode of SpongeBob SquarePants aired first, The Clash of Triton or To SquarePants or Not to SquarePants?\"",
+  "refs": [
+   "To SquarePants or Not to SquarePants"
+  ],
+  "stage": 1,
+  "g": 1,
+  "first": {
+   "stop": true,
+   "reason": "grounded_agreement",
+   "pro": "to squarepants or not to squarepants",
+   "opp": "to squarepants or not to squarepants",
+   "judge": "to squarepants or not to squarepants",
+   "valid": true
+  },
+  "second": null,
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "To SquarePants or Not to SquarePants",
+    1.0
+   ],
+   "R2": [
+    "To SquarePants or Not to SquarePants",
+    1.0
+   ],
+   "R3": [
+    "The Clash of Triton",
+    0.0
+   ],
+   "TG": [
+    "To SquarePants or Not to SquarePants",
+    1.0
+   ],
+   "AgreeT": [
+    "To SquarePants or Not to SquarePants",
+    1.0
+   ],
+   "H": [
+    "To SquarePants or Not to SquarePants",
+    1.0
+   ],
+   "Hflip": [
+    "To SquarePants or Not to SquarePants",
+    1.0
+   ],
+   "Hsym": [
+    "To SquarePants or Not to SquarePants",
+    1.0
+   ],
+   "Hcal": [
+    "To SquarePants or Not to SquarePants",
+    1.0
+   ],
+   "Latecal": [
+    "To SquarePants or Not to SquarePants",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_5125",
+  "question": "Which actress played a character that dated Mark Brendanawicz?",
+  "refs": [
+   "Rashida Jones"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "rashida jones",
+   "opp": "",
+   "judge": "julianna margulies",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "rashida jones",
+   "opp": "julianna margulies",
+   "judge": "julianna margulies",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Julianna Margulies",
+    0.0
+   ],
+   "R2": [
+    "Julianna Margulies",
+    0.0
+   ],
+   "R3": [
+    "Rashida Jones",
+    1.0
+   ],
+   "TG": [
+    "Julianna Margulies",
+    0.0
+   ],
+   "AgreeT": [
+    "Julianna Margulies",
+    0.0
+   ],
+   "H": [
+    "Julianna Margulies",
+    0.0
+   ],
+   "Hflip": [
+    "Julianna Margulies",
+    0.0
+   ],
+   "Hsym": [
+    "Julianna Margulies",
+    0.0
+   ],
+   "Hcal": [
+    "Julianna Margulies",
+    0.0
+   ],
+   "Latecal": [
+    "Julianna Margulies",
+    0.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_6443",
+  "question": "Janet Williams has performed with an internationally recognized solo pianist whose recordings have earned him five what?",
+  "refs": [
+   "Grammy awards"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "grammy awards",
+   "opp": "grammy awards",
+   "judge": "grammy awards",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "grammy awards",
+   "opp": "grammy awards or gold records",
+   "judge": "grammy awards",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "Grammy Awards",
+    1.0
+   ],
+   "R2": [
+    "Grammy Awards",
+    1.0
+   ],
+   "R3": [
+    "Grammy Awards or platinum records",
+    0.0
+   ],
+   "TG": [
+    "Grammy Awards",
+    1.0
+   ],
+   "AgreeT": [
+    "Grammy Awards",
+    1.0
+   ],
+   "H": [
+    "Grammy Awards",
+    1.0
+   ],
+   "Hflip": [
+    "Grammy Awards",
+    1.0
+   ],
+   "Hsym": [
+    "Grammy Awards",
+    1.0
+   ],
+   "Hcal": [
+    "Grammy Awards",
+    1.0
+   ],
+   "Latecal": [
+    "Grammy Awards",
+    1.0
+   ]
+  }
+ },
+ {
+  "key": "HotpotQA/dev_6868",
+  "question": "Were both Tom Gullikson and Jürgen Melzer professional Austrian tennis players?",
+  "refs": [
+   "no"
+  ],
+  "stage": 2,
+  "g": 2,
+  "first": {
+   "stop": false,
+   "reason": "continue",
+   "pro": "no",
+   "opp": "no only jürgen melzer was professional austrian tennis player",
+   "judge": "no",
+   "valid": true
+  },
+  "second": {
+   "stop": true,
+   "reason": "stable_plus_speaker",
+   "pro": "no only jürgen melzer was professional austrian tennis player",
+   "opp": "no",
+   "judge": "no",
+   "valid": true
+  },
+  "round2": null,
+  "decisions": {
+   "R1": [
+    "No",
+    1.0
+   ],
+   "R2": [
+    "No",
+    1.0
+   ],
+   "R3": [
+    "No, only Jürgen Melzer was a professional Austrian tennis player",
+    0.0
+   ],
+   "TG": [
+    "No",
+    1.0
+   ],
+   "AgreeT": [
+    "No",
+    1.0
+   ],
+   "H": [
+    "No",
+    1.0
+   ],
+   "Hflip": [
+    "No",
+    1.0
+   ],
+   "Hsym": [
+    "No",
+    1.0
+   ],
+   "Hcal": [
+    "No",
+    1.0
+   ],
+   "Latecal": [
+    "No",
+    1.0
+   ]
+  }
+ }
+]

@@ -1,0 +1,40 @@
+{
+ "files": {
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261215/drag_paper_transfer/panel.py": "89d1afe2d91fc3c7fa8be477e0ab79fd12eadedd55059974e84f1887b8f9f8a3",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261215/drag_paper_transfer/run_transfer.py": "1c63febd0516095b6a03a8da37e952f9c59e7571e901424ebd90d2f4f9126801",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261215/drag_paper_transfer/sample.json": "992125cd4cd1a92ba0eb4e9ab8cf0c68712ae11dad13b852bd9844ee3a3c51b0",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261215/drag_paper_transfer/transfer_actions.json": "a7c8607bcfaba152a655df525480b545be663d70844f941c6d57aee2e06fd506",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261215/drag_paper_transfer/evaluate.py": "6812a4fa5232af1923c66de1b21f137566351025a110b532b85e6d2410ccd3e0",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261215/drag_joint_validation/score.py": "e85bf4953baa130b3cdf5ef42e3f61da6efb3e9fac2703c68c50076bc8f1e397",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261215/drag_joint_validation/replay.py": "eb44c74fb1d0184b3d17c34e3fecf999bcee258012a00ed89999ddb65d091811",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261215/drag_target_factorial/run.py": "de07959f806d2c6073984fd0713b4c78211c60144fba64df1785af5aa989304f",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261205/drag_answer_projection_replay/replay.py": "855bdc919bff244d82634945315ce047a06c79b4bbf49d825f3949b3f2e0629e",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261205/drag_answer_slot_pilot/run.py": "5345bae9a3ff7348fd3cfcb591eaebb5d05bc262e9e03b8804a4969eb790ce9b",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/scripts/matched_e2e_runtime.py": "c86b9e746439be1ac1c87b407bca7637866587bb3860956ea6f2b2265f44f8e9",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/scripts/run_cached_response_ablation.py": "e20a5452c3ba9e12c0b7fb99a71afe723acced6ac90ec8eb4ef497ee6c97e88b",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/model/prompt.py": "8e1b1cb6e3f21aa35604244b6b8bfa4b531d9a04c082dc6c00ae93b14c0e8df9",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/model/utils.py": "75c2782dd39a87c29121ebfa7f905bf69780b8daecf82490d8150df8c482c94c",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/model/drag.py": "75cb4a2a5893a8f03faf884560ac3aba787a371025436d05a53badb62011a550",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/model/response_control.py": "4e03e58cbc322e9f9766088d546420db86457e3c4695d95821034109ab315aa2",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/model/mad.py": "d4d4ac59d05d99f14ad71f17ed369ac160894ff7463afa440cac4831f0c45f0b",
+  "/public/home/25wumingwei/anaconda3/envs/drag/lib/python3.10/site-packages/flashrag/pipeline/active_pipeline.py": "e4962b41cee288af041ebbfd4df7f93204e5ff86a02231daead8e06e03a87139",
+  "/public/home/25wumingwei/anaconda3/envs/drag/lib/python3.10/site-packages/flashrag/prompt/base_prompt.py": "4acb350b7feb91a796c74a9968e6991a616e09f523f578b52f685bb454786f35",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261215/drag_order_stop_final/run.py": "a80d8097766c3dafea473ac73eb79f4587173fb861dba3f4bc599002225e68a6",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261215/drag_order_stop_final/protocol.md": "fffe798a524954e58897824dda3dc3a8d53be370174f91c37ff06a26fa3cdeda",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261215/drag_order_stop_final/freeze.py": "5d3d83ad0642a10dc8a1a54b878bed5b9d61591c4c17c76aa336d6dff2ca2a22",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261215/drag_order_stop_final/selection.json": "7cd96f14dd8253faba86b13efc29f1984fe0b15ce8a1ad39eb78defab75c218b",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261215/drag_order_stop_final/excluded_ids.json": "d908bc87c8a34a95ccd46f2ac11a74f34bb878b006bcddf52915e3044e79ca04",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261215/drag_order_stop_final/questions.jsonl": "615658e8e36094dfdade14c3be70bd16fc75c3486bf491bd7943adc460e3afeb",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261215/drag_order_stop_final/engineering.jsonl": "e253c9dff92fcc0d3120a5cf9adfb1209eddd9e10704e5da39a7bb10ad69ed18",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261215/drag_order_stop_final/launch.sh": "b8c0b78e9aae5dfb846cb803cfee3aa5641566bf71ba5192a6f1d15c894d779a",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261215/drag_order_stop_final/analysis_run.py": "dcd0ebedc1aefa1086c07271fe45eb26979abeadb0d91231f14239a5590665f4"
+ },
+ "refs_sha": "7ec306887caee1363b7d45cf4384ec77feeb1e2da2a96c11e60d9b399673da6c",
+ "targets": {
+  "2wiki": 166,
+  "HotpotQA": 35
+ },
+ "estimated_jobs": 6000,
+ "seed": 2026121507
+}
