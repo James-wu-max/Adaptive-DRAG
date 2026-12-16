@@ -1,0 +1,20 @@
+{
+ "files": {
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261216/drag_competitive/compete.py": "8f6677a8eb2b992f9511f96b246f08a402a006acfa81d384d7793c8e93c2d7d8",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261216/drag_competitive/launch.sh": "f60f3b0e292ecad3c56c7f70fc431e7f04b4db4056fa9a61efb0cdfdca2b0c63",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261216/drag_competitive/protocol.md": "a8f2a6cead8db4ff5ad31cdca95c5fa65d0a87b7f4a9d26f874d604cc988d4a2",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261216/drag_competitive/score.py": "a14b3d1d37e953e55575cb92d8ba7d48784afbbad92dfa7d7e14ceadf74c2e01",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261216/drag_competitive/inputs.jsonl": "45a541377ada6670992bdab349177ee355fe70ef94954ee851a67c75f0f7b71e",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/experiments/drag_order_stop_final_20261215/receipt.json": "aaa906771bf9f9cae0ee9230225522eb1341892b8fd53f1afe8bfc1892bff60d",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/reports/20261215/drag_order_stop_final/questions.jsonl": "615658e8e36094dfdade14c3be70bd16fc75c3486bf491bd7943adc460e3afeb",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/scripts/run_cached_response_ablation.py": "e20a5452c3ba9e12c0b7fb99a71afe723acced6ac90ec8eb4ef497ee6c97e88b",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/model/response_control.py": "4e03e58cbc322e9f9766088d546420db86457e3c4695d95821034109ab315aa2",
+  "/public/home/25wumingwei/ADRAG/Adaptive DRAG/models/Llama-3.1-8B-Instruct/tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4"
+ },
+ "n": 1000,
+ "seed": 2026121601,
+ "by_ds": {
+  "2wiki": 500,
+  "HotpotQA": 500
+ }
+}

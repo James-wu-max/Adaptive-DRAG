@@ -1,0 +1,525 @@
+{
+ "results": {
+  "as_run": {
+   "n": 1000,
+   "hits": 233,
+   "sum_f1": 303.78865549655023,
+   "empty": 132,
+   "em": 0.233,
+   "f1": 0.3037886554965502
+  },
+  "fallback": {
+   "n": 1000,
+   "hits": 239,
+   "sum_f1": 313.380905729977,
+   "empty": 66,
+   "em": 0.239,
+   "f1": 0.31338090572997696
+  },
+  "project_extractor": {
+   "n": 1000,
+   "hits": 233,
+   "sum_f1": 305.7463893938069,
+   "empty": 0,
+   "em": 0.233,
+   "f1": 0.3057463893938069
+  }
+ },
+ "recovered": [
+  {
+   "key": "2wiki/dev_10184",
+   "new": "Sacha Guitry",
+   "reference": [
+    "Spy of Napoleon",
+    "Spy Of Napoleon"
+   ]
+  },
+  {
+   "key": "2wiki/dev_10239",
+   "new": "No",
+   "reference": [
+    "yes"
+   ]
+  },
+  {
+   "key": "2wiki/dev_10259",
+   "new": "Indian",
+   "reference": [
+    "yes"
+   ]
+  },
+  {
+   "key": "2wiki/dev_10546",
+   "new": "We cannot determine who was born earlier between Vladimir Jovančić and Denisa Dvořáková as they are",
+   "reference": [
+    "Vladimir Jovančić"
+   ]
+  },
+  {
+   "key": "2wiki/dev_10552",
+   "new": "The answer is: No",
+   "reference": [
+    "yes"
+   ]
+  },
+  {
+   "key": "2wiki/dev_10935",
+   "new": "Not mentioned",
+   "reference": [
+    "Bridget Haraldsdotter",
+    "Brigida Haraldsdotter",
+    "Birgitta Yngling"
+   ]
+  },
+  {
+   "key": "2wiki/dev_11074",
+   "new": "Mexico City",
+   "reference": [
+    "Monterrey, Nuevo Leon",
+    "Monterrey, Mexico",
+    "Monterrey"
+   ]
+  },
+  {
+   "key": "2wiki/dev_11137",
+   "new": "one of her ten children",
+   "reference": [
+    "Charles Willing Byrd"
+   ]
+  },
+  {
+   "key": "2wiki/dev_11151",
+   "new": "Esterina",
+   "reference": [
+    "Esterina"
+   ]
+  },
+  {
+   "key": "2wiki/dev_11403",
+   "new": "University of Oslo",
+   "reference": [
+    "Universitas Regia Fredericiana",
+    "Oslo University",
+    "UiO",
+    "University of Oslo",
+    "Royal Frederick University",
+    "Universitetet i Oslo",
+    "Universitas Osloensis"
+   ]
+  },
+  {
+   "key": "2wiki/dev_1149",
+   "new": "Bitter Rice",
+   "reference": [
+    "Ekhono Anek Raat",
+    "Akhono Onek Raat"
+   ]
+  },
+  {
+   "key": "2wiki/dev_11657",
+   "new": "None",
+   "reference": [
+    "Grammy Award for Best New Artist"
+   ]
+  },
+  {
+   "key": "2wiki/dev_12403",
+   "new": "Sviatopolk Iziaslavich",
+   "reference": [
+    "Olof Skötkonung"
+   ]
+  },
+  {
+   "key": "2wiki/dev_1657",
+   "new": "American",
+   "reference": [
+    "yes"
+   ]
+  },
+  {
+   "key": "2wiki/dev_2714",
+   "new": "Not Available",
+   "reference": [
+    "Calling The Tune"
+   ]
+  },
+  {
+   "key": "2wiki/dev_2992",
+   "new": "1770",
+   "reference": [
+    "16 March 1747"
+   ]
+  },
+  {
+   "key": "2wiki/dev_3420",
+   "new": "Columbia College Chicago",
+   "reference": [
+    "Churcher's College"
+   ]
+  },
+  {
+   "key": "2wiki/dev_3574",
+   "new": "1921",
+   "reference": [
+    "Sergio Livingstone"
+   ]
+  },
+  {
+   "key": "2wiki/dev_3759",
+   "new": "Ferrante II Gonzaga",
+   "reference": [
+    "Andrea Gonzaga"
+   ]
+  },
+  {
+   "key": "2wiki/dev_4418",
+   "new": "1889",
+   "reference": [
+    "Leaves from Satan's Book",
+    "Leaves From Satan'S Book",
+    "Blade af Satans bog"
+   ]
+  },
+  {
+   "key": "2wiki/dev_5010",
+   "new": "Rabbi Mordechai Twersky of Chernobyl",
+   "reference": [
+    "Menachem Nachum Twersky"
+   ]
+  },
+  {
+   "key": "2wiki/dev_5450",
+   "new": "I Cover The Underworld",
+   "reference": [
+    "Love, Honor and Oh-Baby!",
+    "Love, Honor And Oh-Baby!"
+   ]
+  },
+  {
+   "key": "2wiki/dev_5880",
+   "new": "Frank Beyer",
+   "reference": [
+    "at",
+    "Austria",
+    "🇦🇹",
+    "AT",
+    "Sunday of Life",
+    "Republic of Austria",
+    "AUT",
+    "Republik Österreich",
+    "Österreich"
+   ]
+  },
+  {
+   "key": "2wiki/dev_6018",
+   "new": "Rose of Washington Square",
+   "reference": [
+    "Tombstone Terror"
+   ]
+  },
+  {
+   "key": "2wiki/dev_6287",
+   "new": "Olivier",
+   "reference": [
+    "Olivier Long"
+   ]
+  },
+  {
+   "key": "2wiki/dev_6429",
+   "new": "The Right Person",
+   "reference": [
+    "Curtain Falls",
+    "The Curtain Falls"
+   ]
+  },
+  {
+   "key": "2wiki/dev_7082",
+   "new": "Stardust",
+   "reference": [
+    "Eyes Of The Forest",
+    "Eyes of the Forest"
+   ]
+  },
+  {
+   "key": "2wiki/dev_7135",
+   "new": "Vasanth",
+   "reference": [
+    "Crime Doctor's Courage",
+    "The Crime Doctor's Courage",
+    "The Crime Doctor'S Courage"
+   ]
+  },
+  {
+   "key": "2wiki/dev_7696",
+   "new": "The Inspector (1962 Film)",
+   "reference": [
+    "The Queen'S Affair",
+    "Queen's Affair",
+    "The Queen's Affair"
+   ]
+  },
+  {
+   "key": "2wiki/dev_7822",
+   "new": "No",
+   "reference": [
+    "no"
+   ]
+  },
+  {
+   "key": "2wiki/dev_8905",
+   "new": "Curtain At Eight",
+   "reference": [
+    "Un uomo ritorna",
+    "Uomo ritorna",
+    "Un Uomo Ritorna"
+   ]
+  },
+  {
+   "key": "2wiki/dev_8948",
+   "new": "The Last Days Of Chez Nous",
+   "reference": [
+    "Something for the Birds",
+    "Something For The Birds"
+   ]
+  },
+  {
+   "key": "2wiki/dev_9445",
+   "new": "Sleepers East",
+   "reference": [
+    "Sleepers East"
+   ]
+  },
+  {
+   "key": "2wiki/dev_9533",
+   "new": "Anne Of The Indies",
+   "reference": [
+    "One Hour Of Love",
+    "One Hour of Love"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_1458",
+   "new": "None of the provided information matches the actor born on August 26, 1909 who starred",
+   "reference": [
+    "Jim Davis"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_1489",
+   "new": "Dive deep, fly high…",
+   "reference": [
+    "\"Discover Pure Energy\""
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_1570",
+   "new": "California State University, Sacramento",
+   "reference": [
+    "USC Marshall School of Business"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_1620",
+   "new": "Environmental Protection Agency",
+   "reference": [
+    "EPA"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_2000",
+   "new": "Not available",
+   "reference": [
+    "1999"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_2417",
+   "new": "Geylang United",
+   "reference": [
+    "New Zealand national team"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_2527",
+   "new": "after 1999",
+   "reference": [
+    "fourth term"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_2545",
+   "new": "Where Were You (When the World Stopped Turning)",
+   "reference": [
+    "\"Losing My Religion\""
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_2555",
+   "new": "Cannon Films",
+   "reference": [
+    "9Lives"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_289",
+   "new": "\"Hey Pa! There's a Goat on the Roof\"",
+   "reference": [
+    "Hey Pa! There's a Goat on the Roof"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_3097",
+   "new": "Brazilian",
+   "reference": [
+    "Argentine"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_3223",
+   "new": "Spectra",
+   "reference": [
+    "Universal Pictures"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_3674",
+   "new": "No",
+   "reference": [
+    "no"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_368",
+   "new": "1979",
+   "reference": [
+    "1987"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_4284",
+   "new": "Attica",
+   "reference": [
+    "Pylos and Thebes"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_4368",
+   "new": "Not mentioned",
+   "reference": [
+    "France."
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_4470",
+   "new": "Greenland shark",
+   "reference": [
+    "North Atlantic Ocean and Arctic Ocean"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_4663",
+   "new": "Joe Smith",
+   "reference": [
+    "Gregg Harper"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_5188",
+   "new": "Author",
+   "reference": [
+    "film director"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_5304",
+   "new": "Royal Academy of Music",
+   "reference": [
+    "Royal College of Music"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_5361",
+   "new": "Mr. Curry",
+   "reference": [
+    "2017"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_5753",
+   "new": "Tokamak",
+   "reference": [
+    "Plasma"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_6364",
+   "new": "Unfortunately, the provided documents do not mention the name of the festival where \"A Chrysanthemum Bursts in Cincoesquinas",
+   "reference": [
+    "Cannes Film Festival"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_6454",
+   "new": "Land",
+   "reference": [
+    "receive the benefits of the Morrill Acts of 1862 and 1890"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_6523",
+   "new": "Not Available",
+   "reference": [
+    "PewDiePie"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_6572",
+   "new": "The Marian lords",
+   "reference": [
+    "the Queen's gaoler"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_664",
+   "new": "2009",
+   "reference": [
+    "2011"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_684",
+   "new": "4",
+   "reference": [
+    "four"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_716",
+   "new": "Edward Asner",
+   "reference": [
+    "Tim Allen"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_7322",
+   "new": "None",
+   "reference": [
+    "Sarah Kerrigan"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_7368",
+   "new": "Rob Jones",
+   "reference": [
+    "Rio Gavin Ferdinand"
+   ]
+  },
+  {
+   "key": "HotpotQA/dev_794",
+   "new": "A Midsummer Night's Dream",
+   "reference": [
+    "\"The Royal Family\""
+   ]
+  }
+ ]
+}

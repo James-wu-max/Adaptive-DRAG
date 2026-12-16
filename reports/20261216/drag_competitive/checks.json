@@ -1,0 +1,32 @@
+{
+ "counts": {
+  "DRIFT_trigger": 265,
+  "DRIFT_invalid": 13,
+  "FreeMAD_tie": 72,
+  "FreeMAD_invalid_ballots": 1554,
+  "FreeMAD_initial_unanimous": 290,
+  "LASE_level_0": 385,
+  "LASE_missing_span": 897,
+  "FreeMAD_empty": 7,
+  "InitialVote_empty": 13,
+  "FinalVote_empty": 41,
+  "LASE_empty": 132,
+  "Solo_empty": 212,
+  "DRIFT_empty": 0,
+  "R3_empty": 0,
+  "LASE_level_3": 362,
+  "LASE_level_1": 180,
+  "LASE_level_2": 73
+ },
+ "finish": {
+  "DRIFT|stop": 1854,
+  "LASE|stop": 2945,
+  "LASE|length": 879,
+  "DRIFT|length": 206,
+  "FreeMAD|stop": 6790,
+  "FreeMAD|length": 1210
+ },
+ "requests": 13940,
+ "physical_tokens": 15280973,
+ "decisions_sha": "c51bf1f906335a0d24d43aa60a0ef0fd9af16fba32389733362fdf3b9423ebec"
+}
